@@ -981,7 +981,7 @@ Also reported, not tested: the share with any non-technical cause (primary or se
 
 ## D65: Envisioning's own calls from Signals Briefings, internal until MZ publishes them (envisioning/envisioning.com#163)
 
-*Recorded 2026-12-07. Defaults chosen by the build agent; MZ can overturn them.*
+*Recorded 2026-12-07. Approved by MZ on 2026-12-07: internal calls live only in the briefing's Starlings document.
 
 **Decision.** Each Signals Briefing makes two or three dated calls ("we expect X by a date, confidence medium, and we'll know because Y"). They are a new source, `envisioning-calls`, publisher Envisioning, like the posters (D37): one raw file per month (`data/raw/envisioning-calls/<YYYY-MM>.json`, `EnvisioningCallsFile`), one claim of type `forecast` per call, `target_date` = `resolves_by`, the confidence in `hedge`, the resolution criterion in `note`, the briefing title and date in `position`. The natural key is `<briefing id>#<n>`. Every call has `visibility`, `internal` by default. An internal call never enters this repo: it stays in the briefing's internal document in Starlings, and it is graded under D20 with the same scripts in a scratch folder outside the repo (`add.mjs --private-dir`, then `HINDSIGHT_RAW_DIR=<folder>` for `agreement-d16.mjs`, `audit-sample.mjs` and `final-d20.mjs`), verdicts written back to that document. A call enters the repo only when MZ makes it public (`visibility: "public"`, `made_public`). `scripts/envisioning-calls/add.mjs` is the one write path (format and steps in its README); it and the normalize adapter stop on an internal call in `data/raw/envisioning-calls/`. Graders see the call, its date, `resolves_by` and `resolution`, never the rest of the briefing.
 
