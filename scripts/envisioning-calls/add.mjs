@@ -48,12 +48,14 @@ function rawFiles() {
 	return readdirSync(DIR).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort();
 }
 
-/** Every raw file parses, every call is public, every call_id is unique. */
-function check() {
+/** Every raw file parses, every call is public, every call_id is unique. `pending` replaces one file's content before it is written. */
+function check(pending) {
+	const files = new Set(rawFiles());
+	if (pending) files.add(pending.file);
 	const seen = new Map();
 	let n = 0;
-	for (const f of rawFiles()) {
-		const r = EnvisioningCallsFile.safeParse(readJson(path.join(DIR, f)));
+	for (const f of [...files].sort()) {
+		const r = EnvisioningCallsFile.safeParse(pending?.file === f ? pending.data : readJson(path.join(DIR, f)));
 		if (!r.success) fail(`${f}: ${issues(r)}`);
 		if (`${r.data.edition}.json` !== f) fail(`${f}: edition ${r.data.edition} does not match the file name`);
 		for (const e of r.data.entries) {
@@ -75,8 +77,12 @@ function records(input) {
 	});
 }
 
-/** Same call, ignoring the recording day. */
-const sameCall = (a, b) => JSON.stringify({ ...a, recorded: "" }) === JSON.stringify({ ...b, recorded: "" });
+/** Same call, ignoring the recording day and the briefing url (added when the briefing gets a public page). */
+const comparable = (c) => {
+	const { url: _url, ...briefing } = c.briefing;
+	return JSON.stringify({ ...c, recorded: "", briefing });
+};
+const sameCall = (a, b) => comparable(a) === comparable(b);
 
 function writePublic(calls, dryRun) {
 	if (calls.length === 0) return;
@@ -97,13 +103,13 @@ function writePublic(calls, dryRun) {
 	for (const u of fresh.map((c) => c.briefing.url).filter(Boolean)) if (!data.sources.includes(u)) data.sources.push(u);
 	const r = EnvisioningCallsFile.safeParse(data);
 	if (!r.success) fail(`${edition}.json: ${issues(r)}`);
+	check({ file: `${edition}.json`, data: r.data });
 	for (const c of fresh) console.log(`public: ${c.call_id} -> data/raw/${SOURCE}/${edition}.json${dryRun ? " (dry run, not written)" : ""}`);
 	if (dryRun) return;
 	mkdirSync(DIR, { recursive: true });
 	writeFileSync(file, `${JSON.stringify(r.data, null, "\t")}\n`);
 	const index = path.join(DIR, "INDEX.md");
 	if (!existsSync(index)) writeFileSync(index, INDEX_MD);
-	check();
 	console.log(`next: git add data/raw/${SOURCE} && pnpm manifest && pnpm normalize, then open the PR (README.md)`);
 }
 
@@ -121,7 +127,7 @@ function writeInternal(calls, privateDir, dryRun, briefingId) {
 	const dir = path.resolve(privateDir);
 	const rel = path.relative(REPO, dir);
 	if (rel === "" || (!rel.startsWith("..") && !path.isAbsolute(rel))) fail(`--private-dir ${dir} is inside this public repo; internal calls never enter it (D65)`);
-	const file = path.join(dir, `${briefingId}.json`);
+	const file = path.join(dir, SOURCE, `${briefingId}.json`);
 	if (existsSync(file)) {
 		const prev = readJson(file);
 		if (prev.length === calls.length && prev.every((p, i) => sameCall(p, calls[i]))) return console.log(`internal: ${file} holds these calls already, skipped`);
@@ -129,7 +135,7 @@ function writeInternal(calls, privateDir, dryRun, briefingId) {
 	}
 	console.log(`internal: ${calls.map((c) => c.call_id).join(", ")} -> ${file}${dryRun ? " (dry run, not written)" : ""}`);
 	if (!dryRun) {
-		mkdirSync(dir, { recursive: true });
+		mkdirSync(path.dirname(file), { recursive: true });
 		writeFileSync(file, block);
 	}
 }

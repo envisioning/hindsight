@@ -13,7 +13,8 @@ import path from "node:path";
 
 const source = process.argv[2];
 if (!source || !/^[a-z0-9-]+$/.test(source)) throw new Error("usage: agreement-d16.mjs <source>");
-const dir = path.resolve(import.meta.dirname, "../data/raw", source);
+// HINDSIGHT_RAW_DIR: grade a folder outside this repo with the same rules (internal calls, D65).
+const dir = path.resolve(process.env.HINDSIGHT_RAW_DIR ?? path.resolve(import.meta.dirname, "../data/raw"), source);
 if (!existsSync(dir)) throw new Error(`${source}: no data/raw/${source}`);
 
 function load(g) {

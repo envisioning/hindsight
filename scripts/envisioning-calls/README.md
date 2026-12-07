@@ -55,7 +55,7 @@ The script adds `call_id` (`<briefing id>#<n>`, the call's place in the briefing
 When `resolves_by` has passed, the call is graded under D20 (two blind graders, adjudicator, audit), the same as any forecast.
 
 - Public calls: in this repo, as for every judgment source.
-- Internal calls: in a scratch folder outside this repo. The coordinating session copies the "Calls for Hindsight" blocks there, the graders and the adjudicator write there, and the verdicts go back into the briefing's Starlings document under "Hindsight verdicts". Nothing is committed here. If MZ later makes the call public, its verdict files come with it.
+- Internal calls: with the same scripts, in a scratch folder outside this repo. The coordinating session writes each briefing's "Calls for Hindsight" block to a calls file and runs `node scripts/envisioning-calls/add.mjs <calls file> --private-dir <scratch>`, which writes `<scratch>/envisioning-calls/<briefing id>.json`. The graders write `verdicts-d16-grader<A|B>.json` into `<scratch>/envisioning-calls/`, with the `call_id` as the claim id. Then `HINDSIGHT_RAW_DIR=<scratch> node scripts/agreement-d16.mjs envisioning-calls`, the adjudicator, `HINDSIGHT_RAW_DIR=<scratch> node scripts/audit-sample.mjs envisioning-calls`, the auditor, and `HINDSIGHT_RAW_DIR=<scratch> node scripts/final-d20.mjs envisioning-calls`. The verdicts from `final-d20.json` go back into the briefing's Starlings document under "Hindsight verdicts". Nothing is committed here. If MZ later makes the call public, its verdict files come with it.
 
 The graders must not see the briefing's other text or Envisioning's view of the outcome, only the call, its date, `resolves_by` and `resolution`.
 
@@ -64,7 +64,7 @@ The graders must not see the briefing's other text or Envisioning's view of the 
 ```
 node scripts/envisioning-calls/add.mjs <calls file>                         # validate; public calls to data/raw, internal calls printed
 node scripts/envisioning-calls/add.mjs <calls file> --dry-run               # validate only, write nothing
-node scripts/envisioning-calls/add.mjs <calls file> --private-dir <dir>     # internal calls to <dir>/<briefing id>.json (outside this repo)
+node scripts/envisioning-calls/add.mjs <calls file> --private-dir <dir>     # internal calls to <dir>/envisioning-calls/<briefing id>.json (outside this repo)
 node scripts/envisioning-calls/add.mjs --check                              # every raw file valid, public only, no duplicate call_id
 ```
 
