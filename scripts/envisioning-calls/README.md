@@ -48,7 +48,7 @@ The script adds `call_id` (`<briefing id>#<n>`, the call's place in the briefing
 4. Open a PR titled `Envisioning calls: <briefing id>` that lists the call ids, their `resolves_by` dates and MZ's decision to publish (date and where he said it).
 5. In the briefing's Starlings document, add `made_public` to the same calls.
 
-`search_hindsight` lists a claim under a subject that is linked to a research technology (D48). A new subject gets its links in the next links upkeep run (#74).
+`search_hindsight` lists a claim only under a subject that is linked to a research technology (D48). So linking is a required step, not a deferred one: after `pnpm normalize`, run the links steps for the call's subjects (`scripts/links/`, `data/links/README.md`; the upkeep of #74) and `pnpm links`, in the same PR. A call whose subject has no research technology is graded and shown on the site, but `search_hindsight` does not list it.
 
 ## Grading
 
