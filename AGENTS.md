@@ -22,6 +22,7 @@ scripts/set-openrouter-key.sh          hidden prompt; writes OPENROUTER_API_KEY 
 node scripts/links/<step>.mjs           research links (D48): snapshot, check-model, embed-subjects, candidates, agreement, audit-sample, final, apply-recheck (D56); see data/links/README.md
 node scripts/envisioning-research/snapshot.mjs   research ratings (#95) -> data/raw/envisioning-research/<date>.json, append-only; monthly by .github/workflows/research-snapshot.yml
 node scripts/origins/<step>.mjs        Origins (D57): migrate-www, check-www (nothing dropped from www), curated-links; see scripts/origins/README.md
+node scripts/envisioning-calls/add.mjs <calls file>    record one Signals Briefing's calls (D65): public calls to data/raw/envisioning-calls, internal calls printed for the briefing's Starlings document, never written here; --check guards the folder; see scripts/envisioning-calls/README.md
 pnpm links        data/links/research.json + claims + final verdicts -> data/links/by-technology.json, by-subject.json (read by www); --check to verify
 ```
 
@@ -65,6 +66,7 @@ Hindsight connects to other Envisioning systems only where the product needs it.
 | Research database (Core CMS `technologies`) | One link table, `SubjectTechnologyLink` in `data/links/research.json` (D48). Read-only, published rows, anon key. The research tables do not change. Monthly ratings snapshot (#95) in `data/raw/envisioning-research/`, same key; not graded until MZ approves `docs/proposals/research-ratings-grading.md`. |
 | National Capability Benchmark | Nothing at runtime. `Institution.ncb_id` is an optional note. |
 | Signals | Evidence is copied (URL, date, title). `signal_ref` is an optional note, never a foreign key. |
+| Signals Briefings (Starlings `/work/briefs/`) | Envisioning's own calls (D65). A briefing's calls are internal by default and stay in its Starlings document ("Calls for Hindsight"); they enter `data/raw/envisioning-calls/` only when MZ makes them public, through `scripts/envisioning-calls/add.mjs`. |
 
 ## Traps
 

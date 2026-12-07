@@ -6,6 +6,7 @@
  * Proposed verdicts (grader 1 of 2, D7) go to verdicts.json, not into the claim.
  */
 import { join } from "node:path";
+import { EnvisioningCallsFile } from "../../schema.ts";
 import { firstUrl, type Bundle, type Raw, RAW, type VerdictDraft, clean, editionFiles, editionId, fit, readJson, str, year } from "../lib.ts";
 
 const ISO = /^\d{4}(-\d{2}(-\d{2})?)?$/;
@@ -118,6 +119,50 @@ function poster({ source: SOURCE, prefix, series, url }: Poster): Bundle {
         b.verdicts?.push(v);
       }
     }
+  }
+  return b;
+}
+
+/**
+ * Envisioning's own calls from Signals Briefings (D65, envisioning/envisioning.com#163).
+ * One raw file per month (`<YYYY-MM>.json`, EnvisioningCallsFile); one claim per call.
+ * The public repo holds public calls only: an internal call here stops normalize (fail closed).
+ */
+export function envisioningCalls(): Bundle {
+  const SOURCE = "envisioning-calls";
+  const b: Bundle = {
+    source: { id: SOURCE, publisher_id: "envisioning", series: "Signals Briefing calls", url: "https://www.envisioning.com/hindsight" },
+    institution: { id: "envisioning", name: "Envisioning", kind: "research_firm" },
+    editions: [],
+    drafts: [],
+    skipped: {},
+    keyRule: "call_id (<briefing id>#<n>)",
+  };
+  for (const f of editionFiles(SOURCE)) {
+    const d = EnvisioningCallsFile.parse(readJson(join(RAW, SOURCE, f)));
+    if (`${d.edition}.json` !== f) throw new Error(`${SOURCE}/${f}: edition ${d.edition} does not match the file name`);
+    b.editions.push(clean({ id: editionId(SOURCE, d.edition), source_id: SOURCE, edition: d.edition, published: d.published, url: firstUrl(d.sources) }));
+    d.entries.forEach((e, i) => {
+      if (e.visibility !== "public") throw new Error(`${SOURCE}/${f}: ${e.call_id} is ${e.visibility}; internal calls never enter this repo (D65)`);
+      b.drafts.push({
+        key: e.call_id,
+        index: i + 1,
+        edition: d.edition,
+        labels: [{ label: e.subject, kind: e.subject_kind }],
+        quantityIds: [],
+        claim: clean({
+          quote: e.call,
+          position: `${e.briefing.title} (${e.briefing.date})`,
+          claim_type: "forecast" as const,
+          direction: "arrive" as const,
+          target_date: e.resolves_by,
+          hedge: `confidence ${e.confidence}`,
+          note: fit(`We'll know because: ${e.resolution} Made public ${e.made_public}.`),
+          status: "open" as const,
+          published: true,
+        }),
+      });
+    });
   }
   return b;
 }

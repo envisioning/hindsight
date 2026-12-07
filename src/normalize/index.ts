@@ -28,7 +28,7 @@ import { QUANTITIES, QUANTITY_BY_ID } from "./quantities.ts";
 import { posterRevisions, serialRevisions } from "./revisions.ts";
 import { subjectTexts } from "./subject-text.ts";
 import { type PhaseCheck, hypeCycle } from "./sources/hype-cycle.ts";
-import { envisioningEducation, envisioningHealth, envisioningHorizons, envisioningPosters } from "./sources/envisioning.ts";
+import { envisioningCalls, envisioningEducation, envisioningHealth, envisioningHorizons, envisioningPosters } from "./sources/envisioning.ts";
 import { ARK_GENERIC_IDEAS, arkBigIdeas, deloittePredictions, gartnerPredictions, idcFuturescape, mitBreakthrough, wefGlobalRisks } from "./sources/lists.ts";
 import { cboProjections, ecbProjections, fedSep, obrForecasts, oecdOutlook, worldBankGep } from "./sources/macro.ts";
 import { bcbFocus, bnefEvo, bpEnergyOutlook, eiaAeo, ieaWeo, imfWeo } from "./sources/numeric.ts";
@@ -45,6 +45,7 @@ const ADAPTERS: Record<string, () => Bundle> = {
   "envisioning-education": envisioningEducation,
   "envisioning-health": envisioningHealth,
   "envisioning-horizons": envisioningHorizons,
+  "envisioning-calls": envisioningCalls,
   "gartner-hype-cycle": hypeCycle,
   "mit-tr-10-breakthrough": mitBreakthrough,
   "gartner-strategic-predictions": gartnerPredictions,
