@@ -1028,6 +1028,76 @@ export const MissCauseFile = z.object({
   calls: z.array(MissCauseCall),
 });
 
+/**
+ * Envisioning's own calls (D65, envisioning/envisioning.com#163): the two or
+ * three dated calls each Signals Briefing makes ("we expect X by [date],
+ * confidence medium, and we'll know because Y"). Graded later like any
+ * forecast (D20). A call is `internal` until MZ makes it public: an internal
+ * call never enters this public repo; it lives in the briefing's internal
+ * document (D65). The raw files in data/raw/envisioning-calls/ hold public
+ * calls only.
+ */
+export const CallVisibility = z.enum(["internal", "public"]);
+export const CallConfidence = z.enum(["low", "medium", "high"]);
+const DayDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
+
+/** The briefing a call was made in. The title and id never name a client (AGENTS.md, Invariants). */
+export const CallBriefing = z.object({
+  /** Stable slug, unique across briefings, for example `signals-briefing-2027-q1-energy-storage`. */
+  id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "lowercase slug"),
+  title: z.string().min(1).max(200),
+  /** The date the briefing carries (sent or published). Its month is the raw edition. */
+  date: DayDate,
+  /** Public address of the briefing. Only on public calls. */
+  url: Url.optional(),
+  /** The named analyst on the byline. */
+  analyst: z.string().min(1).max(100).optional(),
+});
+
+/** One call as the briefing draft states it: the input of scripts/envisioning-calls/add.mjs. */
+export const EnvisioningCallDraft = z.object({
+  /** The call in the briefing's own words: what we expect, by when. */
+  call: z.string().min(1).max(400),
+  /** What the call is about, in the words Hindsight subjects use (a technology, a market, a rule). */
+  subject: z.string().min(1).max(120),
+  subject_kind: z.enum(["technology", "quantity", "risk", "other"]).default("technology"),
+  /** The date by which the call is settled, hit or miss. */
+  resolves_by: DayDate,
+  confidence: CallConfidence,
+  /** "We'll know because ...": the observable that settles the call. */
+  resolution: z.string().min(1).max(400),
+  visibility: CallVisibility.default("internal"),
+  /** The day MZ made the call public. Required for `public`. */
+  made_public: DayDate.optional(),
+});
+
+const publicNeedsDate = (c: { visibility: string; made_public?: string | undefined }) => c.visibility !== "public" || c.made_public !== undefined;
+const PUBLIC_NEEDS_DATE = { message: "a public call needs made_public (the day MZ made it public)" };
+
+/** The calls of one briefing, as the prospect-brief skill writes them. */
+export const BriefingCalls = z.object({
+  briefing: CallBriefing,
+  calls: z.array(EnvisioningCallDraft.refine(publicNeedsDate, PUBLIC_NEEDS_DATE)).min(1).max(5),
+});
+
+/** One recorded call: a raw entry in data/raw/envisioning-calls/<YYYY-MM>.json, or in the internal record. */
+export const EnvisioningCall = EnvisioningCallDraft.extend({
+  /** Natural key: `<briefing id>#<n>`, n the call's 1-based place in the briefing. Never reused. */
+  call_id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*#\d+$/, "<briefing id>#<n>"),
+  briefing: CallBriefing,
+  /** The day the call was recorded. */
+  recorded: DayDate,
+}).refine(publicNeedsDate, PUBLIC_NEEDS_DATE);
+
+/** One raw edition file of the envisioning-calls source: the public calls of one month. */
+export const EnvisioningCallsFile = z.object({
+  source: z.literal("envisioning-calls"),
+  edition: z.string().regex(/^\d{4}-\d{2}$/, "YYYY-MM"),
+  published: z.string().regex(/^\d{4}-\d{2}$/, "YYYY-MM"),
+  sources: z.array(Url),
+  entries: z.array(EnvisioningCall),
+});
+
 export type Source = z.infer<typeof Source>;
 export type SourceEdition = z.infer<typeof SourceEdition>;
 export type OriginsRawFile = z.infer<typeof OriginsRawFile>;
@@ -1081,3 +1151,7 @@ export type MissCauseCandidate = z.infer<typeof MissCauseCandidate>;
 export type MissCauseCall = z.infer<typeof MissCauseCall>;
 export type MissCauseFile = z.infer<typeof MissCauseFile>;
 export type MissCauseScopeFile = z.infer<typeof MissCauseScopeFile>;
+export type CallVisibility = z.infer<typeof CallVisibility>;
+export type BriefingCalls = z.infer<typeof BriefingCalls>;
+export type EnvisioningCall = z.infer<typeof EnvisioningCall>;
+export type EnvisioningCallsFile = z.infer<typeof EnvisioningCallsFile>;

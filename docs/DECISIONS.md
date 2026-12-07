@@ -978,3 +978,15 @@ Also reported, not tested: the share with any non-technical cause (primary or se
 **Why.** The D63 list has no cause for a forecast that was too low, and coders forced those claims into `overreach` or `unknown`. H1 asks why technology forecasts fall short; these claims do not test it.
 
 **Cost.** A smaller denominator. The rule is fixed after agreement was seen but before H1 was computed.
+
+## D65: Envisioning's own calls from Signals Briefings, internal until MZ publishes them (envisioning/envisioning.com#163)
+
+*Recorded 2026-12-07. Defaults chosen by the build agent; MZ can overturn them.*
+
+**Decision.** Each Signals Briefing makes two or three dated calls ("we expect X by a date, confidence medium, and we'll know because Y"). They are a new source, `envisioning-calls`, publisher Envisioning, like the posters (D37): one raw file per month (`data/raw/envisioning-calls/<YYYY-MM>.json`, `EnvisioningCallsFile`), one claim of type `forecast` per call, `target_date` = `resolves_by`, the confidence in `hedge`, the resolution criterion in `note`, the briefing title and date in `position`. The natural key is `<briefing id>#<n>`. Every call has `visibility`, `internal` by default. An internal call never enters this repo: it stays in the briefing's internal document in Starlings, and it is graded under D20 with the same scripts in a scratch folder outside the repo (`add.mjs --private-dir`, then `HINDSIGHT_RAW_DIR=<folder>` for `agreement-d16.mjs`, `audit-sample.mjs` and `final-d20.mjs`), verdicts written back to that document. A call enters the repo only when MZ makes it public (`visibility: "public"`, `made_public`). `scripts/envisioning-calls/add.mjs` is the one write path (format and steps in its README); it and the normalize adapter stop on an internal call in `data/raw/envisioning-calls/`. Graders see the call, its date, `resolves_by` and `resolution`, never the rest of the briefing.
+
+**Why.** The calls are the track record a briefing sells (envisioning/envisioning.com#126), so they must be graded like every other forecast, misses included. This repo is public and the site and the MCP read it through GitHub raw: a call committed here is published, whatever a flag says. Samples sent to prospects are not published until MZ says so, and their briefing ids and titles could name a client (AGENTS.md, Invariants). Keeping internal calls out of the repo makes the MCP and the site unable to show them, with no filter to get wrong.
+
+**Cost.** Internal calls and their verdicts live outside the versioned dataset, in Starlings documents, until they are made public; the coordinating session must copy internal calls to a scratch folder and their verdicts back at each `resolves_by`. Monthly editions group briefings, so the briefing is a field of the claim, not the edition. A call on a subject with no research link does not appear in `search_hindsight` until links upkeep (#74) links it.
+
+**Overturned by.** A private store for internal calls next to this repo (a private repository or a CMS table), or MZ deciding that every briefing call is public from the day it is made.

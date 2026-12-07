@@ -16,7 +16,8 @@ const check = process.argv.includes("--check");
 const waveArg = process.argv.includes("--wave") ? process.argv[process.argv.indexOf("--wave") + 1] : "w1";
 if (!/^w\d+$/.test(waveArg ?? "")) throw new Error("--wave takes w<N>");
 if (!source || !/^[a-z0-9-]+$/.test(source)) throw new Error("usage: audit-sample.mjs <source> [--check]");
-const dir = path.resolve(import.meta.dirname, "../data/raw", source);
+// HINDSIGHT_RAW_DIR: grade a folder outside this repo with the same rules (internal calls, D65).
+const dir = path.resolve(process.env.HINDSIGHT_RAW_DIR ?? path.resolve(import.meta.dirname, "../data/raw"), source);
 const agreementFile = path.join(dir, "agreement-d16.json");
 if (!existsSync(agreementFile)) throw new Error(`${source}: no agreement-d16.json. Run scripts/agreement-d16.mjs first.`);
 const agreement = JSON.parse(readFileSync(agreementFile, "utf8"));
