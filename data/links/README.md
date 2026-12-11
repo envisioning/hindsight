@@ -22,6 +22,8 @@ Hindsight subjects (kind `technology`) linked to technologies in Envisioning's r
 | `by-technology.json` | Technology to forecasts (`LinksByTechnology`), keyed by `<research_slug>/<original_id>`: the linked subjects with their relation, and the published claims about them (count, publishers alphabetical (D17), first and last year, verdict counts, up to 20 claims newest first with publisher, year and verdict). | `pnpm links` |
 | `by-subject.json` | Forecast to technology (`LinksBySubject`), keyed by subject id: the linked technologies with research slug, `original_id`, title and relation, and every published claim about the subject (newest first, same fields as above). | `pnpm links` |
 
+Links follow canonical nodes (#119): `canonical.mjs` appends a row per active link that adds `canonical_id` (Core CMS `technologies.canonical_id`, read with the anon role) and keeps `technology_id` as the history of which entry was linked; method and relation stay. `by-technology.json` carries the node as `canonical_id`. Core's prune (envisioning.com#145) reads it: an archived entry whose links carry a node does not block the prune.
+
 Subject text (the embedding input) is `data/normalized/subject-text.json`, written by `pnpm normalize`.
 
 ## Run
@@ -39,6 +41,7 @@ node scripts/links/agreement.mjs <run> --out <verifier dir>                     
 node scripts/links/audit-sample.mjs <run> --out <verifier dir>
 # auditor (docs/grading/link-auditor.md) -> runs/<run>/audit.json records
 node scripts/links/final.mjs <run>
+CMS_WORKER_TOKEN=... node scripts/links/canonical.mjs                             # canonical_id on every active link (#119); idempotent
 node scripts/links/apply-recheck.mjs                                             # every runs/*/recheck.json (D56); idempotent
 pnpm links                                                                       # by-technology.json, by-subject.json
 git add data/links && pnpm manifest

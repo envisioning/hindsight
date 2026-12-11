@@ -124,11 +124,12 @@ for (const l of shown) {
 	const key = `${l.research_slug}/${l.original_id}`;
 	const g = techGroups.get(key) ?? { l, subjects: [] };
 	g.subjects.push({ subject_id: l.subject_id, name: l.name, relation: l.relation });
+	g.canonical_id ??= l.canonical_id; // every row of one technology carries the same node (#119)
 	techGroups.set(key, g);
 }
 const technologies = {};
 for (const key of [...techGroups.keys()].sort()) {
-	const { l, subjects: subs } = techGroups.get(key);
+	const { l, subjects: subs, canonical_id } = techGroups.get(key);
 	subs.sort((a, b) => byRelation(a, b) || cmp(a.subject_id, b.subject_id));
 	const seen = new Set();
 	const claims = subs
@@ -140,6 +141,7 @@ for (const key of [...techGroups.keys()].sort()) {
 	for (const c of claims) if (c.verdict) counts[c.verdict] = (counts[c.verdict] ?? 0) + 1;
 	technologies[key] = {
 		technology_id: l.technology_id,
+		canonical_id: canonical_id ?? null,
 		research_slug: l.research_slug,
 		original_id: l.original_id,
 		title: l.title,

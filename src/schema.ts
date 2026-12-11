@@ -228,6 +228,8 @@ export const SubjectTechnologyLink = z.object({
   subject_id: Id,
   /** A `technologies.id` in the Core CMS. */
   technology_id: z.string().uuid(),
+  /** The canonical node of `technology_id` in the Core CMS (#119). Links follow the node when the prune archives an entry or a merge moves it; `technology_id` stays as history. */
+  canonical_id: z.string().uuid().optional(),
   /** URL parts: envisioning.com/research/<research_slug>/<original_id>. Copied at link time. */
   research_slug: Id,
   original_id: Id,
@@ -281,6 +283,8 @@ export const LinksByTechnology = z.object({
     z.string(),
     z.object({
       technology_id: z.string().uuid(),
+      /** The canonical node of the technology (#119); null while a link row has none. */
+      canonical_id: z.string().uuid().nullable(),
       research_slug: Id,
       original_id: Id,
       title: z.string().min(1),
