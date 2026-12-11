@@ -26,10 +26,13 @@ if (fromCache) {
 	cmsCounts = rest;
 	takenAt = prev.taken_at;
 } else {
-	const research = await cmsRows("research?select=id,slug,title,published&published=eq.true");
+	// The stored OpenAI vectors live only in Postgres (frozen there since core#434/#444), so this
+	// snapshot reads both lists from Postgres: one store, one published set.
+	const research = await cmsRows("research?select=id,slug,title,published&published=eq.true", { postgres: true });
 	const bySlug = new Map(research.map((r) => [r.id, r]));
 	const techs = await cmsRows(
 		"technologies?select=id,research_id,original_id,title,summary,description,embedding,updated_at&published=eq.true&order=id",
+		{ postgres: true },
 	);
 	rows = [];
 	let skippedProject = 0;
