@@ -1,6 +1,9 @@
 // Shared helpers for the subject-technology link pipeline (#59, D48).
 // Secrets come from the process environment only and are never written or logged:
 //   CMS_URL, CMS_ANON_KEY   public anon key of the Core CMS (read, published rows only)
+//   CMS_WORKER_TOKEN        token of the CMS Worker (scope research:read). The CMS moves from
+//                           Supabase to the CMS Worker on D1 one table group at a time (envisioning/core#444);
+//                           GET /v1/groups says where each group is. CMS_WORKER_URL is optional.
 //   OPENROUTER_API_KEY      embeddings
 // LINKS_CACHE: a directory outside git for vectors and CMS snapshots.
 import { createHash } from "node:crypto";
@@ -45,8 +48,45 @@ export function excludedProjects() {
 /** Same recipe as research `scripts/sync-cms-embeddings.ts`. */
 export const technologyText = (t) => [t.title, t.summary, t.description].filter(Boolean).join("\n\n");
 
-/** GET every row of a PostgREST query, 1000 at a time. */
-export async function cmsRows(query) {
+/** The research group's relations this repo reads (core src/lib/cms-store.ts, CMS_GROUP_RELATIONS.research). */
+const RESEARCH_RELATIONS = new Set(["research", "research_metrics", "technologies"]);
+
+let researchStore = null;
+/** "d1" when the CMS Worker serves the research group, else "supabase". Read once per run; fails closed. */
+async function researchOnWorker() {
+	researchStore ??= (async () => {
+		const token = process.env.CMS_WORKER_TOKEN;
+		if (!token) throw new Error("set CMS_WORKER_TOKEN (CMS Worker token, research:read): it says where the research group is");
+		const res = await fetch(`${workerOrigin()}/v1/groups`, { headers: { Authorization: `Bearer ${token}`, "User-Agent": USER_AGENT } });
+		if (!res.ok) throw new Error(`CMS Worker /v1/groups answered ${res.status}`);
+		const { groups } = await res.json();
+		return groups.find((g) => g.group === "research")?.store === "d1";
+	})();
+	return researchStore;
+}
+const workerOrigin = () => (process.env.CMS_WORKER_URL || "https://cms.envisioning.workers.dev").replace(/\/$/, "");
+
+/**
+ * GET every row of a PostgREST query, 1000 at a time, as the anon role (published rows only).
+ * A research relation goes to the CMS Worker once its group is on D1 (envisioning/core#444).
+ * `{ postgres: true }` reads Supabase in any case: only for `technologies.embedding`, the
+ * OpenAI vectors the Worker does not serve (no longer written since core#434, frozen in Postgres).
+ */
+export async function cmsRows(query, { postgres = false } = {}) {
+	const relation = query.split("?")[0];
+	if (!postgres && RESEARCH_RELATIONS.has(relation) && (await researchOnWorker())) {
+		const rows = [];
+		for (let from = 0; ; from += 1000) {
+			const sep = query.includes("?") ? "&" : "?";
+			const res = await fetch(`${workerOrigin()}/v1/rest/${query}${sep}limit=1000&offset=${from}`, {
+				headers: { Authorization: `Bearer ${process.env.CMS_WORKER_TOKEN}`, "x-cms-role": "anon", "User-Agent": USER_AGENT },
+			});
+			if (!res.ok) throw new Error(`CMS Worker ${res.status} on ${relation}`);
+			const chunk = await res.json();
+			rows.push(...chunk);
+			if (chunk.length < 1000) return rows;
+		}
+	}
 	const url = process.env.CMS_URL;
 	const key = process.env.CMS_ANON_KEY;
 	if (!url || !key) throw new Error("set CMS_URL and CMS_ANON_KEY (public anon key)");

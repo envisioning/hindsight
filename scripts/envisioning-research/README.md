@@ -25,6 +25,7 @@ Append-only: if today's file exists the script stops and writes nothing. One sna
 
 - `CMS_URL`: the Core CMS project URL (`NEXT_PUBLIC_SUPABASE_URL_CMS` in the research repo's `.env`).
 - `CMS_ANON_KEY`: the public anon key (`NEXT_PUBLIC_SUPABASE_ANON_KEY_CMS`).
+- `CMS_WORKER_TOKEN`: the CMS Worker token `hindsight` (scope `research:read`). The CMS moves from Supabase to the CMS Worker on D1 one table group at a time (envisioning/core#444); `cmsRows` reads `GET /v1/groups` once and reads the research tables where they are, as the anon role. Repo secret since 2026-12-11.
 
 Setting them is a manual step for MZ: `gh secret set CMS_URL -R envisioning/hindsight` and `gh secret set CMS_ANON_KEY -R envisioning/hindsight` (each prompts for the value). Until they are set the workflow fails at the snapshot step and commits nothing.
 
