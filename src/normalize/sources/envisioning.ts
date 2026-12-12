@@ -24,6 +24,8 @@ export const envisioningEducation = (): Bundle =>
   poster({ source: "envisioning-education", prefix: "edu", series: "Envisioning the future of education technology", url: "https://www.envisioning.com/work" });
 export const envisioningHealth = (): Bundle =>
   poster({ source: "envisioning-health", prefix: "health", series: "Envisioning the future of health technology", url: "https://www.envisioning.com/work" });
+export const envisioning2071 = (): Bundle =>
+  poster({ source: "envisioning-2071", prefix: "envisioning-2071", series: "Welcome to 2071", url: "https://techradar.worldgovernmentsummit.org/" });
 export const envisioningHorizons = (): Bundle =>
   poster({ source: "envisioning-horizons", prefix: "hz", series: "Envisioning Emerging Technologies (Policy Horizons Canada, MetaScan 3)", url: "https://www.envisioning.com/work" });
 

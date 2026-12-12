@@ -2,6 +2,56 @@
   "note": "Judgment calls for subjects, read by `pnpm normalize`. `aliases`: labels mapped to a subject by judgment, each with a one-line reason. `subjects`: names for new ids and `related` links (not the same thing, but close). `unmapped`: labels deliberately left without a subject. Quantity subjects keep their related links in src/normalize/quantities.ts. `claims`: per-claim subject labels (D53): the claim's publisher label `label` is replaced, for that claim only, by `subject_label`, which names its own subject (a recurring field label shared by claims that say different things); claim ids never change.",
   "aliases": [
     {
+      "label": "5G Mobile Network",
+      "subject_id": "5g",
+      "reason": "The forecast concerns adoption of fifth-generation mobile networks."
+    },
+    {
+      "label": "Nanodegree",
+      "subject_id": "nanodegrees",
+      "reason": "Singular form of the same credential."
+    },
+    {
+      "label": "DNA Digital Data Storage",
+      "subject_id": "dna-storage",
+      "reason": "Both labels describe storing digital information in DNA."
+    },
+    {
+      "label": "Microgrid",
+      "subject_id": "microgrids",
+      "reason": "Singular form of the same power network."
+    },
+    {
+      "label": "Chiplet",
+      "subject_id": "chiplets",
+      "reason": "Singular form of the same chip component."
+    },
+    {
+      "label": "Robotic Swarm",
+      "subject_id": "swarm-robotics",
+      "reason": "Both refer to robots coordinating as a swarm."
+    },
+    {
+      "label": "3D Printed Biological Tissue",
+      "subject_id": "3d-bioprinting",
+      "reason": "The placement concerns printing tissue, an application included in this subject."
+    },
+    {
+      "label": "Vehicle-to-Vehicle Communication",
+      "subject_id": "vehicle-to-vehicle-communications",
+      "reason": "Both describe direct communication between vehicles."
+    },
+    {
+      "label": "Perovskite Solar Cell",
+      "subject_id": "perovskite-cells",
+      "reason": "Both refer to photovoltaic cells made with perovskites."
+    },
+    {
+      "label": "Soft Robot",
+      "subject_id": "soft-robotics",
+      "reason": "The device and the field refer to robots built from compliant materials."
+    },
+    {
       "label": "3D Flat-Panel TVs and Displays",
       "subject_id": "3-d-flat-panel-displays",
       "reason": "Same Hype Cycle technology group; reworded."

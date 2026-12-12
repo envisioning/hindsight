@@ -2,6 +2,10 @@
 
 Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far each objective has come; update it as objectives move) (a short start prompt for a new agent is in `docs/NEXT-AGENT.md`), then `AGENTS.md`, `docs/AGENT-RULES.md` and `docs/DECISIONS.md` (D1 to D61). Every next step is an open issue in envisioning/hindsight.
 
+## Welcome to 2071
+
+[The 2018 radar](../data/raw/envisioning-2071/INDEX.md) adds estimates of widespread global use. [Capture and normalization](https://github.com/envisioning/hindsight/issues/121) cover the public cards. Keep adoption forecasts separate from readiness scores. Apply D16 and the D11 and D20 gates before reporting results.
+
 ## What Hindsight is
 
 A public, citable record of published forecasts (publications x predictions), graded against what happened. Each prediction has a permanent permalink, a verdict with evidence, and an accuracy rate per publication, shown side by side and never ranked (D6, D17). It sits under Capability on envisioning.com: it tests the Anticipation dimension with the record.
