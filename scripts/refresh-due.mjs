@@ -4,7 +4,10 @@
 // between its last five editions (12 when it has one edition). A new edition is due when the
 // latest edition is older than cadence + 1 month. Prints one line per due source; with --open,
 // opens one GitHub issue per due source (label `refresh`), unless an open issue with the same
-// title exists. Needs `gh` with write access (GITHUB_TOKEN in the scheduled workflow).
+// title exists. In January it also opens the yearly re-grade issue. Every issue it opens carries
+// the factory grading track labels (`grading`, `ready-for-agent`, `model:deep`; mz, 2026-12-12), so
+// the envisioning factory run takes one grading issue per run before its milestone work.
+// Needs `gh` with write access (GITHUB_TOKEN in the scheduled workflow).
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -62,6 +65,23 @@ if (args.includes("--open")) {
 			"2. `pnpm normalize`, then grade claims whose target year has passed as a new wave (D26) or, for numeric sources, re-capture `realized.json` and run `pnpm grade:numeric`.",
 			"3. `git add`, `pnpm manifest`, `pnpm typecheck`, `pnpm build`, commit, push, close this issue with the result.",
 		].join("\n");
-		execFileSync("gh", ["issue", "create", "-R", repo, "--title", title, "--label", "refresh", "--body", body], { stdio: "inherit" });
+		execFileSync("gh", ["issue", "create", "-R", repo, "--title", title, "--label", "refresh,grading,ready-for-agent,model:deep", "--body", body], { stdio: "inherit" });
+	}
+	if (today.getUTCMonth() === 0) {
+		const closed = today.getUTCFullYear() - 1;
+		const title = `Re-grade: claims whose target year closed in ${closed}`;
+		const all = JSON.parse(execFileSync("gh", ["issue", "list", "-R", repo, "--state", "all", "--label", "grading", "--search", `"${title}" in:title`, "--json", "title", "--limit", "20"], { encoding: "utf8" })).map((i) => i.title);
+		if (!all.includes(title)) {
+			const body = [
+				`${closed} is over. Grade what it closed (AGENTS.md, Yearly refresh; D26):`,
+				"",
+				`1. Numeric sources: re-capture \`realized.json\` with the ${closed} actuals, \`pnpm grade:numeric\` (the Open column of data/graded/PROGRESS.md shrinks).`,
+				`2. Judgment sources: claims with a target year of ${closed} or earlier and no verdict, as a new wave (two blind graders, \`audit-sample.mjs --wave w<N>\`, final).`,
+				"3. Provisional misses whose window closed: re-check.",
+				"4. Envisioning study posters (#69): placements whose Y + 2 has passed. Unblock #69 or close it for the year.",
+				"5. `pnpm manifest`, `pnpm typecheck`, `pnpm build`, commit, push. A release tag waits for mz (#76).",
+			].join("\n");
+			execFileSync("gh", ["issue", "create", "-R", repo, "--title", title, "--label", "grading,ready-for-agent,model:deep", "--body", body], { stdio: "inherit" });
+		}
 	}
 }
