@@ -38,3 +38,11 @@ India on a calendar-year basis (#66): `india_calendar.py` reads India `NGDP_RPCH
 ```bash
 python3 india_calendar.py
 ```
+
+## New edition (yearly refresh, #58)
+
+`refresh.py` adds one edition and re-captures `realized.json` from the IMF SDMX 3.0 API (api.imf.org) only, because www.imf.org can answer 403 even with the Range header. It changes no existing edition file and keeps `india_calendar_year`. Use the live `WEO` dataflow until the IMF lists the edition as `WEO_<YYYY>_<MON>_VINTAGE`; the script stops when the dataflow's PUBLICATION_DATE is not the edition month. `--check` first compares an earlier edition with its archived vintage dataflow at 1 decimal. Update `INDEX.md` by hand.
+
+```bash
+python3 refresh.py 2026-10 WEO --check 2026-04 WEO_2026_APR_VINTAGE
+```

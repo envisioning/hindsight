@@ -132,7 +132,7 @@ const GROUP_COMPOSITION =
 
 function imf(): Grader {
   const d = readJson(join(RAW, "imf-weo", "realized.json"));
-  const vintage = `IMF WEO April 2026 (DataMapper API, last modified ${d.vintage_last_modified})`;
+  const vintage = `${d.source}, published ${d.vintage_published}`;
   const by = new Map<string, [string, Actual][]>();
   for (const e of d.entries as Raw[]) {
     const list = by.get(e.economy) ?? [];
@@ -725,7 +725,7 @@ const GRADERS: Record<string, () => Grader> = {
 /** How each source's forecasts are matched to actuals. Written into README.md. */
 const MATCH_RULES: Record<string, string[]> = {
   "imf-weo": [
-    "Actual: IMF WEO April 2026 (DataMapper), the same series and weights (world at PPP).",
+    "Actual: IMF WEO October 2026 (SDMX API, unrounded values), the same series and weights (world at PPP).",
     "Group aggregates (world, advanced economies, EMDEs, euro area): the actual uses current composition; graded with a note.",
     "India: fiscal year in both forecast and actual, for editions from the July 2013 Update. Earlier India forecasts are calendar-year figures (#53 audit); they are graded against the WEO April 2013 database (#66), the last IMF vintage on the calendar-year basis (via the DBnomics mirror; imf.org blocks scripted requests). Its latest year is 2012, so 2013 and 2014 targets stay ungradable. WDI is not used: it reports India on a fiscal-year basis (#54).",
     "Ungradable (#53 audit), because the edition's group is a different aggregate: emerging market and developing economies before April 2004 (old 'developing countries', without the transition economies); advanced economies before May 1997 (old 'industrial countries'); world before May 1993 (market-exchange-rate weights, actual is PPP).",
