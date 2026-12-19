@@ -13,6 +13,7 @@ Facts only: prediction headline (short quote), target year, metric and value whe
 
 | Edition | Published | Status | Gartner's stated count | Found | Main source |
 |---|---|---|---|---|---|
+| 2026 | 2026-09-15 | complete | 10 | 10 | https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond (read via Network World & TechTarget) |
 | 2025 | 2025-10-21 | complete | 10 | 10 | https://www.gartner.com/en/newsroom/press-releases/2025-10-21-gartner-unveils-top-predictions-for-it-organizations-and-users-in-2026-and-beyond |
 | 2024 | 2024-10-22 | complete | 10 | 10 | https://www.gartner.com/en/newsroom/press-releases/2024-10-22-gartner-unveils-top-predictions-for-it-organizations-and-users-in-2025-and-beyond |
 | 2023 | 2023-10-17 | complete | 10 | 10 | https://www.gartner.com/en/newsroom/press-releases/2023-10-17-gartner-unveils-top-predictions-for-it-organizations-and-users-in-2024-and-byond |
@@ -37,13 +38,13 @@ Facts only: prediction headline (short quote), target year, metric and value whe
 | 2004 | 2004-11 | partial | unknown | 5 | https://www.markwilson.co.uk/blog/2005/01/gartners-top-predictions-for-2005-and.htm (secondary; quotes 5 predictions from the research note) |
 
 Calendar 2007: no edition. The "2007 and beyond" list came out December 2006 and the "2008 and beyond" list January 31, 2008.
-Calendar 2026: the "2027 and beyond" edition is expected at Gartner IT Symposium/Xpo in October 2026. Not yet published at capture (2026-09-27).
+Calendar 2026: captured 2026-12-19 ("2027 and beyond", unveiled 2026-09-15).
 
 ## Counts
 
-- 21 edition files (2004 to 2025). 20 complete, 1 partial (2004).
-- 204 top predictions plus 20 near-term flags (2013 and 2014 attach one near-term flag to each prediction; captured as `kind: near_term_flag` with `parent_rank`).
-- Where Gartner states a count (10 in every edition from 2014 to 2025, and 2006, 2008, 2009), the found count matches.
+- 22 edition files (2004 to 2026). 21 complete, 1 partial (2004).
+- 214 top predictions plus 20 near-term flags (2013 and 2014 attach one near-term flag to each prediction; captured as `kind: near_term_flag` with `parent_rank`).
+- Where Gartner states a count (10 in every edition from 2014 to 2026, and 2006, 2008, 2009), the found count matches.
 - Where Gartner states no count, found counts are 11 (2012), 11 (2011), 8 (2010-11), 9 (2010-01).
 
 ## Entry fields

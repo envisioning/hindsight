@@ -1,5 +1,6 @@
 # Progress
 
+- 2026: complete, written 2026-12-19 (#111)
 - 2025: complete, written 2026-09-27 23:04
 - 2024: complete, written 2026-09-27 23:04
 - 2023: complete, written 2026-09-27 23:04
