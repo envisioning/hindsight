@@ -5,26 +5,30 @@
  "n": 75,
  "counts": {
   "hit": 6,
-  "miss": 34,
+  "miss": 35,
   "partial": 2,
   "contested": 1,
-  "ungradable": 32
+  "ungradable": 31
  },
  "hit_rate": {
   "hits": 6,
-  "of_graded_hit_partial_miss": 42,
-  "rate": 0.1429,
+  "of_graded_hit_partial_miss": 43,
+  "rate": 0.1395,
   "wilson95": [
-   0.067,
-   0.278
+   0.066,
+   0.273
   ],
   "audit_adjusted95": [
-   0.043,
-   0.302
+   0.042,
+   0.297
   ]
  },
- "hit_or_partial_rate": 0.1905,
+ "hit_or_partial_rate": 0.186,
  "adjudicated": 5,
+ "rechecked": 29,
+ "recheck_passes": [
+  "adjudicated-d20-pass1.json"
+ ],
  "audit": {
   "sample": 41,
   "audited": 41,
@@ -63,6 +67,15 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2017-008",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause: public measures of 'mobile payment transaction value' disagree by far more than a factor of 2 depending on definition. China's central bank alone counts bank mobile payments of about RMB 432 trillion in 2020 (roughly USD 60+ trillion), while consumer mobile-wallet estimates (point of sale plus e-commerce) are a few trillion USD; ARK's own 2015 base of USD 1.1 trillion matches neither. No single series measures ARK's quantity.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2018-001",
    "verdict": "miss",
    "status": "audited"
@@ -76,6 +89,15 @@
    "id": "ark-big-ideas-2018-004",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2018-006",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies after IFR World Robotics 2026 (released September 2026, covering 2025). IFR reports 2025 annual installations (more than 600,000 units), operational stock (5 million units) and total global robotics systems turnover (USD 50 billion including software and systems), but publishes no average industrial robot unit price series; dividing aggregate value by units would be a proxy excluded by D23.",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2018-007",
@@ -93,14 +115,68 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2018-011",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 same-quantity clause: no public series counts human genomes sequenced worldwide. Individual programs report their own totals (UK Biobank's 500,000 whole genomes released in 2023 was called the largest release ever), which indicates a world total far below 170 million, but no tally exists to grade against. Genotyping-array customer counts are a different quantity.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2018-012",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: no public source measures agricultural revenue attributable to CRISPR gene editing. Gene-edited crops remain few and early-stage; no statistic office or tracker reports their incremental market value.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2018-013",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: no public source measures calories or people fed attributable to CRISPR crops. Gene-edited crops are still few and early-stage.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2018-014",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause: estimates of global mobile payment value differ by much more than a factor of 2 by definition. PBoC counts bank mobile payments of about RMB 490-500 trillion (about USD 70+ trillion) for China alone in 2022; consumer wallet estimates for point of sale plus e-commerce worldwide are a low double-digit or single-digit number of trillions USD. ARK's quantity is not one of these series.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2018-015",
    "verdict": "miss",
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2019-003",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional and attributed-value clauses: the figure is a hypothetical valuation conditional on wallet customers being valued like bank deposit accounts; no public source measures the market value of 'digital wallet providers' as a group, and the condition is a valuation assumption, not an observable event.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2019-004",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2019-005",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause: public estimates of mobile payment value span far more than a factor of 2 depending on definition (PBoC bank mobile payments in China alone about RMB 490-500 trillion, roughly USD 70+ trillion, in 2022, versus consumer wallet estimates of a few to low double-digit trillions USD worldwide). No series measures ARK's quantity. Note: under the PBoC definition the China share alone would exceed ARK's global total, which shows the definitions are not comparable.",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2019-006",
@@ -123,6 +199,24 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2019-010",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional clause: the stated condition, autonomous taxis 'at scale', did not hold by 2021. The only driverless commercial service was Waymo One in part of the Phoenix area (driverless since late 2019), with San Francisco only at trusted-tester stage in 2021; no public per-mile fare series exists for 2020-2021 either.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2019-011",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional clause: the condition (Tesla fleet autonomous, Tesla Network launched) did not hold in 2020; Tesla launched no driverless ride-hailing network in 2020 (its first robotaxi pilot started in Austin in June 2025). The 8% figure is not graded as a miss.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2019-018",
    "verdict": "miss",
    "status": "audited"
@@ -139,6 +233,15 @@
    "id": "ark-big-ideas-2019-020",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2019-021",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies after IFR World Robotics 2026 (September 2026). IFR reports 2025 unit installations (>600,000) and operational stock (5 million) but publishes no average industrial robot unit price series; deriving unit price from aggregate market value over units would be a proxy excluded by D23.",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2019-022",
@@ -189,6 +292,24 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2020-009",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: BEA measures total real GDP (USD 23.4 trillion in chained 2017 dollars in 2024) but no public source measures the part attributable to automation.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2020-011",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies after IFR World Robotics 2026 (September 2026). IFR publishes unit installations and operational stock for 2024-2025, not an average industrial robot unit price series; dividing aggregate value by units is a proxy excluded by D23.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2020-012",
    "verdict": "miss",
    "status": "audited"
@@ -199,9 +320,63 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2020-014",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: an NPV of future cash flows of an industry is a valuation model output; no public source measures it. Observable proxies (private valuations of Waymo and others, tens of billions USD) measure a different quantity.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2020-016",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional clause: 'at scale' did not hold in 2024. Driverless ride-hailing ran in a handful of US cities (Waymo in Phoenix, San Francisco, Los Angeles; Austin from 2025), a small fraction of US ride-hail trips, and Tesla's service began only in June 2025. The figure is not graded as a miss.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2020-022",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2020-023",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 same-quantity clause: no public series counts whole human genomes sequenced per year worldwide. Program-level counts (UK Biobank's 500,000 genomes released in 2023, called the largest release ever) suggest a world total far below 105 million, but no tally exists to grade against.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2020-024",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies as of December 2026. NHGRI's DNA Sequencing Costs: Data page remains last updated May 16, 2023 (Sequencing Costs 2022, ending May 2022 at USD 525). No public survey reports the average price paid per whole human genome in 2023-2024; vendor reagent list claims (USD 100-200 at maximum throughput) are not average market prices.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2020-025",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: market capitalization added by 'R&D efficiency' is an attribution no public source measures. Total pharma and biotech market cap is observable but is not the stated quantity, and the edition itself is ambiguous between 'added' and 'total'.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2020-026",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional and attributed-value clauses: the figure is a hypothetical valuation (users times an assumed per-user value); no public source measures 'the value of US digital wallets' on this basis. The user count is graded separately (ark-big-ideas-2020-027).",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2020-027",
@@ -224,9 +399,36 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2021-010",
+   "verdict": "miss",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Newzoo's finalized 2025 Global Games Market data (published June 2026) now provides the platform-by-monetization breakdown that was unavailable in Wave 1. Total global games revenue in 2025 reached USD 201.6 billion: mobile USD 113.3 billion (56.2%), console USD 44.7 billion (22.2%), and PC USD 43.6 billion (21.6%). On console, paid full-game sales were USD 19.9 billion, in-game spending/microtransactions USD 13.3 billion, subscriptions USD 9.4 billion, and DLC USD 2.1 billion. On PC, microtransactions were USD 20.3 billion (47% of PC), paid full-game sales USD 14.1 billion (32%), and in-game subscriptions USD 1.8 billion. Even treating 100% of mobile revenue as in-game purchases, global in-game/microtransaction spending (USD 113.3B + 20.3B + 13.3B = USD 146.9B) is at most 72.9% of USD 201.6B (and at most 73.9% even if console DLC is added). Paid full-game sales on PC and console alone (USD 34.0B) accounted for 16.9% of global revenue, with subscriptions adding another 5.6%. Against an actual share of at most 72.9%, ARK's 95% forecast is more than 30% above actual (well outside the 25% partial band under D16/D10): miss.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2021-013",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2021-014",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 same-quantity clause: no public series measures consumer AR and VR software revenue as ARK defines it; published AR/VR market figures mix hardware, enterprise spending and services. Indicators point far below USD 28 billion (Meta's Reality Labs, the largest consumer VR platform, reported USD 2.2 billion revenue in 2025 including hardware), but no measure of the stated quantity exists.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2021-015",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional and attributed-value clauses: an 'opportunity' computed as users times a hypothetical value per user; no public source measures it. The user count is graded separately (ark-big-ideas-2021-016).",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2021-016",
@@ -244,9 +446,27 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2021-020",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 attributed-value clause: BEA measures total real GDP but no public source measures the part attributable to automation. The headline growth rate is graded separately (ark-big-ideas-2021-021).",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2021-021",
    "verdict": "hit",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2021-024",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 conditional clause: Tesla did not launch autonomous ride-hailing in 2022; its first service began in Austin on 22 June 2025, with safety monitors. The 20% figure is not graded as a miss. (The edition's own alternative, about 1% if only Waymo or GM succeeded, is not the recorded claim.)",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2021-025",
@@ -257,9 +477,36 @@
    "reason": "D23 attributed-value clause: this is a value attributed to a technology business, and no public source measures it for 2025. The operators are mostly units of larger companies (Waymo in Alphabet, Apollo Go in Baidu, Tesla). Grader B argued that every construction gives a miss, but that does not hold. Counting whole parent companies (Alphabet alone had a market cap of roughly USD 3.5 to 3.9 trillion in late 2025; not fetched here) reaches or passes the figure, so the verdict depends entirely on an attribution no source publishes. B noted itself that the strict D23 reading is ungradable. Grader A is upheld."
   },
   {
+   "id": "ark-big-ideas-2021-027",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause: public estimates of the 2025 drone package delivery market span more than a factor of 2 (Mordor USD 0.97 billion, Fact.MR USD 1.0 billion, DataBridge USD 3.57 billion, The Business Research Company USD 4.4 billion), so no median is admissible. Every estimate is at least ten times below USD 50 billion, so the forecast was far too high under any of them, but the rubric does not allow a verdict.",
+   "pass": 1
+  },
+  {
+   "id": "ark-big-ideas-2021-029",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause: estimates of this market differ by definition far beyond a factor of 2. GM Insights values on-board connectivity at USD 10.4 billion in 2024; in-flight connectivity alone is put at USD 1.9 billion (2024), and connected-car connectivity between USD 12.4 billion and USD 96.6 billion (2024) depending on the firm. No series measures ARK's planes-trains-vehicles scope.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2021-030",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2021-031",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "Re-checked December 2026; Wave 1 D23 basis unchanged. D23 range clause, plus unsettled scope: the edition gives USD 14 billion of drone delivery hardware elsewhere and this line has no chart. Public 2025 estimates of drone hardware span far more than a factor of 2: Drone Industry Insights about USD 6.7 billion (commercial hardware); IMARC about USD 22 billion (65.7% of USD 33.9 billion); Grand View about USD 49 billion (59% of USD 83.8 billion); Fortune Business Insights about USD 56 billion (61% of USD 91.9 billion). All are below USD 100 billion, but no admissible median exists.",
+   "pass": 1
   },
   {
    "id": "ark-big-ideas-2021-032",
@@ -272,6 +519,15 @@
    "status": "audited"
   },
   {
+   "id": "ark-big-ideas-2021-034",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies after GRAIL's full-year 2025 Form 10-K and results (2026). GRAIL reported >185,000 Galleri tests sold in 2025, USD 136.8 million US Galleri revenue (USD 147.2 million total revenue), GAAP gross loss of USD 62.6 million, and non-GAAP adjusted gross profit of USD 73.6 million, but does not disclose per-test cost of goods; dividing aggregate cost of revenue by test volume remains a proxy including fixed lab overhead and amortization.",
+   "pass": 1
+  },
+  {
    "id": "ark-big-ideas-2021-036",
    "verdict": "miss",
    "status": "audited"
@@ -280,6 +536,15 @@
    "id": "ark-big-ideas-2022-028",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "ark-big-ideas-2022-034",
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "graderA": "ungradable",
+   "graderB": "ungradable",
+   "reason": "D23 same-quantity clause still applies. SpaceX VP Jonathan Hofeller stated in September 2023 (World Satellite Business Week) that SpaceX was no longer subsidizing Starlink terminals (then retailing at about USD 599 in the US), implying production cost fell below ~USD 600, but SpaceX has never disclosed a measured unit production cost. An upper bound of ~USD 600 cannot distinguish hit (USD 450-550), partial (USD 400-625), or miss (<USD 400) under D16/D10.",
+   "pass": 1
   }
  ]
 }
