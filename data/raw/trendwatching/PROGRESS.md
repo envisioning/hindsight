@@ -20,3 +20,4 @@
 - 2024: complete, 15 entries (2026-10-01 13:03)
 - 2025: partial, 4 entries (2026-10-01 13:03)
 - 2026: missing, 0 entries (2026-10-01 13:05)
+- 2027: partial, 6 entries (2026-12-19, #107)

@@ -48,8 +48,9 @@ Facts only (NOTICE.md): trend label as printed, printed order, a short verbatim 
 | 2024 | 2024 Trend Check | 2023-12 | complete | 15 | https://web.archive.org/web/20231215231936/https://www.trendwatching.com/2024-trend-check |
 | 2025 | 2025 Trend Report, Free Highlights | 2024-12 | partial | 4 | https://web.archive.org/web/20241205113811/https://www.trendwatching.com/2025-trend-report-highlights |
 | 2026 | none found | - | missing | 0 | - |
+| 2027 | 2027 Trend Report, Public Excerpt | 2026-12 | partial | 6 | https://www.trendwatching.com/platform |
 
-Total: 186 entries in 19 edition files.
+Total: 192 entries in 20 edition files.
 
 `published` is the briefing's own month where printed and consistent with the first capture (2007-2009, 2011), else the month of the first Wayback capture (on or before the real date), or the month in the URL path (2018-2020).
 
@@ -58,6 +59,7 @@ Total: 186 entries in 19 edition files.
 - **Paid annual Trend Reports, 2007-2025** (CD-ROM/PDF, later Premium; 100+ pages from 2009). Paywalled, never public. The free lists captured here are a selection; several editions say so ('just a snapshot of what we track').
 - **2025 full report.** The free page shows four trends; the report has 'many more trends' for members. Edition marked partial.
 - **2026.** No public year list (see above). A member report exists; not public.
+- **2027 full report.** `trendwatching.com/platform` prints all six 2027 trend labels and a full excerpt for TERMS OF ENJOYMENT; the other five write-ups are behind a paid membership. Edition marked partial.
 - **PDF versions** of 2015 (2014-12-10-TRENDS-FOR-2015.pdf), 2023 (2023-Trend-Check.pdf) and 2025 (trendwatching-2025trendreport-highlights.pdf) were not read; the HTML pages carry the same lists.
 - **Envisioning's archived 2013 copy** (issue #30) was not needed: the 2013 web edition is complete on the Wayback Machine.
 
