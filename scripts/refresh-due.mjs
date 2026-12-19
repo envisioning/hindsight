@@ -33,6 +33,7 @@ const ENDED = {
 	"envisioning-horizons": "one poster (2014); no later edition",
 	"nic-global-trends": "the DNI ended the Global Trends program in September 2025",
 	"ftsg-tech-trends": "FTSG retired the Tech Trends format in 2026 (Convergence Outlook instead)",
+	"pew-elon-imagining": "the joint Pew Research Center / Elon University Future of the Internet series ended after the 16th canvassing in June 2023 (subsequent reports are Elon-only)",
 };
 const due = [];
 for (const [source, list] of [...bySource].sort()) {
