@@ -1,0 +1,380 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 1 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "kurzweil-1999-047",
+   "earlier": "hit",
+   "verdict": "partial",
+   "d66": [
+    "parts",
+    "size"
+   ],
+   "reading": "Ongoing training is becoming a duty in most careers, not an occasional extra.",
+   "parts": [
+    {
+     "part": "Ongoing training is a responsibility in most careers",
+     "graded": true,
+     "test": "Size word 'most': over 50% of workers for hit, 5% for partial. Measure: share of employed adults taking job-related courses in a year, by 2011.",
+     "result": "partial"
+    },
+    {
+     "part": "Because the skill level needed for employment soars",
+     "graded": false,
+     "test": "",
+     "result": "left out: cause and background, no separate measure"
+    }
+   ],
+   "reason": "NCES measures 38.8% of employed adults (17+) in career-related courses in 2005, up from 30.5% in 1999 (the 2005 count uses more questions, so it may not compare). That is above 5% and below the 50% that 'most' needs. No source I opened shows over 50% by 2011. Informal training is not in this measure. The earlier hit used a 20% test, which the word 'most' no longer allows.",
+   "source_text": "PREDICTION: Training and developing new skills is emerging as an ongoing responsibility in most careers, not just an occasional supplement, as the level of skill needed for meaningful employment soars ever higher. (item Education 21, p. 43-44)",
+   "fetched": "How-My-Predictions-Are-Faring.pdf (Kurzweil 2010 essay, items read in full context); NCES Digest 2019 table 507.30",
+   "evidence": [
+    {
+     "url": "https://nces.ed.gov/programs/digest/d19/tables/dt19_507.30.asp?current=yes",
+     "title": "NCES Digest table 507.30: employed persons in career-related adult education",
+     "date": "2005 data",
+     "shows": "38.8% of employed adults 17+ took career-related courses in the previous 12 months in 2005; 30.5% in 1999; 31.1% in 1995. 2005 may not compare with earlier years."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "NCES Digest table 507.30 (opened by curl): 38.8% of employed adults 17+ took career- or job-related courses in 2005, 30.5% in 1999, 31.1% in 1995. 'Most' needs over 50% for hit; 5% to 50% is partial. The measure is formal courses only and 2005 is before the window, so confidence is low."
+   }
+  },
+  {
+   "id": "kurzweil-1999-109",
+   "earlier": "partial",
+   "verdict": "ungradable",
+   "d66": [
+    "size"
+   ],
+   "reading": "Most human musicians play live with software or machine partners as a normal thing.",
+   "parts": [
+    {
+     "part": "Human musicians routinely jam with cybernetic musicians",
+     "graded": true,
+     "test": "Size word 'routinely': 20% of musicians for hit, 5% for partial; base is human musicians. Needs a measure of the share.",
+     "result": "left out: no public measure of the share of musicians who jam with software partners"
+    }
+   ],
+   "reason": "The source names accompaniment software that adjusts to the player, keyboards with auto-accompaniment and GarageBand's jam feature. These show the thing exists. No survey I could find gives the share of musicians who use them, and a search for one returned none. D66 sets ungradable when the share has no measure.",
+   "source_text": "PREDICTION: Human musicians routinely jam with cybernetic musicians. DISCUSSION: There are many software packages that will accompany you with rhythm tracks that adjust to your playing... (item The Arts 4, p. 92)",
+   "fetched": "How-My-Predictions-Are-Faring.pdf (Kurzweil 2010 essay, items read in full context)",
+   "evidence": [
+    {
+     "url": "https://www.thekurzweillibrary.com/images/How-My-Predictions-Are-Faring.pdf",
+     "title": "How My Predictions Are Faring (2010), The Arts 4",
+     "date": "2010",
+     "shows": "Names accompaniment software and keyboards but gives no share of musicians who use them. It is the source text, not outcome evidence."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Source text read in the Kurzweil essay. 'Routinely' is a D66 size word (20%/5% of musicians). I found no public share of musicians who play with software partners; a search for one returned only small later self-selected surveys. Ungradable holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-114",
+   "earlier": "hit",
+   "verdict": "ungradable",
+   "d66": [
+    "size"
+   ],
+   "reading": "Many musicians play electronic instruments that copy the playing style of acoustic ones.",
+   "parts": [
+    {
+     "part": "Musicians commonly use electronic controllers that emulate acoustic instruments",
+     "graded": true,
+     "test": "Size word 'commonly': 20% of musicians for hit, 5% for partial. Needs a measure of the share of musicians.",
+     "result": "left out: no public measure of the share of musicians"
+    }
+   ],
+   "reason": "Digital pianos, MIDI keyboards, e-drums and game controllers were on sale in 2009. That shows products, not the share of musicians who use them. US digital piano sales were about three times acoustic sales in 2009, but I found that only in forum posts, and unit sales are not a share of musicians. The pages I opened give no 2009-2011 figure.",
+   "source_text": "PREDICTION: Musicians commonly use electronic controllers which emulate the playing style of the old acoustic instruments... DISCUSSION: MIDI music controllers ... are in very widespread use. (item The Arts 9, p. 95)",
+   "fetched": "How-My-Predictions-Are-Faring.pdf (Kurzweil 2010 essay, items read in full context); onlinepianoatlas.com piano sales article (no 2009-2011 data)",
+   "evidence": [
+    {
+     "url": "https://onlinepianoatlas.com/magazine/digital-pianos-outsell-acoustic-us/",
+     "title": "Ten Digital Pianos Sold for Every Acoustic Piano in the US",
+     "date": "2025-2026",
+     "shows": "Sales figures for 2019-2025 only. No 2009-2011 figure and no share of musicians."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "'Commonly' is a D66 size word with musicians as the base. My search for a 2009-2011 share of musicians using MIDI controllers or digital instruments found only later small surveys (Sullivan and Wanderley 2019, 85 respondents). Unit sales are not a share of musicians. Ungradable holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-121",
+   "earlier": "hit",
+   "verdict": "partial",
+   "d66": [
+    "size"
+   ],
+   "reading": "Machine translation software is widely used to translate written text between languages.",
+   "parts": [
+    {
+     "part": "Translation software is widely used to translate written works in many languages",
+     "graded": true,
+     "test": "Size word 'widely used': 20% of internet users for hit, 5% for partial. Base: internet users who read or need text in other languages.",
+     "result": "partial"
+    }
+   ],
+   "reason": "The source says translation of any text or web page is available for many language pairs (Google Translate, 57 languages in 2010). Google Translate served over 200 million people daily in May 2013, per Wikipedia. Against about 2.7 billion internet users in 2013 (ITU, from a search summary) that is about 7%, above 5% and below 20%. Other services add some share. No measure shows 20% by 2011 or 2014. Book translation is not what the source measures.",
+   "source_text": "PREDICTION: Language translation software is also widely used to translate written works in a variety of languages. DISCUSSION: Systems that do this for virtually any language pair are available from multiple vendors... Google Translate... (item The Arts 16, p. 97-98)",
+   "fetched": "How-My-Predictions-Are-Faring.pdf (Kurzweil 2010 essay, items read in full context); Wikipedia Google Translate",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Google_Translate",
+     "title": "Google Translate (Wikipedia)",
+     "date": "read 2026-12-20",
+     "shows": "Served over 200 million people daily in May 2013. Page also lists web page and document translation. The article is inconsistent on user totals."
+    },
+    {
+     "url": "https://www.itu.int/en/ITU-D/Statistics/Documents/facts/ICTFactsFigures2013-e.pdf",
+     "title": "ITU ICT Facts and Figures 2013",
+     "date": "2013",
+     "shows": "Over 2.7 billion internet users, 39% of people (taken from a search summary; the page was not opened)."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Google Translate: over 200 million people daily in May 2013, over 500 million total users April 2016 (Wikipedia, opened by curl). Against 2.7bn internet users in 2013 that is about 7%, and about 15% in 2016 against 3.4bn: inside the 5% to 20% band. The base (all internet users) is wider than 'people who translate written works' and daily users understate use; low confidence, partial holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-125",
+   "earlier": "hit",
+   "verdict": "ungradable",
+   "d66": [
+    "parts"
+   ],
+   "reading": "Sight and sound in virtual reality are convincing, but touch is limited.",
+   "parts": [
+    {
+     "part": "The visual and auditory experience of virtual reality is compelling",
+     "graded": false,
+     "test": "",
+     "result": "left out: 'compelling' is an opinion with no public measure; the two graders read it as headset VR and as 3D games and reached different verdicts"
+    },
+    {
+     "part": "Tactile interaction is still limited",
+     "graded": false,
+     "test": "",
+     "result": "left out: status quo. It was already true in 1999 and the claim also forecasts a change in the first part, so it earns no credit"
+    }
+   ],
+   "reason": "After D66 no part is left to grade. The haptics part is true (rumble and force feedback in 2009; the Novint Falcon of 2007 is named in the source) but only keeps a state the same. The first part has no measure of 'compelling'. The earlier hit rested on 3D games as VR, one reading of two.",
+   "source_text": "PREDICTION: The visual and auditory experience of virtual reality is compelling, but tactile interaction is still limited. DISCUSSION: This is certainly true... Haptics is still in its infancy... (item The Arts 20, p. 100)",
+   "fetched": "How-My-Predictions-Are-Faring.pdf (Kurzweil 2010 essay, items read in full context); Wikipedia Haptic technology",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+     "title": "Haptic technology (Wikipedia)",
+     "date": "read 2026-12-20",
+     "shows": "Novint Falcon force-feedback device released 2007; controllers use rumble motors. The page states no limits for 2007-2012."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Source item read. 'Compelling' has no public measure and was read two ways by the earlier graders; 'tactile interaction is still limited' is status quo and earns no credit when the claim also forecasts a change. No graded part is left, so ungradable (D22) holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-158",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "parts",
+    "size"
+   ],
+   "reading": "By 2019 most people own several computing devices, not one personal computer.",
+   "parts": [
+    {
+     "part": "People typically do not own just one personal computer",
+     "graded": true,
+     "test": "Size word 'typically': over 50% own more than one computing device (smartphone, desktop or laptop, tablet).",
+     "result": "hit"
+    },
+    {
+     "part": "Computing is nonetheless very personal",
+     "graded": false,
+     "test": "",
+     "result": "left out: opinion, no public measure"
+    }
+   ],
+   "reason": "In 2018 US households had a desktop or laptop in 77.5% and a smartphone in 84.4%, so at least 62% had both (ACS-49 table). Pew found 81% of adults with a smartphone in 2019. Households are the best measure I opened; Pew's adult count of devices was not on the pages I opened. Over 50% holds.",
+   "source_text": "Typically, people do not own just one specific \"personal computer,\" although computing is nonetheless very personal. (statement 11 of the 2019 file)",
+   "fetched": "Kurzweil_2019.tsv statement file linked from the LessWrong post; LessWrong post (statement text not on the page itself); Census ACS-49 PDF; Pew Mobile Technology and Home Broadband 2019 (report PDF)",
+   "evidence": [
+    {
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2021/acs/acs-49.pdf",
+     "title": "Computer and Internet Use in the United States: 2018 (ACS-49)",
+     "date": "2021-04-21",
+     "shows": "Table: 77.5% of households with a desktop or laptop, 84.4% with a smartphone, 62.5% with a tablet. At least 62% of households own both a computer and a smartphone."
+    },
+    {
+     "url": "https://www.pewresearch.org/internet/2019/06/13/mobile-technology-and-home-broadband-2019/",
+     "title": "Mobile Technology and Home Broadband 2019 (Pew)",
+     "date": "2019-06-13",
+     "shows": "81% of adults own a smartphone. No adult desktop or laptop figure on the page."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "ACS-49 table (acs49b.txt) read: 77.5% of US households with a desktop or laptop, 84.4% with a smartphone, 62.5% with a tablet, so at least 62% own both a computer and a smartphone. 'Typically' needs over 50%. Household base, not people, but the margin is wide. Hit holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-194",
+   "earlier": "hit",
+   "verdict": "ungradable",
+   "d66": [
+    "parts",
+    "size"
+   ],
+   "reading": "By 2019 hearing implants work very well and many of the people who could use them have them.",
+   "parts": [
+    {
+     "part": "Implants are very effective",
+     "graded": false,
+     "test": "",
+     "result": "left out: evaluative word with no single public measure; NIDCD says many users understand speech but not everyone does equally well"
+    },
+    {
+     "part": "Implants are widely used",
+     "graded": true,
+     "test": "Size word 'widely used': 20% of the people eligible for them for hit, 5% for partial. Base is the eligible, not the people who already have one.",
+     "result": "left out: no opened source gives the share; estimates span 2% to 13% of eligible adults"
+    }
+   ],
+   "reason": "NIDCD gives counts (about 736,900 worldwide, 118,100 US adults and 65,000 children, December 2019) and no eligible base. A search summary of a scoping review puts US adult uptake at 2% to 13% of the eligible, and children at about 50%. That page returned 403, so I could not open it. The range crosses the 5% line and spans more than a factor of 2, so no verdict holds (as D23). The earlier hit rested on device counts.",
+   "source_text": "Cochlear and other implants for improving hearing are very effective and are widely used. (statement 47 of the 2019 file)",
+   "fetched": "Kurzweil_2019.tsv statement file linked from the LessWrong post; LessWrong post (statement text not on the page itself); NIDCD cochlear implants page; Wikipedia Cochlear implant. Not opened: medRxiv scoping review (403), Taylor and Francis article (403).",
+   "evidence": [
+    {
+     "url": "https://www.nidcd.nih.gov/health/cochlear-implants",
+     "title": "Cochlear Implants (NIDCD)",
+     "date": "2019-12 data",
+     "shows": "About 736,900 registered devices worldwide in December 2019. No share of eligible people."
+    },
+    {
+     "url": "https://www.medrxiv.org/content/10.1101/2024.05.15.24307334v1.full",
+     "title": "Barriers to Cochlear Implant Uptake in Adults: A Scoping Review",
+     "date": "2024",
+     "shows": "Search summary only, page not opened: 2% to 13% of eligible US adults receive an implant."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "'Very effective' correctly dropped as evaluative. My search confirms the scoping review (Neukam et al., Otology and Neurotology 2024) puts US adult uptake at 2% to 13% of eligible, with a single study at about 6%. The range crosses the 5% line and spans over 2x (D23), and the base is the eligible. Ungradable holds."
+   }
+  },
+  {
+   "id": "kurzweil-1999-203",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "size"
+   ],
+   "reading": "By 2019 (checked to 2021) most meetings can be held without people being in the same place.",
+   "parts": [
+    {
+     "part": "The majority of meetings do not require physical proximity",
+     "graded": true,
+     "test": "Size word 'majority': over 50% of meetings held remotely by 2021 for hit, 5% for partial.",
+     "result": "partial"
+    }
+   ],
+   "reason": "The partial rests on Doodle's 42% virtual share, an annual average for 2020 on a scheduling platform that includes the pre-pandemic months (Doodle: virtual 1:1 meetings up 1,230% from January to December). A better measure exists: ITPro (2021-08-26) reports Gartner's survey of 10,080 workers, in-person share of meeting time 63% in 2019 and 33% in 2021, so about 67% not in person, over 50% inside the D16 window. Gartner's own page was blocked, so this is second-hand; medium confidence.",
+   "source_text": "The majority of \"meetings\" do not require physical proximity. (statement 56 of the 2019 file)",
+   "fetched": "Kurzweil_2019.tsv statement file linked from the LessWrong post; LessWrong post (statement text not on the page itself); Doodle State of Meetings 2021 PDF",
+   "evidence": [
+    {
+     "url": "https://www.itpro.com/software/365867/gartner-use-of-collaboration-tools-up-44-since-2019",
+     "title": "Gartner: Use of collaboration tools up 44% since 2019 (ITPro)",
+     "date": "2021-08-26",
+     "shows": "Gartner survey: workers spent 63% of meeting time in person in 2019 and 33% in 2021, as more meetings moved to audio and video."
+    },
+    {
+     "url": "https://assets.ctfassets.net/p24lh3qexxeo/3TarXcEbnPXd2waEzY3rIM/5b4111f7bcb99f1954a1575340c7d31f/SoM_2021.pdf",
+     "title": "Doodle: State of Meetings 2021",
+     "date": "2021-04",
+     "shows": "Virtual meetings about 42% of all 2020 meetings as a full-year average, with virtual 1:1 meetings up 1,230% from January to December 2020."
+    },
+    {
+     "url": "https://assets.ctfassets.net/p24lh3qexxeo/3TarXcEbnPXd2waEzY3rIM/5b4111f7bcb99f1954a1575340c7d31f/SoM_2021.pdf",
+     "title": "Doodle: State of Meetings 2021",
+     "date": "2021-04",
+     "shows": "Over 30 million meetings booked on Doodle in 2020; virtual meetings were around 42 percent of all meetings despite a very large rise."
+    }
+   ],
+   "audit": {
+    "decision": "correct",
+    "note": "The partial rests on Doodle's 42% virtual share, an annual average for 2020 on a scheduling platform that includes the pre-pandemic months (Doodle: virtual 1:1 meetings up 1,230% from January to December). A better measure exists: ITPro (2021-08-26) reports Gartner's survey of 10,080 workers, in-person share of meeting time 63% in 2019 and 33% in 2021, so about 67% not in person, over 50% inside the D16 window. Gartner's own page was blocked, so this is second-hand; medium confidence.",
+    "recheck_verdict": "partial",
+    "recheck_reason": "The only share of all meetings I opened is Doodle's: about 42% of meetings booked on its platform in 2020 were virtual, up sharply in the year. That is a platform sample, not all meetings, and I found no 2021 share. Zoom and remote-work counts show use rose but are not a share of meetings. A secondary summary (Gartner, not opened) puts in-person at 33% of meeting time in 2021. A measure over 50% by 2021 is not shown, so the claim is partial. Low certainty."
+   }
+  },
+  {
+   "id": "kurzweil-1999-222",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "parts"
+   ],
+   "reading": "Around 2019 people do not rate automated personalities as equal to humans in subtlety, but some people disagree.",
+   "parts": [
+    {
+     "part": "Automated personalities are not yet regarded as equal to humans in the subtlety of their personalities",
+     "graded": false,
+     "test": "",
+     "result": "left out: status quo. It held in 1999 and kept holding, and the claim also forecasts a change (disagreement), so it earns no credit"
+    },
+    {
+     "part": "There is disagreement on this point",
+     "graded": true,
+     "test": "Existence: at least one real, public dispute by 2021 over whether automated personalities match humans in subtlety. Window to 2021 for hit, 2022-2024 for partial.",
+     "result": "partial"
+    }
+   ],
+   "reason": "The graded part is the existence of a public disagreement on whether automated personalities equal humans. That existed before and in the window: Eugene Goostman (2014) was presented as passing the Turing test and the claim was disputed by critics; Google Duplex (2018) drew criticism because operators could not tell it was a bot. The re-check looked only for a dispute inside 2019-2021 and took June 2022 as the first. Existence by 2019 is a hit under D66 rule 2 and D16. Medium-low confidence: the Goostman dispute is about conversation, not 'subtlety of personality' in those words.",
+   "source_text": "[Automated personalities] They are not yet regarded as equal to humans in the subtlety of their personalities, although there is disagreement on this point. (statement 75 of the 2019 file)",
+   "fetched": "Kurzweil_2019.tsv statement file linked from the LessWrong post; LessWrong post (statement text not on the page itself); Wikipedia Replika; Wikipedia LaMDA",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eugene_Goostman",
+     "title": "Eugene Goostman (Wikipedia)",
+     "date": "read 2026-12-20",
+     "shows": "Chatbot some regard as having passed the Turing test in 2014; the validity of the claim was disputed by critics."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Google_Duplex",
+     "title": "Google Duplex (Wikipedia)",
+     "date": "read 2026-12-20",
+     "shows": "2018 release; operators would not notice they were speaking with a bot, which some critics view as deceitful."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/LaMDA",
+     "title": "LaMDA (Wikipedia)",
+     "date": "2022-06-11",
+     "shows": "June 2022: a Google engineer said LaMDA had become sentient; Google rejected the claim and fired him on 2022-07-22."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Replika",
+     "title": "Replika (Wikipedia)",
+     "date": "read 2026-12-20",
+     "shows": "In 2020 many new users developed relationships with the app; a 2020 review found it failed to act at human level. No claim of equal subtlety."
+    }
+   ],
+   "audit": {
+    "decision": "correct",
+    "note": "The graded part is the existence of a public disagreement on whether automated personalities equal humans. That existed before and in the window: Eugene Goostman (2014) was presented as passing the Turing test and the claim was disputed by critics; Google Duplex (2018) drew criticism because operators could not tell it was a bot. The re-check looked only for a dispute inside 2019-2021 and took June 2022 as the first. Existence by 2019 is a hit under D66 rule 2 and D16. Medium-low confidence: the Goostman dispute is about conversation, not 'subtlety of personality' in those words.",
+    "recheck_verdict": "partial",
+    "recheck_reason": "Replika users formed relationships with the app in 2020, but no source I opened shows anyone calling it equal to humans in subtlety by 2021. The first clear public dispute I opened is June 2022 (the LaMDA sentience claim and the rejection of it), after the 2021 window and inside the 2022-2024 window. The earlier hit counted Replika use as dissent, which is weaker than a stated view."
+   }
+  }
+ ]
+}

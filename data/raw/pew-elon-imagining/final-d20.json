@@ -24,7 +24,11 @@
   ]
  },
  "hit_or_partial_rate": 0.7111,
- "adjudicated": 14,
+ "adjudicated": 13,
+ "rechecked": 1,
+ "recheck_passes": [
+  "adjudicated-d20-pass1.json"
+ ],
  "audit": {
   "sample": 35,
   "audited": 35,
@@ -98,10 +102,13 @@
   {
    "id": "pew-elon-imagining-2005-012",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The forecast's payoff, and the reason the statement exists, is higher social trust; network growth is the stated mechanism. Trust fell: GSS 'most people can be trusted' about 34% in 2018-2024, below mid-2000s GSS levels, and 71% of Americans in 2019 said interpersonal trust had declined. The consequence failed, so the view misses. Grader B's baseline is a reading error: the 44-45% figure for 2006 is from Pew's own 2006 survey, not the GSS, so the 44%-to-34% drop compares two different surveys (direction still holds on GSS alone)."
+   "reason": "The size part ('far beyond what has traditionally been the case') was graded hit on Pew's 2013 Facebook friend counts alone, with no baseline. Pew's own 2011 measure of total network size shows no expansion: SNS users have 636 social ties against 634 for the average American, and most technology use is not linked to a larger network after demographic controls (internet users 669 against non-users 506 is before controls). The trust part misses on GSS (33.9% in 2004, 29.6% in 2014, usstats.io, not opened by me). Both graded parts miss, or the size part has no baseline and is left out; either way miss.",
+   "was": "miss",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "pew-elon-imagining-2005-013",

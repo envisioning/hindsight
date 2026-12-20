@@ -5,9 +5,9 @@
  "n": 186,
  "counts": {
   "hit": 14,
-  "miss": 30,
+  "miss": 29,
   "contested": 4,
-  "partial": 4,
+  "partial": 5,
   "ungradable": 134
  },
  "hit_rate": {
@@ -23,13 +23,14 @@
    0.551
   ]
  },
- "hit_or_partial_rate": 0.375,
+ "hit_or_partial_rate": 0.3958,
  "adjudicated": 9,
- "rechecked": 20,
+ "rechecked": 21,
  "recheck_passes": [
   "adjudicated-d20-pass1.json",
   "adjudicated-d20-pass2.json",
-  "adjudicated-d20-pass3.json"
+  "adjudicated-d20-pass3.json",
+  "adjudicated-d20-pass4.json"
  ],
  "audit": {
   "sample": 42,
@@ -330,10 +331,14 @@
   },
   {
    "id": "gartner-strategic-predictions-2013-007",
-   "verdict": "miss",
-   "status": "corrected",
-   "was": "partial",
-   "reason": "The claim's cause did not occur: graders themselves record mature-economy employment at record highs by 2019 and no unrest attributed to digitization job loss; the basic-income pilots (Wikipedia UBI pilots: Finland cites automation among several motives) answered anticipated, not realized, labor reduction. D16 gives no partial for half of a compound event whose driver failed, as with 2012-004: miss."
+   "verdict": "partial",
+   "status": "rechecked",
+   "was": "miss",
+   "reason": "One part hit and one part miss: partial (D66 rule 1). Unrest part: the OECD says employment rates in most OECD countries were at record highs at the end of 2019 despite automation, so no wave of digitization job loss produced unrest; the protests of the period are not attributed to it. Quest part: Finland ran a basic income trial for 2,000 people in 2017-2018 and Ontario started one in 2017; the Finnish context names automation. The earlier miss rested on 'the driver failed, so half is not partial'. D66 grades each part, so the earlier reason no longer holds. The quest part is parallel to the unrest part, not dependent on it. Least certain call: a reader who treats both parts as depending on the labor reduction effect would grade only the miss.",
+   "graderA": "partial",
+   "graderB": "partial",
+   "pass": 4,
+   "rule": "D66"
   },
   {
    "id": "gartner-strategic-predictions-2013-008",

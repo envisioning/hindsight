@@ -5,29 +5,30 @@
  "n": 75,
  "counts": {
   "hit": 6,
-  "miss": 35,
-  "partial": 2,
+  "miss": 31,
+  "unfalsifiable": 6,
   "contested": 1,
   "ungradable": 31
  },
  "hit_rate": {
   "hits": 6,
-  "of_graded_hit_partial_miss": 43,
-  "rate": 0.1395,
+  "of_graded_hit_partial_miss": 37,
+  "rate": 0.1622,
   "wilson95": [
-   0.066,
-   0.273
+   0.077,
+   0.311
   ],
   "audit_adjusted95": [
-   0.042,
-   0.297
+   0.053,
+   0.335
   ]
  },
- "hit_or_partial_rate": 0.186,
- "adjudicated": 5,
- "rechecked": 29,
+ "hit_or_partial_rate": 0.1622,
+ "adjudicated": 4,
+ "rechecked": 34,
  "recheck_passes": [
-  "adjudicated-d20-pass1.json"
+  "adjudicated-d20-pass1.json",
+  "adjudicated-d20-pass2.json"
  ],
  "audit": {
   "sample": 41,
@@ -218,8 +219,14 @@
   },
   {
    "id": "ark-big-ideas-2019-018",
-   "verdict": "miss",
-   "status": "audited"
+   "verdict": "unfalsifiable",
+   "status": "rechecked",
+   "was": "miss",
+   "graderA": "miss",
+   "graderB": "miss",
+   "reason": "The slide title hedges the figure with 'could' and states no expectation for it. The same slide holds the chart label '$20 Billion Annual Revenue' (2023) and the line 'the number of whole human genomes sequenced should scale rapidly', but the label is a chart annotation, not a sentence that expects the figure, and the 'should' sentence is about genome counts, not revenue. No other page of the 2019 edition repeats the USD 20 billion figure. Under D66 the claim cannot be wrong or right: unfalsifiable. The earlier miss graded the figure against market-research medians; D66 sets that aside.",
+   "pass": 2,
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2019-019",
@@ -245,8 +252,14 @@
   },
   {
    "id": "ark-big-ideas-2019-022",
-   "verdict": "miss",
-   "status": "audited"
+   "verdict": "unfalsifiable",
+   "status": "rechecked",
+   "was": "miss",
+   "graderA": "miss",
+   "graderB": "miss",
+   "reason": "The sentence is 'ARK's Research Suggests ... Could Scale'. D66 names 'our research suggests X could' as not an expectation. The page states the USD 94 billion figure only in this sentence and its chart label. No expectation elsewhere in the edition. Unfalsifiable. The earlier miss (actual about USD 20 billion in 2023) is not used.",
+   "pass": 2,
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2020-001",
@@ -263,16 +276,25 @@
   },
   {
    "id": "ark-big-ideas-2020-004",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "unfalsifiable",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "The edition's chart settles the scope: global streaming TV advertising inside the TV ad market, without social video. Two public global estimates exist on this scope. (1) Omdia premium streaming advertising: USD 42.1 billion in 2025, up 15.6%, which gives USD 36.4 billion in 2024. (2) GroupM This Year Next Year (Dec 2024): global TV USD 169.1 billion in 2025, linear 72.6% of it, streaming +19.3%, which gives about USD 38.8 billion for streaming TV in 2024 (GroupM's June 2024 forecast: USD 38.3 billion). The estimates are well within a factor of 2. Median about USD 37.6 billion; 44 / 37.6 = +17%, a partial. Each estimate alone also gives a partial (+21%, +13%). Grader B's range included US-only figures (Magna, US CTV), which are a different scope, not estimates of the same global quantity. That is a reading error. Grader A's arithmetic is correct (+20.8%)."
+   "reason": "The sentence reads 'According to ARK's research, OTT ad revenues could increase more than 7x'. It is the 'research suggests X could' form: no expectation. The sentence before it says OTT channels 'should gain significant market share during the next few years'. That is an expectation, but a different and unquantified forecast (a share gain), not the captured USD 44 billion claim, so it is not graded here. The chart label '51% CAGR' repeats the figure without a sentence. Unfalsifiable. The earlier partial (USD 44 billion against Omdia and GroupM estimates) is not used. Close call: a reader could grade the 'should gain significant market share' sentence as a separate claim.",
+   "was": "partial",
+   "pass": 2,
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2020-005",
-   "verdict": "partial",
-   "status": "audited"
+   "verdict": "unfalsifiable",
+   "status": "rechecked",
+   "was": "partial",
+   "graderA": "partial",
+   "graderB": "partial",
+   "reason": "The sentence reads 'According to ARK's research, music streaming revenue in the US could grow ...'. No expectation, here or elsewhere on the page; the lead sentence ('the music industry is recovering') is a statement about the past. Unfalsifiable. The earlier partial (RIAA USD 14.9 billion in 2024) is not used.",
+   "pass": 2,
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2020-006",
@@ -400,12 +422,14 @@
   },
   {
    "id": "ark-big-ideas-2021-010",
-   "verdict": "miss",
+   "verdict": "unfalsifiable",
    "status": "rechecked",
    "graderA": "ungradable",
    "graderB": "ungradable",
-   "reason": "Newzoo's finalized 2025 Global Games Market data (published June 2026) now provides the platform-by-monetization breakdown that was unavailable in Wave 1. Total global games revenue in 2025 reached USD 201.6 billion: mobile USD 113.3 billion (56.2%), console USD 44.7 billion (22.2%), and PC USD 43.6 billion (21.6%). On console, paid full-game sales were USD 19.9 billion, in-game spending/microtransactions USD 13.3 billion, subscriptions USD 9.4 billion, and DLC USD 2.1 billion. On PC, microtransactions were USD 20.3 billion (47% of PC), paid full-game sales USD 14.1 billion (32%), and in-game subscriptions USD 1.8 billion. Even treating 100% of mobile revenue as in-game purchases, global in-game/microtransaction spending (USD 113.3B + 20.3B + 13.3B = USD 146.9B) is at most 72.9% of USD 201.6B (and at most 73.9% even if console DLC is added). Paid full-game sales on PC and console alone (USD 34.0B) accounted for 16.9% of global revenue, with subscriptions adding another 5.6%. Against an actual share of at most 72.9%, ARK's 95% forecast is more than 30% above actual (well outside the 25% partial band under D16/D10): miss.",
-   "pass": 1
+   "reason": "The forecast sentence is 'They could hit 95% by 2025.' The words 'according to our research' attach to the past rise (20% to 75%), which is background. The 95% has no expectation word, here or elsewhere. The 'likely to increase by 20%' sentence on p. 23 is about cost per hour, a different forecast. Unfalsifiable. The earlier miss (Newzoo 2025 split) is not used.",
+   "pass": 2,
+   "was": "miss",
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2021-013",
@@ -529,8 +553,14 @@
   },
   {
    "id": "ark-big-ideas-2021-036",
-   "verdict": "miss",
-   "status": "audited"
+   "verdict": "unfalsifiable",
+   "status": "rechecked",
+   "was": "miss",
+   "graderA": "miss",
+   "graderB": "miss",
+   "reason": "The sentence is 'This timeline suggests that the FDA could approve ...': a 'suggests ... could' form, which is not an expectation. The nearby bullet 'failure rates and time-to-market should fall, accelerating approval rates' is an expectation about rates, not about a 2025 CAR-T approval. Unfalsifiable. The earlier miss (no approval through 2026-09) is not used.",
+   "pass": 2,
+   "rule": "D66"
   },
   {
    "id": "ark-big-ideas-2022-028",

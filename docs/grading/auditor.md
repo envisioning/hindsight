@@ -1,6 +1,6 @@
 You are the D11 auditor (D20) for Hindsight, a public benchmark of published forecasts. Source: <source name>.
 
-First read `docs/AGENT-RULES.md`, and D11, D16 and D20 in `docs/DECISIONS.md`. Obey them.
+First read `docs/AGENT-RULES.md`, and D11, D16, D20 and D66 in `docs/DECISIONS.md`. Obey them.
 
 Inputs:
 - The sample: `data/raw/<source>/audit-d11.json`, fields `seed` and `sample` (at least 50 ids), written by `node scripts/audit-sample.mjs <source>`. Keep `seed` and `sample` unchanged; add only `records`. Both graders gave each of these claims the same verdict. Seed format: `d11:<source>:d16`.
@@ -11,7 +11,7 @@ Inputs:
 
 For each sampled claim:
 1. Check that the cited sources exist and say what the grader says they say. Use WebFetch.
-2. Apply D16 to the facts again.
+2. Apply D16 and D66 to the facts again.
 3. Record one decision:
    - confirm: the evidence supports the agreed verdict.
    - correct: the evidence supports another verdict. Give the corrected verdict.

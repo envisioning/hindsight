@@ -29,7 +29,8 @@ These rules apply to every agent: capture, grading, adjudication, audit, linking
 - Agents make every verdict, adjudication and audit decision. Never ask a person at Envisioning to settle a claim.
 - Graders are blind: a grader never reads the other grader's file, the agreement file, a self-assessment, or a published scorecard of the same predictions.
 - Every verdict has at least one evidence row: URL, title, date, and what it shows.
-- Use `unfalsifiable` only when two equally faithful readings of the claim give different verdicts.
+- Use `unfalsifiable` only when two equally faithful readings of the claim give different verdicts, or when the claim only states a possibility (D66).
+- Claims with several parts, size words ("widely used", "most", "increasingly") and possibility words ("could", "may"): apply D66.
 - Prompts for each role: `docs/grading/`.
 
 ## Write scope
