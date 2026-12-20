@@ -1,10 +1,17 @@
-# Crowd forecasting baseline (Metaculus, Good Judgment Open, Long Bets): collected editions
+# Crowd forecasting baseline (Metaculus, Good Judgment Open, Long Bets, Hacker News): collected editions
 
 Claim type: `forecast`. Not graded by Hindsight: a calibration baseline (issue #36). No `src/normalize` adapter: nothing here becomes a claim, a verdict, an institution or a publisher page. Long Bets enters only as comparison data (D35); no predictor or challenger is named or rated.
 
 | File | Platform | Entries | Checked |
 |---|---|---|---|
 | `long-bets.json` | Long Bets (longbets.org, The Long Now Foundation) | 439 (58 bets, 381 predictions) | 2026-10-02 |
+| `hacker-news-2027.json` | Hacker News | 61 | 2026-12-20 |
+
+## Hacker News
+
+We reviewed 79 top-level comments in the [2027 predictions thread](https://news.ycombinator.com/item?id=50977627) through [this comment](https://news.ycombinator.com/item?id=50980404). We recorded one forecast per selected comment so long lists carry the same weight as short posts. We skipped some comments, including personal predictions, jokes and discussions of method. The thread was still open. This sample measures neither agreement nor the views of all readers.
+
+Each row links to the original comment. We paraphrased the forecast and omitted usernames. The thread supplies the target year unless the writer gave a different horizon. Confidence describes our reading of the comment.
 
 Metaculus and Good Judgment Open: nothing stored (below). No capture and no outreach (D35).
 
