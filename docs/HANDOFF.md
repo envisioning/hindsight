@@ -60,7 +60,7 @@ A public, citable record of published forecasts (publications x predictions), gr
 
 ## Envisioning's own calls (2026-12-07)
 
-Source `envisioning-calls` (D65, envisioning/envisioning.com#163): the dated calls of Signals Briefings. Internal by default and kept out of this repo; public calls only in `data/raw/envisioning-calls/`. Steps for recording, publishing and grading: `scripts/envisioning-calls/README.md`. No call is recorded yet; the first briefing is envisioning/envisioning.com#164. Showing public calls on the site needs a series entry in www `app/hindsight/_lib/registry.ts` (envisioning/envisioning.com#126).
+Source `envisioning-calls` (D65, D67: each call carries a percentage, envisioning/envisioning.com#163): the dated calls of Signals Briefings. Internal by default and kept out of this repo; public calls only in `data/raw/envisioning-calls/`. Steps for recording, publishing and grading: `scripts/envisioning-calls/README.md`. No call is recorded yet; the first briefing is envisioning/envisioning.com#164. Showing public calls on the site needs a series entry in www `app/hindsight/_lib/registry.ts` (envisioning/envisioning.com#126).
 
 ## Order of work
 
