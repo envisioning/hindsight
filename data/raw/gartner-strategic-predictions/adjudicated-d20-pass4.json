@@ -1,0 +1,63 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 4 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "gartner-strategic-predictions-2013-007",
+   "earlier": "miss",
+   "verdict": "partial",
+   "d66": [
+    "parts"
+   ],
+   "reading": "By 2020 digitization's labor reduction will cause social unrest, and a quest for new economic models, in several mature economies. 'Will' is an expectation.",
+   "parts": [
+    {
+     "part": "Social unrest in several mature economies caused by digitization's labor reduction, by 2020",
+     "graded": true,
+     "test": "D30 event test: unrest attributed to digitization-driven job loss in several mature economies by 2020. The attribution is the stated event, so it is graded with the unrest.",
+     "result": "miss"
+    },
+    {
+     "part": "A quest for new economic models in several mature economies by 2020",
+     "graded": true,
+     "test": "D30 event test: public debate or trials of new economic models (basic income pilots, referendums) in several mature economies by 2020",
+     "result": "hit"
+    },
+    {
+     "part": "Near-term flag: an Occupy-scale movement begins by end 2014",
+     "graded": false,
+     "test": "Separate near-term flag, not in the captured entry",
+     "result": "left out: not the captured claim"
+    }
+   ],
+   "reason": "One part hit and one part miss: partial (D66 rule 1). Unrest part: the OECD says employment rates in most OECD countries were at record highs at the end of 2019 despite automation, so no wave of digitization job loss produced unrest; the protests of the period are not attributed to it. Quest part: Finland ran a basic income trial for 2,000 people in 2017-2018 and Ontario started one in 2017; the Finnish context names automation. The earlier miss rested on 'the driver failed, so half is not partial'. D66 grades each part, so the earlier reason no longer holds. The quest part is parallel to the unrest part, not dependent on it. Least certain call: a reader who treats both parts as depending on the labor reduction effect would grade only the miss.",
+   "source_text": "\"By 2020, the labor reduction effect of digitization will cause social unrest and a quest for new economic models in several mature economies. Near Term Flag: A larger scale version of an 'Occupy Wall Street'-type movement will begin by the end of 2014...\"",
+   "fetched": "Gartner 2013-10-08 press release (Internet Archive copy; live site returns 403); Wikipedia Universal basic income pilots; OECD Employment Outlook 2023 introduction (Internet Archive copy)",
+   "evidence": [
+    {
+     "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en/full-report/artificial-intelligence-and-the-labour-market-introduction_ea35d1c5.html",
+     "title": "OECD Employment Outlook 2023: AI and the labour market, introduction",
+     "date": "2023-07",
+     "shows": "'at the end of 2019, prior to the COVID-19 crisis, employment rates in most OECD countries were at record highs, despite the adoption of automating technologies.'"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Universal_basic_income_pilots",
+     "title": "Universal basic income pilots (Wikipedia)",
+     "date": "2026",
+     "shows": "Finland: 2,000 people, 2017-2018, EUR 560 a month; context includes issues caused by automation. Ontario pilot launched 2017."
+    },
+    {
+     "url": "http://www.gartner.com/newsroom/id/2603215",
+     "title": "Gartner press release, Top Predictions for 2014 and beyond",
+     "date": "2013-10-08",
+     "shows": "Prediction text and near-term flag, read in an Internet Archive copy."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Sentence read in the Internet Archive copy. The unrest-by-digitization part misses (OECD: record employment at end 2019). The quest-for-new-models part hits (basic income trials in Finland, Ontario; automation named in the Finnish context). Partial holds but depends on keeping the digitization attribution for the unrest part; if D66 rule 1 'leave out a cause' were applied to the cause, both parts would hit. Least certain call."
+   }
+  }
+ ]
+}

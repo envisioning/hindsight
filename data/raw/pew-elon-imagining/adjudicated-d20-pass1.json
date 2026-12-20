@@ -1,0 +1,78 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 1 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "pew-elon-imagining-2005-012",
+   "earlier": "miss",
+   "verdict": "miss",
+   "d66": [
+    "parts",
+    "size"
+   ],
+   "reading": "The panel's majority view (39% agree, 20% disagree) is that by 2014 the internet enlarges social networks far beyond tradition and that this enhances trust in society (D27 Pew rule: grade the majority view). Pew's own report says the statement has several parts and that experts agreed with the first and challenged the second.",
+   "parts": [
+    {
+     "part": "By 2014 internet use makes people's social networks far beyond the traditional size",
+     "graded": true,
+     "test": "D66 rule 2 'far beyond' is a size word: tested as direction plus existence, networks larger than before by 2014 (D16: hit if already so at the target year)",
+     "result": "hit"
+    },
+    {
+     "part": "This enhances trust in society (the stated payoff)",
+     "graded": true,
+     "test": "D27 state of affairs: US generalized trust (GSS 'most people can be trusted') higher in 2014 than at publication (2004)",
+     "result": "miss"
+    },
+    {
+     "part": "'as people have a wider range of sources to discover and verify information'",
+     "graded": false,
+     "test": "Mechanism",
+     "result": "left out: mechanism"
+    }
+   ],
+   "reason": "The size part ('far beyond what has traditionally been the case') was graded hit on Pew's 2013 Facebook friend counts alone, with no baseline. Pew's own 2011 measure of total network size shows no expansion: SNS users have 636 social ties against 634 for the average American, and most technology use is not linked to a larger network after demographic controls (internet users 669 against non-users 506 is before controls). The trust part misses on GSS (33.9% in 2004, 29.6% in 2014, usstats.io, not opened by me). Both graded parts miss, or the size part has no baseline and is left out; either way miss.",
+   "source_text": "\"By 2014 use of the internet will increase the size of people's social networks far beyond what has traditionally been the case. This will enhance trust in society, as people have a wider range of sources from which to discover and verify information...\" Pew adds that experts supported the first idea but challenged the second.",
+   "fetched": "Pew/Elon Future of the Internet PDF (downloaded; the prediction page and the methods note read as text); Pew Facebook friends brief 2014-02-03; Pew 2025-05-08 trust page; usstats.io GSS trust table",
+   "evidence": [
+    {
+     "url": "https://www.pewresearch.org/internet/2011/06/16/part-3-social-networking-site-users-have-more-friends-and-more-close-friends/",
+     "title": "Pew: Social networking site users have more friends and more close friends",
+     "date": "2011-06-16",
+     "shows": "Average American 634 social ties, internet users 669, non-users 506; SNS users 636, about the same as the average American; no difference after demographic controls for most technology use."
+    },
+    {
+     "url": "https://www.pewresearch.org/internet/2011/06/16/social-networking-sites-and-our-lives/",
+     "title": "Pew: Social networking sites and our lives",
+     "date": "2011-06-16",
+     "shows": "Core network 2.16 in 2010 against 1.93 in 2008; heavy Facebook users have 9% more close ties than other internet users."
+    },
+    {
+     "url": "https://www.pewresearch.org/short-reads/2014/02/03/what-people-like-dislike-about-facebook/",
+     "title": "What people like and dislike about Facebook (Pew)",
+     "date": "2014-02-03",
+     "shows": "Adult Facebook users: mean 338 friends, median 200 (survey 2013)."
+    },
+    {
+     "url": "https://usstats.io/s/peopleCanBeTrusted/",
+     "title": "Most People Can Be Trusted (usstats.io, GSS series)",
+     "date": "2026",
+     "shows": "GSS 'most people can be trusted': 33.9% in 2004, 29.6% in 2014, 31.9% in 2016, 33.8% in 2018. Third-party tabulation of the GSS."
+    },
+    {
+     "url": "https://www.pewresearch.org/2025/05/08/americans-trust-in-one-another/",
+     "title": "Americans' trust in one another (Pew)",
+     "date": "2025-05-08",
+     "shows": "GSS share saying most people can be trusted fell from 46% in 1972 to 34% in 2018."
+    }
+   ],
+   "audit": {
+    "decision": "correct",
+    "note": "The size part ('far beyond what has traditionally been the case') was graded hit on Pew's 2013 Facebook friend counts alone, with no baseline. Pew's own 2011 measure of total network size shows no expansion: SNS users have 636 social ties against 634 for the average American, and most technology use is not linked to a larger network after demographic controls (internet users 669 against non-users 506 is before controls). The trust part misses on GSS (33.9% in 2004, 29.6% in 2014, usstats.io, not opened by me). Both graded parts miss, or the size part has no baseline and is left out; either way miss.",
+    "recheck_verdict": "partial",
+    "recheck_reason": "One hit and one miss: partial. Networks: Pew's 2013 survey of Facebook users found a mean of 338 friends and a median of 200. Trust: GSS 'most people can be trusted' was 33.9% in 2004 and 29.6% in 2014 (a third-party table of the GSS series), and Pew gives 46% in 1972 and 34% in 2018. Trust did not rise. The earlier miss treated trust as the whole point of the claim; D66 grades both stated outcomes. The published reason's point that the 44% baseline came from a different survey is moot: this check uses GSS figures only. The network-size baseline for 'traditionally' is not a published series; the size part rests on the 2013 Facebook figures and the panel's own acceptance of the first idea."
+   }
+  }
+ ]
+}

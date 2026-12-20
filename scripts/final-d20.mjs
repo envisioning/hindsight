@@ -5,6 +5,7 @@
 // audit-d11.json (auditor agent on a sample of agreed claims, optional),
 // audit-d11-pass<N>.json (re-check passes of the same sample, D24; a later pass's
 // record replaces the earlier record of the same claim; earlier passes are never edited),
+// adjudicated-d20-pass<N>.json (re-check passes of any published verdict, D24, D66),
 // adjudicated-d20-w<N>.json and audit-d11-w<N>.json (grading wave N of the source, D26).
 // Writes data/raw/<source>/final-d20.json.
 // Order: agreed verdict, then the audit (correct replaces it, contest removes it),
@@ -31,8 +32,22 @@ for (const f of waveFiles(/^adjudicated-d20-w(\d+)\.json$/)) adjudicated.verdict
 // Re-check passes (D24): adjudicated-d20-pass<N>.json re-decides claims that ended ungradable without page access.
 // A later pass replaces the earlier decision of the same claim; earlier files are never edited.
 const adjPassFiles = waveFiles(/^adjudicated-d20-pass(\d+)\.json$/);
+// A pass made because a grading rule changed names that rule (D66). It is kept apart, so the row can say what the verdict was before.
+const RULE_CHANGES = new Set(["D66"]);
 const recheck = new Map();
-for (const f of adjPassFiles) for (const v of read(f).verdicts) recheck.set(v.id, { ...v, pass: Number(f.match(/pass(\d+)/)[1]) });
+const ruleRecheck = new Map();
+for (const f of adjPassFiles) {
+	const { rule, verdicts } = read(f);
+	const ruleChange = RULE_CHANGES.has(rule);
+	for (const v of verdicts) {
+		const rec = { ...v, pass: Number(f.match(/pass(\d+)/)[1]) };
+		if (ruleChange) ruleRecheck.set(v.id, { ...rec, rule });
+		else {
+			recheck.set(v.id, rec);
+			ruleRecheck.delete(v.id); // a later ordinary pass replaces it
+		}
+	}
+}
 const audit = read("audit-d11.json");
 const auditPasses = readdirSync(dir)
 	.map((f) => f.match(/^audit-d11-pass(\d+)\.json$/))
@@ -89,6 +104,23 @@ for (const u of agreement.ungradable_agreed ?? []) {
 	if (r) rows.push({ id: u.id, verdict: r.verdict, status: "rechecked", graderA: "ungradable", graderB: "ungradable", reason: r.reason ?? "", pass: r.pass });
 }
 
+// A pass made under a changed rule may re-decide any verdict (D66). `was` is the verdict before the change.
+// The audit record of the claim stays as it was and still counts in the audit error rate.
+const agreedWithoutRow = new Map([
+	...(agreement.unfalsifiable_agreed ?? []).map((u) => [u.id, "unfalsifiable"]),
+	...(agreement.ungradable_agreed ?? []).map((u) => [u.id, "ungradable"]),
+]);
+for (const [id, v] of ruleRecheck) {
+	let row = rows.find((r) => r.id === id);
+	if (!row) {
+		const verdict = agreedWithoutRow.get(id);
+		if (!verdict) throw new Error(`pass ${v.pass}: ${id} is not a graded claim of ${source}`);
+		rows.push((row = { id, verdict }));
+	}
+	const { verdict, was, graderA, graderB } = row;
+	Object.assign(row, { verdict: v.verdict, status: "rechecked", was: verdict, graderA: graderA ?? was ?? verdict, graderB: graderB ?? was ?? verdict, reason: v.reason ?? "", pass: v.pass, rule: v.rule });
+}
+
 // Disputes (D29): data/raw/<source>/disputes.json, append-only. The latest record per claim applies;
 // an upheld dispute replaces the verdict and keeps the earlier one in `was`.
 const disputes = read("disputes.json")?.disputes ?? [];
@@ -110,11 +142,12 @@ function wilson(k, m, z = 1.96) {
 	return [(c - r) / d, (c + r) / d].map((x) => Math.round(x * 1000) / 1000);
 }
 
+const rowIds = new Set(rows.map((r) => r.id));
 const counts = {};
 for (const r of rows) counts[r.verdict] = (counts[r.verdict] ?? 0) + 1;
-const agreedUnfalsifiable = (agreement.agreed?.unfalsifiable ?? 0) - rows.filter((r) => r.status === "adjudicated" && r.graderA === "unfalsifiable" && r.graderB === "unfalsifiable").length;
+const agreedUnfalsifiable = (agreement.agreed?.unfalsifiable ?? 0) - (agreement.unfalsifiable_agreed ?? []).filter((u) => rowIds.has(u.id)).length;
 if (agreedUnfalsifiable) counts.unfalsifiable = (counts.unfalsifiable ?? 0) + agreedUnfalsifiable;
-const agreedUngradable = (agreement.ungradable_agreed?.length ?? 0) - (agreement.ungradable_agreed ?? []).filter((u) => recheck.has(u.id)).length;
+const agreedUngradable = (agreement.ungradable_agreed?.length ?? 0) - (agreement.ungradable_agreed ?? []).filter((u) => rowIds.has(u.id)).length;
 if (agreedUngradable) counts.ungradable = (counts.ungradable ?? 0) + agreedUngradable;
 const MIN_RATE_N = 20;
 // A source whose rule forbids a pooled rate (D31 Eurasia: top risks and red herrings never merge)

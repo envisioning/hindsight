@@ -1,0 +1,63 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 1 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "economist-world-ahead-1987-007",
+   "earlier": "contested",
+   "verdict": "miss",
+   "d66": [
+    "parts"
+   ],
+   "reading": "The cover of the first World in 1987 says 1987 would see a nasty shock for Mrs Thatcher, a last-ditch push by America's moral majority and a Japanese takeover of a major Wall Street firm. Three events, stated with 'would see'. Graded on the quoted words, not on the review's verdict (D27). The original issue text is not seen.",
+   "parts": [
+    {
+     "part": "A nasty shock for Mrs Thatcher in 1987",
+     "graded": true,
+     "test": "D27: did it happen in 1987 as stated; the 1987 general election is the measurable event",
+     "result": "miss"
+    },
+    {
+     "part": "A last-ditch push by America's moral majority",
+     "graded": false,
+     "test": "D66 rule 1 and D22: 'last-ditch push' has no public measure; Pat Robertson's 1988 campaign launch and the end of Moral Majority could each be read as it",
+     "result": "left out: no public measure for 'last-ditch push'"
+    },
+    {
+     "part": "A Japanese takeover of a major Wall Street firm",
+     "graded": true,
+     "test": "D27: a Japanese firm takes over a major Wall Street firm in 1987 (next year for partial)",
+     "result": "miss"
+    }
+   ],
+   "reason": "Two graded parts, both miss: all graded parts miss gives miss (D66 rule 1). Thatcher's Conservatives won a third term on 1987-06-11 with 376 seats, a loss of 21, and a majority of 102. A reduced majority is not a nasty shock when she won again. In 1987 a Japanese life insurer bought a 13% stake in Shearson Lehman, a minority holding sold by American Express. No takeover. The review itself notes that one contributor predicted a Nomura takeover of Merrill Lynch, and none occurred (not used for grading). The moral-majority part is left out: 'last-ditch push' has no measure. If it were graded and held, the claim would be partial. The earlier 'contested' status came from an unsupported Shearson citation; the UPI page and the Nippon Life stake settle the takeover leg.",
+   "source_text": "Review text read: \"'1987', proclaimed the cover of the very first TWI, would see (among other things) 'a nasty shock for Mrs Thatcher', 'a last-ditch push by America's moral majority' and 'a Japanese takeover of a major Wall Street firm'.\" The 1987 article itself was not opened.",
+   "fetched": "The Economist 'Looking back on the future' review (Internet Archive copy; the live site returns 403); Wikipedia 1987 UK general election; Wikipedia Shearson Lehman Brothers; UPI 1987-12-03 Shearson article",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/1987_United_Kingdom_general_election",
+     "title": "1987 United Kingdom general election (Wikipedia)",
+     "date": "1987-06-11",
+     "shows": "Conservatives 376 seats, net loss of 21, 'a reduced but still overwhelming majority of 102 seats'; vote share 42.3%."
+    },
+    {
+     "url": "https://www.upi.com/Archives/1987/12/03/Shearson-Lehman-Brothers-Hutton/2823565506000/",
+     "title": "Shearson Lehman Brothers Hutton? (UPI)",
+     "date": "1987-12-03",
+     "shows": "'American Express sold a 13 percent stake to Nippon Life Insurance Co.' A minority stake, not a takeover."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shearson_Lehman_Brothers",
+     "title": "Shearson Lehman Brothers (Wikipedia)",
+     "date": "2026",
+     "shows": "The page does not mention any Japanese stake or takeover; its 1987 deal is Hutton merging into Shearson."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Review text read in econ_ia.html: it quotes the three cover lines and says the Thatcher article did not predict a loss. Election 1987-06-11: Conservatives lost 21 seats and kept a 102-seat majority. UPI 1987-12-03 (opened): AmEx sold a 13% stake in Shearson to Nippon Life, a minority stake, not a takeover. Two graded parts miss, the 'last-ditch push' part is left out for no measure. Miss holds; a 13% stake read as a smaller version of a takeover would give partial, but a stake is a different event from control."
+   }
+  }
+ ]
+}

@@ -6,26 +6,30 @@
  "counts": {
   "hit": 75,
   "partial": 23,
-  "contested": 3,
-  "miss": 29,
+  "miss": 30,
+  "contested": 2,
   "unfalsifiable": 17,
   "ungradable": 1
  },
  "hit_rate": {
   "hits": 75,
-  "of_graded_hit_partial_miss": 127,
-  "rate": 0.5906,
+  "of_graded_hit_partial_miss": 128,
+  "rate": 0.5859,
   "wilson95": [
-   0.504,
-   0.672
+   0.499,
+   0.668
   ],
   "audit_adjusted95": [
-   0.424,
-   0.752
+   0.419,
+   0.748
   ]
  },
- "hit_or_partial_rate": 0.7717,
+ "hit_or_partial_rate": 0.7656,
  "adjudicated": 10,
+ "rechecked": 1,
+ "recheck_passes": [
+  "adjudicated-d20-pass1.json"
+ ],
  "audit": {
   "sample": 50,
   "audited": 50,
@@ -67,10 +71,14 @@
   },
   {
    "id": "economist-world-ahead-1987-007",
-   "verdict": "contested",
-   "status": "contested",
-   "was": "miss",
-   "reason": "Wikipedia 1987 UK election confirms Thatcher's 102-seat win, but the cited Shearson Lehman Brothers page does not mention Nippon Life or any Japanese stake, so the takeover leg rests on an unsupported citation; the moral-majority leg (Robertson's 1987 campaign) was dismissed as vague, not checked, and if it holds the claim is partial on the 1-of-n logic used elsewhere."
+   "verdict": "miss",
+   "status": "rechecked",
+   "was": "contested",
+   "reason": "Two graded parts, both miss: all graded parts miss gives miss (D66 rule 1). Thatcher's Conservatives won a third term on 1987-06-11 with 376 seats, a loss of 21, and a majority of 102. A reduced majority is not a nasty shock when she won again. In 1987 a Japanese life insurer bought a 13% stake in Shearson Lehman, a minority holding sold by American Express. No takeover. The review itself notes that one contributor predicted a Nomura takeover of Merrill Lynch, and none occurred (not used for grading). The moral-majority part is left out: 'last-ditch push' has no measure. If it were graded and held, the claim would be partial. The earlier 'contested' status came from an unsupported Shearson citation; the UPI page and the Nippon Life stake settle the takeover leg.",
+   "graderA": "miss",
+   "graderB": "miss",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "economist-world-ahead-1987-008",

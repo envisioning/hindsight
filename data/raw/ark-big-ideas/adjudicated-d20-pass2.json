@@ -1,0 +1,223 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 2 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "ark-big-ideas-2019-018",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says NGS revenue could scale from about USD 4 billion (2018) to USD 20 billion in 2023. One forecast, hedged with 'could'.",
+   "parts": [
+    {
+     "part": "NGS revenue USD 20 billion in 2023",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    }
+   ],
+   "reason": "The slide title hedges the figure with 'could' and states no expectation for it. The same slide holds the chart label '$20 Billion Annual Revenue' (2023) and the line 'the number of whole human genomes sequenced should scale rapidly', but the label is a chart annotation, not a sentence that expects the figure, and the 'should' sentence is about genome counts, not revenue. No other page of the 2019 edition repeats the USD 20 billion figure. Under D66 the claim cannot be wrong or right: unfalsifiable. The earlier miss graded the figure against market-research medians; D66 sets that aside.",
+   "source_text": "Sizing the Opportunity: \"NGS Revenues Could Scale From Roughly $4 Billion Today to $20 Billion in 2023. As costs continue to decline, the number of whole human genomes sequenced should scale rapidly.\" (p. 66)",
+   "fetched": "ARK Big Ideas 2019 PDF (downloaded; pages 59-66 read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/Big-Ideas-2019-ARKInvest.pdf",
+     "title": "ARK Big Ideas 2019, p. 66",
+     "date": "2019-01-14",
+     "shows": "Slide title uses 'Could'; chart label 2023 USD 20 billion; 'should' applies to genome counts only."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2019 p66: title 'NGS Revenues Could Scale From Roughly $4 Billion Today to $20 Billion in 2023'. 'The number of whole human genomes sequenced should scale rapidly' (p66) and 'should increase 40-fold from 5 million today to 200 million in the early 2020s' (p63) are expectations about genome counts (a different quantity, D23), not revenue. $20 Billion in 2023 appears elsewhere only as a chart label."
+   }
+  },
+  {
+   "id": "ark-big-ideas-2019-022",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says its research suggests the 3D printing market could grow more than tenfold to USD 94 billion by 2023.",
+   "parts": [
+    {
+     "part": "3D printing market USD 94 billion by 2023",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    }
+   ],
+   "reason": "The sentence is 'ARK's Research Suggests ... Could Scale'. D66 names 'our research suggests X could' as not an expectation. The page states the USD 94 billion figure only in this sentence and its chart label. No expectation elsewhere in the edition. Unfalsifiable. The earlier miss (actual about USD 20 billion in 2023) is not used.",
+   "source_text": "Sizing the Opportunity: \"ARK's Research Suggests That the Market For 3D Printing Could Scale More Than Tenfold to $94 Billion by 2023.\" (p. 92)",
+   "fetched": "ARK Big Ideas 2019 PDF (downloaded; p. 92 and the 3D printing section read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/Big-Ideas-2019-ARKInvest.pdf",
+     "title": "ARK Big Ideas 2019, p. 92",
+     "date": "2019-01-14",
+     "shows": "Sentence is 'ARK's Research Suggests ... Could Scale ... to $94 Billion by 2023'; chart shows ARK USD 94B by 2023."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2019 p92: 'ARK's Research Suggests ... Could Scale More Than Tenfold to $94 Billion by 2023' is the form D66 names as not an expectation. The $94B appears elsewhere only as a chart label; 'End-Use Parts Market should grow rapidly' is a different forecast."
+   }
+  },
+  {
+   "id": "ark-big-ideas-2020-004",
+   "earlier": "partial",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says its research shows OTT ad revenue could rise more than 7x in five years, from nearly USD 6 billion (2019) to about USD 44 billion (2024).",
+   "parts": [
+    {
+     "part": "OTT ad revenue USD 44 billion in 2024",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    },
+    {
+     "part": "OTT channels 'should gain significant market share during the next few years' (preceding sentence)",
+     "graded": false,
+     "test": "Not the captured claim: no figure, no year, a different forecast from the USD 44 billion value",
+     "result": "left out: not part of the captured entry; a share-gain direction claim would need its own entry"
+    }
+   ],
+   "reason": "The sentence reads 'According to ARK's research, OTT ad revenues could increase more than 7x'. It is the 'research suggests X could' form: no expectation. The sentence before it says OTT channels 'should gain significant market share during the next few years'. That is an expectation, but a different and unquantified forecast (a share gain), not the captured USD 44 billion claim, so it is not graded here. The chart label '51% CAGR' repeats the figure without a sentence. Unfalsifiable. The earlier partial (USD 44 billion against Omdia and GroupM estimates) is not used. Close call: a reader could grade the 'should gain significant market share' sentence as a separate claim.",
+   "source_text": "\"Ad-supported over-the-top (OTT) streaming channels should gain significant market share during the next few years. According to ARK's research, OTT ad revenues could increase more than 7x during the next five years, from nearly $6 billion in 2019 to roughly $44 billion in 2024.\" (p. 15)",
+   "fetched": "ARK Big Ideas 2020 PDF (downloaded; pp. 14-16 read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/Big%20Ideas%202020-Final_011020.pdf",
+     "title": "ARK Big Ideas 2020, p. 15",
+     "date": "2020-02-06",
+     "shows": "Figure sentence uses 'could'; the preceding 'should gain significant market share' sentence has no figure."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2020 p15: 'According to ARK's research, OTT ad revenues could increase more than 7x'. The sentence before, 'OTT streaming channels should gain significant market share during the next few years', is an expectation of a share gain with no figure. It is not the USD 44 billion forecast. Close call: it frames the same slide and a reader could grade it as a direction claim."
+   }
+  },
+  {
+   "id": "ark-big-ideas-2020-005",
+   "earlier": "partial",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says its research shows US music streaming revenue could grow 18% a year, from USD 8 billion (2019) to USD 18 billion (2024).",
+   "parts": [
+    {
+     "part": "US music streaming revenue USD 18 billion in 2024",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    },
+    {
+     "part": "'the music industry is recovering from more than a decade of declining revenues' (background)",
+     "graded": false,
+     "test": "Background about the past",
+     "result": "left out: background, not a forecast"
+    }
+   ],
+   "reason": "The sentence reads 'According to ARK's research, music streaming revenue in the US could grow ...'. No expectation, here or elsewhere on the page; the lead sentence ('the music industry is recovering') is a statement about the past. Unfalsifiable. The earlier partial (RIAA USD 14.9 billion in 2024) is not used.",
+   "source_text": "\"According to ARK's research, music streaming revenue in the US could grow at an average annual rate of 18%, from $8 billion in 2019 to $18 billion in 2024.\" (p. 16)",
+   "fetched": "ARK Big Ideas 2020 PDF (downloaded; p. 16 read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/Big%20Ideas%202020-Final_011020.pdf",
+     "title": "ARK Big Ideas 2020, p. 16",
+     "date": "2020-02-06",
+     "shows": "Sentence uses 'could grow'; no expectation word for the figure."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2020 p16: 'According to ARK's research, music streaming revenue in the US could grow at an average annual rate of 18%'. 'The music industry is recovering from more than a decade of declining revenues' is past. No expectation of the figure."
+   }
+  },
+  {
+   "id": "ark-big-ideas-2021-010",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says in-game purchases rose from 20% to 75% of gaming revenue over ten years and could hit 95% by 2025.",
+   "parts": [
+    {
+     "part": "In-game purchases 95% of gaming revenue by 2025",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    },
+    {
+     "part": "In-game share rose from 20% to 75% over the past 10 years",
+     "graded": false,
+     "test": "Background about the past",
+     "result": "left out: background, not a forecast"
+    }
+   ],
+   "reason": "The forecast sentence is 'They could hit 95% by 2025.' The words 'according to our research' attach to the past rise (20% to 75%), which is background. The 95% has no expectation word, here or elsewhere. The 'likely to increase by 20%' sentence on p. 23 is about cost per hour, a different forecast. Unfalsifiable. The earlier miss (Newzoo 2025 split) is not used.",
+   "source_text": "\"According to our research, during the past 10 years in-game purchases as a percent of total gaming revenue increased from 20% to 75%. They could hit 95% by 2025.\" (p. 22)",
+   "fetched": "ARK Big Ideas 2021 PDF (downloaded; pp. 22-23 read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/ARK%E2%80%93Invest_BigIdeas_2021.pdf",
+     "title": "ARK Big Ideas 2021, p. 22",
+     "date": "2021-01-26",
+     "shows": "Forecast sentence uses 'could hit 95% by 2025'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2021 p22: 'They could hit 95% by 2025' with no expectation. 'ARK Believes The Monetization Of Gaming Will Increase' and 'cost per hour ... likely to increase by 20%' (p23) are cost per hour, a different measure; 'in-game purchase revenue could compound 21%' (p24) is hedged."
+   }
+  },
+  {
+   "id": "ark-big-ideas-2021-036",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "ARK says the FDA could approve the first CAR-T therapy for solid tumors in 2025, based on a Gleevec timeline.",
+   "parts": [
+    {
+     "part": "First FDA approval of a CAR-T for solid tumors in 2025",
+     "graded": true,
+     "test": "D66 rule 3: possibility word with no expectation: unfalsifiable, decided before any search for a measure",
+     "result": "unfalsifiable"
+    },
+    {
+     "part": "'failure rates and time-to-market should fall, accelerating approval rates'",
+     "graded": false,
+     "test": "Different forecast (rates, no year)",
+     "result": "left out: not the captured claim; no measure or year"
+    }
+   ],
+   "reason": "The sentence is 'This timeline suggests that the FDA could approve ...': a 'suggests ... could' form, which is not an expectation. The nearby bullet 'failure rates and time-to-market should fall, accelerating approval rates' is an expectation about rates, not about a 2025 CAR-T approval. Unfalsifiable. The earlier miss (no approval through 2026-09) is not used.",
+   "source_text": "\"This timeline suggests that the FDA could approve the first CAR-T therapy for solid tumors in 2025.\" (p. 107)",
+   "fetched": "ARK Big Ideas 2021 PDF (downloaded; p. 107 read as text)",
+   "evidence": [
+    {
+     "url": "https://research.ark-invest.com/hubfs/1_Download_Files_ARK-Invest/White_Papers/ARK%E2%80%93Invest_BigIdeas_2021.pdf",
+     "title": "ARK Big Ideas 2021, p. 107",
+     "date": "2021-01-26",
+     "shows": "Sentence is 'This timeline suggests that the FDA could approve'; no expectation for the 2025 approval."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Big Ideas 2021 p107: 'This timeline suggests that the FDA could approve the first CAR-T therapy for solid tumors in 2025'. 'The second generation ... should shift from liquid to solid tumors' and 'failure rates and time-to-market should fall, accelerating approval rates' are general expectations without the 2025 approval. Close call: the shift sentence is the same direction with no event or year."
+   }
+  }
+ ]
+}

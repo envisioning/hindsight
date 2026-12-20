@@ -990,3 +990,48 @@ Also reported, not tested: the share with any non-technical cause (primary or se
 **Cost.** Internal calls and their verdicts live outside the versioned dataset, in Starlings documents, until they are made public; the coordinating session must copy internal calls to a scratch folder and their verdicts back at each `resolves_by`. Monthly editions group briefings, so the briefing is a field of the claim, not the edition. A call on a subject with no research link does not appear in `search_hindsight` until links upkeep (#74) links it.
 
 **Overturned by.** A private store for internal calls next to this repo (a private repository or a CMS table), or MZ deciding that every briefing call is public from the day it is made.
+
+## D66: Claims with several parts, size words and possibility words (extends D16, D24, D27, D30)
+
+*Recorded 2026-12-20. Approved by MZ on 2026-12-20, before the re-check it triggers.*
+
+**Decision.** Three wording rules apply to every judgment source graded under D16, D27 or D30.
+
+**1. Several parts.**
+
+- Split the claim into the separate things it forecasts. Grade each part with its own test.
+- Leave out a cause or mechanism, background, opinion, a part with no public measure (D22) and a part that is only a possibility (rule 3). The reason names what was left out.
+- A part that says something already true will stay true is status quo. It earns no credit when the claim also forecasts a change. If it fails, the claim cannot be a `hit`. When the whole claim is that something stays the same, it is graded normally.
+- A part that depends on another part that failed is not graded.
+- All graded parts `hit`: `hit`. All `miss`: `miss`. Anything else: `partial`. No part counts as the headline.
+
+**2. Size words.**
+
+| Words | Test |
+|---|---|
+| widely used, common, routine, popular, pervasive, ubiquitous | D16: 20% for `hit`, 5% for `partial` |
+| most, the majority, typically | over 50% for `hit`, 5% for `partial` |
+| increasingly, growing, major uptake, expansion | direction: the measure rose in the target year against the year before; the size word is not graded (as D27) |
+| has emerged, has been introduced, is available | existence: at least one real product or use by the target year |
+
+- The D16 time windows do not change.
+- The base is everyone the claim says would use the thing. For a medical device it is the people eligible for it, not the people who already have it.
+- With no measure of the share, the verdict is `ungradable`. "It was everywhere" is not evidence.
+
+**3. Possibility words.**
+
+- "Could", "may", "might", "possibly" and "has the potential to", with no expectation, make a claim `unfalsifiable`. This is decided before the search for a measure, and it applies to wrong forecasts as well as right ones.
+- "Will", "should", "likely", "probably", "expected", "may well" and "we predict that X could" are expectations and are graded.
+- "Our research suggests X could" is not an expectation. Neither is the title of the publication.
+- Before using `unfalsifiable`, read the source entry. If it states the same forecast as an expectation elsewhere, grade that sentence and quote it.
+- When only one part is hedged, drop that part and grade the rest (rule 1).
+
+Not covered: Eurasia Group Top Risks (D31 reads each risk as "this occurs"), MIT TR10 (D25 grades the availability line), and label-only sources (posters, Hype Cycle).
+
+**Re-check.** Claims already graded that a rule may change get a D24 pass (`adjudicated-d20-pass<N>.json`, `"rule": "D66"`). A pass may now also re-decide an agreed verdict: `scripts/final-d20.mjs` marks it `rechecked` and keeps the earlier verdict in `was`. Audit records do not change and still count in the audit error rate. The first pass covers 56 claims.
+
+**Why.** The same wording was graded in two ways. A claim with one right and one wrong part was usually `partial`, but one audit record said D16 gives no partial for half of a compound event. "Widely used" was tested at 20% of users, except where an adjudicator set that test aside. D27 and D30 make possibility claims `unfalsifiable`, but the earlier Deloitte and ARK waves graded them.
+
+**Cost.** Fewer graded claims for Deloitte and ARK. Long claims drift toward `partial`. A direction claim is an easy hit. The 56 claims were found by reading every contested claim outside the Hype Cycle and by a word search of the agreed ones, so some affected claims are probably missing.
+
+**Overturned by.** Kappa below 0.6 on a wave graded with these rules, or audit findings that one of them misclassifies clear cases.

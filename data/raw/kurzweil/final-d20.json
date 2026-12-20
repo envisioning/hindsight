@@ -4,28 +4,32 @@
  "kappa": 0.7193,
  "n": 271,
  "counts": {
-  "hit": 99,
-  "partial": 78,
+  "hit": 94,
+  "partial": 79,
   "miss": 85,
   "contested": 3,
-  "ungradable": 3,
+  "ungradable": 7,
   "unfalsifiable": 3
  },
  "hit_rate": {
-  "hits": 99,
-  "of_graded_hit_partial_miss": 262,
-  "rate": 0.3779,
+  "hits": 94,
+  "of_graded_hit_partial_miss": 258,
+  "rate": 0.3643,
   "wilson95": [
-   0.321,
-   0.438
+   0.308,
+   0.425
   ],
   "audit_adjusted95": [
-   0.271,
-   0.488
+   0.258,
+   0.475
   ]
  },
- "hit_or_partial_rate": 0.6756,
- "adjudicated": 52,
+ "hit_or_partial_rate": 0.6705,
+ "adjudicated": 45,
+ "rechecked": 9,
+ "recheck_passes": [
+  "adjudicated-d20-pass1.json"
+ ],
  "audit": {
   "sample": 100,
   "audited": 100,
@@ -326,11 +330,14 @@
   },
   {
    "id": "kurzweil-1999-047",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Routine-use test (20% of the relevant population). In 2004-05, 27% of US adults took work-related courses in one year, the most common adult-education activity. Employers delivered about 32 formal learning hours per employee every year, and many licensed professions required continuing education. Recurring training reached well over 20% of workers. 'Most careers' is not directly measured, but the rule's mainstream threshold is met."
+   "reason": "NCES measures 38.8% of employed adults (17+) in career-related courses in 2005, up from 30.5% in 1999 (the 2005 count uses more questions, so it may not compare). That is above 5% and below the 50% that 'most' needs. No source I opened shows over 50% by 2011. Informal training is not in this measure. The earlier hit used a 20% test, which the word 'most' no longer allows.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-048",
@@ -673,11 +680,14 @@
   },
   {
    "id": "kurzweil-1999-109",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Auto-accompaniment was in wide amateur use: arranger keyboards follow the chords a player enters live and generate a backing band, and Band-in-a-Box (since 1990) generates backing and solos. That is a basic 'cybernetic musician' that responds to the player's chords, and its use by amateur keyboard players is a measurable share. Responsive improvising partners stayed in research labs, so 'routinely jam' with responsive musicians was not mainstream by 2014. Measurable but below mainstream gives partial. No usage statistics exist, so certainty is low."
+   "reason": "The source names accompaniment software that adjusts to the player, keyboards with auto-accompaniment and GarageBand's jam feature. These show the thing exists. No survey I could find gives the share of musicians who use them, and a search for one returned none. D66 sets ungradable when the share has no measure.",
+   "was": "partial",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-110",
@@ -704,8 +714,14 @@
   },
   {
    "id": "kurzweil-1999-114",
-   "verdict": "hit",
-   "status": "agreed"
+   "verdict": "ungradable",
+   "status": "rechecked",
+   "was": "hit",
+   "graderA": "hit",
+   "graderB": "hit",
+   "reason": "Digital pianos, MIDI keyboards, e-drums and game controllers were on sale in 2009. That shows products, not the share of musicians who use them. US digital piano sales were about three times acoustic sales in 2009, but I found that only in forum posts, and unit sales are not a share of musicians. The pages I opened give no 2009-2011 figure.",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-115",
@@ -739,11 +755,14 @@
   },
   {
    "id": "kurzweil-1999-121",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Machine translation was in mass use by 2009-2011: Google Translate (2006; about 23 languages by January 2009), Babel Fish, Bing Translator and Chrome's built-in page translation (2010). Google Translate served over 200 million people a day by May 2013. Casual use by internet users reading foreign-language text meets the mainstream test. B's narrower reading (publication-grade translation of books) adds a restriction the text does not state. Medium certainty: no retrieved figure for 2009-2011 exactly."
+   "reason": "The source says translation of any text or web page is available for many language pairs (Google Translate, 57 languages in 2010). Google Translate served over 200 million people daily in May 2013, per Wikipedia. Against about 2.7 billion internet users in 2013 (ITU, from a search summary) that is about 7%, above 5% and below 20%. Other services add some share. No measure shows 20% by 2011 or 2014. Book translation is not what the source measures.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-122",
@@ -765,11 +784,14 @@
   },
   {
    "id": "kurzweil-1999-125",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The sentence is mainly a statement of limit, and the limit held: consumer haptics in 2009 were controller rumble and force-feedback wheels and joysticks. The audiovisual part holds under the same reading as claim 123: 3D game environments with surround sound were a mass entertainment form in 2009. A graded 'compelling VR' as consumer head-mounted VR, which the book places in 2019, not 2009."
+   "reason": "After D66 no part is left to grade. The haptics part is true (rumble and force feedback in 2009; the Novint Falcon of 2007 is named in the source) but only keeps a state the same. The first part has no measure of 'compelling'. The earlier hit rested on 3D games as VR, one reading of two.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-126",
@@ -943,7 +965,13 @@
   {
    "id": "kurzweil-1999-158",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "rechecked",
+   "was": "hit",
+   "graderA": "hit",
+   "graderB": "hit",
+   "reason": "In 2018 US households had a desktop or laptop in 77.5% and a smartphone in 84.4%, so at least 62% had both (ACS-49 table). Pew found 81% of adults with a smartphone in 2019. Households are the best measure I opened; Pew's adult count of devices was not on the pages I opened. Over 50% holds.",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-159",
@@ -1126,11 +1154,14 @@
   },
   {
    "id": "kurzweil-1999-194",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The claim's wording is 'very effective and widely used', not 'used by a majority of candidates'. Both parts held: implants are the established, highly effective standard of care for severe-to-profound deafness, with ~736,900 registered worldwide by December 2019 (over 1 million by 2022) and routine deployment across all major markets, including the majority of eligible children in developed countries. Grader B's 20%-of-all-candidates test reads in a penetration threshold the claim does not state. Hit."
+   "reason": "NIDCD gives counts (about 736,900 worldwide, 118,100 US adults and 65,000 children, December 2019) and no eligible base. A search summary of a scoping review puts US adult uptake at 2% to 13% of the eligible, and children at about 50%. That page returned 403, so I could not open it. The range crosses the 5% line and spans more than a factor of 2, so no verdict holds (as D23). The earlier hit rested on device counts.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-195",
@@ -1178,10 +1209,13 @@
   {
    "id": "kurzweil-1999-203",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Under the decade-chapter rule (hit if true by target_year + 2 = 2021), the claim held: by 2020-2021 meetings moved online at scale (Zoom to >300 million daily participants April 2020; 67% of US white-collar workers remote in part by September 2021), so most meetings did not require physical proximity. The rule grades the outcome inside the window; the pandemic cause and the later partial reversal do not disqualify a within-window hit. Grader A's requirement of a durable majority of all meetings is stricter than D16's window test. Hit."
+   "reason": "The partial rests on Doodle's 42% virtual share, an annual average for 2020 on a scheduling platform that includes the pre-pandemic months (Doodle: virtual 1:1 meetings up 1,230% from January to December). A better measure exists: ITPro (2021-08-26) reports Gartner's survey of 10,080 workers, in-person share of meeting time 63% in 2019 and 33% in 2021, so about 67% not in person, over 50% inside the D16 window. Gartner's own page was blocked, so this is second-hand; medium confidence.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-204",
@@ -1282,10 +1316,13 @@
   {
    "id": "kurzweil-1999-222",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "First clause held throughout 2019-2021 (chatbots widely seen as far less subtle than humans). The second clause only requires that 'there is disagreement', a low bar met by 2019-2021: companion-app users (Replika) treated bots as partners, a visible minority dissent, later sharpened by the June 2022 LaMDA episode. Grader A set the bar at a prominent public controversy and so dated it to 2022; the claim's wording ('there is disagreement') was already satisfied within the 2019+2 window. Hit."
+   "reason": "The graded part is the existence of a public disagreement on whether automated personalities equal humans. That existed before and in the window: Eugene Goostman (2014) was presented as passing the Turing test and the claim was disputed by critics; Google Duplex (2018) drew criticism because operators could not tell it was a bot. The re-check looked only for a dispute inside 2019-2021 and took June 2022 as the first. Existence by 2019 is a hit under D66 rule 2 and D16. Medium-low confidence: the Goostman dispute is about conversation, not 'subtlety of personality' in those words.",
+   "was": "hit",
+   "pass": 1,
+   "rule": "D66"
   },
   {
    "id": "kurzweil-1999-223",

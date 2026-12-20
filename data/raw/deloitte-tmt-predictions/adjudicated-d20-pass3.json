@@ -1,0 +1,1519 @@
+{
+ "rule": "D66",
+ "role": "re-check pass 3 (D24): claims a D66 wording rule may change, audited by a second agent",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "deloitte-tmt-predictions-2004-002",
+   "earlier": "hit",
+   "verdict": "partial",
+   "d66": [
+    "parts"
+   ],
+   "reading": "In 2004 mobile data growth slows because SMS growth decelerates or plateaus in many countries and other data does not make up the gap.",
+   "parts": [
+    {
+     "part": "Cellular mobile data growth slows in 2004 (headline)",
+     "graded": true,
+     "test": "Direction: data revenue growth in 2004 below 2003.",
+     "result": "hit (UK only)"
+    },
+    {
+     "part": "SMS volumes start to plateau in many countries; SMS growth decelerates",
+     "graded": true,
+     "test": "Direction: SMS use growth in 2004 below 2003, in more than one country.",
+     "result": "partial: UK SMS per subscriber flat (9.6 messages a week in 2003 and 2004) and SMS revenue growth fell from about 29% to about 6%, but UK total volume still rose; no other country measured"
+    },
+    {
+     "part": "WAP, browsing and MMS grow in 2004 but do not offset SMS",
+     "graded": true,
+     "test": "Direction: non-SMS data revenue rose in 2004.",
+     "result": "hit: UK non-SMS data revenue GBP 0.1bn to 0.2bn, about 2% of mobile revenue"
+    }
+   ],
+   "reason": "D66 splits the claim. Headline and the other-data part hold in the UK. The plateau part holds only per subscriber; total UK volume kept rising (Ofcom: over 28bn texts in 2004) and no second country was opened. Not all parts hit, so partial. Earlier hit treated the headline as the claim.",
+   "source_text": "However SMS volumes will start to plateau in many countries, and based upon current projections, whilst WAP, internet browsing and MMS will all grow in 2004, their higher usage will not compensate for the anticipated deceleration in SMS growth.",
+   "fetched": "Deloitte Mobile and Wireless Predictions 2004 (Wayback PDF, p3); Ofcom Communications Market 2005 telecoms PDF (Wayback)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20051105064957/http://www.ofcom.org.uk:80/research/cm/cm05/telecommunications.pdf",
+     "title": "Ofcom, The Communications Market 2005: Telecommunications",
+     "date": "2005-07",
+     "shows": "Mobile data revenue 1.4bn (2002), 1.9bn (2003), 2.1bn (2004); SMS per subscriber 7.2 (2002), 9.6 (2003), 9.6 (2004) messages a week; over 28bn texts sent in 2004; non-SMS data 0.1 to 0.2bn."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Source sentence read in mw04.pdf p3. Ofcom 2005 Fig 3.32/3.49 and s3.4.4: SMS revenue 1.4 to 1.8 to 1.9bn (growth about 29% to 6%), SMS per subscriber 9.6 in 2003 and 2004, but total texts still rose (over 28bn). Partial holds; UK is the only country measured, so the 'many countries' reach is thin."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2004-008",
+   "earlier": "hit",
+   "verdict": "ungradable",
+   "d66": [
+    "size"
+   ],
+   "reading": "Most WiFi hot spots are unused for most of the day throughout 2004.",
+   "parts": [
+    {
+     "part": "Majority of hot spots unused for the majority of the day",
+     "graded": true,
+     "test": "Size word 'majority' (D66): over 50% of hot spots, over 50% of the day; needs a utilisation measure.",
+     "result": "no public utilisation series; ungradable"
+    },
+    {
+     "part": "Majority of laptops and PDAs in 2004 lack WLAN (named in the entry note, not in the quote)",
+     "graded": false,
+     "test": "Separate forecast in the same chapter, not the quoted claim.",
+     "result": "left out: not the quoted claim"
+    }
+   ],
+   "reason": "No source gives hot spot use by hour or by site. Ofcom says 'usage is still low' with no figure, which is not a share. D66: with no measure of the share the verdict is ungradable. Earlier hit rested on that qualitative sentence.",
+   "source_text": "Throughout 2004, the majority of WiFi hot spots will remain unused for the majority of the day.",
+   "fetched": "Deloitte Mobile and Wireless Predictions 2004 (Wayback PDF); Ofcom Communications Market 2005 telecoms PDF",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20051105064957/http://www.ofcom.org.uk:80/research/cm/cm05/telecommunications.pdf",
+     "title": "Ofcom, The Communications Market 2005: Telecommunications",
+     "date": "2005-07",
+     "shows": "Section 3.2.6 'WiFi hotspots are growing in number, but usage is still low': over 8,000 UK hotspots, no usage figures."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Sentence is in chapter 8 of mw04.pdf; the same chapter also says only a minority of PCs are laptops, which is a separate forecast. Ofcom s3.2.6 says 'usage is still low' with no figure and no utilisation share; my search for a hotspot utilisation series found none. 'Majority' with no share measure is ungradable (D66 rule 2)."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2005-005",
+   "earlier": "miss",
+   "verdict": "hit",
+   "d66": [
+    "size"
+   ],
+   "reading": "In 2005 robots, chiefly home robots such as the robot vacuum, become more common in daily life.",
+   "parts": [
+    {
+     "part": "In 2005 robots increasingly become an accepted part of daily life",
+     "graded": true,
+     "test": "Size word 'increasingly' (D66): direction, home robot sales higher in 2005 than 2004.",
+     "result": "hit"
+    }
+   ],
+   "reason": "The chapter is about home robots after the 2004 robot vacuum. 'Increasingly' is graded as direction only. iRobot revenue rose 49% in 2005 and its consumer business 31.7%. Earlier miss applied a 20% household test, which D66 replaces for 'increasingly'.",
+   "source_text": "After decades in science fiction, in 2005 robots will increasingly become an accepted part of our daily lives.",
+   "fetched": "Mondaq copy of Deloitte Technology 2005; iRobot 10-K for fiscal 2005 (SEC)",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001159167/000095013506001656/b58114rte10vk.htm",
+     "title": "iRobot Form 10-K, fiscal 2005",
+     "date": "2006",
+     "shows": "'Our revenue increased 49.4% to $141.9 million in fiscal 2005 from $95.0 million in fiscal 2004'; consumer business revenue up about $22.6 million, 31.7%, mainly Roomba."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/IRobot",
+     "title": "iRobot (Wikipedia)",
+     "date": "accessed 2026-12-20",
+     "shows": "Roomba sold a million units by 2004."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text ('robots will increasingly become an accepted part of our daily lives', robot vacuum as the evidence) read in tech05. 'Increasingly' is a direction test (D66). I opened the iRobot 10-K on sec.gov: home floor care robots were 65.4% of revenue in 2005 and 73.8% in 2004, which with total revenue 141.9m and 95.0m gives consumer revenue up about 32%. Direction hit; the earlier 20% household test no longer applies."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2006-004",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Some governments may tax VoIP like PSTN in 2006.",
+   "parts": [
+    {
+     "part": "Some governments may move to tax VoIP like PSTN",
+     "graded": true,
+     "test": "Possibility word 'may', no expectation (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "The summary hedges the VoIP tax with 'may'. The full chapter states it only as a present gap ('in some countries the tax on VoIP services is far less'). The expectation 'governments will probably increasingly be encouraged to lessen some of the disparities' is a wider claim, not the VoIP tax. Earlier hit used the 2006 FCC levy.",
+   "source_text": "Some governments may move to tax Voice over Internet Protocol (VoIP) services in the same manner as traditional Public Switched telephone Network (PSTN)",
+   "fetched": "Mondaq executive summary; Deloitte Technology Predictions 2006 full PDF (Wayback), chapter on the Internet",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2006id_/http://www.deloitte.com:80/dtt/cda/doc/content/2006%20TMT_Technology_Predictions.pdf",
+     "title": "Deloitte TMT Trends Predictions 2006, Technology",
+     "date": "2006-01",
+     "shows": "Chapter text: 'in some countries the tax on VoIP services is far less than for services based on the traditional PSTN'; 'governments will probably increasingly be encouraged to lessen some of the disparities'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2006 full PDF: 'Some governments may move to tax VoIP' is the only VoIP-tax forecast. The 'governments will likely try to lessen some of the disparities' and 'will probably increasingly be encouraged' sentences are the wider claim (the VoIP tax is an example), not the same forecast. Close call."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2006-013",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Flat panel TV revenue may exceed CRT revenue in 2006.",
+   "parts": [
+    {
+     "part": "Flat panel TV revenue may exceed CRT for the first time",
+     "graded": true,
+     "test": "Possibility word 'may', no expectation (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    },
+    {
+     "part": "Flat panel shipments stay below CRT",
+     "graded": false,
+     "test": "Different forecast in the same sentence, not in the quote.",
+     "result": "left out: not the quoted claim"
+    }
+   ],
+   "reason": "The crossover is stated only as 'may allow'. The chapter's expectations ('should remain strong', shipments 'will remain significantly lower than CRT') are about other things. Earlier hit used outcome data; D66 decides before the search for a measure.",
+   "source_text": "the higher average selling price of the latter may allow flat panel television revenues to exceed CRT for the first time",
+   "fetched": "Deloitte TMT Media Predictions 2006 (Wayback PDF, p6)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20060226070224/http://www.deloitte.com:80/dtt/cda/doc/content/TMT%20Media%20Predictions%202006_FINAL_FA_LOW%20RES.pdf",
+     "title": "Deloitte TMT Trends Predictions 2006, Media",
+     "date": "2006-01",
+     "shows": "'may allow flat panel television revenues to exceed CRT for the first time'; no other statement of the revenue crossover."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2006 PDF p6: 'may allow flat panel television revenues to exceed CRT for the first time'. Other expectations (42-inch sets 'should become available', demand 'should remain strong', CRT 'should remain strong in developing markets') are other forecasts."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2006-031",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "possibility",
+    "parts"
+   ],
+   "reading": "In 2006 open-Internet VoIP gains many users but low usage and revenue.",
+   "parts": [
+    {
+     "part": "Ad-hoc VoIP may struggle to gain a mass-market, revenue-generating following ('may')",
+     "graded": false,
+     "test": "Possibility word, but the chapter states the same forecast as an expectation next sentence.",
+     "result": "left out as hedged; the expectation sentence is graded"
+    },
+    {
+     "part": "Subscriber numbers should rise rapidly",
+     "graded": true,
+     "test": "Direction: ad-hoc VoIP users higher in 2006 than 2005.",
+     "result": "hit: Skype accounts 74.7m (Q4 2005) to 171.2m (Q4 2006)"
+    },
+    {
+     "part": "Usage and revenues 'may well' remain low",
+     "graded": true,
+     "test": "Level: revenue and use small against telephony.",
+     "result": "hit: Skype 2006 revenue about US$195m (35+44+50+66m); 4.4% of international call minutes in 2006"
+    }
+   ],
+   "reason": "The quoted sentence says 'may', but the same paragraph says 'Though subscriber numbers should rise rapidly, usage and revenues may well remain low' ('may well' is an expectation). Both parts held. Hit stays.",
+   "source_text": "Though subscriber numbers should rise rapidly, usage and revenues may well remain low, largely due to extremely low tariffs and marginal service quality",
+   "fetched": "Deloitte TMT Telecoms Predictions 2006 (Wayback PDF); Skype (Wikipedia)",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Skype",
+     "title": "Skype (Wikipedia, eBay filings table)",
+     "date": "accessed 2026-12-20",
+     "shows": "Registered accounts 74.7m Q4 2005, 171.2m Q4 2006; revenue 35, 44, 50, 66 USD m in 2006 quarters; share of international call minutes 2.9% (2005), 4.4% (2006)."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Quote is hedged ('may struggle') but the same paragraph says 'subscriber numbers should rise rapidly, usage and revenues may well remain low' (expectation per D66 rule 3), and the chapter gives VoIP under 1% of voice volume and revenue. Skype table in skype.txt confirms 74.7m to 171.2m accounts, revenue 35+44+50+66 = 195m, 4.4% of international minutes in 2006. Hit holds."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-002",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2007 simpler products may beat technically superior but less accessible ones.",
+   "parts": [
+    {
+     "part": "Companies that minimise complexity may achieve greater success than superior but inaccessible rivals",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "Only 'may' in the chapter. Nearby expectations (accelerometers 'likely to be popularized in game controllers', 'innovative user interfaces should continue to expand markets') are different forecasts. Earlier hit relied on the Wii.",
+   "source_text": "In 2007, companies that manage to minimize product complexity may achieve greater success than competitors with superior, but relatively inaccessible, technology.",
+   "fetched": "Mondaq Technology Part One; Deloitte Technology Predictions 2007 PDF (Wayback), chapter 'Reinventing the user interface'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208053311/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_%20TechPredictions011107%281%29.pdf",
+     "title": "Deloitte TMT Trends 2007, Technology",
+     "date": "2007-01",
+     "shows": "Chapter reads only 'may achieve greater success'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2007 PDF: only 'may achieve greater success' in the chapter and the summary. 'Innovative user interfaces should continue to expand markets' and accelerometer 'likely to be popularized' are other forecasts; 'companies should make concerted efforts' is advice."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-004",
+   "earlier": "partial",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "2007 could see a major uptake of biometrics.",
+   "parts": [
+    {
+     "part": "2007 could see a major uptake in biometrics across a large range of applications",
+     "graded": true,
+     "test": "Possibility word 'could' (D66 rule 3).",
+     "result": "unfalsifiable: 'could'"
+    }
+   ],
+   "reason": "The chapter expects only 'Biometric deployments are likely to be small scale initially' and 'by the end of 2007 ... may allow a small but growing minority'. No sentence expects a major uptake. Earlier partial graded e-passports and consumer devices.",
+   "source_text": "But 2007 could see a major uptake in the adoption of biometrics for a large range of applications",
+   "fetched": "Mondaq Technology Part One; Deloitte Technology Predictions 2007 PDF (Wayback), chapter 'The business case for biometrics'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208053311/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_%20TechPredictions011107%281%29.pdf",
+     "title": "Deloitte TMT Trends 2007, Technology",
+     "date": "2007-01",
+     "shows": "'Biometric deployments are likely to be small scale initially'; 'By the end of 2007 the deployment of biometric technologies may allow a small but growing minority'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2007 PDF: 'could see a major uptake' plus summary 'demand ... may jump in 2007' and 'deployment ... may allow a small but growing minority'. 'Likely' sentences are about small initial deployments, mandates, resistance and the business case, not a major uptake. Close call: 'case for biometrics increasingly strong' is the business case, not adoption."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-013",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2007 the value of social networking may be measurable in billions of dollars.",
+   "parts": [
+    {
+     "part": "Its value may be measurable in billions of dollars in 2007",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "Hedged with 'may'. The same chapter's expectation is that growth 'is likely to continue into 2007' and networks 'are likely to have to address' efficiency issues; neither states the value forecast. Earlier hit used the Facebook valuation.",
+   "source_text": "In 2007, its value may be measurable in billions of dollars.",
+   "fetched": "Deloitte Technology Predictions 2007 PDF (Wayback), chapter on social networks",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208053311/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_%20TechPredictions011107%281%29.pdf",
+     "title": "Deloitte TMT Trends 2007, Technology",
+     "date": "2007-01",
+     "shows": "'Social networking ... has generated hundreds of millions of dollars in both realized and perceived value. In 2007, its value may be measurable in billions of dollars.'"
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2007 PDF, social networking chapter: 'In 2007, its value may be measurable in billions of dollars'. 'Growth likely to continue into 2007' and 'likely to have to address' do not state a value forecast."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-020",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "possibility",
+    "size"
+   ],
+   "reading": "Digital media sales stay concentrated in popular titles in 2007.",
+   "parts": [
+    {
+     "part": "In 2007 the thick, short start of the tail may be most productive ('may')",
+     "graded": false,
+     "test": "Possibility word, but the chapter states the same forecast as an expectation.",
+     "result": "left out as hedged; expectation sentence graded"
+    },
+    {
+     "part": "The majority of sales 'may well always' come from a minority of products",
+     "graded": true,
+     "test": "Size word 'majority' (D66): over 50% of digital sales from a minority of titles.",
+     "result": "hit: Page and Bud (2008) found 80% of tracks on a UK digital service sold no copy in a year, so the other 20% made all sales; Elberse (2008) found hits magnified"
+    }
+   ],
+   "reason": "The quoted sentence is hedged, but the chapter also says 'the majority of sales may well always be generated by a minority of product' ('may well' is an expectation) and 'the Internet may even serve to increase the dominance of the blockbuster'. The majority-from-minority test is met on 2007-08 data. Medium confidence: the figures come from Wikipedia's summary, the Elberse article was not readable.",
+   "source_text": "In short therefore, the majority of sales may well always be generated by a minority of product.",
+   "fetched": "Deloitte TMT Media Predictions 2007 PDF (Wayback), chapter 'The digital tail'; Long tail (Wikipedia)",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Long_tail",
+     "title": "Long tail (Wikipedia)",
+     "date": "accessed 2026-12-20",
+     "shows": "2008: Elberse found the Web magnifies blockbuster hits; Page and Bud found 80% of tracks on a UK digital music service sold no copies in a year."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Quoted 'may' sentence is hedged; the chapter's 'the majority of sales may well always be generated by a minority of product' is the same forecast as an expectation. Wikipedia Long tail (read) gives Page and Bud 2008: 80% of tracks sold no copy in a year, so a minority made all sales. Hit holds, second-hand source, medium confidence."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-023",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility",
+    "parts"
+   ],
+   "reading": "In 2007 paid video downloads, especially to PCs, may meet problems while streaming works well.",
+   "parts": [
+    {
+     "part": "Streaming video appears to be working well",
+     "graded": false,
+     "test": "Present-tense observation, not a forecast.",
+     "result": "left out: background"
+    },
+    {
+     "part": "Video downloads may encounter some challenges in 2007",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "The only forecast is hedged. The chapter's other forecasts ('2007 should see substantial growth in movies released on DVD and for download', 'may remain an aspiration') are different or also hedged. Earlier hit used Wal-Mart's download store closing.",
+   "source_text": "Whereas streaming video appears to be working well, video downloads may encounter some challenges in 2007, particularly when downloaded to PCs.",
+   "fetched": "Deloitte TMT Media Predictions 2007 PDF (Wayback), chapter 'Video-on-demand may leave you waiting'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208053148/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_MediaPredictions011107.pdf",
+     "title": "Deloitte TMT Trends 2007, Media",
+     "date": "2007-01",
+     "shows": "'video downloads may encounter some challenges in 2007'; 'absolutely on-demand service ... may remain an aspiration'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2007 PDF, VOD chapter: 'video downloads may encounter some challenges in 2007'. 'The key issue is most likely to relate to the meaning of on-demand' describes the nature of the hedged challenge, not an expectation that it occurs. 'should see substantial growth' in simultaneous releases is another forecast. Close call. Streaming part is background."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-025",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Internet traffic growth in 2007 may overwhelm some intercontinental backbones.",
+   "parts": [
+    {
+     "part": "Traffic growth may overwhelm some backbones",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    },
+    {
+     "part": "Traffic keeps growing rapidly in 2007",
+     "graded": false,
+     "test": "Cause of the hedged part and status quo.",
+     "result": "left out: background"
+    }
+   ],
+   "reason": "Hedged with 'may'. The chapter's expectation is the opposite: backbone providers 'are expected to endure a period of relative discomfort ... but should be able to' cope. Earlier miss used TeleGeography utilisation data; D66 decides before any measure. Less certain: the traffic growth sentence could count as a separate part.",
+   "source_text": "The unrelenting growth in Internet traffic during 2007 may overwhelm some of the Internet's backbones: the terabit-capable pipes connecting continents.",
+   "fetched": "Deloitte TMT Telecom Predictions 2007 PDF (Wayback), chapter 'Reaching the limits of cyberspace'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208083056/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_TelecomPredictions011107.pdf",
+     "title": "Deloitte TMT Trends 2007, Telecommunications",
+     "date": "2007-01",
+     "shows": "'ISPs and backbone providers are expected to endure a period of relative discomfort ... but should be able to do so'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2007 PDF: 'may overwhelm some of the Internet's backbones'. The nearest expectation ('ISPs and backbone providers are expected to endure a period of relative discomfort ... but should be able to do so') is a general outlook on coping, not the same forecast. Note the re-check reason calls it 'the opposite'; it is not the same forecast either way."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2007-027",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2007 overall Internet penetration in developed economies may hardly rise.",
+   "parts": [
+    {
+     "part": "Penetration may hardly rise in 2007 'based on present trends'",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "Hedged with 'may', and no other sentence expects it. The chapter's other forecasts are about broadband appliances. D66 applies to wrong forecasts too, so the ITU rise does not matter. Earlier miss used ITU data.",
+   "source_text": "In 2007, based on present trends, overall Internet penetration in developed economies, where the majority of people online already have broadband access, may hardly rise.",
+   "fetched": "Deloitte TMT Telecom Predictions 2007 PDF (Wayback), chapter 'The broadband appliance'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20070208083056/http://www.deloitte.com:80/dtt/cda/doc/content/dtt_TelecomPredictions011107.pdf",
+     "title": "Deloitte TMT Trends 2007, Telecommunications",
+     "date": "2007-01",
+     "shows": "Only statement of the forecast is the quoted 'may hardly rise'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2007 PDF, broadband appliance chapter: 'based on present trends ... may hardly rise'. No other sentence expects flat penetration; 'may take many years to reach 80 percent' and 'may never attain' are also hedged."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-002",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "possibility",
+    "parts",
+    "size"
+   ],
+   "reading": "At the end of 2008 books are still mostly paper and e-books have not reached the mass market.",
+   "parts": [
+    {
+     "part": "The e-Book may fail to thrive in 2008",
+     "graded": false,
+     "test": "Possibility word 'may'.",
+     "result": "left out: possibility"
+    },
+    {
+     "part": "e-Reference may gain traction",
+     "graded": false,
+     "test": "Possibility word 'may'.",
+     "result": "left out: possibility"
+    },
+    {
+     "part": "By end of 2008 the book is likely to remain predominantly paper-based",
+     "graded": true,
+     "test": "Size word 'predominantly' (D66): print over 50% of book sales.",
+     "result": "hit: e-books about 3% of US sales in mid-2009, so lower in 2008"
+    },
+    {
+     "part": "e-Book unlikely to have attained mass market status by year-end (same chapter)",
+     "graded": true,
+     "test": "Mainstream test D16: under 20%.",
+     "result": "hit"
+    }
+   ],
+   "reason": "Two parts are hedged and dropped. The two expectations ('likely to remain', 'unlikely ... mass market') both held. The graded remainder is a status-quo claim, which D66 grades normally. Hit stays.",
+   "source_text": "By the end of 2008, the book is likely to remain predominantly paper-based.",
+   "fetched": "Mondaq Media Part 1; Deloitte Media Predictions 2008 PDF (Wayback); E-book (Wikipedia)",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/E-book",
+     "title": "E-book (Wikipedia)",
+     "date": "accessed 2026-12-20",
+     "shows": "AAP: e-books 3% of sales in mid-2009, 8.5% by mid-2010."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in media08: 'likely to remain predominantly paper-based' and 'unlikely ... mass market status by year-end' are expectations; the two 'may' parts are correctly dropped. Print stayed far above 50% (e-books about 3% in mid-2009). Hit holds; the graded remainder is a status-quo claim, which the re-check grades normally."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-008",
+   "earlier": "partial",
+   "verdict": "hit",
+   "d66": [
+    "possibility",
+    "parts",
+    "size"
+   ],
+   "reading": "In 2008 LED lighting becomes commercially viable.",
+   "parts": [
+    {
+     "part": "The incandescent bulb may finally start to be superseded by the white LED",
+     "graded": false,
+     "test": "Possibility word 'may'.",
+     "result": "left out: possibility"
+    },
+    {
+     "part": "In 2008 LED should become commercially viable",
+     "graded": true,
+     "test": "Existence test (D66): at least one real LED lighting product or use, commercial and cost-effective, by 2008.",
+     "result": "hit: Ushio LED lamp 2008; Energy Star LED lamp labels began 2008; a 2008 factory lit with LEDs repaid the extra cost in two years"
+    }
+   ],
+   "reason": "'May finally start to be superseded' is dropped. 'LED should become commercially viable' is an expectation and the chapter itself says the mass market may still be put off by price in 2008, so mass adoption is not claimed. Earlier partial used the 2010 60 W retrofit and the D16 mainstream test. Medium confidence: 'commercially viable' has no fixed measure.",
+   "source_text": "But in 2008, LED should become commercially viable.",
+   "fetched": "Mondaq Technology Part 1 (summary); Deloitte Technology Predictions 2008 PDF (Wayback), chapter on LEDs; LED lamp (Wikipedia)",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/LED_lamp",
+     "title": "LED lamp (Wikipedia)",
+     "date": "accessed 2026-12-20",
+     "shows": "Ushio LED filament lamp 2008; Energy Star began labelling LED lamps in 2008; 2008 Sentry factory lit with LEDs, extra cost recovered within two years; first 60 W equivalent 2010."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in tech08: 'But in 2008, LED should become commercially viable' is an expectation, 'may finally start to be superseded' is correctly dropped, and the chapter itself says price may put off the mass market in 2008, so D16 mainstream is not the claim. Existence test on 2008 products and a payback case (led.txt) supports hit; 'commercially viable' has no fixed measure, so confidence is medium."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-012",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2008 resistance to online behavioural tracking may grow.",
+   "parts": [
+    {
+     "part": "Resistance may grow to the volume and depth of data websites capture",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    }
+   ],
+   "reason": "Every forecast in the chapter is hedged ('may grow', 'may come in the form of organized lobbies', 'some websites are likely to differentiate' only if tracking is seen more negatively). No expectation states the claim. Earlier hit used Phorm and NebuAd.",
+   "source_text": "In 2008, resistance may grow to the volume and depth of information that websites are capturing about consumers' online behavior.",
+   "fetched": "Deloitte Technology Predictions 2008 PDF (Kazakhstan copy, Wayback), chapter 'The flight to privacy'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20110404003416/http://www.deloitte.com/assets/Dcom-Kazakhstan/Local%20Assets/Documents/dtt_tmt_technologypredictions2008(2)(1).pdf",
+     "title": "Deloitte TMT Trends 2008, Technology",
+     "date": "2008-01",
+     "shows": "'In 2008, resistance may grow ...'; 'Some of that resistance may come in the form of organized lobbies.'"
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2008 PDF, flight to privacy: 'resistance may grow'. 'Some websites are likely to differentiate' is conditional on tracking being 'regarded any more negatively' and is a different forecast; 'most use ... likely innocuous' is background."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-013",
+   "earlier": "partial",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility",
+    "parts"
+   ],
+   "reading": "In 2008 XBRL may become as well known as HTML or GAAP.",
+   "parts": [
+    {
+     "part": "XBRL may become as well known as HTML or GAAP",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    },
+    {
+     "part": "Momentum may be greater than ever",
+     "graded": false,
+     "test": "Possibility word 'may'.",
+     "result": "left out: possibility"
+    },
+    {
+     "part": "Rising number of large economies make or plan XBRL mandates (named in the entry note)",
+     "graded": false,
+     "test": "Stated as a driver ('likely to be one of the biggest drivers'), which D66 leaves out as cause; not the quoted claim.",
+     "result": "left out: cause (it did hold: Japan from April 2008, SEC rule December 2008)"
+    }
+   ],
+   "reason": "The forecast is 'may'. The mandate sentence is the driver of the momentum, not the forecast, so it is left out as a cause, as in the corrected music entry. Less certain: if the note's mandate sentence counts as a part, the verdict would be hit. Earlier partial graded mandate plus fame.",
+   "source_text": "But in 2008, a further acronym, XBRL may become as well known as HTML or GAAP.",
+   "fetched": "Deloitte Technology Predictions 2008 PDF (Kazakhstan copy, Wayback), chapter 'XBRL goes XL'; SEC release 2008-300; Japan FSA release 2008-03-17",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/news/press/2008/2008-300.htm",
+     "title": "SEC press release 2008-300",
+     "date": "2008-12-18",
+     "shows": "SEC voted to require interactive data (XBRL) from public companies; largest filers from fiscal periods ending after 2009-06-15."
+    },
+    {
+     "url": "https://www.fsa.go.jp/en/news/2008/20080317.html",
+     "title": "FSA launches new electronic corporate disclosure system",
+     "date": "2008-03-17",
+     "shows": "All filers mandated to file XBRL for fiscal years starting in or after April 2008."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Technology 2008 PDF, XBRL chapter: 'may become as well known as HTML or GAAP', 'momentum ... may be greater than ever'. 'One of the biggest drivers ... is likely to be the rising number of the world's largest economies that make, or plan to make, XBRL mandatory' is an expectation but it is the driver (cause, D66 rule 1), not the fame forecast. Close call: the entry note lists it as 'Also', so a reader could grade it as a part (hit)."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-016",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Digital cinemas could become venues for non-film events.",
+   "parts": [
+    {
+     "part": "Digital movie theaters could become supplementary venues for events",
+     "graded": true,
+     "test": "Possibility word 'could' (D66 rule 3).",
+     "result": "unfalsifiable: 'could'"
+    }
+   ],
+   "reason": "The chapter says 'could' and 'may' throughout ('digitally equipped movie theaters could start screening events'); no expectation states it. Earlier hit used the Met Opera Live in HD.",
+   "source_text": "Digital movie theaters could become supplementary venues for events ranging from the Olympics to the opera",
+   "fetched": "Deloitte Media Predictions 2008 PDF (Wayback), chapter 'The movie theater becomes about more than just the movies'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20090623042710/http://www.deloitte.com/dtt/cda/doc/content/Predictions%202008%20-%20Media(4).pdf",
+     "title": "Deloitte TMT Trends 2008, Media",
+     "date": "2008-01",
+     "shows": "'In 2008, digitally equipped movie theaters could start screening events, ranging from sports fixtures to concerts.'"
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2008 PDF p12: 'could become supplementary venues', 'could start screening events', 'may offer an experience as good as'. No expectation of event screenings; 'may well be able to make a persuasive case' is hedged."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-017",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "2008 could be the year music becomes tangible again.",
+   "parts": [
+    {
+     "part": "2008 could be the year music becomes tangible again",
+     "graded": true,
+     "test": "Possibility word 'could' (D66 rule 3).",
+     "result": "unfalsifiable: 'could'"
+    },
+    {
+     "part": "Dozens of artists likely to charge over $100; several acts may gross over $100m",
+     "graded": false,
+     "test": "Side forecasts in the chapter, not the quoted claim.",
+     "result": "left out: not the quoted claim"
+    }
+   ],
+   "reason": "The tangible-music forecast uses 'could' three times in its paragraph ('could enable', 'could evolve') and has no expectation form. The tour and ticket sentences are separate. Earlier miss used vinyl and slotMusic outcomes; D66 decides before the search for a measure.",
+   "source_text": "2008 could be the year, however, in which music becomes tangible again.",
+   "fetched": "Deloitte Media Predictions 2008 PDF (Wayback), chapter 'Time for music to get tangible again'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20090623042710/http://www.deloitte.com/dtt/cda/doc/content/Predictions%202008%20-%20Media(4).pdf",
+     "title": "Deloitte TMT Trends 2008, Media",
+     "date": "2008-01",
+     "shows": "'2008 could be the year, however, in which music becomes tangible again.'"
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2008 PDF p13-14: 'could be the year' repeats 'could enable', 'could evolve'. 'In 2008 it is likely to remain as hard as ever to gift wrap an MP3 track' is a status line, not a tangible-music forecast. The concert-ticket sentences ('likely to charge over $100') are another topic."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-026",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2008 the need for indoor coverage may push some operators into network sharing.",
+   "parts": [
+    {
+     "part": "Network sharing may spur / some operators may undertake it",
+     "graded": true,
+     "test": "Possibility word 'may' (D66 rule 3).",
+     "result": "unfalsifiable: 'may'"
+    },
+    {
+     "part": "70% of mobile voice calls expected indoors in 2008",
+     "graded": false,
+     "test": "Background that drives the hedged claim.",
+     "result": "left out: cause"
+    }
+   ],
+   "reason": "The body says conditions 'may cause some operators to contemplate, and in some cases undertake, network sharing'. The quote adds 'may no longer be viable'. The only expectations ('operators are likely to evaluate various ways to attain indoor coverage', 70% indoor) are different or causes. Earlier hit used MBNL.",
+   "source_text": "In 2008 the combination of these trends, and the lack of viable alternatives, may cause some operators to contemplate, and in some cases undertake, network sharing",
+   "fetched": "Deloitte Telecom Predictions 2008 PDF (Wayback), chapter 'Getting mobile indoors may spur network sharing'",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20081209003407/http://www.deloitte.com/dtt/cda/doc/content/Telecommunicationspredictions.pdf",
+     "title": "Deloitte TMT Trends 2008, Telecommunications",
+     "date": "2008-01",
+     "shows": "'may cause some operators to contemplate, and in some cases undertake, network sharing'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2008 PDF p14: 'may cause some operators to contemplate, and in some cases undertake, network sharing'; the quoted 'may no longer be viable' is a hedged belief. 'Operators are likely to evaluate various ways to attain indoor coverage' lists several options and is not a network-sharing forecast."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2008-028",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "possibility",
+    "parts"
+   ],
+   "reading": "In 2008 the will to grow through acquisitions stays strong in mobile telecoms despite the credit crunch.",
+   "parts": [
+    {
+     "part": "The credit crunch may dampen the pace of M&A in 2008",
+     "graded": false,
+     "test": "Possibility word 'may'.",
+     "result": "left out: possibility (and the value drop shows it)"
+    },
+    {
+     "part": "The will to grow via acquisitions is likely to remain strong in mobile telecoms",
+     "graded": true,
+     "test": "Event: deal activity in 2008 not below 2007 (status-quo claim, graded normally).",
+     "result": "hit: telecom M&A deal count up 12% to 221 in 2008 (value down 31%); Bharti and Reliance talks with MTN, MTN agreed to buy Verizon Business South Africa"
+    },
+    {
+     "part": "Emerging-market subscribers may number almost a third of a billion (note)",
+     "graded": false,
+     "test": "Possibility word 'may'; not the quoted claim.",
+     "result": "left out"
+    }
+   ],
+   "reason": "The expectation 'likely to remain strong' is graded as activity, not intent. The count rose even though value fell, which fits the hedged dampening. Medium confidence: the count covers all telecom, not only mobile.",
+   "source_text": "While the credit crunch may dampen the pace of mergers and acquisitions (M&A) activity in 2008, the will to grow via acquisitions is likely to remain strong in the mobile telecommunications sector.",
+   "fetched": "Deloitte Telecom Predictions 2008 PDF (Wayback), chapter 'Prey becomes predator'; Telecompaper; MTN Group (Wikipedia)",
+   "evidence": [
+    {
+     "url": "https://www.telecompaper.com/news/telecom-m-a-transactions-grow-12-value-down-31-study--687555",
+     "title": "Telecom M&A transactions grow 12%, value down 31% - study (Telecompaper)",
+     "date": "date not shown on page",
+     "shows": "Transactions up 12% to 221 in 2008; value down 31% to EUR 66bn."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/MTN_Group",
+     "title": "MTN Group (Wikipedia)",
+     "date": "accessed 2026-12-20",
+     "shows": "May 2008 Bharti explored buying MTN; Reliance talks ended July 2008; June 2008 MTN agreed to buy Verizon Business South Africa."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Full sentence in tel08 pairs 'may dampen' (dropped) with 'will to grow via acquisitions is likely to remain strong' (graded). Telecompaper (opened): Detecon counts telecom deals up 12% to 221 in 2008, value down 31%; all telecom, not mobile. A search also showed VimpelCom's 2008 acquisition payments of about US$4.1bn, up sharply on 2007 (20-F FY2008, not opened in full). Hit holds, medium confidence."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-001",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "SmartGrid companies may earn $25bn in 2009 and may be the biggest and fastest growing GreenTech sector.",
+   "parts": [
+    {
+     "part": "SmartGrid company revenue of $25bn in 2009",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure",
+     "result": "left out: 'may' only"
+    },
+    {
+     "part": "biggest and fastest growing GreenTech sector",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure",
+     "result": "left out: 'may ... possibly even' only"
+    }
+   ],
+   "reason": "Both parts use 'may' or 'possibly'. The chapter states other SmartGrid items as expectations (consumers buying over half of electrical equipment, M&A) but not this revenue or the sector rank. D66 rule 3 makes the claim unfalsifiable. The earlier miss against a $69.3bn estimate does not apply.",
+   "source_text": "In 2009, SmartGrid companies may generate $25 billion in revenues, and represent the biggest and fastest growing sector in the GreenTech – possibly even the entire – technology market.",
+   "fetched": "Mondaq Technology Part One (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://www.mondaq.com/uk/new-media/73116/technology-predictions-tmt-trends-2009-part-one",
+     "title": "Technology Predictions: TMT Trends 2009 Part One (Mondaq copy of Deloitte)",
+     "date": "2009-01",
+     "shows": "Source sentence is hedged with 'may' and 'possibly'; no expectation of the $25bn figure elsewhere in the chapter."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Mondaq Technology 2009 Part One: 'may generate $25 billion ... and represent the biggest and fastest growing sector ... possibly even the entire'. Expectations nearby ('SmartGrid is likely to reach the consumer', 'more than half of all electrical equipment ... expected to be purchased by consumers') are other forecasts. 'Continued growth ... may catalyze' is hedged."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-002",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "parts",
+    "size"
+   ],
+   "reading": "In 2009 the device subsidy and bundling model expands significantly beyond phones and is pervasive.",
+   "parts": [
+    {
+     "part": "significant expansion of the device subsidy model in 2009",
+     "graded": true,
+     "test": "D66 rule 2 'expansion': direction only. Did devices sold on operator subsidy or bundle rise in 2009 against 2008?",
+     "result": "hit"
+    },
+    {
+     "part": "'pervasive' in 2009",
+     "graded": false,
+     "test": "D66 rule 2: 20% of the base for hit, 5% for partial. No measure of the share of devices sold under subsidy or bundle.",
+     "result": "left out: no measure of the share (ungradable part)"
+    }
+   ],
+   "reason": "Direction held. IDC had operators at 25 to 33% of Western Europe netbook shipments; US carriers began subsidised netbooks from late 2008 and through 2009; IDC netbook shipments rose from about 11m (2008) to about 35m (2009, from IDC's 2010 figure of 38.7m being +10.3%). No series gives the share of devices sold under subsidy, so 'pervasive' is left out (D66 rule 1). What remains is a direction test, an easy hit. Low confidence.",
+   "source_text": "The combination of these two trends sets the scene for a significant expansion of the device subsidy model in 2009. ... In 2009, this approach is likely to be pervasive. It is likely to be extended to a widening array of devices",
+   "fetched": "Mondaq Technology Part One; Computerworld 2009-07-06; OSnews 2009-02-18; The Register 2010-11-10",
+   "evidence": [
+    {
+     "url": "https://www.computerworld.com/article/1605186/netbooks-offered-virtually-free-with-mobile-contracts.html",
+     "title": "Netbooks offered virtually free with mobile contracts (Computerworld)",
+     "date": "2009-07-06",
+     "shows": "IDC: about 11m netbooks in 2008, expected to double in 2009; telecom companies 25 to 33% of Western Europe netbook shipments; AT&T/RadioShack $99 netbook with contract."
+    },
+    {
+     "url": "https://www.osnews.com/story/20999/netbook-sales-rise-sharply-in-europe/",
+     "title": "Netbook Sales Rise Sharply in Europe (OSnews, citing IDC)",
+     "date": "2009-02-18",
+     "shows": "IDC: telecom providers in Europe subsidise netbooks; 7m netbooks sold in EMEA in 2008."
+    },
+    {
+     "url": "https://www.theregister.com/2010/11/10/idc_netbooks_not_dead/",
+     "title": "Death of netbook exaggerated, says researcher (The Register, citing IDC)",
+     "date": "2010-11-10",
+     "shows": "IDC: 38.7m netbooks in 2010, 10.3% more than 2009 (about 35m)."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in m1: 'significant expansion of the device subsidy model in 2009' and 'pervasive'. Leaving out 'pervasive' (no share measure) and grading 'expansion' as direction follows D66 rule 2. Netbook bundling with operators began and grew in 2009 (IDC figures in Computerworld). Direction is inferred from netbooks, not from a total of subsidised devices; low confidence, hit holds."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-003",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "parts",
+    "possibility"
+   ],
+   "reading": "Netbooks are likely to be the fastest growing PC segment in 2009; they may reach over 15% of portable PC sales (about 25m units).",
+   "parts": [
+    {
+     "part": "netbook is the fastest growing PC segment in 2009",
+     "graded": true,
+     "test": "D66 rule 2 direction/rank: did netbook shipments grow faster in 2009 than other PC segments?",
+     "result": "hit"
+    },
+    {
+     "part": "netbooks over 15% of portable PC sales, about 25m units",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may represent'); no expectation of the share elsewhere",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "'Likely to be the fastest growing' is an expectation and is graded. IDC: netbook shipments rose sevenfold in Q1 2009 and from about 11m (2008) to about 35m (2009), while the overall PC market 'suffered severe drops' in the downturn and recovered only late in 2009. Netbooks grew fastest. The 'may represent in excess of 15 percent' part is a possibility and is dropped (rule 1).",
+   "source_text": "The netbook, also known as the mini-notebook, is likely to be the fastest growing PC segment in 2009. It may represent in excess of 15 percent of all portable PC sales, or roughly 25 million units.",
+   "fetched": "Mondaq Technology Part One; Fortune 2009-05-04; Computerworld Top 10 2009 #8; NBC News 2010-01; Computerworld 2009-07-06; The Register 2010-11-10",
+   "evidence": [
+    {
+     "url": "https://fortune.com/2009/05/04/netbook-sales-will-soar-to-22-million-in-2009-idc",
+     "title": "Netbook sales will soar to 22 million in 2009 (Fortune, citing IDC)",
+     "date": "2009-05-04",
+     "shows": "IDC: netbook shipments grew seven-fold year over year in Q1 2009."
+    },
+    {
+     "url": "https://www.computerworld.com/article/1669862/computerworld-top-10-most-influential-2009-8-netbooks.html",
+     "title": "Computerworld Top 10 Most Influential 2009 #8 Netbooks",
+     "date": "2009-12",
+     "shows": "Overall PC market suffered severe drops in 2009; netbook sales continued to grow."
+    },
+    {
+     "url": "https://www.theregister.com/2010/11/10/idc_netbooks_not_dead/",
+     "title": "Death of netbook exaggerated, says researcher (The Register, citing IDC)",
+     "date": "2010-11-10",
+     "shows": "IDC: 38.7m netbooks in 2010, 10.3% more than 2009 (about 35m)."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in m1: 'likely to be the fastest growing PC segment' is an expectation; 'may represent in excess of 15 percent' is hedged and has no expectation of the share elsewhere in the chapter. Netbooks grew about threefold in 2009 while the PC market fell (IDC via Fortune, Computerworld). Hit holds."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-006",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "In 2009 companies may halve spending on physical storage and server spending may rise 4% to $58bn.",
+   "parts": [
+    {
+     "part": "companies halve spending on physical storage in 2009",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure",
+     "result": "left out: 'may' only"
+    },
+    {
+     "part": "server spending up 4% to $58bn",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "Both sentences use 'may'. The chapter's expectations ('likely to be a changed approach to data', server power and cooling cost 'expected to increase by over 15 percent') are different forecasts. D66 rule 3 makes the claim unfalsifiable, also for a wrong forecast. The earlier miss against IDC storage data no longer applies.",
+   "source_text": "In 2009, companies may halve what they spend on physical storage. Spending on new servers may increase by just 4 percent to $58 billion.",
+   "fetched": "Mondaq Technology Part One (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://www.mondaq.com/uk/new-media/73116/technology-predictions-tmt-trends-2009-part-one",
+     "title": "Technology Predictions: TMT Trends 2009 Part One (Mondaq copy of Deloitte)",
+     "date": "2009-01",
+     "shows": "Both sentences hedged with 'may'; the same chapter states only a changed approach to data and a power and cooling cost rise as expectations."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Mondaq Technology 2009 Part One: both sentences use 'may'. 'In 2009 there is therefore likely to be a changed approach to data ... attempts to control the escalation of storage costs' is a looser trend, not 'halve' or '$58 billion'. 'Server power and cooling ... expected to increase by over 15 percent, to $35 billion' is another figure. Close call on the 'likely' sentence."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-007",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Smartphone sales growth may fall to under 20% in 2009 while all-phone growth may fall to about 4%.",
+   "parts": [
+    {
+     "part": "all-phone sales growth declines to around 4%",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may decline')",
+     "result": "left out: 'may' only"
+    },
+    {
+     "part": "smartphone growth falls by more than 15 points to under 20%",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('could fall')",
+     "result": "left out: 'could' only"
+    }
+   ],
+   "reason": "Both parts use 'may' or 'could'. The chapter has 'double digit growth is likely to be the envy of many other sectors' and 'likely to be a tougher year for smart phones'. These are different forecasts (a floor of 10%, a general mood), not the under-20% figure. If a reviewer reads the double-digit sentence as the same forecast, it holds on both trackers (+15.1% IDC, +23.8% Gartner).",
+   "source_text": "While sales growth for all mobile phones may decline to around 4 percent, smart phone growth could fall by more than 15 percentage points, to under 20 percent.",
+   "fetched": "Mondaq Telecommunications Part One (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://www.mondaq.com/uk/new-media/73050/telecommunications-predictions-tmt-trends-2009--part-one",
+     "title": "Telecommunications Predictions: TMT Trends 2009 Part One (Mondaq copy of Deloitte)",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'may' and 'could'; no expectation of the under-20% figure in the chapter."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Mondaq Telecom 2009 Part One: 'may decline to around 4 percent ... could fall by more than 15 percentage points, to under 20 percent'. Other sentences: 'operators ... are likely to contribute to the decline in smart phone growth' and 'likely to be a tougher year for smart phones' are expectations of a direction and a mood, not the 15-point fall to under 20 percent. Close call: a direction-only grading of the 'decline in smart phone growth' sentence is possible."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-018",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "3D films may take $1bn at the box office in 2009 for the first time.",
+   "parts": [
+    {
+     "part": "3D movies have a first billion dollar year at the box office in 2009",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may have')",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "The sentence uses 'may'. The chapter's expectations ('studios are likely to create all future outputs in 3D', 'supply of 3D content should grow strongly in 2009') are different forecasts. D66 rule 3 makes the claim unfalsifiable, also for a forecast that came true (3D was about $1.1bn of US and Canada box office in 2009 per the graders' MPAA source, which I did not reopen).",
+   "source_text": "In 2009, the 3D movie may have its first billion dollar year at the box office.",
+   "fetched": "Deloitte Media Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20110129003927/http://www.deloitte.com/assets/Dcom-Shared%20Assets/Documents/dtt_2009predictions_media.pdf#page=10",
+     "title": "Deloitte TMT Trends 2009: Media Predictions, '3D becomes an obligation'",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'may'; no expectation of a $1bn 3D year elsewhere in the chapter."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2009 PDF p8: 'may have its first billion dollar year at the box office'. 'Studios likely to create all future outputs in 3D', 'supply of 3D content should grow strongly' are other forecasts; 'the number of venues ... likely to be limited' is another."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-021",
+   "earlier": "miss",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "The biggest impetus for Internet radio in 2009 may be portable, easy-to-use WiFi radio sets.",
+   "parts": [
+    {
+     "part": "WiFi radio sets are the biggest impetus for Internet radio in 2009",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may be')",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "The chapter hedges every claim about WiFi radio: 'may be', 'could take off', 'the largest factor ... may be', 'More significant could be'. It has no expectation of the same forecast. D66 rule 3 makes the claim unfalsifiable. The earlier miss, which read 'may' as an expectation, no longer applies.",
+   "source_text": "The biggest impetus for Internet radio in 2009 may be the combination of all three dimensions in a portable, easy-to-use unit that resembles a typical household radio set, but which offers far more choice.",
+   "fetched": "Deloitte Media Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20110129003927/http://www.deloitte.com/assets/Dcom-Shared%20Assets/Documents/dtt_2009predictions_media.pdf#page=16",
+     "title": "Deloitte TMT Trends 2009: Media Predictions, 'The dawn of WiFi radio'",
+     "date": "2009-01",
+     "shows": "All WiFi radio forecasts in the chapter use 'may' or 'could'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2009 PDF p14: 'could take off', 'may be the combination of all three dimensions', 'may reinvigorate ... may reinvent it', 'largest factor ... may be'. 'Dedicated Internet radio set should fall further in price' is a price forecast; 'addressable market could increase 20 percent' is hedged."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-022",
+   "earlier": "miss",
+   "verdict": "ungradable",
+   "d66": [
+    "parts",
+    "possibility"
+   ],
+   "reading": "Mobile advertising's share may more than double in 2009, and thousands of large campaigns are likely, costing over $2bn.",
+   "parts": [
+    {
+     "part": "mobile advertising market share may more than double",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may more than double')",
+     "result": "left out: 'may' only"
+    },
+    {
+     "part": "thousands of large mobile advertising campaigns",
+     "graded": false,
+     "test": "D22: count of large campaigns",
+     "result": "left out: no public count"
+    },
+    {
+     "part": "campaigns costing over $2bn (read as 2009 global mobile advertising spend over $2bn)",
+     "graded": true,
+     "test": "D16 level and D23 range of estimates: 2009 global mobile ad spend against $2bn",
+     "result": "ungradable: public 2009 estimates span more than a factor of 2"
+    }
+   ],
+   "reason": "Only the 'likely ... thousands of large campaigns, costing over $2 billion' clause is an expectation. Public figures for 2009 global mobile ad spend differ by more than 2x: Gartner $0.91bn (Aug 2009 forecast, 74% growth) against Strategy Analytics $2.4bn (Aug 2008 forecast, from $1bn in 2008). Gartner later put 2010 at under $1.65bn. All are forecasts or different definitions, no measured 2009 total. D23: span over 2x is ungradable. The earlier miss used only the Gartner series.",
+   "source_text": "Its market share may more than double, albeit from a small base, and there are likely to be thousands of large advertising campaigns, costing over $2 billion",
+   "fetched": "Deloitte Media Predictions 2009 PDF via Internet Archive; MediaPost 2009-08-31 (archive copy); eMarketer 2008-08-20 (archive copy); MediaPost 2011-04-08 (archive copy)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2010/https://www.mediapost.com/publications/article/112717/gartner-mobile-advertising-to-grow-74-in-2009.html",
+     "title": "Gartner: Mobile Advertising To Grow 74% In 2009 (MediaPost)",
+     "date": "2009-08-31",
+     "shows": "Gartner: worldwide mobile ad spending to reach $913.5m in 2009."
+    },
+    {
+     "url": "https://web.archive.org/web/2009/https://www.emarketer.com/Article/Mobile-Ad-Spending-Set-Soar/1006487",
+     "title": "Mobile Ad Spending Set to Soar (eMarketer)",
+     "date": "2008-08-20",
+     "shows": "Strategy Analytics: advertisers will spend $2.4bn on mobile in 2009, up from $1bn in 2008."
+    },
+    {
+     "url": "https://web.archive.org/web/2012/https://www.mediapost.com/publications/article/148308/gartner-global-mobile-advertising-to-hit-33-bil.html",
+     "title": "Gartner: Global Mobile Advertising To Hit $3.3 Billion In 2011 (MediaPost)",
+     "date": "2011-04-08",
+     "shows": "Gartner: 2011 worldwide mobile advertising more than doubles to $3.3bn, so 2010 was under $1.65bn."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in media.pdf p16: Deloitte's own base is US$1bn in 2008 (0.4% of advertising); 'costing over $2 billion' reads as 2009 global spend. My search found 2009 figures from US$0.91bn (Gartner) to US$2.4bn (Strategy Analytics forecast) and US$2.8bn (GroupM), a span over 2x and no measured total. Ungradable under D23 holds."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-024",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Lower liquidity may make investment in broadcast mobile TV systems less likely in 2009.",
+   "parts": [
+    {
+     "part": "investment in DVB-H and 3G-based mobile TV systems becomes less likely in 2009",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may make ... less likely')",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "The sentence uses 'may'. Other sentences in the chapter forecast different things: 'momentum ... is likely to be dragged down' and 'five times more likely that mobile television services will be closed than launched' (a ratio of closures to launches, with no public count). Neither states the investment forecast. D66 rule 3 makes the claim unfalsifiable. The later DVB-H switch-offs do not change this.",
+   "source_text": "During 2009, lower liquidity and a focus on cash generation may make investment in broadcast systems such as DVB-H, and even systems based on existing 3G intrastructure, less likely",
+   "fetched": "Deloitte Media Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20110129003927/http://www.deloitte.com/assets/Dcom-Shared%20Assets/Documents/dtt_2009predictions_media.pdf#page=22",
+     "title": "Deloitte TMT Trends 2009: Media Predictions, 'Reinventing mobile television'",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'may'; the chapter's expectations concern momentum and closures versus launches."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Media 2009 PDF p20: 'may make investment in broadcast systems ... less likely'. 'Momentum ... is likely to be dragged down' and 'five times more likely that mobile television services will be closed than launched' are expectations about momentum and the closure/launch ratio, not investment in DVB-H or 3G systems. Close call: launches and investment are linked."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-025",
+   "earlier": "partial",
+   "verdict": "ungradable",
+   "d66": [
+    "parts",
+    "possibility"
+   ],
+   "reading": "Malvertising may infect hundreds of reputable sites in 2009 and reach millions of users, many of whose computers are likely to be infected.",
+   "parts": [
+    {
+     "part": "malvertising infects hundreds of reputable sites and is seen by millions",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may infect')",
+     "result": "left out: 'may' only"
+    },
+    {
+     "part": "many of those users' computers end up infected",
+     "graded": true,
+     "test": "D22: share of exposed computers infected in 2009",
+     "result": "ungradable: no public measure"
+    }
+   ],
+   "reason": "The first part is hedged with 'may' and is dropped (rule 1). The second part, 'likely to end up infected', is an expectation but has no public measure of how many exposed computers were infected. The chapter's other expectation ('incidence of malvertising is likely to increase in 2009') is a different forecast. The earlier partial credited the New York Times incident, which does not test either part. Low confidence between unfalsifiable and ungradable.",
+   "source_text": "During 2009, malvertising may infect hundreds of reputable sites and be seen by millions of users, many of whose computers are likely to end up infected.",
+   "fetched": "Deloitte Media Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20110129003927/http://www.deloitte.com/assets/Dcom-Shared%20Assets/Documents/dtt_2009predictions_media.pdf#page=24",
+     "title": "Deloitte TMT Trends 2009: Media Predictions, 'The rise of malvertising'",
+     "date": "2009-01",
+     "shows": "Source sentence: 'may infect hundreds ... likely to end up infected'. No infection count is given or sourced."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Chapter text read in media.pdf p22: quoted sentence is 'may infect hundreds ... likely to end up infected'. The chapter also says 'incidence of malvertising is likely to increase in 2009', which is a direction forecast, not the hundreds-of-sites forecast. 'Many computers infected' has no public share measure. Ungradable holds; low confidence against unfalsifiable."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-027",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "If mobile broadband demand stays strong, network and backhaul stress could be severe.",
+   "parts": [
+    {
+     "part": "severe network and backhaul stress if demand stays strong",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('could be severe'), also conditional",
+     "result": "left out: 'could' only"
+    }
+   ],
+   "reason": "The sentence uses 'could' under an 'if'. The chapter's other lines are hedged too ('operators may collectively have to spend tens of billions', 'may encounter ... choke point'). The dongle line ('expected to more than double during 2009') is a different forecast and not this entry. D66 rule 3 makes the claim unfalsifiable, so the AT&T congestion evidence is not used.",
+   "source_text": "If demand for mobile broadband remains strong, the resultant stress on networks, particularly backhaul connections, could be severe",
+   "fetched": "Deloitte Telecommunications Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20140906195423/http://www.deloitte.com/assets/Dcom-Portugal/Local%20Assets/Documents/pt(pt)_tmt_telecompredictions_2009.pdf#page=19",
+     "title": "Deloitte TMT Trends 2009: Telecommunications Predictions, 'The mobile broadband accident in slow motion'",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'could'; no expectation that the stress will be severe."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2009 PDF p16: 'If demand ... remains strong, ... could be severe' (conditional and 'could'). 'Dongle sales expected to more than double' and 'network capital and operating expenditures are likely to have to rise' are different forecasts."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-028",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Economic strife in 2009 may speed up the temporary end of mobile TV in some regions.",
+   "parts": [
+    {
+     "part": "economic strife accelerates the temporary demise of mobile TV in some regions",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may accelerate')",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "The sentence uses 'may'. The chapter says 'likely to reduce new deployment ... to a trickle', but that is a forecast of deployment, not of demise. The lines on closures ('five times more ... may be closed than ... launched', 'may also accelerate the switch-off') use 'may'. D66 rule 3 makes the claim unfalsifiable. The later DVB-H switch-offs do not change this.",
+   "source_text": "Continued economic strife in 2009 may accelerate the temporary demise, in some regions, of the mobile industry's most talked about service this decade, mobile television.",
+   "fetched": "Deloitte Telecommunications Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20140906195423/http://www.deloitte.com/assets/Dcom-Portugal/Local%20Assets/Documents/pt(pt)_tmt_telecompredictions_2009.pdf#page=20",
+     "title": "Deloitte TMT Trends 2009: Telecommunications Predictions, 'The third screen goes dark'",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'may'; closure forecasts in the chapter also use 'may'."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2009 PDF p18: 'may accelerate the temporary demise'. 'This bundle of challenges is likely to reduce new deployment ... to a trickle' is about deployment, not demise; 'five times more mobile television services may be closed than launched' is 'may' in this edition."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2009-029",
+   "earlier": "hit",
+   "verdict": "unfalsifiable",
+   "d66": [
+    "possibility"
+   ],
+   "reading": "Governments may start issuing tenders or licences for a single fibre network in 2009, as in Asia Pacific.",
+   "parts": [
+    {
+     "part": "governments start issuing tenders or licences for single fibre network deployment",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may start')",
+     "result": "left out: 'may' only"
+    }
+   ],
+   "reason": "The sentence uses 'may'. The chapter's expectations ('viability of infrastructure-based competition is likely to be debated', 'responses ... likely to come from consortia') are different forecasts and the second depends on the hedged event. D66 rule 3 makes the claim unfalsifiable. The 2009 NBN and Crown Fibre events do not change this.",
+   "source_text": "Following a model already used in Asia Pacific ... governments may start issuing tender requests or licenses for single fiber network deployment.",
+   "fetched": "Deloitte Telecommunications Predictions 2009 PDF via Internet Archive (full chapter read)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20140906195423/http://www.deloitte.com/assets/Dcom-Portugal/Local%20Assets/Documents/pt(pt)_tmt_telecompredictions_2009.pdf#page=22",
+     "title": "Deloitte TMT Trends 2009: Telecommunications Predictions, 'One for all and all for one'",
+     "date": "2009-01",
+     "shows": "Source sentence hedged with 'may'; no expectation that governments will tender a single network."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Telecom 2009 PDF p20: 'governments may start issuing tender requests or licenses for single fiber network deployment'. 'Infrastructure-based competition ... likely to be debated' is a different forecast; 'majority of responses to these are likely to come from consortia' depends on the hedged event."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2010-016",
+   "earlier": "hit",
+   "verdict": "ungradable",
+   "d66": [
+    "parts",
+    "possibility"
+   ],
+   "reading": "Mobile search revenue is expected to be a modest $1 to $2bn in 2010; leadership in mobile search is the key battle and may go unnoticed.",
+   "parts": [
+    {
+     "part": "mobile search leadership is the most important battle of 2010 and may fall outside analysts' and the press's radar",
+     "graded": false,
+     "test": "D66 rule 3: possibility word with no expectation; decided before any search for a measure ('may fall'); also opinion",
+     "result": "left out: opinion and 'may' only"
+    },
+    {
+     "part": "mobile search revenue of $1 to $2bn in 2010",
+     "graded": true,
+     "test": "D16 level and D23 same quantity: worldwide mobile search ad revenue in 2010 against $1 to $2bn",
+     "result": "ungradable: no public series for 2010 mobile search revenue"
+    }
+   ],
+   "reason": "'Expected to come in at a modest $1 to $2 billion' is an expectation and is graded. No source splits 2010 mobile search revenue. Gartner's total for all mobile ads was about $1.6bn in 2010 and search and maps were its largest group ($1.5bn of $3.3bn in 2011). Google's statement that it was on track for about $1bn of mobile revenue in 2010 (the graders' source, not opened) covers all its mobile ads. Both are other quantities (D23: a proxy is not a measure). Search alone probably fell below $1bn, but that is inference. The earlier hit rested on the two brackets.",
+   "source_text": "We believe that the most important battle to be waged in 2010 – leadership in mobile search – may fall outside of the radar screens of both analysts and the press, possibly because revenues from mobile search are expected to come in at a modest $1 to $2 billion",
+   "fetched": "Deloitte Telecommunications Predictions 2010 PDF via Internet Archive (chapter read); MediaPost 2011-04-08 (archive copy)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20101225103557/http://www.deloitte.com/assets/Dcom-Canada/Local%20Assets/Documents/TMT/ca_en_tmt_tmtpredictions2010Telecoms_011910.pdf#page=6",
+     "title": "Deloitte TMT Predictions 2010: Telecommunications, 'The smartphone becomes a search phone'",
+     "date": "2010-01",
+     "shows": "Mobile search revenues expected at a modest $1 to $2 billion; footnote 3 cites a 2007 US forecast, no global 2010 source."
+    },
+    {
+     "url": "https://web.archive.org/web/2012/https://www.mediapost.com/publications/article/148308/gartner-global-mobile-advertising-to-hit-33-bil.html",
+     "title": "Gartner: Global Mobile Advertising To Hit $3.3 Billion In 2011 (MediaPost)",
+     "date": "2011-04-08",
+     "shows": "Total mobile ads $3.3bn in 2011, more than double 2010; search and maps nearly $1.5bn in 2011. No 2010 search-only figure."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Sentence read in the saved 2010 Telecoms PDF. 'May fall outside the radar' is hedged and dropped. My search found no global mobile search revenue series for 2010, only total mobile ad figures (Gartner under 1.65bn, Informa 3.5bn) and Google's all-mobile run rate. A total of other formats is a proxy (D23). Ungradable holds."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2015-003",
+   "earlier": "hit",
+   "verdict": "partial",
+   "d66": [
+    "parts"
+   ],
+   "reading": "Nearly 220,000 3D printers, worth $1.6bn, are sold worldwide in 2015, in line with the industry consensus.",
+   "parts": [
+    {
+     "part": "nearly 220,000 3D printers sold worldwide in 2015",
+     "graded": true,
+     "test": "D16 numeric (10% hit, 25% partial) against the median of public estimates (D23)",
+     "result": "partial: Gartner 219,168 and Wohlers over 278,000 desktop printers give a median of about 248,600; 220,000 is 11.5% below"
+    },
+    {
+     "part": "dollar value of $1.6bn",
+     "graded": false,
+     "test": "D22/D23: a public 2015 series of worldwide 3D printer sales in dollars",
+     "result": "left out: only Gartner's own 2014 forecast of $1.6bn found; the copies of its 2016 release I read give units only"
+    }
+   ],
+   "reason": "The unit estimates of the same quantity differ: Gartner 219,168 (the series Deloitte cites) and Wohlers 'over 278,000' desktop printers, a count that alone exceeds Gartner's total. D23 grades against the median, about 248,600 or higher. 220,000 is at least 11.5% below: partial. The earlier hit used Gartner alone and flagged that a Wohlers count could move it. The 100% unit growth line (Gartner 2014: 108,151, so +102.7%) restates the unit part.",
+   "source_text": "Deloitte predicts, in line with the industry consensus, that in 2015 nearly 220,000 3D printers will be sold worldwide, with a dollar value of $1.6 billion",
+   "fetched": "Deloitte TMT Predictions 2015 PDF; Gartner 2014-10-27 release (archive copy); 3ders, Datamation and Digital Creed copies of Gartner 2016-10-13 release; American Machinist (Wohlers 2016)",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2015/http://www.gartner.com/newsroom/id/2887417",
+     "title": "Gartner Says Worldwide Shipments of 3D Printers to Reach More Than 217,000 in 2015",
+     "date": "2014-10-27",
+     "shows": "Gartner forecast: 217,350 units in 2015 from 108,151 in 2014; end-user spending $1.6bn in 2015."
+    },
+    {
+     "url": "https://www.datamation.com/data-center/3d-printer-market-to-more-than-double-in-2016/",
+     "title": "3D Printer Market to More than Double in 2016 (Datamation, citing Gartner)",
+     "date": "2016-10",
+     "shows": "Gartner: 219,168 units shipped worldwide in 2015."
+    },
+    {
+     "url": "https://www.americanmachinist.com/shop-operations/article/21898989/3dp-industry-expanded-259-in-2015-topping-5-billion",
+     "title": "3DP Industry Expanded 25.9% in 2015, Topping $5 Billion (American Machinist)",
+     "date": "2016-03",
+     "shows": "Wohlers: over 278,000 desktop 3D printers sold in 2015."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Gartner Oct 2014 release (opened) forecast 217,350 units and US$1.6bn in 2015; Gartner's 2016 releases (opened) give 219,168 units shipped in 2015 and no 2015 dollar actual. American Machinist (opened) gives Wohlers over 278,000 desktop printers sold in 2015. Median of 219k and 278k+ is about 249k, so 220k is about 11.5% low: partial under D16/D23. Dollar part correctly left out."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2017-008",
+   "earlier": "hit",
+   "verdict": "partial",
+   "d66": [
+    "parts"
+   ],
+   "reading": "2017 tablet sales fall below 165m units, a drop of about 10% from the 182m sold in 2016.",
+   "parts": [
+    {
+     "part": "2017 tablet sales fewer than 165m units",
+     "graded": true,
+     "test": "D16 level threshold against IDC (the series the edition cites in endnote 208)",
+     "result": "hit: IDC 163.5m"
+    },
+    {
+     "part": "sales down about 10% in 2017",
+     "graded": true,
+     "test": "D18 rate: forecast minus actual in points, on the tracker's own 2016 base",
+     "result": "miss: IDC -6.5% (174.8m to 163.5m), 3.5 points from -10%"
+    }
+   ],
+   "reason": "IDC reports 163.5m for 2017, under the 165m ceiling. IDC's 2016 figure is 174.8m, not 182m, so the fall is 6.5%, not about 10%. The decline is a second forecast with its own measure (D66 rule 1; D23: a different vintage is gradable and the difference is stated). One hit, one miss: partial. On Deloitte's own 182m base the fall would be 10.2%; that reading gives a hit. Medium-low confidence.",
+   "source_text": "Deloitte Global predicts that 2017 sales of tablet computers ('tablets') will be fewer than 165 million units, down by about 10 percent from the 182 million units sold in 2016.",
+   "fetched": "Deloitte TMT Predictions 2017 PDF; Wikipedia Tablet computer (IDC table)",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tablet_computer",
+     "title": "Tablet computer (Wikipedia, IDC shipment table)",
+     "date": "accessed 2026-12-20",
+     "shows": "IDC shipments: 2016 174.8m, 2017 163.5m, growth -6.5%."
+    },
+    {
+     "url": "https://www.deloitte.com/content/dam/assets-shared/legacy/docs/perspectives/2022/gx-deloitte-2017-tmt-predictions.pdf",
+     "title": "Deloitte TMT Predictions 2017, 'Have we reached peak tablet?'",
+     "date": "2017-01",
+     "shows": "Edition cites IDC worldwide quarterly tablet tracker (endnote 208) for its tablet data."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "Deloitte PDF read: its Figure 7 is IDC with a 2016 estimate and the text gives 182m. My search confirms IDC 2017 163.5m, down 6.5% from 174.8-174.9m; TrendForce (a different series) also shows about -5%. Level under 165m hits on every tracker; the 'about 10 percent' decline misses on every tracker I found. Partial holds, medium-low confidence."
+   }
+  },
+  {
+   "id": "deloitte-tmt-predictions-2019-008",
+   "earlier": "hit",
+   "verdict": "hit",
+   "d66": [
+    "parts"
+   ],
+   "reading": "China has world-leading telecoms networks in 2019, and 600m people use phones for mobile payments at the start of 2019.",
+   "parts": [
+    {
+     "part": "China has world-leading telecommunications networks in 2019",
+     "graded": true,
+     "test": "D66 rule 1 status quo: already true at publication (edition: largest 4G network and largest fibre-to-the-premise base); must not fail",
+     "result": "status quo: held, earns no credit (MIIT: 1.17bn 4G users and 3.72m 4G base stations at end 2018)"
+    },
+    {
+     "part": "most likely world-leading in the medium term",
+     "graded": false,
+     "test": "no dated target",
+     "result": "left out: 'medium term' has no year"
+    },
+    {
+     "part": "600m people use phones for mobile payments at the start of 2019",
+     "graded": true,
+     "test": "D16 level: CNNIC mobile payment users at Dec 2018",
+     "result": "hit: 583.4m, forecast 2.9% above"
+    }
+   ],
+   "reason": "The first part was already true when the edition was published and it stayed true, so it earns no credit and does not block a hit. The numeric part decides. CNNIC's 43rd report gives 583.39m mobile payment users at end 2018 (71.4% of mobile internet users). 600m is 2.9% above, inside 10%. Earlier hit stands.",
+   "source_text": "DELOITTE GLOBAL PREDICTS that China will have world-leading telecommunications networks in 2019 and most likely in the medium term. ... In China, 600 million people will use their phones to make mobile payments as of the start of 2019",
+   "fetched": "Deloitte TMT Predictions 2019 PDF; CNNIC 43rd Statistical Report; C114 report of MIIT 2018 statistics",
+   "evidence": [
+    {
+     "url": "https://www.cnnic.com.cn/IDR/ReportDownloads/201911/P020191112538996067898.pdf",
+     "title": "CNNIC 43rd Statistical Report on Internet Development in China (February 2019)",
+     "date": "2019-02",
+     "shows": "Mobile payment users 58,339 (ten thousands) = 583.39m at Dec 2018, 71.4% of mobile internet users, +10.7%."
+    },
+    {
+     "url": "https://m.c114.com.cn/w575-1083428.html",
+     "title": "MIIT: 3.72 Million 4G Base Stations all over China (C114)",
+     "date": "2019-03-27",
+     "shows": "MIIT: 4G users 1.17bn and 3.72m 4G base stations at end 2018."
+    },
+    {
+     "url": "https://www.deloitte.com/content/dam/insights/articles/2019/tmt-predictions_2019/di-tmt-predictions-2019.pdf",
+     "title": "Deloitte TMT Predictions 2019, 'China, by design'",
+     "date": "2018-12",
+     "shows": "Edition's own measures of 'world-leading': largest 4G network by base stations and subscribers; India had about 238m 4G subscribers at end 2017."
+    }
+   ],
+   "audit": {
+    "decision": "confirm",
+    "note": "CNNIC 43rd report text (cnnic43.txt): 583 million mobile payment users at end 2018, 600m forecast is 2.9% above, inside 10%. The 'world-leading networks' part was true at publication and stays true (status quo, no credit). Hit holds."
+   }
+  }
+ ]
+}
