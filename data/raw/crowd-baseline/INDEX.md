@@ -5,28 +5,28 @@ Claim type: `forecast`. Not graded by Hindsight: a calibration baseline (issue #
 | File | Platform | Entries | Checked |
 |---|---|---|---|
 | `long-bets.json` | Long Bets (longbets.org, The Long Now Foundation) | 439 (58 bets, 381 predictions) | 2026-10-02 |
-| `hacker-news-2010.json` | [Hacker News 2010](https://news.ycombinator.com/item?id=1025681) | 5 | 2026-12-20 |
-| `hacker-news-2011.json` | [Hacker News 2011](https://news.ycombinator.com/item?id=1970023) | 5 | 2026-12-20 |
-| `hacker-news-2012.json` | [Hacker News 2012](https://news.ycombinator.com/item?id=3395201) | 4 | 2026-12-20 |
+| `hacker-news-2010.json` | [Hacker News 2010](https://news.ycombinator.com/item?id=1025681) | 25 | 2026-12-20 |
+| `hacker-news-2011.json` | [Hacker News 2011](https://news.ycombinator.com/item?id=1970023) | 15 | 2026-12-20 |
+| `hacker-news-2012.json` | [Hacker News 2012](https://news.ycombinator.com/item?id=3395201) | 12 | 2026-12-20 |
 | `hacker-news-2013.json` | [Hacker News 2013](https://news.ycombinator.com/item?id=4995517) | 3 | 2026-12-20 |
-| `hacker-news-2014.json` | [Hacker News 2014](https://news.ycombinator.com/item?id=6994370) | 4 | 2026-12-20 |
-| `hacker-news-2015.json` | [Hacker News 2015](https://news.ycombinator.com/item?id=8822723) | 5 | 2026-12-20 |
+| `hacker-news-2014.json` | [Hacker News 2014](https://news.ycombinator.com/item?id=6994370) | 24 | 2026-12-20 |
+| `hacker-news-2015.json` | [Hacker News 2015](https://news.ycombinator.com/item?id=8822723) | 25 | 2026-12-20 |
 | `hacker-news-2016.json` | [Hacker News 2016](https://news.ycombinator.com/item?id=10809767) | 4 | 2026-12-20 |
 | `hacker-news-2017.json` | [Hacker News 2017](https://news.ycombinator.com/item?id=13270543) | 5 | 2026-12-20 |
 | `hacker-news-2018.json` | [Hacker News 2018](https://news.ycombinator.com/item?id=16007988) | 5 | 2026-12-20 |
 | `hacker-news-2019.json` | [Hacker News 2019](https://news.ycombinator.com/item?id=18042472) | 2 | 2026-12-20 |
-| `hacker-news-2020.json` | [Hacker News 2020](https://news.ycombinator.com/item?id=21802596) | 3 | 2026-12-20 |
-| `hacker-news-2021.json` | [Hacker News 2021](https://news.ycombinator.com/item?id=25594068) | 5 | 2026-12-20 |
-| `hacker-news-2022.json` | [Hacker News 2022](https://news.ycombinator.com/item?id=29746236) | 5 | 2026-12-20 |
-| `hacker-news-2023.json` | [Hacker News 2023](https://news.ycombinator.com/item?id=34125628) | 5 | 2026-12-20 |
-| `hacker-news-2024.json` | [Hacker News 2024](https://news.ycombinator.com/item?id=38777115) | 5 | 2026-12-20 |
-| `hacker-news-2025.json` | [Hacker News 2025](https://news.ycombinator.com/item?id=42490343) | 4 | 2026-12-20 |
-| `hacker-news-2026.json` | [Hacker News 2026](https://news.ycombinator.com/item?id=46297348) | 5 | 2026-12-20 |
+| `hacker-news-2020.json` | [Hacker News 2020](https://news.ycombinator.com/item?id=21802596) | 4 | 2026-12-20 |
+| `hacker-news-2021.json` | [Hacker News 2021](https://news.ycombinator.com/item?id=25594068) | 25 | 2026-12-20 |
+| `hacker-news-2022.json` | [Hacker News 2022](https://news.ycombinator.com/item?id=29746236) | 25 | 2026-12-20 |
+| `hacker-news-2023.json` | [Hacker News 2023](https://news.ycombinator.com/item?id=34125628) | 25 | 2026-12-20 |
+| `hacker-news-2024.json` | [Hacker News 2024](https://news.ycombinator.com/item?id=38777115) | 25 | 2026-12-20 |
+| `hacker-news-2025.json` | [Hacker News 2025](https://news.ycombinator.com/item?id=42490343) | 24 | 2026-12-20 |
+| `hacker-news-2026.json` | [Hacker News 2026](https://news.ycombinator.com/item?id=46297348) | 25 | 2026-12-20 |
 | `hacker-news-2027.json` | Hacker News | 61 | 2026-12-20 |
 
 ## Hacker News
 
-For 2010 through 2026 we selected up to five forecasts per thread from early top-level comments, one per comment. This is a historical sample. It cannot tell us how often readers held a particular view. The file year identifies the thread. The 2010 thread covers 2010 through 2019, and the 2020 thread also invites predictions for the decade. We kept explicit deadlines. A passed deadline carries no verdict.
+For 2010 through 2026 we selected up to 25 forecasts per thread, one per top-level comment. We read comments in posting order and skipped replies, jokes, personal plans and statements with no clear forecast. Some discussions had fewer than 20 top-level comments. This is a historical sample. It cannot tell us how often readers held a particular view. The file year identifies the thread. The 2010 thread covers 2010 through 2019, and the 2020 thread also invites predictions for the decade. We kept explicit deadlines. A passed deadline carries no verdict.
 
 The 2027 list labels the 2012 and 2016 threads as 2013 and 2017. We used the years in the original titles and found separate discussions for the missing years. The [linked 2019 thread](https://news.ycombinator.com/item?id=18753859) had no replies, so we used another 2019 discussion.
 
