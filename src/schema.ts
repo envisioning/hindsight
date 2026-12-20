@@ -33,7 +33,7 @@ export const SourceEdition = z.object({
 export const Institution = z.object({
   id: Id,
   name: z.string().min(1),
-  kind: z.enum(["company", "igo", "government", "central_bank", "research_firm", "author"]),
+  kind: z.enum(["company", "igo", "government", "central_bank", "research_firm", "author", "community"]),
   country: z.string().length(3).optional(),
   /** Optional match to an NCB institution id, for example `global.imf`. A note, not a dependency. */
   ncb_id: z.string().optional(),
