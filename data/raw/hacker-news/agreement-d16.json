@@ -4,252 +4,576 @@
   "A",
   "B"
  ],
- "n": 43,
- "agree": 43,
+ "n": 87,
+ "agree": 87,
  "raw_agreement": 1,
  "kappa": 1,
  "passes_d11": true,
+ "waves": {
+  "w1": {
+   "n": 43,
+   "agree": 43,
+   "kappa": 1,
+   "passes_d11": true
+  },
+  "w2": {
+   "n": 44,
+   "agree": 44,
+   "kappa": 1,
+   "passes_d11": true
+  }
+ },
  "graderA": {
-  "hit": 13,
-  "miss": 29,
+  "hit": 32,
+  "partial": 1,
+  "miss": 53,
   "ungradable": 1
  },
  "graderB": {
-  "hit": 13,
-  "miss": 29,
+  "hit": 32,
+  "partial": 1,
+  "miss": 53,
   "ungradable": 1
  },
  "agreed": {
-  "hit": 13,
-  "miss": 29,
+  "hit": 32,
+  "partial": 1,
+  "miss": 53,
   "ungradable": 1
  },
  "hit_rate_agreed": {
-  "hits": 13,
-  "of_graded_hit_partial_miss": 42,
+  "hits": 32,
+  "of_graded_hit_partial_miss": 86,
   "wilson95": [
-   0.191,
-   0.46
+   0.277,
+   0.478
   ],
   "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
  },
  "consensus": [
   {
+   "id": "hacker-news-2010-003",
+   "label": "Duke Nukem Forever remains unreleased through 2019.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2010-004",
+   "label": "Chrome and Firefox each reach 35% browser market share by 2020.",
+   "verdict": "partial",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2011-004",
+   "label": "id Software ships Rage in 2011.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2011-005",
+   "label": "Microsoft releases a Zune HD running Windows Phone 7 without phone functions.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2012-005",
+   "label": "Google+ stays online throughout 2012.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2013-001",
+   "label": "Home 3D printing fails to reach mainstream adoption in 2013.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2014-004",
+   "label": "Bitcoin reaches $10,000 by June 2014.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2014-005",
+   "label": "Bitcoin falls below $0.10.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2014-006",
+   "label": "A buyer acquires Snapchat for at least $4 billion.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2014-007",
+   "label": "Another company buys Imgur.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2015-009",
+   "label": "The World Championship final draws more than 20 million concurrent viewers.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2015-010",
+   "label": "IPv6 adoption stays below 50%.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2016-003",
+   "label": "A previously flown booster launches a payload into orbit for the first time.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2016-004",
+   "label": "Donald Trump wins the US presidential election.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2016-005",
+   "label": "Windows Phone's smartphone market share falls below 1%.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2017-003",
+   "label": "Angular releases a new major version with breaking changes.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2018-003",
+   "label": "Google shuts down at least one of its services.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2018-004",
+   "label": "The median home price in Seattle proper exceeds $1 million.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2018-005",
+   "label": "Netflix acquires major US film studios.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2019-001",
+   "label": "Intel Xeon retains the leading share of the server CPU market.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2020-001",
+   "label": "Donald Trump wins reelection in 2020.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2020-002",
+   "label": "Vladimir Putin steps down as president of Russia in 2024.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2020-003",
+   "label": "The US experiences a recession by 2021.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2020-004",
+   "label": "TSMC moves to 5 nm production in 2020.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2021-005",
+   "label": "Democrats win both Georgia Senate runoffs.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2021-006",
+   "label": "GPT-4 ships in 2021.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2021-007",
+   "label": "Daft Punk returns with a new single ahead of an album.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2021-008",
+   "label": "Bitcoin trades above $100,000 on 2021-12-31.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2021-009",
+   "label": "Boris Johnson resigns as prime minister.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2022-004",
+   "label": "Qatar hosts the World Cup in November and December with fans present.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2022-005",
+   "label": "England reaches the World Cup final.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2022-006",
+   "label": "China does not invade Taiwan.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2022-007",
+   "label": "Apple releases no VR headset in 2022.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2023-004",
+   "label": "Azerbaijan takes control of Nagorno-Karabakh in a rapid military offensive with Turkish support.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2023-005",
+   "label": "Apple releases a fitness tracker based on Apple Watch without a display.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2023-006",
+   "label": "India invades China.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2023-007",
+   "label": "China ends quarantine for international arrivals in spring 2023.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2024-005",
+   "label": "Bitcoin sets a new all-time high.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2024-006",
+   "label": "Trump selects a woman other than Nikki Haley as his running mate.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2024-007",
+   "label": "Bitcoin reaches about $100,000 after the halving.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2025-004",
+   "label": "George R. R. Martin publishes The Winds of Winter.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2025-005",
+   "label": "Bitcoin reaches at least $200,000 and holds near that level at the end of 2025.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2025-006",
+   "label": "Blue Origin delivers a payload to orbit and recovers the New Glenn booster.",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "hacker-news-2025-007",
+   "label": "The war between Russia and Ukraine ends.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
    "id": "hacker-news-2011-001",
    "label": "Apple adds a camera and FaceTime to the iPad.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2011-002",
    "label": "WakeMate ships its product.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2011-003",
    "label": "Myspace shuts down.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2012-001",
    "label": "Groupon shares fall below a quarter of their value at the time of writing.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2012-002",
    "label": "A buyer acquires Research In Motion.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2012-003",
    "label": "Apple releases the iPhone 5.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2012-004",
    "label": "Apple adds NFC to the iPhone 5.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2014-001",
    "label": "A coup in North Korea leads to civil war.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2014-002",
    "label": "SpaceX lands a Falcon 9 v1.1 first stage vertically on land.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2014-003",
    "label": "The European Central Bank takes over supervision of large EU banks.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2010-001",
    "label": "Google overtakes Microsoft in revenue.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-001",
    "label": "Ethereum launches.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-002",
    "label": "Yahoo buys Fastmail.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-003",
    "label": "At least 90% of websites use HTTPS.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-005",
    "label": "Apple releases the Swift compiler as open source.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-006",
    "label": "Samsung unveils a flagship Android phone with a folding display.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-007",
    "label": "Apple sells more than 20 million watches.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2015-008",
    "label": "Developers build application container software in Rust.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2016-001",
    "label": "Hillary Clinton wins the US presidential election.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2016-002",
    "label": "Google becomes the first company worth $1 trillion.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2017-001",
    "label": "Facebook acquires Snapchat and Musical.ly.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2017-002",
    "label": "The next iPhone includes a 2.5 mm headphone jack.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2018-001",
    "label": "Cryptocurrency market value exceeds $1.2 trillion.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2018-002",
    "label": "Brazil wins the men's football World Cup.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2010-002",
    "label": "The US withdraws from Afghanistan and the central government falls.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2021-001",
    "label": "Netflix shares lose half their value.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2021-002",
    "label": "Bitcoin reaches $250,000.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2021-003",
    "label": "US GDP continues to rise.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2021-004",
    "label": "Kamala Harris becomes US president by July.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2022-001",
    "label": "Bitcoin falls to $12,000.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2022-002",
    "label": "Cryptocurrency market value reaches $4 trillion by midyear.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2022-003",
    "label": "Apple releases its first mixed reality headset.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2023-001",
    "label": "Amazon conducts at least two rounds of layoffs.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2023-002",
    "label": "Fighting in Ukraine effectively ends.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2023-003",
    "label": "The war in Ukraine continues throughout the year.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2024-001",
    "label": "Joe Biden wins reelection comfortably.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2024-002",
    "label": "Humans make first contact with extraterrestrials or confirm earlier contact.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2024-003",
    "label": "Donald Trump wins the US presidential election.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2024-004",
    "label": "Trump chooses Scott as his running mate.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2025-001",
    "label": "A new Llama model comes out.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2025-002",
    "label": "The US enters a recession in the first quarter.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "hacker-news-2025-003",
    "label": "An H5N1 pandemic reduces the global population by at least 20%.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   }
  ],
  "unfalsifiable_agreed": [],
  "ungradable_agreed": [
   {
    "id": "hacker-news-2015-004",
-   "label": "Police arrest someone carrying a 3D-printed gun."
+   "label": "Police arrest someone carrying a 3D-printed gun.",
+   "wave": "w1"
   }
  ],
  "contested": []
