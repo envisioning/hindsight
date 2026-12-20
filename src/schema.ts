@@ -1034,15 +1034,16 @@ export const MissCauseFile = z.object({
 
 /**
  * Envisioning's own calls (D65, envisioning/envisioning.com#163): the two or
- * three dated calls each Signals Briefing makes ("we expect X by [date],
- * confidence medium, and we'll know because Y"). Graded later like any
+ * three dated calls each briefing makes ("we expect X by [date], 60% likely,
+ * and we'll know because Y", D67). Graded later like any
  * forecast (D20). A call is `internal` until MZ makes it public: an internal
  * call never enters this public repo; it lives in the briefing's internal
  * document (D65). The raw files in data/raw/envisioning-calls/ hold public
  * calls only.
  */
 export const CallVisibility = z.enum(["internal", "public"]);
-export const CallConfidence = z.enum(["low", "medium", "high"]);
+/** How likely the analyst thinks the call is, in whole percent (D67). 0 and 100 are certainties, not forecasts. */
+export const CallProbability = z.number().int().min(1).max(99);
 const DayDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
 
 /** The briefing a call was made in. The title and id never name a client (AGENTS.md, Invariants). */
@@ -1067,7 +1068,7 @@ export const EnvisioningCallDraft = z.object({
   subject_kind: z.enum(["technology", "quantity", "risk", "other"]).default("technology"),
   /** The date by which the call is settled, hit or miss. */
   resolves_by: DayDate,
-  confidence: CallConfidence,
+  probability: CallProbability,
   /** "We'll know because ...": the observable that settles the call. */
   resolution: z.string().min(1).max(400),
   visibility: CallVisibility.default("internal"),

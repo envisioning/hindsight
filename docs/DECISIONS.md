@@ -1035,3 +1035,23 @@ Not covered: Eurasia Group Top Risks (D31 reads each risk as "this occurs"), MIT
 **Cost.** Fewer graded claims for Deloitte and ARK. Long claims drift toward `partial`. A direction claim is an easy hit. The 56 claims were found by reading every contested claim outside the Hype Cycle and by a word search of the agreed ones, so some affected claims are probably missing.
 
 **Overturned by.** Kappa below 0.6 on a wave graded with these rules, or audit findings that one of them misclassifies clear cases.
+
+## D67: Envisioning's calls carry a percentage, and the client hears the result (amends D65)
+
+*Recorded 2026-12-20. Approved by MZ on 2026-12-20.*
+
+**Decision.**
+
+- Each call states how likely the analyst thinks it is, in whole percent from 1 to 99 (`probability`). It replaces `confidence` (low, medium, high). No call had been recorded, so no record changes.
+- A call is one event with a date, stated as an expectation (D66), and names the public source that will settle it. Its verdict is a hit or a miss.
+- The graders do not see the percentage. They grade whether the event happened.
+- When a call has come due and is graded, the client's next briefing shows it under "How our calls turned out", hit or miss, with the original wording, percentage and date.
+- No hit rate and no calibration figure below 20 graded calls (D11).
+
+Visibility does not change (D65): a call stays internal until MZ makes it public.
+
+**Why.** "Medium" cannot be checked. With percentages, enough graded calls show whether the things called 60% likely happened about 60% of the time. A client who hears about the misses can judge the next call.
+
+**Cost.** The analyst must pick a number. Two or three calls per briefing reach 20 slowly.
+
+**Overturned by.** Analysts giving almost every call the same percentage, or clients who do not use it.

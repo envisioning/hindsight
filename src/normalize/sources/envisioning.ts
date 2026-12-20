@@ -158,7 +158,7 @@ export function envisioningCalls(): Bundle {
           claim_type: "forecast" as const,
           direction: "arrive" as const,
           target_date: e.resolves_by,
-          hedge: `confidence ${e.confidence}`,
+          hedge: `${e.probability}% likely`,
           note: fit(`We'll know because: ${e.resolution} Made public ${e.made_public}.`),
           status: "open" as const,
           published: true,

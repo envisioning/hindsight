@@ -26,12 +26,18 @@ A `BriefingCalls` file (`src/schema.ts`). `example.json` is a format sample with
 | `calls[].subject` | What the call is about, as a Hindsight subject would name it (a technology, a market, a rule). |
 | `calls[].subject_kind` | `technology` (default), `quantity`, `risk` or `other`. |
 | `calls[].resolves_by` | The day by which the call is settled, `YYYY-MM-DD`. |
-| `calls[].confidence` | `low`, `medium` or `high`, as the briefing says. |
+| `calls[].probability` | How likely the analyst thinks the call is, in whole percent, 1 to 99, as the briefing says (D67). |
 | `calls[].resolution` | "We'll know because ...": the observable that settles the call. |
 | `calls[].visibility` | `internal` (default) or `public`. |
 | `calls[].made_public` | Required for `public`: the day MZ made the call public. |
 
 The script adds `call_id` (`<briefing id>#<n>`, the call's place in the briefing, never reused) and `recorded` (today).
+
+## What a call must be (D67)
+
+- One event, so its verdict is a hit or a miss. Split a call with two parts into two calls.
+- "Will", with a percentage. Never "could" or "may" (D66).
+- A number where the event has one, a date, and a public source that will settle it and already publishes that measure.
 
 ## Steps for the prospect-brief skill
 
@@ -56,6 +62,8 @@ When `resolves_by` has passed, the call is graded under D20 (two blind graders, 
 
 - Public calls: in this repo, as for every judgment source.
 - Internal calls: with the same scripts, in a scratch folder outside this repo. The coordinating session writes each briefing's "Calls for Hindsight" block to a calls file and runs `node scripts/envisioning-calls/add.mjs <calls file> --private-dir <scratch>`, which writes `<scratch>/envisioning-calls/<briefing id>.json`. The graders write `verdicts-d16-grader<A|B>.json` into `<scratch>/envisioning-calls/`, with the `call_id` as the claim id. Then `HINDSIGHT_RAW_DIR=<scratch> node scripts/agreement-d16.mjs envisioning-calls`, the adjudicator, `HINDSIGHT_RAW_DIR=<scratch> node scripts/audit-sample.mjs envisioning-calls`, the auditor, and `HINDSIGHT_RAW_DIR=<scratch> node scripts/final-d20.mjs envisioning-calls`. The verdicts from `final-d20.json` go back into the briefing's Starlings document under "Hindsight verdicts". Nothing is committed here. If MZ later makes the call public, its verdict files come with it.
+
+After grading, the client hears the result: the next briefing lists every call that came due since the last one under "How our calls turned out", with its wording, percentage and date unchanged, the verdict, and the source that settled it. The list follows the due date and leaves no miss out. No rate or calibration figure below 20 graded calls (D11).
 
 The graders must not see the briefing's other text or Envisioning's view of the outcome, only the call, its date, `resolves_by` and `resolution`.
 

@@ -66,7 +66,7 @@ Hindsight connects to other Envisioning systems only where the product needs it.
 | Research database (Core CMS `technologies`) | One link table, `SubjectTechnologyLink` in `data/links/research.json` (D48). Read-only, published rows, anon key. The research tables do not change. Monthly ratings snapshot (#95) in `data/raw/envisioning-research/`, same key; not graded until MZ approves `docs/proposals/research-ratings-grading.md`. |
 | National Capability Benchmark | Nothing at runtime. `Institution.ncb_id` is an optional note. |
 | Signals | Evidence is copied (URL, date, title). `signal_ref` is an optional note, never a foreign key. |
-| Signals Briefings (Starlings `/work/briefs/`) | Envisioning's own calls (D65). A briefing's calls are internal by default and stay in its Starlings document ("Calls for Hindsight"); they enter `data/raw/envisioning-calls/` only when MZ makes them public, through `scripts/envisioning-calls/add.mjs`. |
+| Signals Briefings (Starlings `/work/briefs/`) | Envisioning's own calls (D65), each with a percentage (D67). A briefing's calls are internal by default and stay in its Starlings document ("Calls for Hindsight"); they enter `data/raw/envisioning-calls/` only when MZ makes them public, through `scripts/envisioning-calls/add.mjs`. |
 
 ## Traps
 

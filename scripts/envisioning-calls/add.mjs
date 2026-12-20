@@ -22,7 +22,7 @@ const DIR = path.join(REPO, "data", "raw", SOURCE);
 
 const INDEX_MD = `# Envisioning's own calls (D65)
 
-The dated calls that Envisioning's Signals Briefings make ("we expect X by a date, confidence medium, and we'll know because Y"), recorded when MZ makes them public and graded like any other forecast (D20) once \`resolves_by\` has passed. Tracked in envisioning/envisioning.com#163 and #126.
+The dated calls that Envisioning's Signals Briefings make ("we expect X by a date, 60% likely, and we'll know because Y"), recorded when MZ makes them public and graded like any other forecast (D20) once \`resolves_by\` has passed. Tracked in envisioning/envisioning.com#163 and #126.
 
 This folder holds public calls only. Internal calls (the default, for example the calls in a sample briefing sent to a prospect) stay in the briefing's internal document until MZ makes them public (D65). \`node scripts/envisioning-calls/add.mjs --check\` fails on an internal call here.
 
@@ -32,7 +32,7 @@ One file per month, \`<YYYY-MM>.json\` (\`EnvisioningCallsFile\` in \`src/schema
 
 ## Shape
 
-Each entry: \`call_id\` (\`<briefing id>#<n>\`, never reused), \`briefing\` (\`id\`, \`title\`, \`date\`, optional \`url\` and \`analyst\`), \`call\`, \`subject\`, \`subject_kind\`, \`resolves_by\`, \`confidence\` (low, medium, high), \`resolution\` (what settles the call), \`visibility\` (\`public\`), \`made_public\`, \`recorded\`.
+Each entry: \`call_id\` (\`<briefing id>#<n>\`, never reused), \`briefing\` (\`id\`, \`title\`, \`date\`, optional \`url\` and \`analyst\`), \`call\`, \`subject\`, \`subject_kind\`, \`resolves_by\`, \`probability\` (1 to 99, in percent, D67), \`resolution\` (what settles the call), \`visibility\` (\`public\`), \`made_public\`, \`recorded\`.
 `;
 
 const fail = (msg) => {
