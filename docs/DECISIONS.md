@@ -1055,3 +1055,15 @@ Visibility does not change (D65): a call stays internal until MZ makes it public
 **Cost.** The analyst must pick a number. Two or three calls per briefing reach 20 slowly.
 
 **Overturned by.** Analysts giving almost every call the same percentage, or clients who do not use it.
+
+## D68: Grade a sample from Ask HN as one community (amends D35)
+
+*2026-12-20. Approved by MZ.*
+
+Hacker News readers make forecasts in annual discussions. We can check a statement against an outcome without assigning a record to the person who wrote it. Keep the ungraded capture in crowd-baseline. Copy selected forecasts into hacker-news, one edition per discussion. Link to the comment and retain its date. Never store handles, group by author or publish a personal rate. Other D35 sources stay unchanged.
+
+Select one forecast per top-level comment at most. Require a closed deadline and a concrete event, threshold or state that a public record could settle. Read the original comment for scope and timing. Exclude opinions, wishes and vague trends. Keep opposite forecasts about the same event. Do not select by votes, popularity or whether the forecast came true. Freeze the selection before the two graders compare outcomes. Keep candidates without adequate evidence visible in the review record and outside the rate.
+
+Apply D16, D66 and D20. An event must occur in the named period. A deadline must be met by that date. No grace year. A partial requires a material part to hold by the deadline. The numerator counts hits. The denominator counts hits, partials and misses, with one vote per graded forecast. Use the D11 minimum and D28 interval. Annual counts below the minimum carry no annual rate.
+
+The sample favors early comments and specific forecasts. A discussion with more graded forecasts contributes more to the pooled result. Several comments can depend on the same event. The interval does not account for that dependence or selection. The result estimates neither a majority view nor the accuracy of all readers. A poll or a prospectively sampled set of independent events would answer a different question.

@@ -1,6 +1,6 @@
 # Crowd forecasting baseline (Metaculus, Good Judgment Open, Long Bets, Hacker News): collected editions
 
-Claim type: `forecast`. Not graded by Hindsight: a calibration baseline (issue #36). No `src/normalize` adapter: nothing here becomes a claim, a verdict, an institution or a publisher page. Long Bets enters only as comparison data (D35); no predictor or challenger is named or rated.
+Claim type: `forecast`. This folder holds the ungraded capture. Hindsight grades a [selection of Ask HN forecasts](../hacker-news/INDEX.md) as one community under D68. No contributor gets an individual rate. Long Bets enters only as comparison data (D35); no predictor or challenger is named or rated.
 
 | File | Platform | Entries | Checked |
 |---|---|---|---|

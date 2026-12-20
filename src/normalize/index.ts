@@ -34,7 +34,7 @@ import { cboProjections, ecbProjections, fedSep, obrForecasts, oecdOutlook, worl
 import { bcbFocus, bnefEvo, bpEnergyOutlook, eiaAeo, ieaWeo, imfWeo } from "./sources/numeric.ts";
 import { SubjectResolver } from "./subjects.ts";
 import { a16zBigIdeas, accentureTechVision, deloitteTechTrends, ftsgTechTrends, ipccPathways, mckinseyTechTrends, nicGlobalTrends, shellScenarios, trendwatching } from "./sources/tier3.ts";
-import { economistWorldAhead, eurasiaTopRisks, kurzweil, pewElonImagining } from "./sources/tier2.ts";
+import { economistWorldAhead, eurasiaTopRisks, hackerNews, kurzweil, pewElonImagining } from "./sources/tier2.ts";
 import { origins } from "./sources/origins.ts";
 
 type ClaimRow = Claim & { edition: string };
@@ -68,6 +68,7 @@ const ADAPTERS: Record<string, () => Bundle> = {
   "bp-energy-outlook": bpEnergyOutlook,
   "eurasia-top-risks": eurasiaTopRisks,
   "economist-world-ahead": economistWorldAhead,
+  "hacker-news": hackerNews,
   kurzweil,
   "pew-elon-imagining": pewElonImagining,
   "mckinsey-tech-trends": mckinseyTechTrends,
