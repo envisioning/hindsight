@@ -1067,3 +1067,13 @@ Select one forecast per top-level comment at most. Require a closed deadline and
 Apply D16, D66 and D20. An event must occur in the named period. A deadline must be met by that date. No grace year. A partial requires a material part to hold by the deadline. The numerator counts hits. The denominator counts hits, partials and misses, with one vote per graded forecast. Use the D11 minimum and D28 interval. Annual counts below the minimum carry no annual rate.
 
 The sample favors early comments and specific forecasts. A discussion with more graded forecasts contributes more to the pooled result. Several comments can depend on the same event. The interval does not account for that dependence or selection. The result estimates neither a majority view nor the accuracy of all readers. A poll or a prospectively sampled set of independent events would answer a different question.
+
+## D69: Separate the linked Ask HN threads from other discussions (amends D68)
+
+*2026-12-21. Approved by MZ.*
+
+Keep the [annual list](https://news.ycombinator.com/item?id=50977627) as the reference set. Classify by thread ID, even where the list mislabels a year. Other annual threads and other dated HN discussions form the supplemental set. Readers can compare the two sets separately. We sought at least ten graded forecasts per edition across the two sets, with an emphasis on technology. This changes the mix of subjects and the weight of each year.
+
+A single comment may make several independent forecasts. Count each distinct outcome once within a comment. Keep related qualifications together under D66. Preserve the comment URL as the first key and append a permanent part number for subsequent forecasts. Never renumber earlier rows. Keep opposite views. D68 still governs evidence, deadlines, pooled counts and anonymity. Use the discussion year for annual lists and the deadline year for ordinary comments. Use the posting date to resolve relative dates.
+
+Mark product releases, hardware, software, adoption and engineering milestones as technology. Count financial results, acquisitions, prices, leadership and other events separately even when a technology company is involved. Technology spans both samples. Do not add it to their sum. The selection favors specific products and deadlines. Repeated topics and multiple statements from a comment limit how far we can generalize.

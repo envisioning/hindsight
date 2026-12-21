@@ -1,40 +1,41 @@
 {
  "rule": "D16",
  "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
- "kappa": 1,
- "n": 87,
+ "kappa": 0.9676,
+ "n": 179,
  "counts": {
-  "miss": 54,
-  "partial": 1,
-  "hit": 31,
+  "miss": 98,
+  "partial": 5,
+  "hit": 75,
   "ungradable": 1
  },
  "hit_rate": {
-  "hits": 31,
-  "of_graded_hit_partial_miss": 86,
-  "rate": 0.3605,
+  "hits": 75,
+  "of_graded_hit_partial_miss": 178,
+  "rate": 0.4213,
   "wilson95": [
-   0.267,
-   0.466
+   0.351,
+   0.495
   ],
   "audit_adjusted95": [
-   0.255,
-   0.478
+   0.336,
+   0.51
   ]
  },
- "hit_or_partial_rate": 0.3721,
- "adjudicated": 0,
+ "hit_or_partial_rate": 0.4494,
+ "adjudicated": 3,
  "audit": {
-  "sample": 86,
-  "audited": 86,
-  "confirmed": 85,
-  "corrected": 1,
+  "sample": 136,
+  "audited": 136,
+  "confirmed": 134,
+  "corrected": 2,
   "contested": 0,
   "waves": [
    "w1",
-   "w2"
+   "w2",
+   "w3"
   ],
-  "error_rate": 0.012
+  "error_rate": 0.015
  },
  "verdicts": [
   {
@@ -55,6 +56,46 @@
   {
    "id": "hacker-news-2010-004",
    "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-007",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-011",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2010-012",
+   "verdict": "hit",
    "status": "audited"
   },
   {
@@ -85,6 +126,31 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2011-006",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2011-007",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2011-008",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2011-009",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2011-010",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2012-001",
    "verdict": "hit",
    "status": "audited"
@@ -110,9 +176,92 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2012-006",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2012-007",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2012-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2012-009",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2012-010",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2012-011",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2013-001",
    "verdict": "hit",
    "status": "audited"
+  },
+  {
+   "id": "hacker-news-2013-002",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-003",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-004",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The 60 daily closes averaged $28.26. Even $21 fell 25.7% short, outside D16’s partial threshold. Grader B used only the last day and grader A singled out January. Neither measures the full period."
+  },
+  {
+   "id": "hacker-news-2013-005",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-006",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-007",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-009",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-010",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2013-011",
+   "verdict": "hit",
+   "status": "agreed"
   },
   {
    "id": "hacker-news-2014-001",
@@ -146,6 +295,26 @@
   },
   {
    "id": "hacker-news-2014-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2014-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2014-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2014-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2014-011",
    "verdict": "miss",
    "status": "audited"
   },
@@ -195,6 +364,19 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2015-011",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "Grader A overlooked a material part of the shutdown. Developers lost write access in August 2015. Existing projects remained readable through year-end. The January 2016 closure earns no credit."
+  },
+  {
+   "id": "hacker-news-2015-012",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2016-001",
    "verdict": "miss",
    "status": "audited"
@@ -220,6 +402,41 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2016-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-011",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2016-012",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
    "id": "hacker-news-2017-001",
    "verdict": "miss",
    "status": "audited"
@@ -232,6 +449,46 @@
   {
    "id": "hacker-news-2017-003",
    "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2017-004",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2017-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2017-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2017-007",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2017-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2017-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2017-010",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2017-011",
+   "verdict": "miss",
    "status": "audited"
   },
   {
@@ -260,7 +517,92 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2018-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2018-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2018-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2018-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2018-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2018-011",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2019-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-011",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2019-012",
    "verdict": "hit",
    "status": "audited"
   },
@@ -283,6 +625,43 @@
    "id": "hacker-news-2020-004",
    "verdict": "hit",
    "status": "audited"
+  },
+  {
+   "id": "hacker-news-2020-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2020-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2020-007",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2020-008",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2020-009",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2020-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2020-011",
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "hit",
+   "reason": "The original comment places the mat after a Watch update to share iPhone charging technology. MagSafe Duo shipped in 2020 but Apple’s guide still requires a dedicated Watch connector, so only the dual charging mat arrived."
   },
   {
    "id": "hacker-news-2021-001",
@@ -330,6 +709,16 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2021-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2021-011",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
    "id": "hacker-news-2022-001",
    "verdict": "miss",
    "status": "audited"
@@ -362,6 +751,29 @@
   {
    "id": "hacker-news-2022-007",
    "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2022-008",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2022-009",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2022-010",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "miss",
+   "reason": "The US iPhone 14 dropped the SIM tray and kept Lightning. Grader B treated two independent hardware changes as one test. Under D66 one succeeded and one failed."
+  },
+  {
+   "id": "hacker-news-2022-011",
+   "verdict": "miss",
    "status": "audited"
   },
   {
@@ -400,6 +812,26 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2023-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2023-009",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2023-010",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2023-011",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2024-001",
    "verdict": "miss",
    "status": "audited"
@@ -435,6 +867,26 @@
    "status": "audited"
   },
   {
+   "id": "hacker-news-2024-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2024-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2024-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "hacker-news-2024-011",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
    "id": "hacker-news-2025-001",
    "verdict": "hit",
    "status": "audited"
@@ -468,6 +920,26 @@
    "id": "hacker-news-2025-007",
    "verdict": "miss",
    "status": "audited"
+  },
+  {
+   "id": "hacker-news-2025-008",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2025-009",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2025-010",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "hacker-news-2025-011",
+   "verdict": "miss",
+   "status": "agreed"
   }
  ]
 }

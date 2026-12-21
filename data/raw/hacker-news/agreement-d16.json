@@ -4,10 +4,10 @@
   "A",
   "B"
  ],
- "n": 87,
- "agree": 87,
- "raw_agreement": 1,
- "kappa": 1,
+ "n": 179,
+ "agree": 176,
+ "raw_agreement": 0.9832,
+ "kappa": 0.9676,
  "passes_d11": true,
  "waves": {
   "w1": {
@@ -21,32 +21,38 @@
    "agree": 44,
    "kappa": 1,
    "passes_d11": true
+  },
+  "w3": {
+   "n": 92,
+   "agree": 89,
+   "kappa": 0.938,
+   "passes_d11": true
   }
  },
  "graderA": {
-  "hit": 32,
-  "partial": 1,
-  "miss": 53,
+  "hit": 77,
+  "partial": 3,
+  "miss": 98,
   "ungradable": 1
  },
  "graderB": {
-  "hit": 32,
-  "partial": 1,
-  "miss": 53,
+  "hit": 77,
+  "partial": 4,
+  "miss": 97,
   "ungradable": 1
  },
  "agreed": {
-  "hit": 32,
-  "partial": 1,
-  "miss": 53,
+  "hit": 77,
+  "partial": 2,
+  "miss": 96,
   "ungradable": 1
  },
  "hit_rate_agreed": {
-  "hits": 32,
-  "of_graded_hit_partial_miss": 86,
+  "hits": 77,
+  "of_graded_hit_partial_miss": 175,
   "wilson95": [
-   0.277,
-   0.478
+   0.369,
+   0.514
   ],
   "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
  },
@@ -316,6 +322,540 @@
    "wave": "w2"
   },
   {
+   "id": "hacker-news-2010-005",
+   "label": "Steve Jobs leaves his leadership position at Apple by the end of the decade.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-006",
+   "label": "Twitter becomes profitable by the end of the decade.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-007",
+   "label": "Internet Explorer loses browser market share but remains available at decade's end.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-008",
+   "label": "Apple's 2010 iPhone changes the 480 by 320 display resolution.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-009",
+   "label": "Apple announces a tablet in early 2010.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-010",
+   "label": "Apple announces its tablet at CES 2010.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-011",
+   "label": "Microsoft offers both desktop and web versions of Office in 2010.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2010-012",
+   "label": "Visual Studio 2010 includes F#.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2011-006",
+   "label": "Yahoo shuts down Flickr.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2011-007",
+   "label": "Digg shuts down.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2011-008",
+   "label": "Facebook goes public in 2011.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2011-009",
+   "label": "Verizon gets the iPhone 4 in 2011.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2011-010",
+   "label": "Google neither kills Chrome OS nor merges it with Android in the year after 2010-12-14.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-006",
+   "label": "Google folds Chrome OS into Android.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-007",
+   "label": "Stephen Elop leaves Nokia.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-008",
+   "label": "Facebook goes public.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-009",
+   "label": "Groupon files for bankruptcy.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-010",
+   "label": "Nintendo reports an annual loss.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2012-011",
+   "label": "Apple introduces a Retina display iPad by 2012.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-002",
+   "label": "Apple holds between a quarter and a third of the tablet market at year-end.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-003",
+   "label": "Samsung leads smartphone sales by spring 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-005",
+   "label": "Facebook takes over at least a substantial part of Yahoo by the end of 2013.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-006",
+   "label": "jQuery 2.0 ships in early 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-007",
+   "label": "Firefox 18 is the first major Firefox release of 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-008",
+   "label": "Python 2.6 reaches end of life in October 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-009",
+   "label": "The new Mac Pro arrives only at the end of 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-010",
+   "label": "Mozilla launches Firefox OS with Telefónica in Brazil.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2013-011",
+   "label": "Mobile device shipments exceed desktop computer shipments by about 2013.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2014-008",
+   "label": "Apple ships no new product category in 2014.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2014-009",
+   "label": "Google announces support for Go on Android.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2014-010",
+   "label": "Google publicly announces a self-driving vehicle development in 2014.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2014-011",
+   "label": "Facebook releases another phone.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2015-012",
+   "label": "Internet Explorer switches to an open-source rendering engine.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-006",
+   "label": "A buyer acquires DigitalOcean.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-007",
+   "label": "Google Fiber acquires Cincinnati Bell.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-008",
+   "label": "Firefox incorporates Tor Browser into private browsing mode.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-009",
+   "label": "Facebook acquires Snapchat after its IPO.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-010",
+   "label": "ARM laptops running Linux or Android reach consumers in 2016.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-011",
+   "label": "Microsoft makes a single Windows phone model for Continuum users.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2016-012",
+   "label": "Apple enables ad blocking by default in a minor iOS update.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-004",
+   "label": "Apple updates the iMac.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-005",
+   "label": "Apple updates the Mac mini.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-006",
+   "label": "Apple bundles USB-C to Lightning cables with iPhones within a year of 2016-10-29.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-007",
+   "label": "Apple moves to TSMC's 10 nm FinFET process in 2017.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-008",
+   "label": "Apple releases an iPhone with an OLED display.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-009",
+   "label": "An OLED iPhone brings a system dark theme to iOS in 2017.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-010",
+   "label": "The next macOS version introduces a new file system.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2017-011",
+   "label": "Apple introduces a ceramic iPhone Edition in March 2017.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-006",
+   "label": "Windows revenue falls below 5% of Microsoft revenue.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-007",
+   "label": "Facebook partners with a cryptocurrency provider to launch mobile payments.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-008",
+   "label": "Apple releases its own external monitor.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-009",
+   "label": "Apple releases a redesigned Mac Pro in 2018.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-010",
+   "label": "NASA conducts the first SLS test flight in 2018.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2018-011",
+   "label": "Apple supports the iPhone 5s through September 2018.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-002",
+   "label": "Apple releases its redesigned Mac Pro in 2019.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-003",
+   "label": "Adobe brings Photoshop to iPad in 2019.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-004",
+   "label": "Apple launches the platform known as Marzipan for bringing iOS apps to Mac.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-005",
+   "label": "Apple launches an iPhone XR Mini.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-006",
+   "label": "Apple moves macOS to ARM in 2019.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-007",
+   "label": "Facebook announces that WhatsApp will drop default end-to-end encryption.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-008",
+   "label": "React 17 ships in 2019.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-009",
+   "label": "Microsoft ships a new HoloLens model.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-010",
+   "label": "The 2019 iPhones cannot maintain a call on one SIM while using LTE on the other.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-011",
+   "label": "Porsche releases an electric car in 2019.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2019-012",
+   "label": "The 2019 Nissan Leaf offers a bigger battery.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-005",
+   "label": "Google changes its top leadership by 2022.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-006",
+   "label": "Apple reenters social networking through iMessage in 2023.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-007",
+   "label": "Apple ships ARM-based MacBooks in 2020.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-008",
+   "label": "Apple skips 5G in 2020.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-009",
+   "label": "Apple reaches one billion active iPhone users in 2020.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-010",
+   "label": "NASA does not launch SLS in 2020.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2020-011",
+   "label": "Apple brings back an AirPower-like mat in late 2019 or 2020 after Apple Watch adopts the same wireless charging technology as iPhone.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2021-010",
+   "label": "Apple releases a foldable iPhone.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2021-011",
+   "label": "Microsoft buys Steam.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2022-008",
+   "label": "Google buys TikTok.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2022-009",
+   "label": "Nvidia announces the GeForce RTX 40 series.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2022-011",
+   "label": "Peloton merges with another company or gets acquired.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2023-008",
+   "label": "The iPhone 15 uses USB-C.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2023-009",
+   "label": "Nintendo announces a new console compatible with Switch games.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2023-010",
+   "label": "GPT-4 launches.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2023-011",
+   "label": "SpaceX recovers the first stage on Starship's first launch.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2024-008",
+   "label": "Nintendo unveils the successor to the Switch.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2024-009",
+   "label": "Reddit changes its name.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2024-010",
+   "label": "OpenAI releases its first open model in 2024.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2024-011",
+   "label": "Renewables supply a larger share of global electricity than in 2023.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2025-008",
+   "label": "SpaceX delivers a payload to orbit with Starship and catches both stages.",
+   "verdict": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2025-009",
+   "label": "Microsoft releases a version of Minecraft with AI-enabled nonplayer characters.",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2025-010",
+   "label": "Apple and Disney merge.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2025-011",
+   "label": "Linux stays below 2% of the PC market.",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
    "id": "hacker-news-2011-001",
    "label": "Apple adds a camera and FaceTime to the iPad.",
    "verdict": "hit",
@@ -576,5 +1116,27 @@
    "wave": "w1"
   }
  ],
- "contested": []
+ "contested": [
+  {
+   "id": "hacker-news-2013-004",
+   "label": "Facebook shares settle between $15 and $21 around December 2012 to February 2013.",
+   "graderA": "miss",
+   "graderB": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2015-011",
+   "label": "Google Code shuts down in 2015.",
+   "graderA": "miss",
+   "graderB": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "hacker-news-2022-010",
+   "label": "Apple releases a portless iPhone without a SIM slot or Lightning connector.",
+   "graderA": "partial",
+   "graderB": "miss",
+   "wave": "w3"
+  }
+ ]
 }
