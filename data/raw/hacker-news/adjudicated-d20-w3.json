@@ -1,0 +1,66 @@
+{
+ "rule": "D16",
+ "role": "adjudicator (D20)",
+ "verdicts": [
+  {
+   "id": "hacker-news-2013-004",
+   "graderA": "miss",
+   "graderB": "partial",
+   "verdict": "miss",
+   "reading": "Compare the $15 to $21 band with the mean daily close from December 2012 through February 2013.",
+   "reason": "The 60 daily closes averaged $28.26. Even $21 fell 25.7% short, outside D16’s partial threshold. Grader B used only the last day and grader A singled out January. Neither measures the full period.",
+   "evidence": [
+    {
+     "url": "https://www.statmuse.com/money/ask/meta-stock-price-in-december-2012",
+     "title": "StatMuse Money, December 2012 Facebook prices",
+     "date": "2026-12-21",
+     "shows": "20 daily closes ending at $26.35."
+    },
+    {
+     "url": "https://www.statmuse.com/money/ask/meta-stock-price-in-january-2013",
+     "title": "StatMuse Money, January 2013 Facebook prices",
+     "date": "2026-12-21",
+     "shows": "21 daily closes ending at $30.66."
+    },
+    {
+     "url": "https://www.statmuse.com/money/ask/price-of-meta-stock-feb-2013",
+     "title": "StatMuse Money, February 2013 Facebook prices",
+     "date": "2026-12-21",
+     "shows": "19 daily closes ending at $26.97."
+    }
+   ]
+  },
+  {
+   "id": "hacker-news-2015-011",
+   "graderA": "miss",
+   "graderB": "partial",
+   "verdict": "partial",
+   "reading": "Google Code ends active development and closes project hosting in 2015.",
+   "reason": "Grader A overlooked a material part of the shutdown. Developers lost write access in August 2015. Existing projects remained readable through year-end. The January 2016 closure earns no credit.",
+   "evidence": [
+    {
+     "url": "https://opensource.googleblog.com/2015/03/farewell-to-google-code.html",
+     "title": "Bidding farewell to Google Code",
+     "date": "2026-12-21",
+     "shows": "Google scheduled read-only access for 2015-08-24 and closure for 2016-01-25."
+    }
+   ]
+  },
+  {
+   "id": "hacker-news-2022-010",
+   "graderA": "partial",
+   "graderB": "miss",
+   "verdict": "partial",
+   "reading": "Apple ships an iPhone in 2022 that removes both the SIM tray and Lightning connector.",
+   "reason": "The US iPhone 14 dropped the SIM tray and kept Lightning. Grader B treated two independent hardware changes as one test. Under D66 one succeeded and one failed.",
+   "evidence": [
+    {
+     "url": "https://support.apple.com/en-us/111850",
+     "title": "iPhone 14 - Tech Specs - Apple Support",
+     "date": "2026-12-21",
+     "shows": "Apple lists Lightning and limits the SIM tray to models sold outside the US."
+    }
+   ]
+  }
+ ]
+}

@@ -238,32 +238,39 @@ export function pewElonImagining(): Bundle {
   return b;
 }
 
-// D68. Each discussion is an edition. A comment can supply only one forecast.
+// D69. Keep the original URL key for the first forecast in each comment.
 export function hackerNews(): Bundle {
   const source = "hacker-news";
   const b: Bundle = {
     source: { id: source, publisher_id: source, series: "Ask HN forecast sample", url: "https://news.ycombinator.com/ask" },
     institution: { id: source, name: "Hacker News", kind: "community" },
     editions: [], drafts: [], skipped: {},
-    keyRule: "permanent comment URL",
+    keyRule: "permanent comment URL, then #part-N for additional forecasts",
   };
   const seen = new Set<string>();
+  const statements = new Set<string>();
   for (const f of editionFiles(source)) {
     const d = readJson(join(RAW, source, f));
     b.editions.push(edRow(source, d));
     (d.entries as Raw[]).forEach((e, i) => {
-      const key = String(e.source_url);
-      if (!/^https:\/\/news\.ycombinator\.com\/item\?id=\d+$/.test(key) || seen.has(key)) {
+      const url = String(e.source_url);
+      const key = e.part === 1 ? url : `${url}#part-${e.part}`;
+      const statement = `${url}|${quoteKey(String(e.claim))}`;
+      if (!/^https:\/\/news\.ycombinator\.com\/item\?id=\d+$/.test(url) || seen.has(key)
+        || !Number.isSafeInteger(e.part) || e.part < 1 || (e.part > 1 && !seen.has(url))
+        || statements.has(statement) || !Array.isArray(d.sources) || !d.sources.includes(e.thread_url)
+        || !["annual", "supplemental"].includes(e.sample) || !["technology", "other"].includes(e.domain)) {
         throw new Error(`Invalid or repeated Ask HN comment in ${f}: ${key}`);
       }
       seen.add(key);
+      statements.add(statement);
       b.drafts.push({
         key, index: i + 1, edition: String(d.edition),
         labels: [{ label: String(e.subject), kind: "other" }],
         quantityIds: [],
         claim: {
           statement: String(e.claim), statement_generated: true,
-          position: `${e.published} ${key}`, claim_type: "forecast",
+          position: `${e.published} ${url}${e.part > 1 ? " part " + e.part : ""}`, claim_type: "forecast",
           target_date: year(e.target_year), status: "open", published: true,
         },
       });

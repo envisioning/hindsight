@@ -10,7 +10,7 @@ Hindsight is made by [Envisioning](https://www.envisioning.com).
 
 Latest dataset release: `hindsight-2026.2` (2 October 2026). It holds 28,306 dated claims from 36 sources (consultancies, analysts, central banks, international bodies, trend reports, scenario sets, and Envisioning's own posters from 2011 to 2014), with every published verdict, every numeric grade, and a validation table that gives the sample sizes, grader agreement, audit results and intervals behind each rate. The files are in `data/out` (JSON, CSV, JSON Schemas, `datapackage.json`). The site is at [envisioning.com/hindsight](https://www.envisioning.com/hindsight).
 
-The [Ask HN sample](data/raw/hacker-news/INDEX.md) checks dated forecasts from Hacker News discussions. Each comment contributes at most one forecast. We report the sample together and keep individual commenters anonymous.
+The [Ask HN sample](data/raw/hacker-news/INDEX.md) checks dated forecasts from Hacker News discussions. We separate the linked annual threads from other discussions and count independent forecasts within each comment. We publish no scores for individual readers.
 
 ## How claims are graded
 
