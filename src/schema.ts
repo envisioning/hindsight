@@ -295,6 +295,22 @@ export const LinksByTechnology = z.object({
   ),
 });
 
+/** `data/links/by-node.json` (canonical node to linked forecast counts, #119 part 3), written by `pnpm links`. Core's readiness history reads it to pick high-demand nodes. */
+export const LinksByNode = z.object({
+  rule: z.literal("D48"),
+  links_as_of: z.string().datetime().nullable(),
+  /** Keyed by canonical node id. Only nodes with at least one linked forecast. */
+  nodes: z.record(
+    z.string().uuid(),
+    z.object({
+      /** Distinct linked forecast subjects. */
+      subjects: z.number().int().min(1),
+      /** Distinct published claims about those subjects. */
+      claims: z.number().int().min(0),
+    }),
+  ),
+});
+
 /** `data/links/by-subject.json` (forecast to technology), written by `pnpm links`. */
 export const LinksBySubject = z.object({
   rule: z.literal("D48"),
@@ -1134,6 +1150,7 @@ export type LinkRecheckRecord = z.infer<typeof LinkRecheckRecord>;
 export type LinkRecheckFile = z.infer<typeof LinkRecheckFile>;
 export type LinkedClaim = z.infer<typeof LinkedClaim>;
 export type LinksByTechnology = z.infer<typeof LinksByTechnology>;
+export type LinksByNode = z.infer<typeof LinksByNode>;
 export type LinksBySubject = z.infer<typeof LinksBySubject>;
 export type NumericRule = z.infer<typeof NumericRule>;
 export type PublishedVerdict = z.infer<typeof PublishedVerdict>;
