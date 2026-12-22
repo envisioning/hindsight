@@ -4,13 +4,13 @@
 // overridden by a later agent row; active rows only), data/links/technologies-snapshot.json (titles),
 // data/normalized (subjects, published claims except fiction depictions (D57), editions, sources, institutions) and the published
 // verdicts (data/raw/<source>/final-d20.json, final-d33.json, data/graded/numeric/<source>.json).
-// Writes data/links/by-technology.json (technology -> forecasts) and data/links/by-subject.json
-// (forecast -> technology). Deterministic: the same inputs give byte-identical files.
+// Writes data/links/by-technology.json (technology -> forecasts), data/links/by-subject.json
+// (forecast -> technology) and data/links/by-node.json (canonical node -> counts, #119). Deterministic: the same inputs give byte-identical files.
 // --check: exit 1 if the committed files differ from what would be written.
 // Run after `pnpm normalize`, grading and `final.mjs`; then `git add data/links` and `pnpm manifest`.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { LinkedClaim, LinksBySubject, LinksByTechnology } from "../../src/schema.ts";
+import { LinkedClaim, LinksByNode, LinksBySubject, LinksByTechnology } from "../../src/schema.ts";
 import { LINKS, NORMALIZED, REPO, exists, readJson } from "./lib.mjs";
 
 const check = process.argv.includes("--check");
@@ -173,7 +173,21 @@ for (const sid of [...subjectGroups.keys()].sort()) {
 }
 const bySubject = LinksBySubject.parse({ rule: "D48", links_as_of: linksAsOf, subjects: bySubjectEntries });
 
+// 6. by-node.json: linked forecast subjects and claims per canonical node (#119 part 3).
+const nodeAcc = new Map();
+for (const l of shown) {
+	if (!l.canonical_id) continue;
+	const a = nodeAcc.get(l.canonical_id) ?? { subjects: new Set(), claims: new Set() };
+	a.subjects.add(l.subject_id);
+	for (const c of claimsBySubject.get(l.subject_id) ?? []) a.claims.add(c.id);
+	nodeAcc.set(l.canonical_id, a);
+}
+const nodes = {};
+for (const id of [...nodeAcc.keys()].sort()) nodes[id] = { subjects: nodeAcc.get(id).subjects.size, claims: nodeAcc.get(id).claims.size };
+const byNode = LinksByNode.parse({ rule: "D48", links_as_of: linksAsOf, nodes });
+
 const out = [
+	["by-node.json", byNode],
 	["by-technology.json", byTechnology],
 	["by-subject.json", bySubject],
 ];
@@ -205,6 +219,7 @@ console.log(
 		technologies: Object.keys(technologies).length,
 		with_claims: Object.values(technologies).filter((t) => t.claims.count).length,
 		subjects: Object.keys(bySubjectEntries).length,
+		nodes: Object.keys(nodes).length,
 		claim_mentions: claimTotal,
 		unknown_verdicts: unknownVerdicts,
 	}),
