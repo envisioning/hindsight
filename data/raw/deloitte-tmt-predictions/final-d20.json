@@ -1,30 +1,30 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.7345,
  "n": 450,
  "counts": {
-  "hit": 154,
-  "miss": 35,
-  "partial": 30,
-  "unfalsifiable": 25,
-  "contested": 7,
-  "ungradable": 199
+  "hit": 152,
+  "miss": 30,
+  "partial": 31,
+  "unfalsifiable": 26,
+  "contested": 9,
+  "ungradable": 202
  },
  "hit_rate": {
-  "hits": 154,
-  "of_graded_hit_partial_miss": 219,
-  "rate": 0.7032,
+  "hits": 152,
+  "of_graded_hit_partial_miss": 213,
+  "rate": 0.7136,
   "wilson95": [
-   0.64,
-   0.76
+   0.65,
+   0.77
   ],
   "audit_adjusted95": [
-   0.594,
-   0.806
+   0.642,
+   0.778
   ]
  },
- "hit_or_partial_rate": 0.8402,
+ "hit_or_partial_rate": 0.8592,
  "adjudicated": 57,
  "rechecked": 71,
  "recheck_passes": [
@@ -33,32 +33,39 @@
   "adjudicated-d20-pass3.json"
  ],
  "audit": {
-  "sample": 107,
-  "audited": 107,
-  "confirmed": 99,
-  "corrected": 1,
-  "contested": 7,
+  "sample": 220,
+  "audited": 220,
+  "confirmed": 201,
+  "corrected": 10,
+  "contested": 9,
   "waves": [
    "w1",
    "w2",
    "w3"
   ],
-  "error_rate": 0.075,
-  "unaudited_share": 0.607
+  "error_rate": 0.086,
+  "full": {
+   "audited": 113,
+   "confirmed": 102,
+   "corrected": 9,
+   "contested": 2
+  },
+  "unaudited_share": 0.094
  },
  "verdicts": [
   {
    "id": "deloitte-tmt-predictions-2002-001",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "A measure exists, so not ungradable: enterprise mobile e-mail is counted by RIM's BlackBerry subscriber series and mobile data use by Ofcom. BlackBerry subscribers doubled each year (534,000 FY2003, 1.07m FY2004, 2.51m FY2005), so business take-up did accelerate, but business mobile data stayed a small share in 2004: non-SMS data was 2% of UK mobile retail revenue. Measurable but below mainstream by the placed year; routine business use came 3 to 5 years later. Grader A's partial stands."
+   "reason": "No source gives the share of organisations using mobile applications: the UK figure (non-SMS data 2% of mobile revenue) and BlackBerry subscriber counts are not that share. D66 rule 2 gives ungradable where no measure of the share exists, and partial needs a shown share of at least 5%.",
+   "was": "partial"
   },
   {
    "id": "deloitte-tmt-predictions-2002-003",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2002-004",
@@ -86,7 +93,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "The sentence is framed as what users 'must be prepared' to accept, but the chapter's headline 'Swap privacy for security' is a forecast that the swap happens, and it has a dated observable: the EU ePrivacy Directive 2002/58/EC (adopted July 2002) obliges providers to erase traffic data unless Article 15(1) conditions apply, which let member states require retention for security and crime purposes; retention was later made mandatory by the Data Retention Directive (2006), which amends 2002/58. The swap was written into law in the target year. Grader B's normative-only reading ignores the headline. Low-medium confidence: the claim is soft."
+   "reason": "The sentence is framed as what users 'must be prepared' to accept, but the chapter's headline 'Swap privacy for security' is a forecast that the swap happens, and it has a dated observable: the EU ePrivacy Directive 2002/58/EC (adopted July 2002) obliges providers to erase traffic data unless Article 15(1) conditions apply, which let member states require retention for security and crime purposes; retention was later made mandatory by the Data Retention Directive (2006), which amends 2002/58. The swap was written into law in the target year. Grader B's normative-only reading ignores the headline. Low-medium confidence: the claim is soft.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2002-009",
@@ -100,8 +108,10 @@
   },
   {
    "id": "deloitte-tmt-predictions-2003-004",
-   "verdict": "partial",
-   "status": "agreed"
+   "verdict": "ungradable",
+   "status": "corrected",
+   "was": "partial",
+   "reason": "SMS continuing to flourish is status quo and earns no credit under D66 rule 1; the forecast change, growth driven more by business than consumer use, has no public measure in either grader's evidence. Nothing creditable is left to grade."
   },
   {
    "id": "deloitte-tmt-predictions-2003-005",
@@ -109,17 +119,18 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The claim is a revival, not mainstream status. The revival happened: Vodafone live! (colour-handset portal, launched October 2002) had 1 million customers by April 2003 and 1.5 million by May 2003, and WAP 'made a stronger resurgence' in 2003-2004 with Vodafone live! and T-Mobile T-Zones. Grader A's Ofcom evidence (mobile internet 'relatively insignificant' in 2004) shows WAP stayed small, which tests a claim of significance that Deloitte did not make. Hit."
+   "reason": "The claim is a revival, not mainstream status. The revival happened: Vodafone live! (colour-handset portal, launched October 2002) had 1 million customers by April 2003 and 1.5 million by May 2003, and WAP 'made a stronger resurgence' in 2003-2004 with Vodafone live! and T-Mobile T-Zones. Grader A's Ofcom evidence (mobile internet 'relatively insignificant' in 2004) shows WAP stayed small, which tests a claim of significance that Deloitte did not make. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2003-006",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2003-007",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2003-010",
@@ -127,7 +138,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "Gradable under D23 (same quantity, stricter definition): the EU e-Business W@tch survey, reporting period November 2003 (DE, ES, FR, IT, UK, nine sectors), measures firms whose staff can reach the company system remotely via wireless devices such as mobile phones or PDAs: 4% of enterprises (10% by employment); even firms of 250+ employees in business services only 18%; any remote access 16% of enterprises. Trials not counted as deployment cannot plausibly close a gap from 4-10% to ~67%, so the D16 numeric rule (within 25%) fails by a wide margin. Grader B's ungradable is rejected: the measure differs only in excluding trials, which D23 allows with the difference stated. The 'disappoints' framing held, but it presupposes the two-thirds trial base, which did not occur."
+   "reason": "Gradable under D23 (same quantity, stricter definition): the EU e-Business W@tch survey, reporting period November 2003 (DE, ES, FR, IT, UK, nine sectors), measures firms whose staff can reach the company system remotely via wireless devices such as mobile phones or PDAs: 4% of enterprises (10% by employment); even firms of 250+ employees in business services only 18%; any remote access 16% of enterprises. Trials not counted as deployment cannot plausibly close a gap from 4-10% to ~67%, so the D16 numeric rule (within 25%) fails by a wide margin. Grader B's ungradable is rejected: the measure differs only in excluding trials, which D23 allows with the difference stated. The 'disappoints' framing held, but it presupposes the two-thirds trial base, which did not occur.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2003-011",
@@ -140,7 +152,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "Gradable as events (D30): the claim names concrete operator and vendor actions that either happened or not, so no market-size series is needed and Grader B's ungradable is rejected. One named sub-prediction failed within weeks: on 27 January 2003 Orange Business Solutions launched M2M Connect in the UK, a dedicated M2M platform priced on airtime rather than per SIM, i.e. a machine tariff. The broader state held: the same report calls M2M 'only in the early stages of widespread adoption' with small initial volumes, and no Europe-wide M2M take-off is recorded for 2003. Held in part."
+   "reason": "Gradable as events (D30): the claim names concrete operator and vendor actions that either happened or not, so no market-size series is needed and Grader B's ungradable is rejected. One named sub-prediction failed within weeks: on 27 January 2003 Orange Business Solutions launched M2M Connect in the UK, a dedicated M2M platform priced on airtime rather than per SIM, i.e. a machine tariff. The broader state held: the same report calls M2M 'only in the early stages of widespread adoption' with small initial volumes, and no Europe-wide M2M take-off is recorded for 2003. Held in part.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2003-013",
@@ -158,7 +171,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The mechanism held: Frost & Sullivan (October 2003) dates the advance of mobile games to the mass-market arrival of colour, download-enabled devices in 2003, with about half of 2003 handsets download-enabled and Java gaming driving over-the-air games, on a European base of about USD 800m in 2002; UK mobile games alone were expected above GBP 50m in 2003 (OECD). Arcade ports dominated and multiplayer stayed marginal. 'Serious money' is a size word with no threshold; under the D27/D30 practice the size word is not graded once the stated direction holds. Grader A's partial measured games against total operator revenue (UK non-SMS data GBP 0.1bn), a benchmark the claim does not set."
+   "reason": "The mechanism held: Frost & Sullivan (October 2003) dates the advance of mobile games to the mass-market arrival of colour, download-enabled devices in 2003, with about half of 2003 handsets download-enabled and Java gaming driving over-the-air games, on a European base of about USD 800m in 2002; UK mobile games alone were expected above GBP 50m in 2003 (OECD). Arcade ports dominated and multiplayer stayed marginal. 'Serious money' is a size word with no threshold; under the D27/D30 practice the size word is not graded once the stated direction holds. Grader A's partial measured games against total operator revenue (UK non-SMS data GBP 0.1bn), a benchmark the claim does not set.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2003-016",
@@ -186,7 +200,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Both stated conditions failed. UK retail voice revenue rose from GBP 7.7bn to 8.7bn in 2003 (+13%) while SMS rose 1.4bn to 1.8bn and other data was 0.1bn, so voice supplied about two thirds of growth; Ofcom attributes growth mainly to customer numbers. Vodafone (year to March 2004) shows the same: voice +GBP 2.4bn (+11%) against data +0.9bn (+25%), voice minutes +11%. Data grew faster in percent but was not the main driver, voice was not stable, and MMS was negligible. Grader B's own figures show voice supplying about three quarters of growth; 'fastest-growing line' is not the claim, so partial overstates it."
+   "reason": "Both stated conditions failed. UK retail voice revenue rose from GBP 7.7bn to 8.7bn in 2003 (+13%) while SMS rose 1.4bn to 1.8bn and other data was 0.1bn, so voice supplied about two thirds of growth; Ofcom attributes growth mainly to customer numbers. Vodafone (year to March 2004) shows the same: voice +GBP 2.4bn (+11%) against data +0.9bn (+25%), voice minutes +11%. Data grew faster in percent but was not the main driver, voice was not stable, and MMS was negligible. Grader B's own figures show voice supplying about three quarters of growth; 'fastest-growing line' is not the claim, so partial overstates it.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2004-001",
@@ -243,7 +258,7 @@
   {
    "id": "deloitte-tmt-predictions-2004-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2004-010",
@@ -251,7 +266,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "No developed-market-only figure was found, but the global series brackets it: ABI put colour screens at nearly 38% of all handsets sold in 2003, and iSuppli at 74% of handset main displays in 2005. Developed markets led the switch (IDC, January 2004: North American and Western European buyers were ditching monochrome phones), and the global figure is pulled down by low-end emerging-market sales, so the developed-market share was above 50% by end-2004 on any interpolation. Polyphony shipped on colour phones from 2002 (Nokia 3510 onward). Hit, medium confidence (inference from the global series)."
+   "reason": "No developed-market-only figure was found, but the global series brackets it: ABI put colour screens at nearly 38% of all handsets sold in 2003, and iSuppli at 74% of handset main displays in 2005. Developed markets led the switch (IDC, January 2004: North American and Western European buyers were ditching monochrome phones), and the global figure is pulled down by low-end emerging-market sales, so the developed-market share was above 50% by end-2004 on any interpolation. Polyphony shipped on colour phones from 2002 (Nokia 3510 onward). Hit, medium confidence (inference from the global series).",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2004-011",
@@ -274,7 +290,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The edition settles grader B's two readings: the chapter defines 'indirectly on usage' as speed tiers, not volume caps. Speed-tiered broadband became standard (Ofcom 2006: average price of 512K access fell from £30 to £16 in 2005 while operators sold 'up to 8Mbit/s' packages), and volume caps also arrived in the UK in 2004 (Ofcom 2005), so even the second reading points the same way in the market checked. Not unfalsifiable. Hit."
+   "reason": "The edition settles grader B's two readings: the chapter defines 'indirectly on usage' as speed tiers, not volume caps. Speed-tiered broadband became standard (Ofcom 2006: average price of 512K access fell from £30 to £16 in 2005 while operators sold 'up to 8Mbit/s' packages), and volume caps also arrived in the UK in 2004 (Ofcom 2005), so even the second reading points the same way in the market checked. Not unfalsifiable. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2004-015",
@@ -305,12 +322,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "A measure exists: BT reported 'new wave' turnover (ICT, broadband, mobility) up 32% to £4.47bn in 2004/05, about a quarter of group revenue, with ICT a main driver, and BT Global Services bought Radianz and Infonet in 2005. Grader B did not reach BT's results. Hit; one operator, but the largest European incumbent named in this kind of strategy."
+   "reason": "A measure exists: BT reported 'new wave' turnover (ICT, broadband, mobility) up 32% to £4.47bn in 2004/05, about a quarter of group revenue, with ICT a main driver, and BT Global Services bought Radianz and Infonet in 2005. Grader B did not reach BT's results. Hit; one operator, but the largest European incumbent named in this kind of strategy.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-002",
@@ -323,7 +341,8 @@
    "status": "adjudicated",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "The edition settles the scope (D23: read the scope from the edition): the chapter lists hard drives, smaller/faster processors and storage, sunblock, car tyres and fabrics as the mainstream applications, not nano-labelled consumer gadgets. Nanoscale features were in essentially all new hard drives and processors (90 nm node, GMR heads) by 2005, so at least 50% of new units shipped with it: mainstream at the placed year. Grader A's two readings are therefore not equally faithful; the consumer-product-count reading is not what the chapter says. Grader B's directional test is not the D16 test, but its verdict stands under the D16 test."
+   "reason": "The edition settles the scope (D23: read the scope from the edition): the chapter lists hard drives, smaller/faster processors and storage, sunblock, car tyres and fabrics as the mainstream applications, not nano-labelled consumer gadgets. Nanoscale features were in essentially all new hard drives and processors (90 nm node, GMR heads) by 2005, so at least 50% of new units shipped with it: mainstream at the placed year. Grader A's two readings are therefore not equally faithful; the consumer-product-count reading is not what the chapter says. Grader B's directional test is not the D16 test, but its verdict stands under the D16 test.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-004",
@@ -354,17 +373,17 @@
   {
    "id": "deloitte-tmt-predictions-2005-008",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-011",
@@ -409,7 +428,7 @@
   {
    "id": "deloitte-tmt-predictions-2005-020",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-021",
@@ -417,32 +436,33 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "ITU: 2,205.3 million mobile-cellular subscriptions in 2005 (checked in the ITU workbook). The captured value is ~2 billion; 2.0bn is 9.3% below the actual, inside the 10% band. Grader B's reading of 'nearly 2 billion' as strictly below 1.985bn is narrower than the captured value; the forecast is graded at its stated number. Hit, at the edge of the band."
+   "reason": "ITU: 2,205.3 million mobile-cellular subscriptions in 2005 (checked in the ITU workbook). The captured value is ~2 billion; 2.0bn is 9.3% below the actual, inside the 10% band. Grader B's reading of 'nearly 2 billion' as strictly below 1.985bn is narrower than the captured value; the forecast is graded at its stated number. Hit, at the edge of the band.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-022",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-023",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-024",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-026",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-027",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-028",
@@ -450,12 +470,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "The quoted sentence states behaviour, and the behaviour is documented: in 2005 O2 trialled DVB-H TV, BT and Virgin Mobile trialled DAB TV, UK hotspots grew, 3G operators planned HSDPA launches for 2006-2007, and WiMAX was in trials. Whether this spread bets 'too thin' (the headline's judgment) is not graded. Hit."
+   "reason": "The quoted sentence states behaviour, and the behaviour is documented: in 2005 O2 trialled DVB-H TV, BT and Virgin Mobile trialled DAB TV, UK hotspots grew, 3G operators planned HSDPA launches for 2006-2007, and WiMAX was in trials. Whether this spread bets 'too thin' (the headline's judgment) is not graded. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-029",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-030",
@@ -463,17 +484,18 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "The edition settles the reading: the chapter says RFID 'in 2005 should make it out of the lab', with retail, defence and automotive mandates prompting 'a massive increase in RFID adoption', then 'by the end of the year, billions ... commissioned'. That is the 2005 flow. IDTechEx counted just over 600 million tags in 2005. Cumulative sales since the 1940s (2.4bn, about 1.8bn before 2005) would make the forecast trivially true and are not what the chapter describes. Grader B's cumulative reading is not equally faithful. 0.6bn against at least 2bn: miss."
+   "reason": "The edition settles the reading: the chapter says RFID 'in 2005 should make it out of the lab', with retail, defence and automotive mandates prompting 'a massive increase in RFID adoption', then 'by the end of the year, billions ... commissioned'. That is the 2005 flow. IDTechEx counted just over 600 million tags in 2005. Cumulative sales since the 1940s (2.4bn, about 1.8bn before 2005) would make the forecast trivially true and are not what the chapter describes. Grader B's cumulative reading is not equally faithful. 0.6bn against at least 2bn: miss.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-031",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-032",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-033",
@@ -481,37 +503,38 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "The chapter defines the group (fast-growing low-cost providers, especially VoIP and carrier pre-selection entrants) and their growth is measured: by March 2006 there were 6.1 million UK CPS lines, over 40% with Carphone Warehouse (TalkTalk); nearly 34% of UK lines took calls from a provider other than BT; BT's share of all telecoms connections fell from 37% to 26% over five years to 2005, the 'other' category rising from 4% to 12%, mainly CPS and broadband entrants. Hit."
+   "reason": "The chapter defines the group (fast-growing low-cost providers, especially VoIP and carrier pre-selection entrants) and their growth is measured: by March 2006 there were 6.1 million UK CPS lines, over 40% with Carphone Warehouse (TalkTalk); nearly 34% of UK lines took calls from a provider other than BT; BT's share of all telecoms connections fell from 37% to 26% over five years to 2005, the 'other' category rising from 4% to 12%, mainly CPS and broadband entrants. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2005-034",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-035",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-036",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-038",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-039",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2005-040",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-001",
@@ -547,12 +570,14 @@
   {
    "id": "deloitte-tmt-predictions-2006-006",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-007",
-   "verdict": "miss",
-   "status": "agreed"
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "miss",
+   "reason": "Two forecasts: more schools install whiteboards during 2006, and every developed-country classroom has one by 2010. The first held (UK boards per school rose from 2005 to 2007, en.wikipedia.org/wiki/Interactive_whiteboard), the second failed, so D66 gives partial."
   },
   {
    "id": "deloitte-tmt-predictions-2006-008",
@@ -560,12 +585,13 @@
    "status": "adjudicated",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "The chapter names its own test: services 'from directory inquiries to tourist information' incorporating natural-language speech recognition, and voice control in vehicles. Both happened inside the D16 two-year window: Google's GOOG-411 speech-recognition directory service launched April 2007, and Ford SYNC voice control (announced January 2007) shipped in twelve 2008-model vehicles in 2007. Grader A's Wii reading is off the chapter's subject and its speech reading asserted 'niche' without evidence; grader B's Wii evidence is also off-subject, but both readings give a hit, so not unfalsifiable."
+   "reason": "The chapter names its own test: services 'from directory inquiries to tourist information' incorporating natural-language speech recognition, and voice control in vehicles. Both happened inside the D16 two-year window: Google's GOOG-411 speech-recognition directory service launched April 2007, and Ford SYNC voice control (announced January 2007) shipped in twelve 2008-model vehicles in 2007. Grader A's Wii reading is off the chapter's subject and its speech reading asserted 'niche' without evidence; grader B's Wii evidence is also off-subject, but both readings give a hit, so not unfalsifiable.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2006-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-010",
@@ -604,11 +630,12 @@
   },
   {
    "id": "deloitte-tmt-predictions-2006-017",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "contested",
+   "status": "contested",
    "graderA": "unfalsifiable",
    "graderB": "ungradable",
-   "reason": "A measure exists, so not ungradable: the US Radio Advertising Bureau tracks 'Off-Air' revenue (mainly online, then experiential marketing). It grew at about 10% a year from mid-2005 and 12.3% over the two years to mid-2008, reaching 9% of US radio revenue, while spot revenue fell. Diversification started, at a measurable share, but the streams the chapter named (paid replays, downloads, subscriptions, premium HD) did not become a significant share, and 9% is below the 20% D16 mainstream line. Grader A's two readings collapse into this one measure. Partial, low-medium confidence (US data only)."
+   "reason": "The only measure is US off-air radio revenue (9% of the total in 2008, rising from mid-2005), which shows diversification already under way, not a 2006 'cusp' of business-model change. A direction reading gives hit, the named new streams give miss, and no threshold settles 'significant change'.",
+   "was": "partial"
   },
   {
    "id": "deloitte-tmt-predictions-2006-019",
@@ -617,23 +644,25 @@
   },
   {
    "id": "deloitte-tmt-predictions-2006-020",
-   "verdict": "hit",
-   "status": "agreed"
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "hit",
+   "reason": "The 2006 World Cup was offered in HD, but it was not the first major global sporting event: the 2004 Athens Olympics had HD host-broadcast and NBC HD coverage, and NBC planned the same for Torino 2006. One part holds and the first-ever part was already false at publication (D66)."
   },
   {
    "id": "deloitte-tmt-predictions-2006-021",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-022",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-023",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-024",
@@ -641,12 +670,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Dolce & Gabbana released a limited-edition gold RAZR in December 2005 and another on 1 June 2006; Prada announced its LG-made phone on 12 December 2006, on sale March 2007. The Prada launch falls inside the two-year window D16 allows, so grader B's late-arrival penalty does not apply. Hit."
+   "reason": "Dolce & Gabbana released a limited-edition gold RAZR in December 2005 and another on 1 June 2006; Prada announced its LG-made phone on 12 December 2006, on sale March 2007. The Prada launch falls inside the two-year window D16 allows, so grader B's late-arrival penalty does not apply. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2006-027",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-029",
@@ -654,12 +684,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Measured at a record: per the FCC, US resellers including MVNOs served 15.1 million subscribers at end-2006, up 1.6 million, about 7% of US mobile subscribers. In UK fixed, carrier pre-selection resellers reached 6.1 million lines by March 2006. Grader B's MVNO failures (Mobile ESPN under 10,000 subscribers) are single entrants; the reseller segment grew to its largest size. Hit."
+   "reason": "Measured at a record: per the FCC, US resellers including MVNOs served 15.1 million subscribers at end-2006, up 1.6 million, about 7% of US mobile subscribers. In UK fixed, carrier pre-selection resellers reached 6.1 million lines by March 2006. Grader B's MVNO failures (Mobile ESPN under 10,000 subscribers) are single entrants; the reseller segment grew to its largest size. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2006-030",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2006-031",
@@ -675,7 +706,7 @@
   {
    "id": "deloitte-tmt-predictions-2007-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2007-002",
@@ -710,7 +741,7 @@
   {
    "id": "deloitte-tmt-predictions-2007-007",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2007-008",
@@ -718,12 +749,13 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "hit",
-   "reason": "The edition text settles grader A's objection: the sentences after the quote are about access to broadband conferring benefits, and the chapter defines the second chasm as between those with broadband 'at a speed and contention ratio sufficient' and those without (under 5% of the world had broadband at the start of 2007); the voice divide in the same chapter is said to be narrowing. ITU: fixed broadband per 100 inhabitants rose from 4.3 (2006) to 5.2 (2007) worldwide while LDCs stayed at about 0, so the gap widened in absolute terms. Hit."
+   "reason": "The edition text settles grader A's objection: the sentences after the quote are about access to broadband conferring benefits, and the chapter defines the second chasm as between those with broadband 'at a speed and contention ratio sufficient' and those without (under 5% of the world had broadband at the start of 2007); the voice divide in the same chapter is said to be narrowing. ITU: fixed broadband per 100 inhabitants rose from 4.3 (2006) to 5.2 (2007) worldwide while LDCs stayed at about 0, so the gap widened in absolute terms. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2007-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2007-010",
@@ -739,7 +771,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "The chapter expected the 25 member states to introduce country-specific anti-fraud legislation in 2007. The UK did: from 1 June 2007 a VAT reverse charge applied to mobile phones and computer chips, changing invoicing for every supplier of those goods into the UK. EU-wide reverse-charge powers for such goods came only later (quick-reaction and reverse-charge directives around 2010), three years after the placed year. One major market in the year, broader action 3 or more years later: partial. Grader B's 'no measure' ignores the legislative event the chapter names."
+   "reason": "The chapter expected the 25 member states to introduce country-specific anti-fraud legislation in 2007. The UK did: from 1 June 2007 a VAT reverse charge applied to mobile phones and computer chips, changing invoicing for every supplier of those goods into the UK. EU-wide reverse-charge powers for such goods came only later (quick-reaction and reverse-charge directives around 2010), three years after the placed year. One major market in the year, broader action 3 or more years later: partial. Grader B's 'no measure' ignores the legislative event the chapter names.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2007-013",
@@ -758,7 +791,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "The chapter scopes it: 'the technology sector may increasingly adopt a new approach to portable power ... power-scavenging solutions' recharging portable-device batteries. The absence is observable: no phone, laptop or media-player line shipped harvesting as a standard feature in 2007-2012; harvesting stayed in milliwatt niches (sensors, watches, pilot floor tiles). Below 5% within five years: miss. Grader B's lack of a market-size figure does not make it ungradable when no product category adopted it."
+   "reason": "The chapter scopes it: 'the technology sector may increasingly adopt a new approach to portable power ... power-scavenging solutions' recharging portable-device batteries. The absence is observable: no phone, laptop or media-player line shipped harvesting as a standard feature in 2007-2012; harvesting stayed in milliwatt niches (sensors, watches, pilot floor tiles). Below 5% within five years: miss. Grader B's lack of a market-size figure does not make it ungradable when no product category adopted it.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2007-015",
@@ -766,7 +800,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "An event claim with named examples, and they happened in 2007: the i-LIMB, the first commercial prosthetic hand with individually powered digits, launched in July 2007, and Oscar Pistorius raced non-disabled athletes at Rome's Golden Gala and the British Grand Prix in July 2007, starting the IAAF dispute over his prosthetics. Soft claim, but the chapter's own examples occurred. Hit."
+   "reason": "An event claim with named examples, and they happened in 2007: the i-LIMB, the first commercial prosthetic hand with individually powered digits, launched in July 2007, and Oscar Pistorius raced non-disabled athletes at Rome's Golden Gala and the British Grand Prix in July 2007, starting the IAAF dispute over his prosthetics. Soft claim, but the chapter's own examples occurred. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2007-016",
@@ -774,12 +809,15 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "The quality half has no measure, but the threat half does: the largest UGC platform, YouTube, had 2007 revenue Google called 'not material' in its filing, so UGC took no material revenue from media in 2007. Hit."
+   "reason": "The quality half has no measure, but the threat half does: the largest UGC platform, YouTube, had 2007 revenue Google called 'not material' in its filing, so UGC took no material revenue from media in 2007. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2007-017",
-   "verdict": "miss",
-   "status": "agreed"
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "miss",
+   "reason": "The chapter names voting, competitions and television shopping as the key forms. UK phone-in competitions and voting were hit by the 2007 scandal, but the largest TV shopping retailer's revenue rose from US$7,074 million to US$7,397 million, so one form grew and others fell."
   },
   {
    "id": "deloitte-tmt-predictions-2007-018",
@@ -827,7 +865,7 @@
   {
    "id": "deloitte-tmt-predictions-2007-024",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2007-025",
@@ -843,7 +881,7 @@
   {
    "id": "deloitte-tmt-predictions-2007-026",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2007-027",
@@ -870,11 +908,12 @@
   },
   {
    "id": "deloitte-tmt-predictions-2008-001",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "A series exists (ZenithOptimedia global internet adspend), so this is gradable; grader B recorded ungradable only for lack of a retrieved figure. Zenith's later tally for 2008 is about $51.1bn (via Statista), consistent with Zenith's mid-2008 estimate of internet at 10.8% of global adspend in 2008 (roughly $50bn of a total near $480bn). $41.6bn is about 18-19% below: within 25%, not 10%. Deloitte's own base ($41.6bn = +23% implies about $33.8bn in 2007) is lower than Zenith's, a method difference of the same quantity (D23), stated here. The radio comparison held. Partial; one tracker only, medium-low confidence."
+   "reason": "Footnote 2 of the source attributes the US$41.6 billion and 23% figures to ZenithOptimedia; a third-party figure the publisher only quotes is ungradable under D30, and the other sentence only states a possibility.",
+   "was": "partial"
   },
   {
    "id": "deloitte-tmt-predictions-2008-002",
@@ -890,12 +929,12 @@
   {
    "id": "deloitte-tmt-predictions-2008-003",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2008-004",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2008-008",
@@ -968,15 +1007,17 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "An event claim, and the year's launches confirm it: Apple's App Store opened 10 July 2008, Spotify launched in Sweden, Finland, France, Norway and Spain on 7 October 2008, Hulu ran as a free online TV service in 2008. Grader B's objection (no threshold) is about strength of the test, not about whether it is observable. Hit."
+   "reason": "An event claim, and the year's launches confirm it: Apple's App Store opened 10 July 2008, Spotify launched in Sweden, Finland, France, Norway and Spain on 7 October 2008, Hulu ran as a free online TV service in 2008. Grader B's objection (no threshold) is about strength of the test, not about whether it is observable. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2008-021",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "unfalsifiable",
+   "status": "corrected",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The quote is one of two scenarios, but the chapter leans: 'service providers may be better able to weather the storm, at least in 2008', 'service revenue growth may hold steady', equipment manufacturers harder hit. Operators' 2008 results held: AT&T revenue $118.9bn (2007) to $124.0bn (2008), net income $11.95bn to $12.87bn; world mobile subscriptions grew by about 660 million. Grader B's stock-price reading is not the chapter's measure (it says operators' stocks 'may be seen as secure', i.e. relative), so the operating reading dominates. Hit, medium confidence."
+   "reason": "The sentence is one of two scenarios ('an optimistic outlook ... would be') set against a pessimistic one, and the rest of the chapter says only 'may'. D66 makes a possibility with no expectation unfalsifiable.",
+   "was": "hit"
   },
   {
    "id": "deloitte-tmt-predictions-2008-022",
@@ -993,7 +1034,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "Observable by who holds the paying customers. Paid VoIP went to incumbents: Comcast's VoIP service made it the third-largest US home telephone provider, while Skype (the leading pure-play) remained a low-revenue business sold to Microsoft in 2011, a trade sale as the chapter advised. Mobile broadband went to LTE run by incumbent operators, not WiMAX entrants. Grader B's 'no horizon' objection: the chapter states a present-tense pattern for 2008 onward and the record is clear. Hit, medium confidence."
+   "reason": "Observable by who holds the paying customers. Paid VoIP went to incumbents: Comcast's VoIP service made it the third-largest US home telephone provider, while Skype (the leading pure-play) remained a low-revenue business sold to Microsoft in 2011, a trade sale as the chapter advised. Mobile broadband went to LTE run by incumbent operators, not WiMAX entrants. Grader B's 'no horizon' objection: the chapter states a present-tense pattern for 2008 onward and the record is clear. Hit, medium confidence.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2008-024",
@@ -1045,7 +1087,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The captured quote is the literal sentence, and it happened: at Mobile World Congress 2008 Ericsson demonstrated the first end-to-end LTE call on a handheld and Motorola demonstrated LTE equipment and HD streaming. Grader B's second reading (the chapter's doubt about demand for speed) is a different sentence of the chapter, not the captured claim, so it does not create a competing reading of this claim. Hit, near-certain but low information."
+   "reason": "The captured quote is the literal sentence, and it happened: at Mobile World Congress 2008 Ericsson demonstrated the first end-to-end LTE call on a handheld and Motorola demonstrated LTE equipment and HD streaming. Grader B's second reading (the chapter's doubt about demand for speed) is a different sentence of the chapter, not the captured claim, so it does not create a competing reading of this claim. Hit, near-certain but low information.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2009-001",
@@ -1163,7 +1206,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The chapter is global ('Overall, in 2009 ... per viewer'). Eurodata TV Worldwide (89 countries): average daily viewing 3h12 in 2009, up 3 minutes on 2008, i.e. about 21 minutes a week. 30 is 43% above 21: miss. UK BARB via Ofcom (3.74 to 3.75 hours a day, about 4 minutes a week) is also a miss. Grader B's Nielsen figure is US Q1 only and is not the stated scope."
+   "reason": "The chapter is global ('Overall, in 2009 ... per viewer'). Eurodata TV Worldwide (89 countries): average daily viewing 3h12 in 2009, up 3 minutes on 2008, i.e. about 21 minutes a week. 30 is 43% above 21: miss. UK BARB via Ofcom (3.74 to 3.75 hours a day, about 4 minutes a week) is also a miss. Grader B's Nielsen figure is US Q1 only and is not the stated scope.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2009-018",
@@ -1186,11 +1230,12 @@
   },
   {
    "id": "deloitte-tmt-predictions-2009-020",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "contested",
+   "status": "contested",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "The chapter's own test is that megastars 'may have to play arenas, not stadiums'. In 2009 the opposite happened: U2's 360 Tour opened in stadiums, sold 650,000 tickets in seven hours, and ended as the highest-grossing tour ever ($736m, 7.27 million tickets). Grader B looked for a premium series; the chapter's stadium-versus-arena test is observable. Miss."
+   "reason": "The average Top 100 tour ticket price fell 7% in 2009, the first fall since 1996, while total gross hit a record and U2 filled stadiums. No measure shows the premium over lesser acts, and the price and volume evidence point opposite ways.",
+   "was": "miss"
   },
   {
    "id": "deloitte-tmt-predictions-2009-021",
@@ -1277,22 +1322,22 @@
   {
    "id": "deloitte-tmt-predictions-2009-030",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-002",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-003",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-004",
@@ -1309,7 +1354,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "hit",
-   "reason": "The chapter is about sector performance in a recovery ('CleanTech makes a comeback'), so the investment reading dominates. Yahoo Finance monthly adjusted closes, re-fetched by the adjudicator: Guggenheim Solar ETF (TAN) 75.80 (Dec 2009) to 54.20 (Dec 2010), -28.5%; PowerShares WilderHill Clean Energy (PBW) 39.24 to 37.06, -5.6%. Solar underperformed the broad clean-energy index by about 23 points: hit. Grader A could not retrieve the index data."
+   "reason": "The chapter is about sector performance in a recovery ('CleanTech makes a comeback'), so the investment reading dominates. Yahoo Finance monthly adjusted closes, re-fetched by the adjudicator: Guggenheim Solar ETF (TAN) 75.80 (Dec 2009) to 54.20 (Dec 2010), -28.5%; PowerShares WilderHill Clean Energy (PBW) 39.24 to 37.06, -5.6%. Solar underperformed the broad clean-energy index by about 23 points: hit. Grader A could not retrieve the index data.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2010-008",
@@ -1322,7 +1368,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "A series exists and was retrieved: ZenithOptimedia put internet at 16.0% of global adspend in 2011 ($76.4bn). D18 rate: 15 - 16.0 = -1.0 pt, within 1.0: partial. Deloitte's 'roughly 10% at end-2009' base is lower than Zenith's, a baseline difference of the same quantity (D23). Grader B's ungradable was for lack of retrieval only."
+   "reason": "A series exists and was retrieved: ZenithOptimedia put internet at 16.0% of global adspend in 2011 ($76.4bn). D18 rate: 15 - 16.0 = -1.0 pt, within 1.0: partial. Deloitte's 'roughly 10% at end-2009' base is lower than Zenith's, a baseline difference of the same quantity (D23). Grader B's ungradable was for lack of retrieval only.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2010-010",
@@ -1332,7 +1379,7 @@
   {
    "id": "deloitte-tmt-predictions-2010-011",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-013",
@@ -1346,12 +1393,12 @@
   {
    "id": "deloitte-tmt-predictions-2010-014",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-015",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2010-016",
@@ -1385,7 +1432,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "The title names each device class, so the per-class reading is more faithful than grader B's combined smartphone-plus-tablet pool. By end-2011 Android passed 50% of quarterly smartphone sales (Q4 2011, Gartner) with a lead of more than 25 points over the next OS, and iPad held 61.5% of tablet shipments in Q3 2011 (IDC). Each class had a dominant OS at the target date: miss. Medium confidence on where 'dominant' starts."
+   "reason": "The title names each device class, so the per-class reading is more faithful than grader B's combined smartphone-plus-tablet pool. By end-2011 Android passed 50% of quarterly smartphone sales (Q4 2011, Gartner) with a lead of more than 25 points over the next OS, and iPad held 61.5% of tablet shipments in Q3 2011 (IDC). Each class had a dominant OS at the target date: miss. Medium confidence on where 'dominant' starts.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2011-003",
@@ -1429,11 +1477,12 @@
   },
   {
    "id": "deloitte-tmt-predictions-2011-009",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The claim is a rate threshold, graded under D18, not the D16 placement windows grader B applied (late arrival 3-5 years is a placement rule, not a numeric one). US DVR penetration was 32% (2009) and 38% (2010); at that pace about 44% at end-2011, and the edition itself put the US crossing in 2011-2012. No source shows the US near 50% in 2011, so the US is more than 1 pt short and the two-market claim fails: miss. TV advertising was little affected, as stated, but the headline is the penetration number. Medium confidence: no retrieved 2011 US figure; 2011 is extrapolated by both graders."
+   "reason": "The edition names the US and UK. BARB figures in Ofcom's report put UK DVR take-up at 63% in 2011 (Ofcom's own tracker reads lower, under 50%), while the US was about 40-44%; one market met and one missed, so D66 gives partial. The advertising part is status quo and earns no credit.",
+   "was": "miss"
   },
   {
    "id": "deloitte-tmt-predictions-2011-010",
@@ -1458,7 +1507,7 @@
   {
    "id": "deloitte-tmt-predictions-2012-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2012-004",
@@ -1500,7 +1549,7 @@
   {
    "id": "deloitte-tmt-predictions-2012-018",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2013-001",
@@ -1515,7 +1564,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "Deloitte's 2011 baseline ($1.5bn) is Massolution's $1.47bn. The same series gives $2.66bn for 2012 and, in the 2015CF report, $6.1bn for 2013 ($16.2bn in 2014, +167%). $3bn is 51% below: miss. The $2.8bn for 2013 on Wikipedia (journalism passage) has no stated source or scope and sits barely above the same series' 2012 value, so it is not treated as an estimate of the same quantity; the D23 factor-2 rule is not triggered. Grader B's $6.1bn was from memory; it is now retrieved via the Massolution release. Medium-low confidence."
+   "reason": "Deloitte's 2011 baseline ($1.5bn) is Massolution's $1.47bn. The same series gives $2.66bn for 2012 and, in the 2015CF report, $6.1bn for 2013 ($16.2bn in 2014, +167%). $3bn is 51% below: miss. The $2.8bn for 2013 on Wikipedia (journalism passage) has no stated source or scope and sits barely above the same series' 2012 value, so it is not treated as an estimate of the same quantity; the D23 factor-2 rule is not triggered. Grader B's $6.1bn was from memory; it is now retrieved via the Massolution release. Medium-low confidence.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2013-007",
@@ -1534,22 +1584,22 @@
   {
    "id": "deloitte-tmt-predictions-2013-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2013-012",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2013-013",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2014-002",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2014-003",
@@ -1563,7 +1613,7 @@
   {
    "id": "deloitte-tmt-predictions-2014-004",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2014-007",
@@ -1571,7 +1621,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "The event can be dated: Germany's AGF restructured in 2017 so that streaming data enter the ratings measurement; in the UK, BARB's fusion of panel and device data (Dovetail) is documented only for later years, not 2014. Neither market shows hybrid ratings in 2014 or within 2 years in the evidence; Germany's came 3 years after the placed year, which D16 grades partial. Low confidence: no retrieved launch date for BARB's hybrid, and an earlier German streaming pilot cannot be ruled out."
+   "reason": "The event can be dated: Germany's AGF restructured in 2017 so that streaming data enter the ratings measurement; in the UK, BARB's fusion of panel and device data (Dovetail) is documented only for later years, not 2014. Neither market shows hybrid ratings in 2014 or within 2 years in the evidence; Germany's came 3 years after the placed year, which D16 grades partial. Low confidence: no retrieved launch date for BARB's hybrid, and an earlier German streaming pilot cannot be ruled out.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2014-009",
@@ -1622,12 +1673,12 @@
   {
    "id": "deloitte-tmt-predictions-2015-005",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2015-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2015-012",
@@ -1635,12 +1686,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "ITU (Nov 2022 vintage): fixed-broadband subscriptions 730.8m (2014) and 834.9m (2015). 715m is 14.4% below: within 25%, not 10%, partial; growth was about 14%, not 2%. Business lines are a minority of subscriptions; even removing 10% for them gives about 750m and a hit, but no residential series exists, so the graded figure is subscriptions, the same quantity with a stated scope difference (D23). Grader A's own figure (about 795m) is 10.1% above 715m, outside the 10% hit band, so its hit was an arithmetic error; its residential adjustment was unsourced. Speed sub-claim not graded."
+   "reason": "ITU (Nov 2022 vintage): fixed-broadband subscriptions 730.8m (2014) and 834.9m (2015). 715m is 14.4% below: within 25%, not 10%, partial; growth was about 14%, not 2%. Business lines are a minority of subscriptions; even removing 10% for them gives about 750m and a hit, but no residential series exists, so the graded figure is subscriptions, the same quantity with a stated scope difference (D23). Grader A's own figure (about 795m) is 10.1% above 715m, outside the 10% hit band, so its hit was an arithmetic error; its residential adjustment was unsourced. Speed sub-claim not graded.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2016-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2016-004",
@@ -1653,16 +1705,17 @@
   },
   {
    "id": "deloitte-tmt-predictions-2016-006",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "SuperData put 2016 VR revenue at $1.8bn (games 44% of it), fetched by the adjudicator from VGChartz's report of the SuperData release. $1.0bn is 44% below: miss. Grader B fetched only SuperData's unit counts. Medium confidence; one estimate."
+   "reason": "SuperData put 2016 VR revenue at US$1.8 billion: the 'first billion dollar year' part holds while the level (about US$700 million hardware of about US$1 billion) is far off. D66 gives partial for one met and one unmet part; no part is the headline.",
+   "was": "miss"
   },
   {
    "id": "deloitte-tmt-predictions-2016-007",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2016-008",
@@ -1684,12 +1737,13 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "partial",
-   "reason": "Leichtman Research: about 82% of US TV households subscribed to pay TV in 2016 (fetched; 87% in 2011), 79% in 2017. D18: 81 - 82 = -1.0 pt, within 1.0: partial. Grader A's Pew figure is an adult base and was rightly set aside, but a household series was retrievable."
+   "reason": "Leichtman Research: about 82% of US TV households subscribed to pay TV in 2016 (fetched; 87% in 2011), 79% in 2017. D18: 81 - 82 = -1.0 pt, within 1.0: partial. Grader A's Pew figure is an adult base and was rightly set aside, but a household series was retrievable.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2016-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2016-012",
@@ -1704,17 +1758,17 @@
   {
    "id": "deloitte-tmt-predictions-2017-002",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2017-003",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2017-004",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2017-008",
@@ -1730,7 +1784,7 @@
   {
    "id": "deloitte-tmt-predictions-2018-002",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2018-009",
@@ -1747,7 +1801,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The claim's base is people with internet access, not all adults. Pew: smartphone-dependent 20% of adults (Jan 2018 survey) and 17% (Feb 2019); internet users 89% and 90%. On the claim's base: 22.5% and 18.9%, which bracket 2018; the midpoint is about 20.7%, 0.7 pt off: partial (D18). Grader A graded on the all-adult base (20% exactly) although it noted the base difference: a reading error. Canada has no measure on this basis. Low confidence: single surveys move a lot year to year."
+   "reason": "The claim's base is people with internet access, not all adults. Pew: smartphone-dependent 20% of adults (Jan 2018 survey) and 17% (Feb 2019); internet users 89% and 90%. On the claim's base: 22.5% and 18.9%, which bracket 2018; the midpoint is about 20.7%, 0.7 pt off: partial (D18). Grader A graded on the all-adult base (20% exactly) although it noted the base difference: a reading error. Canada has no measure on this basis. Low confidence: single surveys move a lot year to year.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2019-001",
@@ -1875,7 +1930,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "hit",
-   "reason": "PitchBook counted US$7.8bn of global VC into semiconductor startups in 2022 (to 5 December), fetched from The Register. That is above the US$6bn floor: hit. PitchBook's 2021 figure (US$14.5bn) is higher than Deloitte's base, a method difference of the same quantity (D23), stated; the 'new highs' framing failed on PitchBook's series, but the stated threshold is the claim. Grader A found no figure; one was retrievable."
+   "reason": "PitchBook counted US$7.8bn of global VC into semiconductor startups in 2022 (to 5 December), fetched from The Register. That is above the US$6bn floor: hit. PitchBook's 2021 figure (US$14.5bn) is higher than Deloitte's base, a method difference of the same quantity (D23), stated; the 'new highs' framing failed on PitchBook's series, but the stated threshold is the claim. Grader A found no figure; one was retrievable.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2022-008",
@@ -1954,17 +2010,17 @@
   {
    "id": "deloitte-tmt-predictions-2024-002",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2024-003",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2024-004",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "deloitte-tmt-predictions-2024-005",
@@ -1972,7 +2028,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "USGS (verified): China's gallium exports recovered in 2024 as licences were granted; prices rose (to $420/kg by October) 'as stocks outside of China depleted further'; China banned gallium exports to the US only in December 2024. Supply tightened and stocks ran down, but with exports flowing again there is no evidence of an actual shortfall in multiple regions during 2024. Partly happened: partial. Moderate-low confidence on what counts as 'running short'."
+   "reason": "USGS (verified): China's gallium exports recovered in 2024 as licences were granted; prices rose (to $420/kg by October) 'as stocks outside of China depleted further'; China banned gallium exports to the US only in December 2024. Supply tightened and stocks ran down, but with exports flowing again there is no evidence of an actual shortfall in multiple regions during 2024. Partly happened: partial. Moderate-low confidence on what counts as 'running short'.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2024-012",
@@ -1990,7 +2047,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "Every iPhone 14 or later supports satellite messaging (Apple). IDC puts Apple's 2025 shipments at 247.4m, +6.1%, so about 233m in 2024; the iPhone 13 and SE, the only non-satellite iPhones on sale in 2024, were the cheap tail of the line. Satellite-capable Huawei Mate 60 and Pura 70 and Pixel 9 models add to that. This counts units of the same quantity (satellite-capable phones), not a proxy of another quantity, so D23 does not bar it. Even with 15% of iPhones non-satellite the total is above 200m, and D16 allows a hit down to 180m. Medium confidence: no tracker count retrieved; the Apple 2025 figure is from IDC's release title."
+   "reason": "Every iPhone 14 or later supports satellite messaging (Apple). IDC puts Apple's 2025 shipments at 247.4m, +6.1%, so about 233m in 2024; the iPhone 13 and SE, the only non-satellite iPhones on sale in 2024, were the cheap tail of the line. Satellite-capable Huawei Mate 60 and Pura 70 and Pixel 9 models add to that. This counts units of the same quantity (satellite-capable phones), not a proxy of another quantity, so D23 does not bar it. Even with 15% of iPhones non-satellite the total is above 200m, and D16 allows a hit down to 180m. Medium confidence: no tracker count retrieved; the Apple 2025 figure is from IDC's release title.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2025-002",
@@ -2003,7 +2061,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "hit",
-   "reason": "The claim has two observable parts and both held. Industry collaboration on content provenance was active in 2025: the C2PA coalition (Adobe, Amazon, BBC, Google, Meta, Microsoft, OpenAI, Sony, TikTok and others) runs Content Credentials as a cross-industry standard. Detection evasion is the documented pattern. It was partly in place before 2025, and D16 does not penalise early arrival. Grader A's ungradable treats it as an unmeasurable pattern, but its parts are events, which are gradable. Moderate confidence: 'at least some' is a low bar."
+   "reason": "The claim has two observable parts and both held. Industry collaboration on content provenance was active in 2025: the C2PA coalition (Adobe, Amazon, BBC, Google, Meta, Microsoft, OpenAI, Sony, TikTok and others) runs Content Credentials as a cross-industry standard. Detection evasion is the documented pattern. It was partly in place before 2025, and D16 does not penalise early arrival. Grader A's ungradable treats it as an unmeasurable pattern, but its parts are events, which are gradable. Moderate confidence: 'at least some' is a low bar.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2025-007",
@@ -2011,7 +2070,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "Counterpoint (fetched): global smartphone shipments grew 2% in 2025; IDC preliminary 1.9%. D18: about 5 pt below: miss. Grader B could not retrieve tracker releases."
+   "reason": "Counterpoint (fetched): global smartphone shipments grew 2% in 2025; IDC preliminary 1.9%. D18: about 5 pt below: miss. Grader B could not retrieve tracker releases.",
+   "audit": "confirm"
   },
   {
    "id": "deloitte-tmt-predictions-2025-010",

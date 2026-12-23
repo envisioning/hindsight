@@ -1,26 +1,26 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.6414,
  "n": 53,
  "counts": {
   "miss": 13,
-  "hit": 18,
-  "partial": 14,
+  "hit": 17,
+  "partial": 15,
   "contested": 1,
   "ungradable": 7
  },
  "hit_rate": {
-  "hits": 18,
+  "hits": 17,
   "of_graded_hit_partial_miss": 45,
-  "rate": 0.4,
+  "rate": 0.3778,
   "wilson95": [
-   0.27,
-   0.545
+   0.251,
+   0.524
   ],
   "audit_adjusted95": [
-   0.263,
-   0.552
+   0.25,
+   0.525
   ]
  },
  "hit_or_partial_rate": 0.7111,
@@ -30,13 +30,19 @@
   "adjudicated-d20-pass1.json"
  ],
  "audit": {
-  "sample": 35,
-  "audited": 35,
-  "confirmed": 34,
-  "corrected": 0,
+  "sample": 45,
+  "audited": 45,
+  "confirmed": 43,
+  "corrected": 1,
   "contested": 1,
-  "error_rate": 0.029,
-  "unaudited_share": 0.244
+  "error_rate": 0.044,
+  "full": {
+   "audited": 10,
+   "confirmed": 9,
+   "corrected": 1,
+   "contested": 0
+  },
+  "unaudited_share": 0.022
  },
  "verdicts": [
   {
@@ -60,7 +66,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "partial",
-   "reason": "The view is not only a value judgment: telework expansion and work spilling into non-work time are measured. Both moved in the stated direction but modestly: ATUS share doing some work at home on workdays rose 19% (2003) to 23% (2014), and Pew 2014 found 35% of online workers say technology increased their hours. A real but minority blurring, not a significant erosion; 'sharply alter family dynamics' has no measure and is not graded. Held in part. Grader A's ungradable discards the measurable half."
+   "reason": "The view is not only a value judgment: telework expansion and work spilling into non-work time are measured. Both moved in the stated direction but modestly: ATUS share doing some work at home on workdays rose 19% (2003) to 23% (2014), and Pew 2014 found 35% of online workers say technology increased their hours. A real but minority blurring, not a significant erosion; 'sharply alter family dynamics' has no measure and is not graded. Held in part. Grader A's ungradable discards the measurable half.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2005-005",
@@ -88,7 +95,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The statement has no geographic limit, so the global reading dominates. RAND (2014) counted Salafi-jihadist groups rising 58% (31 to 49) 2010-2013 with fighters more than doubling, and ISIS drew tens of thousands of foreign fighters largely via online propaganda by 2014-15. Grader B's SPLC count of US hate groups (784 in 2014) is a US formal-group measure; SPLC itself attributes the drop to migration online, which fits the 'networks flourish online' clause rather than refuting growth."
+   "reason": "The statement has no geographic limit, so the global reading dominates. RAND (2014) counted Salafi-jihadist groups rising 58% (31 to 49) 2010-2013 with fighters more than doubling, and ISIS drew tens of thousands of foreign fighters largely via online propaganda by 2014-15. Grader B's SPLC count of US hate groups (784 in 2014) is a US formal-group measure; SPLC itself attributes the drop to migration online, which fits the 'networks flourish online' clause rather than refuting growth.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2005-010",
@@ -117,7 +125,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The statement's headline is further polarization; filtering is its mechanism. The majority's rejection held on filtering: only about 21% of Americans were consistent ideologues with insulated media diets in 2014. It failed on polarization: partisan antipathy more than doubled 1994-2014 and the most polarized were also the most filtered. Grader A's hit grades only the 'most people filter' clause and drops the polarization clause the respondents also rejected."
+   "reason": "The statement's headline is further polarization; filtering is its mechanism. The majority's rejection held on filtering: only about 21% of Americans were consistent ideologues with insulated media diets in 2014. It failed on polarization: partisan antipathy more than doubled 1994-2014 and the most polarized were also the most filtered. Grader A's hit grades only the 'most people filter' clause and drops the polarization clause the respondents also rejected.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2005-014",
@@ -163,7 +172,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Text says 'the only one for a majority of the people across the world'. Primary held: 92% of 4.54B internet users connected via mobile and mobile broadband (75 per 100) far exceeded fixed (about 15 per 100). 'Only one for a majority of the world' did not: only about 51-58% of the world was online at all, and three-quarters of users 16-64 also used computers, so mobile-only users were well under half the world's population. Grader A's reading drops the 'only one' clause."
+   "reason": "Text says 'the only one for a majority of the people across the world'. Primary held: 92% of 4.54B internet users connected via mobile and mobile broadband (75 per 100) far exceeded fixed (about 15 per 100). 'Only one for a majority of the world' did not: only about 51-58% of the world was online at all, and three-quarters of users 16-64 also used computers, so mobile-only users were well under half the world's population. Grader A's reading drops the 'only one' clause.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2008-002",
@@ -201,7 +211,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "partial",
-   "reason": "The boundary claim is measurable even though 'net positive' is not (not graded). In 2020, 71% of telework-capable US workers worked from home all or most of the time and 49% of new teleworkers had more freedom over hours, so boundaries blurred widely; but it was pandemic-forced, not willing, only 38% found work-life balance easier, and right-to-disconnect laws (France 2017 onward) show boundaries were being restored, not erased. Held in part. Same treatment as 2005-004."
+   "reason": "The boundary claim is measurable even though 'net positive' is not (not graded). In 2020, 71% of telework-capable US workers worked from home all or most of the time and 49% of new teleworkers had more freedom over hours, so boundaries blurred widely; but it was pandemic-forced, not willing, only 38% found work-life balance easier, and right-to-disconnect laws (France 2017 onward) show boundaries were being restored, not erased. Held in part. Same treatment as 2005-004.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2010-02-002",
@@ -250,7 +261,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "Not only a value judgment: the scenario makes a specific factual claim ('they do not suffer notable cognitive shortcomings as they multitask'), and the research record by 2018 went against it: heavy media multitaskers perform worse in several cognitive domains (Ophir 2009; Uncapher and Wagner 2018 review), consistent with option B's 'distracted, do not retain'. The review calls causation inconclusive, but the claim concerns shortcomings, not their cause. 'Wired differently' and 'positive overall' are not graded. Low confidence."
+   "reason": "Not only a value judgment: the scenario makes a specific factual claim ('they do not suffer notable cognitive shortcomings as they multitask'), and the research record by 2018 went against it: heavy media multitaskers perform worse in several cognitive domains (Ophir 2009; Uncapher and Wagner 2018 review), consistent with option B's 'distracted, do not retain'. The review calls causation inconclusive, but the claim concerns shortcomings, not their cause. 'Wired differently' and 'positive overall' are not graded. Low confidence.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2012-03-001",
@@ -263,7 +275,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "An adoption claim under D16 plus a displacement state. Mobile payment reached a measurable share: 46% of US consumers made at least one mobile payment in the 12 months to Oct 2020 (38% in 2019). The displacement failed: cash, debit and credit still made about three-quarters of US payments (19%, 28%, 27%). Adoption grew well past 5% while the stated end-state did not arrive, which is a partial, not a miss. Grader A's 'roughly a quarter' adoption figure was unsourced; the Fed figure is 46% for any mobile payment."
+   "reason": "An adoption claim under D16 plus a displacement state. Mobile payment reached a measurable share: 46% of US consumers made at least one mobile payment in the 12 months to Oct 2020 (38% in 2019). The displacement failed: cash, debit and credit still made about three-quarters of US payments (19%, 28%, 27%). Adoption grew well past 5% while the stated end-state did not arrive, which is a partial, not a miss. Grader A's 'roughly a quarter' adoption figure was unsourced; the Fed figure is 46% for any mobile payment.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2012-05-001",
@@ -286,7 +299,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Both graders agree the measurable clause held: central banks routinely publish big-data nowcasts (Atlanta Fed GDPNow from 2014, NY Fed nowcast) with alternative-data and ML inputs. Under D22/D27 an unmeasurable clause is not graded; it cannot count against the view. Grader A downgraded to partial for the ungraded value clause, which mixes the two rules. Note: the factual clause is shared by option B, so the hit says little about the panel's real split."
+   "reason": "Both graders agree the measurable clause held: central banks routinely publish big-data nowcasts (Atlanta Fed GDPNow from 2014, NY Fed nowcast) with alternative-data and ML inputs. Under D22/D27 an unmeasurable clause is not graded; it cannot count against the view. Grader A downgraded to partial for the ungraded value clause, which mixes the two rules. Note: the factual clause is shared by option B, so the hit says little about the panel's real split.",
+   "audit": "confirm"
   },
   {
    "id": "pew-elon-imagining-2012-07-003",
@@ -312,11 +326,12 @@
   },
   {
    "id": "pew-elon-imagining-2014-10-001",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Read 'at the levels of tens of billions' as an order of magnitude, the dominant reading of a definitional threshold. NotPetya (2017), a Russian military operation, disabled Ukrainian ministries, banks, metro, energy and telecoms and caused over $10B in damage per the White House. That meets both the national-security and the scale test, at the lower edge. Grader B's partial rests on reading 'tens' as at least $20B; defensible but the narrower reading."
+   "reason": "NotPetya's total damage of over USD 10 billion was worldwide, spread over firms in many countries; it does not reach 'tens of billions' of harm to one nation as the question defines it. No other attack by 2025 is documented at that scale, so the event happened only in a smaller form.",
+   "was": "hit"
   },
   {
    "id": "pew-elon-imagining-2014-12-001",
@@ -329,7 +344,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "The option is an explicit comparison with early 2020, not a counterfactual (the counterfactual is the third option), so it is measurable on population-level wellbeing. Global HDI hit a record high in 2023 and kept rising; Gallup's 2024 global thriving median (33%) is higher than before the pandemic and suffering (7%) matches the record low. Life was not mostly worse for most people. Uneven recovery in about half of LDCs affects a minority of people."
+   "reason": "The option is an explicit comparison with early 2020, not a counterfactual (the counterfactual is the third option), so it is measurable on population-level wellbeing. Global HDI hit a record high in 2023 and kept rising; Gallup's 2024 global thriving median (33%) is higher than before the pandemic and suffering (7%) matches the record low. Life was not mostly worse for most people. Uneven recovery in about half of LDCs affects a minority of people.",
+   "audit": "confirm"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "rule": "D37",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.919,
  "n": 56,
  "counts": {
@@ -18,20 +18,26 @@
    0.842
   ],
   "audit_adjusted95": [
-   0.615,
-   0.844
+   0.617,
+   0.842
   ]
  },
  "hit_or_partial_rate": 0.8545,
  "adjudicated": 2,
  "audit": {
-  "sample": 50,
-  "audited": 50,
-  "confirmed": 49,
+  "sample": 56,
+  "audited": 56,
+  "confirmed": 55,
   "corrected": 0,
   "contested": 1,
-  "error_rate": 0.02,
-  "unaudited_share": 0.109
+  "error_rate": 0.018,
+  "full": {
+   "audited": 6,
+   "confirmed": 6,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -85,7 +91,8 @@
    "status": "adjudicated",
    "graderA": "unfalsifiable",
    "graderB": "miss",
-   "reason": "A's reading (a), generic intelligence-amplifying software, was available long before 2014 and would make the 2022 placement empty; it is not equally faithful, so unfalsifiable does not apply. B's miss overlooks consumer closed-loop neurostimulation: Dreem (2017, $499) read EEG and played phase-timed sound to deepen slow-wave sleep, and Elemind (June 2024 launch, $349, shipping Sept 2024) reads EEG and applies phase-locked acoustic stimulation for sleep onset. Both read the brain and stimulate it to accomplish a brain function, buyable by consumers within Y+2. But they target sleep, not cognition proper, and are single niche products; no cognition-augmenting closed-loop product is sold. Real but limited = partial. A strict 'cognition only' reading gives provisional miss, so this call is less certain."
+   "reason": "A's reading (a), generic intelligence-amplifying software, was available long before 2014 and would make the 2022 placement empty; it is not equally faithful, so unfalsifiable does not apply. B's miss overlooks consumer closed-loop neurostimulation: Dreem (2017, $499) read EEG and played phase-timed sound to deepen slow-wave sleep, and Elemind (June 2024 launch, $349, shipping Sept 2024) reads EEG and applies phase-locked acoustic stimulation for sleep onset. Both read the brain and stimulate it to accomplish a brain function, buyable by consumers within Y+2. But they target sleep, not cognition proper, and are single niche products; no cognition-augmenting closed-loop product is sold. Real but limited = partial. A strict 'cognition only' reading gives provisional miss, so this call is less certain.",
+   "audit": "confirm"
   },
   {
    "id": "hz-2014-019",
@@ -257,7 +264,7 @@
   {
    "id": "hz-2014-071",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hz-2014-072",
@@ -270,7 +277,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "D37 tests availability, not market share. Raizen's Costa Pinto plant (built 2014, ~40 million L/yr) sold cellulosic E2G commercially, including export cargoes to the EU; in Nov 2022 Raizen signed a 3.3 billion litre E2G offtake with Shell to 2037, and Bonfim started in 2023. Business buyers could buy 2G ethanol outside pilots by 2023. A graded volume and refinery closures (a share test) rather than availability. Algal biodiesel was abandoned, but the label is the category and one named pathway is commercially sold."
+   "reason": "D37 tests availability, not market share. Raizen's Costa Pinto plant (built 2014, ~40 million L/yr) sold cellulosic E2G commercially, including export cargoes to the EU; in Nov 2022 Raizen signed a 3.3 billion litre E2G offtake with Shell to 2037, and Bonfim started in 2023. Business buyers could buy 2G ethanol outside pilots by 2023. A graded volume and refinery closures (a share test) rather than availability. Algal biodiesel was abandoned, but the label is the category and one named pathway is commercially sold.",
+   "audit": "confirm"
   },
   {
    "id": "hz-2014-074",
@@ -295,17 +303,17 @@
   {
    "id": "hz-2014-081",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hz-2014-082",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hz-2014-083",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hz-2014-086",

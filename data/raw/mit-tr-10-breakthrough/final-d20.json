@@ -1,6 +1,6 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.8076,
  "n": 84,
  "counts": {
@@ -19,16 +19,16 @@
    0.553
   ],
   "audit_adjusted95": [
-   0.331,
-   0.558
+   0.336,
+   0.553
   ]
  },
  "hit_or_partial_rate": 0.6494,
  "adjudicated": 11,
  "audit": {
-  "sample": 71,
-  "audited": 71,
-  "confirmed": 68,
+  "sample": 80,
+  "audited": 80,
+  "confirmed": 77,
   "corrected": 0,
   "contested": 3,
   "waves": [
@@ -37,8 +37,14 @@
    "w3",
    "w4"
   ],
-  "error_rate": 0.042,
-  "unaudited_share": 0.117
+  "error_rate": 0.038,
+  "full": {
+   "audited": 9,
+   "confirmed": 9,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -107,7 +113,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Test: 20% of target users, measured as China's mobile-payment users who pay by face. Both graders cite about 118 million face-payment users in 2019 against more than 700 million mobile-payment users, about 17%: below 20% at placed year + 2, so not a hit. That share is well above 5% inside the window, so the verdict is partial whether the later figure (about 495 million in 2021, mainstream 4 years after) holds or not. Grader A reached hit by adding iPhone Face ID to Chinese face payment; that sums two different populations and measures, and A itself notes face payment alone was under 20%. Face ID hardware on new iPhones is not 50% of new smartphones, so the device-feature test does not rescue a hit either. The 120 million in the article are Alipay users, not face-payment users."
+   "reason": "Test: 20% of target users, measured as China's mobile-payment users who pay by face. Both graders cite about 118 million face-payment users in 2019 against more than 700 million mobile-payment users, about 17%: below 20% at placed year + 2, so not a hit. That share is well above 5% inside the window, so the verdict is partial whether the later figure (about 495 million in 2021, mainstream 4 years after) holds or not. Grader A reached hit by adding iPhone Face ID to Chinese face payment; that sums two different populations and measures, and A itself notes face payment alone was under 20%. Face ID hardware on new iPhones is not 50% of new smartphones, so the device-feature test does not rescue a hit either. The 120 million in the article are Alipay users, not face-payment users.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2017-004",
@@ -155,7 +162,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The claim names embryo-like structures, which existed at publication (Cambridge 2017-18). Within placed year + 2 several labs published stem-cell embryo models: mouse gastruloids (Beccari et al., Nature, Oct 2018), trunk-like structures (Veenvliet et al., Science, 2020), and human gastruloids (Moris et al., Nature, June 2020). That is routine research use, mouse and human, by 2020: hit. Grader B raised the bar to 'complete' embryo models (2022 mouse, 2023 human), which the claim does not state; that is a reading error. Grader A's hit is right but its evidence (2022, 2023) falls outside the hit window. No share-of-labs measure exists; the call rests on the shared lab-method test both graders used."
+   "reason": "The claim names embryo-like structures, which existed at publication (Cambridge 2017-18). Within placed year + 2 several labs published stem-cell embryo models: mouse gastruloids (Beccari et al., Nature, Oct 2018), trunk-like structures (Veenvliet et al., Science, 2020), and human gastruloids (Moris et al., Nature, June 2020). That is routine research use, mouse and human, by 2020: hit. Grader B raised the bar to 'complete' embryo models (2022 mouse, 2023 human), which the claim does not state; that is a reading error. Grader A's hit is right but its evidence (2022, 2023) falls outside the hit window. No share-of-labs measure exists; the call rests on the shared lab-method test both graders used.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2018-004",
@@ -191,7 +199,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Test: 20% of adults in major markets receiving a genome-based polygenic risk prediction; 5% floor within 2018-2023. Clinical PRS stayed in research trials (not standard of care as of 2021). The consumer channel: 23andMe first issued polygenic reports in 2019. Grader A's 'roughly 5% at most' divides 23andMe's 14 million customers (Feb 2024, outside the window, worldwide, and including ancestry-only customers) by US adults; that is an upper bound of a larger population, not the measured share. Health-report customers within the window are a smaller subset, and against adults in all major markets the share is far below 5%. Miss; window closed 2023."
+   "reason": "Test: 20% of adults in major markets receiving a genome-based polygenic risk prediction; 5% floor within 2018-2023. Clinical PRS stayed in research trials (not standard of care as of 2021). The consumer channel: 23andMe first issued polygenic reports in 2019. Grader A's 'roughly 5% at most' divides 23andMe's 14 million customers (Feb 2024, outside the window, worldwide, and including ancestry-only customers) by US adults; that is an upper bound of a larger population, not the measured share. Health-report customers within the window are a smaller subset, and against adults in all major markets the share is far below 5%. Miss; window closed 2023.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2019-001",
@@ -199,7 +208,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "Test: routine use by 20% of the relevant industry (warehouse and fulfilment operations using learned robotic piece picking); partial needs 5% by 2024. Interact Analysis counts just over 3,000 picking robots shipped worldwide in 2024 outside Amazon; a cumulative fleet of that order cannot reach 5% of the world's warehouses. Amazon's arms (Sparrow, Robin, Vulcan) are one operator with no disclosed share of picks. Grader A's ungradable is defensible for a precise share, but the shipment count bounds the share well below 5%, which is enough for a miss. Provisional miss, window closes 2029. Note: the Interact Analysis page was blocked (captcha) on re-fetch; the figure is taken from Grader B's search summary."
+   "reason": "Test: routine use by 20% of the relevant industry (warehouse and fulfilment operations using learned robotic piece picking); partial needs 5% by 2024. Interact Analysis counts just over 3,000 picking robots shipped worldwide in 2024 outside Amazon; a cumulative fleet of that order cannot reach 5% of the world's warehouses. Amazon's arms (Sparrow, Robin, Vulcan) are one operator with no disclosed share of picks. Grader A's ungradable is defensible for a precise share, but the shipment count bounds the share well below 5%, which is enough for a miss. Provisional miss, window closes 2029. Note: the Interact Analysis page was blocked (captcha) on re-fetch; the figure is taken from Grader B's search summary.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2019-003",
@@ -237,7 +247,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Test: 20% of target users (consumers in launch markets) paying with the new digital currency; 5% floor within 2020-2025. Libra/Diem never launched and was sold in 2022. e-CNY counted 261 million wallets by end-2021, but wallets were opened in a trial pushed with more than RMB 150 million of giveaways, and total transactions were US$13.8 billion, about US$53 per wallet over the trial; WeChat Pay and Alipay kept more than 90% of electronic payments. A wallet opened is not use of the money. Grader A graded wallet counts as users; that measures accounts, not payment. No public figure shows 5% of consumers paying with e-CNY. Miss, window closed 2025. Least certain: on wallet counts the verdict would be partial."
+   "reason": "Test: 20% of target users (consumers in launch markets) paying with the new digital currency; 5% floor within 2020-2025. Libra/Diem never launched and was sold in 2022. e-CNY counted 261 million wallets by end-2021, but wallets were opened in a trial pushed with more than RMB 150 million of giveaways, and total transactions were US$13.8 billion, about US$53 per wallet over the trial; WeChat Pay and Alipay kept more than 90% of electronic payments. A wallet opened is not use of the money. Grader A graded wallet counts as users; that measures accounts, not payment. No public figure shows 5% of consumers paying with e-CNY. Miss, window closed 2025. Least certain: on wallet counts the verdict would be partial.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2020-004",
@@ -250,7 +261,8 @@
    "status": "adjudicated",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "The entry says scientists have already used AI to discover drug-like compounds, and its 'why it matters' names the difficulty of finding promising molecules as the cost driver. What becomes available in 3-5 years is therefore the discovery method in practice, not a share of approved drugs; Grader A's reading (b), share of clinical candidates, is less faithful to the text, so the dominant reading is graded (D16) and unfalsifiable does not apply. Test: routine use by 20% of the industry. ICON/GlobalData found 49% of pharma and biotech R&D professionals using AI/Big Data in R&D in 2024 (39% in 2019); 16 of the top 20 pharmas' executives call AI an immediate priority; AI-discovered candidates are in phase 2 and 3 trials. Mainstream by 2027: hit. Note the surveys sample professionals and executives, not firms."
+   "reason": "The entry says scientists have already used AI to discover drug-like compounds, and its 'why it matters' names the difficulty of finding promising molecules as the cost driver. What becomes available in 3-5 years is therefore the discovery method in practice, not a share of approved drugs; Grader A's reading (b), share of clinical candidates, is less faithful to the text, so the dominant reading is graded (D16) and unfalsifiable does not apply. Test: routine use by 20% of the industry. ICON/GlobalData found 49% of pharma and biotech R&D professionals using AI/Big Data in R&D in 2024 (39% in 2019); 16 of the top 20 pharmas' executives call AI an immediate priority; AI-discovered candidates are in phase 2 and 3 trials. Mainstream by 2027: hit. Note the surveys sample professionals and executives, not firms.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2020-006",
@@ -258,7 +270,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Test: 20% of target users, i.e. households and sites lacking terrestrial broadband, with the US as the measured major market. Starlink had about 1 million subscribers worldwide in Dec 2022 and about 1.4 million in the US by Aug 2024, against about 7 to 7.5 million unserved US locations in 2024 (about 19%); 2.7 million US subscribers by mid-2026. Mainstream arrives around 2025, 5 years after the placed year, and the share passed 5% by about 2022: partial either way. Grader B measured share of the satellite-broadband market (already a small niche of users), which tests whether Starlink beat GEO providers, not adoption by target users; B itself notes the household reading gives a lower verdict. Not every Starlink subscriber sits at an unserved location, which makes this an upper bound and does not lift it to a hit."
+   "reason": "Test: 20% of target users, i.e. households and sites lacking terrestrial broadband, with the US as the measured major market. Starlink had about 1 million subscribers worldwide in Dec 2022 and about 1.4 million in the US by Aug 2024, against about 7 to 7.5 million unserved US locations in 2024 (about 19%); 2.7 million US subscribers by mid-2026. Mainstream arrives around 2025, 5 years after the placed year, and the share passed 5% by about 2022: partial either way. Grader B measured share of the satellite-broadband market (already a small niche of users), which tests whether Starlink beat GEO providers, not adoption by target users; B itself notes the household reading gives a lower verdict. Not every Starlink subscriber sits at an unserved location, which makes this an upper bound and does not lift it to a hit.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2020-008",
@@ -286,7 +299,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Both graders agree on the facts: US adults who had used ChatGPT were 18% in July 2023 (Pew), below 20%, and 34% by Feb-Mar 2025. The dispute is the base. The entry's own framing is a developer platform (API, apps built on it, code generation), so routine use by the relevant industry is the dominant D16 test. Stack Overflow 2023 (survey May 2023): 44% of respondents already use AI tools in their development process (26% more plan to), and 83% of AI-search users used ChatGPT, 55% of AI-dev-tool users Copilot (both GPT-family). That is above 20% of the industry within the +2 window: hit. Grader B cited the 70% 'use or plan to use' figure; the currently-using figure (44%, Stack Overflow blog) is the right one and still clears the bar. Grader A's general-public base is a valid secondary test and is borderline rather than clearly late (Pew's next reading, Feb 2024, was 23%), so it does not dominate."
+   "reason": "Both graders agree on the facts: US adults who had used ChatGPT were 18% in July 2023 (Pew), below 20%, and 34% by Feb-Mar 2025. The dispute is the base. The entry's own framing is a developer platform (API, apps built on it, code generation), so routine use by the relevant industry is the dominant D16 test. Stack Overflow 2023 (survey May 2023): 44% of respondents already use AI tools in their development process (26% more plan to), and 83% of AI-search users used ChatGPT, 55% of AI-dev-tool users Copilot (both GPT-family). That is above 20% of the industry within the +2 window: hit. Grader B cited the 70% 'use or plan to use' figure; the currently-using figure (44%, Stack Overflow blog) is the right one and still clears the bar. Grader A's general-public base is a valid secondary test and is borderline rather than clearly late (Pew's next reading, Feb 2024, was 23%), so it does not dominate.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2021-003",
@@ -411,7 +425,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "ungradable",
-   "reason": "Grader B is right that no survey gives the share of archaeology projects using ancient DNA (one search for a bibliometric share found none). But D22 applies when no public measure of what the claim states exists, and this claim states a capability in routine use, which is measured: the Allen Ancient DNA Resource records about 10 individuals per year with genome-wide data in 2010-2014, about 200 per year in 2015-2017 and thousands per year since 2018, passing 10,000 by end-2022; the entry itself gives 5 (2010) to 5,550 (2020) whole-genome individuals. In the relevant field, studies of ancient human population history, genome-wide aDNA is the standard method at the placed year, the same routine-use-in-its-community test the consensus applied to JWST and Rubin. Hit; least certain call, as the share of the wider archaeology field is unmeasured."
+   "reason": "Grader B is right that no survey gives the share of archaeology projects using ancient DNA (one search for a bibliometric share found none). But D22 applies when no public measure of what the claim states exists, and this claim states a capability in routine use, which is measured: the Allen Ancient DNA Resource records about 10 individuals per year with genome-wide data in 2010-2014, about 200 per year in 2015-2017 and thousands per year since 2018, passing 10,000 by end-2022; the entry itself gives 5 (2010) to 5,550 (2020) whole-genome individuals. In the relevant field, studies of ancient human population history, genome-wide aDNA is the standard method at the placed year, the same routine-use-in-its-community test the consensus applied to JWST and Rubin. Hit; least certain call, as the share of the wider archaeology field is unmeasured.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-10-breakthrough-2023-010",

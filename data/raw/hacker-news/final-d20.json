@@ -1,42 +1,48 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.9676,
  "n": 179,
  "counts": {
-  "miss": 98,
-  "partial": 5,
-  "hit": 75,
+  "miss": 100,
+  "partial": 4,
+  "hit": 74,
   "ungradable": 1
  },
  "hit_rate": {
-  "hits": 75,
+  "hits": 74,
   "of_graded_hit_partial_miss": 178,
-  "rate": 0.4213,
+  "rate": 0.4157,
   "wilson95": [
-   0.351,
-   0.495
+   0.346,
+   0.489
   ],
   "audit_adjusted95": [
-   0.347,
-   0.499
+   0.346,
+   0.489
   ]
  },
- "hit_or_partial_rate": 0.4494,
+ "hit_or_partial_rate": 0.4382,
  "adjudicated": 3,
  "audit": {
-  "sample": 136,
-  "audited": 136,
-  "confirmed": 134,
-  "corrected": 2,
+  "sample": 178,
+  "audited": 178,
+  "confirmed": 172,
+  "corrected": 6,
   "contested": 0,
   "waves": [
    "w1",
    "w2",
    "w3"
   ],
-  "error_rate": 0.015,
-  "unaudited_share": 0.236
+  "error_rate": 0.034,
+  "full": {
+   "audited": 42,
+   "confirmed": 38,
+   "corrected": 4,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -129,27 +135,27 @@
   {
    "id": "hacker-news-2011-006",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2011-007",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2011-008",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2011-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2011-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-001",
@@ -179,32 +185,32 @@
   {
    "id": "hacker-news-2012-006",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-007",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-008",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-009",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2012-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-001",
@@ -214,12 +220,12 @@
   {
    "id": "hacker-news-2013-002",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-003",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-004",
@@ -227,42 +233,43 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The 60 daily closes averaged $28.26. Even $21 fell 25.7% short, outside D16’s partial threshold. Grader B used only the last day and grader A singled out January. Neither measures the full period."
+   "reason": "The 60 daily closes averaged $28.26. Even $21 fell 25.7% short, outside D16’s partial threshold. Grader B used only the last day and grader A singled out January. Neither measures the full period.",
+   "audit": "confirm"
   },
   {
    "id": "hacker-news-2013-005",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-006",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-007",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-008",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2013-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2014-001",
@@ -370,12 +377,13 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Grader A overlooked a material part of the shutdown. Developers lost write access in August 2015. Existing projects remained readable through year-end. The January 2016 closure earns no credit."
+   "reason": "Grader A overlooked a material part of the shutdown. Developers lost write access in August 2015. Existing projects remained readable through year-end. The January 2016 closure earns no credit.",
+   "audit": "confirm"
   },
   {
    "id": "hacker-news-2015-012",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2016-001",
@@ -455,7 +463,7 @@
   {
    "id": "hacker-news-2017-004",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2017-005",
@@ -470,12 +478,12 @@
   {
    "id": "hacker-news-2017-007",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2017-008",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2017-009",
@@ -485,7 +493,7 @@
   {
    "id": "hacker-news-2017-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2017-011",
@@ -545,7 +553,7 @@
   {
    "id": "hacker-news-2018-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2019-001",
@@ -645,12 +653,12 @@
   {
    "id": "hacker-news-2020-008",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2020-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2020-010",
@@ -757,20 +765,21 @@
   {
    "id": "hacker-news-2022-008",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2022-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2022-010",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "miss",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "The US iPhone 14 dropped the SIM tray and kept Lightning. Grader B treated two independent hardware changes as one test. Under D66 one succeeded and one failed."
+   "reason": "The comment forecasts one thing, a \"completely port-less\" iPhone, and defines it as no SIM slot and no Lightning port. iPhone 14 kept Lightning everywhere and kept the SIM tray outside the US (Apple specs), so no port-less iPhone was released.",
+   "was": "partial"
   },
   {
    "id": "hacker-news-2022-011",
@@ -815,22 +824,24 @@
   {
    "id": "hacker-news-2023-008",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2023-009",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2023-010",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2023-011",
-   "verdict": "miss",
-   "status": "agreed"
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "miss",
+   "reason": "The comment reads \"First Starship Launch, with successful first stage recovery\". The first launch happened in April 2023 and the recovery did not, so D66 rule 1 gives partial; the recorded statement folds two parts into one."
   },
   {
    "id": "hacker-news-2024-001",
@@ -885,7 +896,7 @@
   {
    "id": "hacker-news-2024-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2025-001",
@@ -924,23 +935,27 @@
   },
   {
    "id": "hacker-news-2025-008",
-   "verdict": "partial",
-   "status": "agreed"
+   "verdict": "miss",
+   "status": "corrected",
+   "was": "partial",
+   "reason": "No Starship payload reached orbit and both stages were never caught in 2025. The only success, a booster catch, was first done on 2024-10-13, before the forecast, so it is status quo with no credit (D66)."
   },
   {
    "id": "hacker-news-2025-009",
-   "verdict": "hit",
-   "status": "agreed"
+   "verdict": "miss",
+   "status": "corrected",
+   "was": "hit",
+   "reason": "The only evidence is a Minecraft Education coding lesson in which students program the Agent helper, which Minecraft describes as behaving \"similar to a real AI\". That is not a released Minecraft version with AI-enabled nonplayer characters."
   },
   {
    "id": "hacker-news-2025-010",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "hacker-news-2025-011",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   }
  ]
 }

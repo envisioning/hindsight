@@ -2,6 +2,14 @@
 
 Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far each objective has come; update it as objectives move) (a short start prompt for a new agent is in `docs/NEXT-AGENT.md`), then `AGENTS.md`, `docs/AGENT-RULES.md` and `docs/DECISIONS.md` (D1 to D61). Every next step is an open issue in envisioning/hindsight.
 
+
+## Since release 2026.3 (2026-12-23)
+
+- Two naive baselines and accuracy by horizon (D73, D74): `pnpm measure:skill` writes `data/measures/skill/`. The site reads those files for two finding pages. Run it after any regrade.
+- Full audit (D75): 14 judgment sources have `audit-d11-full.json`. 510 verdicts checked, 28 corrected, 3 contested. The Hype Cycle and Eurasia have a sample only. Rates below are from before this audit; `final-d20.json` has the current ones.
+- Not checked: `kurzweil-1999-245` (an audit agent could not complete it) and `deloitte-tmt-predictions-2022-008` (no source opened). Both stay in the rate and count as not audited.
+- The next tagged release (2026.4) carries the new verdicts and the tables `baseline_comparison` and `accuracy_by_horizon`. A release needs MZ's yes.
+
 ## Welcome to 2071
 
 [The 2018 radar](../data/raw/envisioning-2071/INDEX.md) adds estimates of widespread global use. [Capture and normalization](https://github.com/envisioning/hindsight/issues/121) cover the public cards. Keep adoption forecasts separate from readiness scores. Apply D16 and the D11 and D20 gates before reporting results.
@@ -34,7 +42,7 @@ A public, citable record of published forecasts (publications x predictions), gr
   - Forecasts quoted in the TR10 articles, `mit-tr-quoted` (D71): 24% (13-39) [3-50] over 38. Separate from the magazine's rate.
   - The Economist 59% over 128. Pew/Elon 40% over 45. NIC projections 69% over 68. McKinsey and Accenture dated forecasts counts only.
   - **Wording rules (D66, 2026-12-20):** several parts, size words, possibility words. First pass: 56 claims re-checked and audited (53 confirmed, 3 corrected), 45 verdicts changed. Open: a sweep of the agreed claims the word search missed, and agreed `ungradable` claims that only state a possibility.
-- **Numeric (D19):** 12 publishers. Matching audit (#53) plus D24 re-checks (#66, #70, #71, bp 2015) and a supplementary audit for rows added later (D46, OECD). Residual errors: bnef-evo 1, all other sources 0; pending re-checks: IMF 135 (actuals moved to the October 2026 WEO, unrounded, #113), OBR 17. Hit rates: ECB 58%, Fed SEP 51%, EIA 46%, OECD 43% (918 graded, all 73 editions EO47-EO119), World Bank 41% (GEP 1991-1998 added from scans, #11), IMF 40%, BCB 38%, OBR 34%, CBO 31%, IEA 10%; bp and BNEF counts only. Actuals on the forecast's own definition (D38, D39, D41, D42), one-decimal threshold flags.
+- **Numeric (D19):** 12 publishers. Matching audit (#53) plus D24 re-checks (#66, #70, #71, bp 2015) and a supplementary audit for rows added later (D46, OECD). Residual errors: bnef-evo 1, all other sources 0; pending re-checks: 0 (IMF 135 and OBR 17 re-checked 2026-12-23, all confirmed). Hit rates: ECB 58%, Fed SEP 51%, EIA 46%, OECD 43% (918 graded, all 73 editions EO47-EO119), World Bank 41% (GEP 1991-1998 added from scans, #11), IMF 40%, BCB 38%, OBR 34%, CBO 31%, IEA 10%; bp and BNEF counts only. Actuals on the forecast's own definition (D38, D39, D41, D42), one-decimal threshold flags.
 - **Trends (D33, D36, D40, D43):** faded within two editions: Accenture 62%, a16z 60%, Deloitte Tech Trends 53%, trendwatching 64%, McKinsey 6%, FTSG 22.5% over 2,750 after passes 2 to 7 (2015, 2020, 2022, 2023 complete; 2016, 2017, 2019 partial; umbrella pages as trends, D40, swept for every year tag; 101 capture corrections, D43; recycled only after a rename check, D47; 54 rows in `gap`).
 - **Rankings and scenarios (D31, D32, D34, D45):** Eurasia top risks materialised in 70% of 184, red herrings calm in 68% of 72. WEF 2007-2020 ranked 12 of 51 major events high (23.5%, 14-37) [10-41] after its first audit (48/50). Shell 14 of 51 values covered (27.5%, 17-41); IPCC counts only (10 graded after the matching audit); NIC sets 2 covered, 1 not covered, 3 open (audit 9/9).
 - **Disputes (D29), refresh (#58):** built. No dispute issues yet. The refresh workflow opens issues on the 1st of each month.

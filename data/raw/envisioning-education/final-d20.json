@@ -1,6 +1,6 @@
 {
  "rule": "D37",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.6329,
  "n": 29,
  "counts": {
@@ -17,20 +17,26 @@
    0.873
   ],
   "audit_adjusted95": [
-   0.56,
-   0.879
+   0.566,
+   0.873
   ]
  },
  "hit_or_partial_rate": 1,
  "adjudicated": 4,
  "audit": {
-  "sample": 25,
-  "audited": 25,
-  "confirmed": 24,
+  "sample": 29,
+  "audited": 29,
+  "confirmed": 28,
   "corrected": 0,
   "contested": 1,
-  "error_rate": 0.04,
-  "unaudited_share": 0.143
+  "error_rate": 0.034,
+  "full": {
+   "audited": 4,
+   "confirmed": 4,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -69,7 +75,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Apple's Volume Purchase Program for Education (US 2010) is an education-only storefront through which schools buy and distribute App Store apps, and iTunes U is an education-only content store; with 4.5M iPads in US schools by Feb 2013, well over 5% of US schools used that channel by 2014. B required a store that is education-dedicated in its catalogue and found no share figure; the VPP education store meets the label's sense. Google Play for Education closing in 2016 is after Y+2 and does not undo the hit."
+   "reason": "Apple's Volume Purchase Program for Education (US 2010) is an education-only storefront through which schools buy and distribute App Store apps, and iTunes U is an education-only content store; with 4.5M iPads in US schools by Feb 2013, well over 5% of US schools used that channel by 2014. B required a store that is education-dedicated in its catalogue and found no share figure; the VPP education store meets the label's sense. Google Play for Education closing in 2016 is after Y+2 and does not undo the hit.",
+   "audit": "confirm"
   },
   {
    "id": "edu-2012-008",
@@ -82,7 +89,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The LJ/SLJ ebook survey found 6% of school libraries circulating preloaded e-reading devices, and among those the devices were mostly e-ink (Sony Reader 64%, Kindle 47%, Nook 15%, iPad 4%). That crosses D37's 5% bar by Y+2, narrowly. B's evidence measures student interest in e-books, not the share of schools using e-readers, so it does not test the threshold."
+   "reason": "The LJ/SLJ ebook survey found 6% of school libraries circulating preloaded e-reading devices, and among those the devices were mostly e-ink (Sony Reader 64%, Kindle 47%, Nook 15%, iPad 4%). That crosses D37's 5% bar by Y+2, narrowly. B's evidence measures student interest in e-books, not the share of schools using e-readers, so it does not test the threshold.",
+   "audit": "confirm"
   },
   {
    "id": "edu-2012-010",
@@ -167,7 +175,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "A's hit counts remote proctoring as eye tracking. Proctorio, the leading tool, states it does not track eye movements; it flags face presence and head turning away. So the 54% proctoring share measures webcam face monitoring, not eye tracking. True eye tracking in learning stayed in research and pilots, with some gaze-estimation features in proctoring. Real use below 5% = partial."
+   "reason": "A's hit counts remote proctoring as eye tracking. Proctorio, the leading tool, states it does not track eye movements; it flags face presence and head turning away. So the 54% proctoring share measures webcam face monitoring, not eye tracking. True eye tracking in learning stayed in research and pilots, with some gaze-estimation features in proctoring. Real use below 5% = partial.",
+   "audit": "confirm"
   },
   {
    "id": "edu-2012-026",
@@ -175,7 +184,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "A's two cases do not meet the reading: England's CO2 monitors are single-purpose building sensors with no intelligence, and the micro:bit is a programmable board taught as a computer, not intelligence embedded in everyday objects. Both show real adjacent use; no measure puts smart classroom objects at 5% of schools. Real but limited = partial."
+   "reason": "A's two cases do not meet the reading: England's CO2 monitors are single-purpose building sensors with no intelligence, and the micro:bit is a programmable board taught as a computer, not intelligence embedded in everyday objects. Both show real adjacent use; no measure puts smart classroom objects at 5% of schools. Real but limited = partial.",
+   "audit": "confirm"
   },
   {
    "id": "edu-2012-027",
