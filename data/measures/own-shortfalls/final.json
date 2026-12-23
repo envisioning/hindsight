@@ -1,0 +1,2662 @@
+{
+ "rule": "D77",
+ "as_of": "2026-12",
+ "passes": true,
+ "agreement": {
+  "rule": "D77",
+  "gate": "kappa on group >= 0.6",
+  "passes": true,
+  "group": {
+   "n": 107,
+   "observed": 0.907,
+   "kappa": 0.842
+  },
+  "state": {
+   "n": 107,
+   "observed": 0.869,
+   "kappa": 0.828
+  },
+  "kind": {
+   "n": 107,
+   "observed": 0.963,
+   "kappa": 0.898
+  },
+  "contested": 22,
+  "agreed": 89,
+  "not_blind": [
+   "hz-2014-046",
+   "health-2012-035",
+   "hz-2014-074",
+   "edu-2012-024"
+  ]
+ },
+ "control": {
+  "n": 20,
+  "arrived": 17
+ },
+ "check": {
+  "n": 20,
+  "changed_group": 2
+ },
+ "reading_check": {
+  "n": 91,
+  "changed_state": 16,
+  "to_early": 0,
+  "from_early": 7
+ },
+ "all": {
+  "known": 88,
+  "unknown": 3,
+  "groups": {
+   "early": {
+    "k": 41,
+    "n": 88,
+    "share": 0.466,
+    "low": 0.365,
+    "high": 0.569
+   },
+   "niche": {
+    "k": 27,
+    "n": 88,
+    "share": 0.307,
+    "low": 0.22,
+    "high": 0.41
+   },
+   "lab": {
+    "k": 17,
+    "n": 88,
+    "share": 0.193,
+    "low": 0.124,
+    "high": 0.288
+   },
+   "overtaken": {
+    "k": 3,
+    "n": 88,
+    "share": 0.034,
+    "low": 0.012,
+    "high": 0.095
+   }
+  },
+  "states": {
+   "arrived": 9,
+   "growing": 32,
+   "niche": 27,
+   "lab": 17,
+   "overtaken": 3,
+   "unknown": 3
+  }
+ },
+ "by_kind": null,
+ "by_source": {
+  "envisioning-technology": {
+   "arrived": 7,
+   "growing": 24,
+   "niche": 15,
+   "lab": 6,
+   "overtaken": 2,
+   "unknown": 0
+  },
+  "envisioning-education": {
+   "arrived": 0,
+   "growing": 0,
+   "niche": 4,
+   "lab": 0,
+   "overtaken": 0,
+   "unknown": 3
+  },
+  "envisioning-health": {
+   "arrived": 1,
+   "growing": 7,
+   "niche": 6,
+   "lab": 2,
+   "overtaken": 0,
+   "unknown": 0
+  },
+  "envisioning-horizons": {
+   "arrived": 1,
+   "growing": 1,
+   "niche": 2,
+   "lab": 9,
+   "overtaken": 1,
+   "unknown": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "envisioning-technology-2011-004",
+   "source_id": "envisioning-technology",
+   "label": "Memristor",
+   "published": 2011,
+   "target": 2015,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Resistive memory is built into commercial chips but holds a small share of the market. Use is widening: Weebit signed licences with Texas Instruments and onsemi and won more product customers in 2025.",
+   "evidence": [
+    {
+     "url": "https://www.design-reuse.com/news/202529907-weebit-nano-reports-on-2025-targets-achievement/",
+     "title": "Weebit Nano 2025 targets",
+     "shows": "Licences with TI and onsemi; integration into new products"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2011-009",
+   "source_id": "envisioning-technology",
+   "label": "Ultra-capacitors",
+   "published": 2011,
+   "target": 2015,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Supercapacitors remain a small market next to batteries, but sales have risen: the maker Vina Tech grew revenue 38% in 2025, driven by demand from data centres.",
+   "evidence": [
+    {
+     "url": "https://quartr.com/events/vina-tech-co-ltd-126340-q4-2025_F1zuvOby",
+     "title": "Vina Tech Q4 2025 earnings summary",
+     "shows": "2025 revenue up 37.9% to KRW 82.2 billion on supercapacitor demand; the page also lists a 26% fall in Q2 2026."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supercapacitor",
+     "title": "Supercapacitor (Wikipedia)",
+     "shows": "2026 market put at $1.17 billion and called niche beside batteries."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2011-014",
+   "source_id": "envisioning-technology",
+   "label": "Gamification of media",
+   "published": 2011,
+   "target": 2015,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "Rewards for watching or reading remain a side feature. Twitch viewers collect channel points and, since 2026, custom badges for minutes watched, while the early TV check-in app GetGlue closed in 2015. No figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://www.twitch.tv/creatorcamp/en/level1/growing-your-community/rewarding-viewers",
+     "title": "Rewarding viewers (Twitch)",
+     "shows": "Channel Points let streamers reward viewers with perks."
+    },
+    {
+     "url": "https://blog.twitch.tv/en/2026/05/19/new-ways-to-turn-your-community-s-participation-into-earnings/",
+     "title": "Creator Badge Drops (Twitch, May 2026)",
+     "shows": "Viewers unlock custom badges by subscriptions or minutes watched."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/GetGlue",
+     "title": "tvtag, formerly GetGlue (Wikipedia)",
+     "shows": "TV check-in app dissolved on 1 January 2015."
+    }
+   ],
+   "state_before_reading_check": "growing",
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2011-034",
+   "source_id": "envisioning-technology",
+   "label": "Linked data",
+   "published": 2011,
+   "target": 2015,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "JSON-LD structured data is on 43% of home pages (Web Almanac 2025).",
+   "evidence": [
+    {
+     "url": "https://almanac.httparchive.org/en/2025/seo",
+     "title": "Web Almanac 2025: SEO",
+     "shows": "JSON-LD on 43% of home pages"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2011-047",
+   "source_id": "envisioning-technology",
+   "label": "VASIMR",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "VASIMR has only been ground tested (88 hours at 80 kW in 2021); it has not flown.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Variable_Specific_Impulse_Magnetoplasma_Rocket",
+     "title": "VASIMR",
+     "shows": "Ground tests only"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2011-049",
+   "source_id": "envisioning-technology",
+   "label": "Superconducting interties",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "overtaken",
+   "group": "overtaken",
+   "kind": "physical",
+   "reason": "Conventional high-voltage direct current links do the job of tying separate grids together. The Tres Amigas superconducting hub was cancelled, and superconducting cable work continues only in development projects.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tres_Amigas_SuperStation",
+     "title": "Tres Amigas SuperStation (Wikipedia)",
+     "shows": "Project status: cancelled."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wide_area_synchronous_grid",
+     "title": "Wide area synchronous grid (Wikipedia)",
+     "shows": "Separate grids share power through HVDC ties and similar converters."
+    },
+    {
+     "url": "https://cordis.europa.eu/project/id/101075602",
+     "title": "SCARLET project (CORDIS)",
+     "shows": "EU superconducting cable project, a development effort running to February 2027."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2011-055",
+   "source_id": "envisioning-technology",
+   "label": "Solar thermal",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "CSP is a tiny share of new capacity (under the 4% left after solar PV and wind in 2025) but China reached 2.4 GW with new plants in 2026.",
+   "evidence": [
+    {
+     "url": "https://www.iea.org/reports/global-energy-review-2026/technology-solar-pv-and-wind",
+     "title": "IEA Global Energy Review 2026",
+     "shows": "CSP among minor remaining renewables"
+    },
+    {
+     "url": "https://www.solarpaces.org/china-is-now-the-world-leader-in-csp-deployment/",
+     "title": "China is now the world leader in CSP (2026)",
+     "shows": "2,438 MW installed"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2011-059",
+   "source_id": "envisioning-technology",
+   "label": "Immersive 3D projections",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Rooms filled with projected imagery are spreading as permanent attractions, with several new ones in New York since 2024. Projected 3D is not an everyday way to use a computer.",
+   "evidence": [
+    {
+     "url": "https://www.csmonitor.com/USA/Society/2026/1204/immersive-exhibits-museums-adult-play",
+     "title": "Christian Science Monitor: immersive exhibits (2026)",
+     "shows": "A growing number of permanent venues filled with video projections."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2011-061",
+   "source_id": "envisioning-technology",
+   "label": "SPIMES",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "digital",
+   "reason": "Objects tracked through their whole life are not yet in regular use. The EU's first mandatory product passports, for large batteries, start in February 2027; the registry and its test environment went live in July 2026.",
+   "evidence": [
+    {
+     "url": "https://www.environmentenergyleader.com/articles/45605-eu-battery-passport-explained",
+     "title": "EU Battery Passport explained (December 2026)",
+     "shows": "First mandatory EU product passport applies from 18 February 2027; registry and test environment live since 20 July 2026."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spime",
+     "title": "Spime (Wikipedia)",
+     "shows": "A spime needs six converging technologies, beyond identification tags alone."
+    }
+   ],
+   "state_before_reading_check": "growing",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2011-073",
+   "source_id": "envisioning-technology",
+   "label": "Regenerative medicine",
+   "published": 2011,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Cell and gene therapies are in clinical use and rising: US records show more treatments over time from 2010 to 2025. They still reach few patients.",
+   "evidence": [
+    {
+     "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-3-3/adoption-of-us-fda-approved-gene-and-cellular-therapies-2010-2025-real-world-trends-using-optum-market-clarity-data",
+     "title": "ISPOR 2026: adoption of gene and cellular therapies",
+     "shows": "17,045 administrations with a confirmed diagnosis; adoption increased over time."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-004",
+   "source_id": "envisioning-technology",
+   "label": "Depth imaging",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Face ID depth cameras have been on nearly the whole iPhone line, and iPhone holds about 20% of global shipments and more in the US.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Face_ID",
+     "title": "Face ID, Wikipedia",
+     "shows": "Entire iPhone line used Face ID from February 2025 to September 2026."
+    },
+    {
+     "url": "https://m.gsmarena.com/idc_smartphone_shipments_up_23_in_q4_2025_apple_is_the_clear_winner_-news-71096.php",
+     "title": "IDC 2025 smartphone shipments",
+     "shows": "Apple 19.7% global share."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-006",
+   "source_id": "envisioning-technology",
+   "label": "Rapid personal gene sequencing",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Whole-genome sequencing is routine only for selected patients. The NHS in England passed 100,000 genomes in routine care in 2024, double the number from the earlier research project.",
+   "evidence": [
+    {
+     "url": "https://www.genomicsengland.co.uk/news/100-000-whole-genomes-sequenced-through-the-nhs-gms",
+     "title": "100,000 whole genomes sequenced through the NHS GMS (2024)",
+     "shows": "Routine-care genomes reached 100,000, double the earlier project total."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-007",
+   "source_id": "envisioning-technology",
+   "label": "Additive manufacturing",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "3D printing revenue rose 10.9% to $24.2 billion in 2025 and shipments of low-cost printers rose 39% in early 2026, but it is not a normal production method in 20% of industry or homes.",
+   "evidence": [
+    {
+     "url": "https://www.tctmagazine.com/wohlers-report-2026-additive-manufacturing-revenues-reach-24-2-billion/",
+     "title": "Wohlers Report 2026",
+     "shows": "$24.2B revenue in 2025, up 10.9%."
+    },
+    {
+     "url": "https://3dprintingindustry.com/news/context-industrial-growth-and-entry-level-boom-reshape-am-market-253208/",
+     "title": "CONTEXT Q1 2026",
+     "shows": "Entry-level unit shipments up 39%."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-010",
+   "source_id": "envisioning-technology",
+   "label": "Inductive chargers",
+   "published": 2012,
+   "target": 2013,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Every iPhone since 2017 supports Qi charging and Apple alone shipped 19.7% of smartphones in 2025; with other makers' models this passes 20% of users.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+     "title": "Qi (standard), Wikipedia",
+     "shows": "All new iPhones since 2017 support Qi."
+    },
+    {
+     "url": "https://m.gsmarena.com/idc_smartphone_shipments_up_23_in_q4_2025_apple_is_the_clear_winner_-news-71096.php",
+     "title": "IDC 2025 smartphone shipments",
+     "shows": "Apple 247.8M units, 19.7% share."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-014",
+   "source_id": "envisioning-technology",
+   "label": "Gesture recognition",
+   "published": 2012,
+   "target": 2014,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "Camera-based hand gestures control headsets such as Apple's Vision Pro, but Kinect was discontinued in 2017 and no figure shows wider use rising in consumer devices.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kinect",
+     "title": "Kinect",
+     "shows": "Line discontinued"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+     "title": "Apple Vision Pro",
+     "shows": "Hand gesture input"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-016",
+   "source_id": "envisioning-technology",
+   "label": "Volumetric (3D) screens",
+   "published": 2012,
+   "target": 2014,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Volumetric displays are sold in small numbers for exhibitions and specialist use. Voxon shipped its VX2-XL in 2024, and no figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://80.lv/articles/voxon-shipped-vx2-xl-world-s-largest-3d-volumetric-display",
+     "title": "Voxon shipped VX2-XL (2024)",
+     "shows": "A new volumetric display shipped in November 2024."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Volumetric_display",
+     "title": "Volumetric display (Wikipedia)",
+     "shows": "Lists commercially available volumetric displays."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-017",
+   "source_id": "envisioning-technology",
+   "label": "Appliance robots",
+   "published": 2012,
+   "target": 2014,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Robot vacuums are owned by 15% of Americans (May 2025), under 20%, and global shipments rose 17.1% in 2025.",
+   "evidence": [
+    {
+     "url": "https://yougov.com/en-us/articles/52206-how-americans-use-and-replace-their-vacuum-cleaners",
+     "title": "YouGov vacuum survey",
+     "shows": "Robot vacuums owned by 15% of Americans."
+    },
+    {
+     "url": "https://www.idc.com/resource-center/blog/global-home-cleaning-robot-market-2025/",
+     "title": "IDC home cleaning robot market 2025",
+     "shows": "Smart vacuum shipments 24.12M, up 17.1%."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-018",
+   "source_id": "envisioning-technology",
+   "label": "Self-healing materials",
+   "published": 2012,
+   "target": 2014,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Self-healing films that close light scratches are sold for car paint, and sales are rising: product revenue at XPEL, whose top-selling film is self-healing, rose 13% in 2025. Most products do not use such materials.",
+   "evidence": [
+    {
+     "url": "https://s204.q4cdn.com/619560229/files/doc_news/XPEL-Reports-Revenue-Growth-of-13-7-to-122-3-million-EBITDA-Growth-of-37-6-to-19-6-million-in-Fourth-Quarter-2025-2026.pdf",
+     "title": "XPEL 2025 results",
+     "shows": "Product revenue rose from $318.8M to $359.9M in 2025."
+    },
+    {
+     "url": "https://www.xpel.com/ultimate-plus",
+     "title": "XPEL Ultimate Plus",
+     "shows": "The top-selling product is a self-healing paint protection film."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-021",
+   "source_id": "envisioning-technology",
+   "label": "Tidal turbines",
+   "published": 2012,
+   "target": 2015,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Tidal stream turbines supply very little power, with about 13 MW running in Europe in 2024. Capacity is rising slightly, and the UK awarded contracts for 20.9 MW more in 2026.",
+   "evidence": [
+    {
+     "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Ocean-Energy-Stats-Trends-2024.pdf",
+     "title": "Ocean Energy Stats & Trends 2024",
+     "shows": "12.7 MW generating in Europe; capacity increased slightly in 2024."
+    },
+    {
+     "url": "https://ore.catapult.org.uk/resource-hub/blog/allocation-round-7a-ar7a-tidal-stream-results-analysis",
+     "title": "ORE Catapult: AR7a tidal results (2026)",
+     "shows": "20.9 MW of new contracts; about 10 MW operating in the UK."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-026",
+   "source_id": "envisioning-technology",
+   "label": "Flexible screens",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Flexible AMOLED panels were in 57% of smartphones shipped in Q1 2025 (Omdia, per its release headline).",
+   "evidence": [
+    {
+     "url": "https://www.silicon.co.uk/press-release/omdia-flexible-amoled-displays-power-57-of-global-smartphone-shipments",
+     "title": "Omdia: Flexible AMOLED power 57% of smartphone shipments (2025)",
+     "shows": "Flexible AMOLED above 50% of new units"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-028",
+   "source_id": "envisioning-technology",
+   "label": "Organ printing",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "3D bioprinting remains research; no printed solid organ is in clinical transplant practice.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/3D_bioprinting",
+     "title": "3D bioprinting, Wikipedia",
+     "shows": "Describes bioprinting of organs as research and development."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-029",
+   "source_id": "envisioning-technology",
+   "label": "Fuel cells",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Fuel cells are far from mainstream in vehicles or power supply, but sales for on-site power are rising: Bloom Energy's revenue grew 37% to $2.0 billion in 2025.",
+   "evidence": [
+    {
+     "url": "https://finance.yahoo.com/news/bloom-energy-q4-earnings-call-092726514.html",
+     "title": "Bloom Energy Q4 2025 call highlights",
+     "shows": "Record 2025 revenue of $2.0 billion, up 37%, with data-centre demand."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-030",
+   "source_id": "envisioning-technology",
+   "label": "Commercial spaceflight",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Private launch is routine: SpaceX alone made half of the world's orbital launches in 2025, and private companies also flew crews to orbit.",
+   "evidence": [
+    {
+     "url": "https://satellitetoday.com/launch/2026/04/10/brycetech-report-shows-spacex-accounted-for-50-of-launches-in-2025/",
+     "title": "BryceTech: SpaceX 50% of launches in 2025",
+     "shows": "SpaceX accounted for 50% of launches in 2025."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2025_in_spaceflight",
+     "title": "2025 in spaceflight (Wikipedia)",
+     "shows": "317 successful orbital launches; private crewed flights such as Fram2."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-036",
+   "source_id": "envisioning-technology",
+   "label": "Graphene",
+   "published": 2012,
+   "target": 2017,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Graphene is sold in plastics, coatings and concrete additives, far from mainstream. Sales show no clear rise: revenue at NanoXplore, a leading producer, fell 9% in the year to June 2026 on lower volume.",
+   "evidence": [
+    {
+     "url": "https://investingnews.com/nanoxplore-reports-results-for-its-q4-2026-and-full-year-2026/",
+     "title": "NanoXplore full-year 2026 results",
+     "shows": "Customer revenue fell from $126.4M to $115.0M on lower volume and tooling revenue."
+    },
+    {
+     "url": "https://stockanalysis.com/quote/asx/FGR/revenue/",
+     "title": "First Graphene revenue history",
+     "shows": "A$538K in the year to June 2026, below the A$861K of 2023."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-038",
+   "source_id": "envisioning-technology",
+   "label": "Photonics",
+   "published": 2012,
+   "target": 2018,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Silicon photonics is routine in data-centre optics. It was already in 24% of optical transceivers in 2022, and chip revenue reached $1.13 billion in 2025, 44% above the earlier forecast.",
+   "evidence": [
+    {
+     "url": "https://lightwaveonline.com/business/market-research/article/14294677/the-era-of-silicon-photonics-is-nigh-lightcounting",
+     "title": "LightCounting via Lightwave (2023)",
+     "shows": "Silicon photonics in 24% of optical transceivers in 2022."
+    },
+    {
+     "url": "https://www.dqindia.com/semiconductors/silicon-photonics-moves-closer-to-the-chip-12865365",
+     "title": "Silicon photonics moves closer to the chip (2026)",
+     "shows": "2025 revenue of $1.13 billion, 44% above the previous forecast."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-041",
+   "source_id": "envisioning-technology",
+   "label": "Modular computers",
+   "published": 2012,
+   "target": 2018,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Modular phones are far below 20% but rising: Fairphone sales grew 42% in 2025 and revenue 35% to EUR 73.3M.",
+   "evidence": [
+    {
+     "url": "https://www.androidcentral.com/phones/smartphone-sales-are-down-but-fairphone-is-having-a-breakout-year",
+     "title": "Fairphone breakout year",
+     "shows": "Sales up 42% in 2025; further growth in 2026."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-043",
+   "source_id": "envisioning-technology",
+   "label": "Synthetic blood",
+   "published": 2012,
+   "target": 2018,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Blood substitutes are approved in a few countries but are not standard care. Perftoran, approved in Russia and elsewhere, has been given to over 35,000 patients; South Africa and Russia approved Hemopure.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12435547/fullTextXML",
+     "title": "Review of artificial oxygen carriers (Blood Science, 2025)",
+     "shows": "Perftoran approved in several countries and given to over 35,000 patients; Hemopure approved in South Africa and Russia."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Blood_substitute",
+     "title": "Blood substitute (Wikipedia)",
+     "shows": "No standard product internationally; several have limited approval."
+    }
+   ],
+   "state_before_reading_check": "lab",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-044",
+   "source_id": "envisioning-technology",
+   "label": "Personal fabricators",
+   "published": 2012,
+   "target": 2018,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Home 3D printers are far below 20% of households, but shipments of low-cost printers rose 39% in the first quarter of 2026.",
+   "evidence": [
+    {
+     "url": "https://3dprintingindustry.com/news/context-industrial-growth-and-entry-level-boom-reshape-am-market-253208/",
+     "title": "CONTEXT Q1 2026",
+     "shows": "Entry-level unit shipments up 39%."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-046",
+   "source_id": "envisioning-technology",
+   "label": "Virtual currencies",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "digital",
+   "reason": "19% of US adults have used crypto (Pew, January 2026), just under 20%; global owners rose 12.4% to 741 million in 2025.",
+   "evidence": [
+    {
+     "url": "https://www.pewresearch.org/short-reads/2026/06/08/about-1-in-5-americans-have-used-crypto-republicans-use-has-ticked-up.md",
+     "title": "About 1 in 5 Americans have used crypto (2026)",
+     "shows": "19% vs 16% in 2021"
+    },
+    {
+     "url": "https://crypto.com/en/research/crypto-market-sizing-report-2025",
+     "title": "Crypto Market Sizing 2025",
+     "shows": "Owners 659M to 741M"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-049",
+   "source_id": "envisioning-technology",
+   "label": "Pico-projectors",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Pocket projectors are sold as accessories, and phones with built-in projectors are rare. No figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Handheld_projector",
+     "title": "Handheld projector",
+     "shows": "Handheld and projector-phone products"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-050",
+   "source_id": "envisioning-technology",
+   "label": "Self-driving vehicles",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Driverless rides are on sale but only 5% of US adults have taken one (2026). Waymo's paid rides grew tenfold in under two years, to 500,000 a week by March 2026.",
+   "evidence": [
+    {
+     "url": "https://www.pewresearch.org/short-reads/2026/07/01/5-of-americans-say-theyve-ridden-in-a-driverless-car/",
+     "title": "Pew Research Center (2026)",
+     "shows": "5% of US adults have ridden in a driverless car."
+    },
+    {
+     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+     "title": "Waymo's skyrocketing ridership in one chart (2026)",
+     "shows": "From 50,000 paid rides a week in May 2024 to 500,000."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-052",
+   "source_id": "envisioning-technology",
+   "label": "Multi-segmented smart grids",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Microgrids, which can cut themselves off from the main grid and run alone, are a small part of US power supply but growing: capacity in operation rose from 7 GW in 2022 to over 8 GW by late 2023.",
+   "evidence": [
+    {
+     "url": "https://www.woodmac.com/news/opinion/new-state-scorecard-maps-out-how-far-us-state-policy-must-advance-to-support-commercialisation-of-microgrids/",
+     "title": "Wood Mackenzie microgrid scorecard",
+     "shows": "US microgrid capacity has passed 8 GW."
+    },
+    {
+     "url": "https://www.utilitydive.com/news/us-microgrid-market-wood-mackenzie/642341/",
+     "title": "US microgrid market (Utility Dive)",
+     "shows": "7 GW of US microgrids in operation in the third quarter of 2022."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-053",
+   "source_id": "envisioning-technology",
+   "label": "Sub-orbital spaceflight",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Suborbital tourism is nearly idle: Blue Origin paused New Shepard in 2026 and Virgin Galactic customer flights are projected to resume in 2027.",
+   "evidence": [
+    {
+     "url": "https://www.wusf.org/2026-01-30/blue-origin-pauses-space-tourism-flights-to-focus-on-lunar-lander",
+     "title": "Blue Origin pauses space tourism flights (2026)",
+     "shows": "Pause of at least two years"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Virgin_Galactic",
+     "title": "Virgin Galactic",
+     "shows": "Flights to resume 2027"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-054",
+   "source_id": "envisioning-technology",
+   "label": "Procedural storytelling",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Stories and dialogue made by software are now everyday entertainment: 25% of US adults said in 2026 that they use chatbots for fun or entertainment. Game studios still use them little for story.",
+   "evidence": [
+    {
+     "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/markdown",
+     "title": "Americans and AI 2026 (Pew Research Center)",
+     "shows": "25% of US adults use AI chatbots for fun or entertainment; storytelling is not measured separately."
+    },
+    {
+     "url": "https://www.gamedeveloper.com/business/layoffs-ai-and-next-gen-what-2-600-game-professionals-told-gdc-this-year",
+     "title": "2,600+ game devs weigh in",
+     "shows": "Creative and player-facing content largely off the table."
+    }
+   ],
+   "state_before_reading_check": "growing",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-057",
+   "source_id": "envisioning-technology",
+   "label": "Eyewear-embedded screens",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Display glasses are sold but remain a small niche; their share of shipments rose from 11% to 14.3% year on year in Q2 2026 (IDC).",
+   "evidence": [
+    {
+     "url": "https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/",
+     "title": "IDC smart glasses Q2 2026",
+     "shows": "Display glasses 14.3% of XR shipments vs 11%"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-058",
+   "source_id": "envisioning-technology",
+   "label": "Powered exoskeleton",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Powered exoskeletons are still an emerging tool, but use is rising: medical leg units of Cyberdyne's HAL suit in operation grew from 368 in March 2022 to 558 in March 2026.",
+   "evidence": [
+    {
+     "url": "https://envalith.com/en/companies/7779/overview",
+     "title": "Cyberdyne company overview (2026)",
+     "shows": "558 medical leg units in March 2026, up from 368 in March 2022."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+     "title": "Exoskeleton (Wikipedia)",
+     "shows": "Still considered an emerging workplace technology in 2025."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-060",
+   "source_id": "envisioning-technology",
+   "label": "Meta-materials",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Metasurface optics ship in consumer devices, from about 100 million (March 2025) to over 140 million later in 2025, still a minority of devices.",
+   "evidence": [
+    {
+     "url": "https://news.harvard.edu/gazette/story/2025/03/from-harvard-lab-to-your-living-room",
+     "title": "From Harvard lab to your living room (2025)",
+     "shows": "About 100 million metasurfaces in consumer devices"
+    },
+    {
+     "url": "https://www.optica.org/about/newsroom/corporate_member_news/2025/metalenz_expands_its_technologies_in_the_metasurface_market_to_include_system_level_sensing_applicat",
+     "title": "Metalenz expands technologies (2025)",
+     "shows": "Over 140 million meta-optics integrated"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-061",
+   "source_id": "envisioning-technology",
+   "label": "Photovoltaic glass",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Solar glass and other building-integrated panels are sold, but a 2025 study for the International Energy Agency's solar programme found they remain a niche in Europe.",
+   "evidence": [
+    {
+     "url": "https://taiyangnews.info/technology/iea-pvps-task-15-bipv-report-2025",
+     "title": "IEA PVPS BIPV report (2025)",
+     "shows": "BIPV remains niche"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-062",
+   "source_id": "envisioning-technology",
+   "label": "Space tourism",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Paid flights are rare: Blue Origin paused tourism in January 2026 after 98 passengers and Virgin Galactic has not flown since June 2024.",
+   "evidence": [
+    {
+     "url": "https://www.wusf.org/2026-01-30/blue-origin-pauses-space-tourism-flights-to-focus-on-lunar-lander",
+     "title": "Blue Origin pauses space tourism flights (2026)",
+     "shows": "98 people flown; pause of at least two years"
+    },
+    {
+     "url": "https://www.spokesman.com/stories/2026/mar/30/space-tourism-dream-flounders-as-millionaire-deman",
+     "title": "Space tourism dream flounders (2026)",
+     "shows": "Weak demand; Virgin Galactic grounded"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-067",
+   "source_id": "envisioning-technology",
+   "label": "Holography",
+   "published": 2012,
+   "target": 2021,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Glasses-free 3D displays are sold from about $1,500 (Looking Glass, 2025), mostly for professional use. No figure shows use near 20%.",
+   "evidence": [
+    {
+     "url": "https://www.tomshardware.com/monitors/looking-glass-demos-hololuminescent-display-monitors-sizes-range-from-16-to-85-inches-starting-at-usd1-500",
+     "title": "Looking Glass Hololuminescent Displays",
+     "shows": "Professional 3D displays offered from $1,500."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-069",
+   "source_id": "envisioning-technology",
+   "label": "Optical invisibility cloaks",
+   "published": 2012,
+   "target": 2021,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Cloaks that hide objects from visible light remain laboratory research. Cloaking across the visible spectrum has not been achieved.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Metamaterial_cloaking",
+     "title": "Metamaterial cloaking (Wikipedia)",
+     "shows": "Cloaking across a broad range, including the visible spectrum, has not been achieved."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-070",
+   "source_id": "envisioning-technology",
+   "label": "Piezo-electricity",
+   "published": 2012,
+   "target": 2021,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Pavegen sells floor tiles that make electricity from footsteps, mostly for events and lit paving. They are not a meaningful power supply, and no figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://www.pavegen.com/",
+     "title": "Pavegen",
+     "shows": "Kinetic tiles on sale for brand and city installations."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-072",
+   "source_id": "envisioning-technology",
+   "label": "Reputation economy",
+   "published": 2012,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "overtaken",
+   "group": "overtaken",
+   "kind": "digital",
+   "reason": "Ratings held inside each platform do the job, and users usually cannot carry them elsewhere. Klout, the best-known score meant to work across services, closed in 2018.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Klout",
+     "title": "Klout (Wikipedia)",
+     "shows": "Service closed on 25 May 2018."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Reputation_system",
+     "title": "Reputation system (Wikipedia)",
+     "shows": "Users build reputation in single systems and usually cannot carry it to others."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-074",
+   "source_id": "envisioning-technology",
+   "label": "In-vitro meat",
+   "published": 2012,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Cultivated meat is sold only in small amounts, but approvals are rising: Australia and New Zealand cleared a first product in 2025 and Singapore cleared two more in 2026.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cultured_meat",
+     "title": "Cultured meat (Wikipedia)",
+     "shows": "First Australia and New Zealand approval in April 2025; two new Singapore approvals in 2026."
+    },
+    {
+     "url": "https://www.foodsafetynews.com/2026/10/sunday-edition-cultivated-meat.md",
+     "title": "Food Safety News: Cultivated meat (2026)",
+     "shows": "Five products cleared in the US between 2023 and 2025, but no broad availability."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-076",
+   "source_id": "envisioning-technology",
+   "label": "Fabric-embedded screens",
+   "published": 2012,
+   "target": 2023,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Woven and textile displays exist only as research prototypes, such as Cambridge's 46-inch woven display.",
+   "evidence": [
+    {
+     "url": "https://www.eng.cam.ac.uk/node/6519",
+     "title": "Scientists develop fully woven, smart display",
+     "shows": "Research prototype"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-078",
+   "source_id": "envisioning-technology",
+   "label": "Telepresence",
+   "published": 2012,
+   "target": 2024,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Telepresence robots and life-size 3D video systems such as HP Dimension with Google Beam are on sale, but no figure shows use by 20% of offices or a measured rise.",
+   "evidence": [
+    {
+     "url": "https://www.hp.com/us-en/solutions/hp-dimension.html",
+     "title": "HP Dimension with Google Beam",
+     "shows": "Life-size 3D video system marketed to businesses."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Telepresence",
+     "title": "Telepresence (Wikipedia)",
+     "shows": "Describes telepresence rooms and robots in use."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-079",
+   "source_id": "envisioning-technology",
+   "label": "Synthetic biology",
+   "published": 2012,
+   "target": 2024,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Designed organisms are not yet a routine way to make most chemicals, materials or food. Demand for the made-to-order DNA behind them is rising: Twist Bioscience's revenue grew 22% to $459.4 million in fiscal 2026.",
+   "evidence": [
+    {
+     "url": "https://finviz.com/news/421897/twist-bioscience-beats-and-exits-fy26-at-28-growth-but-an-in-line-fy27-guide-implies-slower-growth-ahead",
+     "title": "Twist Bioscience fiscal 2026 results",
+     "shows": "Full-year revenue of $459.4 million, up 22%."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
+     "title": "Synthetic biology (Wikipedia)",
+     "shows": "Companies use synthetic biology to make industrial enzymes; inserting the insulin gene is classed as single-gene engineering."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-081",
+   "source_id": "envisioning-technology",
+   "label": "VR-only lifeforms",
+   "published": 2012,
+   "target": 2025,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "A few virtual reality titles are home to artificial creatures that act on their own, such as Anandala, on sale since 2024 with 130 of them. Virtual reality itself is not mainstream, and no figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://store.steampowered.com/app/2868600/",
+     "title": "Anandala (Steam)",
+     "shows": "VR-only title released 5 June 2024 with 130 autonomous artificial lifeforms."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-083",
+   "source_id": "envisioning-technology",
+   "label": "Interplanetary internet",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Delay-tolerant networking became an operational service on NASA's Near Space and Deep Space Networks in January 2026, after the PACE satellite adopted it in 2024. A network between planets does not exist yet.",
+   "evidence": [
+    {
+     "url": "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/",
+     "title": "NASA: Delay/Disruption Tolerant Networking",
+     "shows": "Operational service since January 2026; PACE has sent over 34 million bundles; Mars relay planned by 2030."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-085",
+   "source_id": "envisioning-technology",
+   "label": "Domestic robots",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "General home robots are at early access: 1X ships NEO to early-access homes with teleoperation, and no independent customer delivery was verified by October 2026.",
+   "evidence": [
+    {
+     "url": "https://startupfortune.com/1x-starts-delivering-its-20000-neo-home-robot-teleoperator-and-all/",
+     "title": "1X starts delivering Neo",
+     "shows": "Early-access shipments only; remote operators involved."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-086",
+   "source_id": "envisioning-technology",
+   "label": "Stem-cell treatments",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "New stem-cell products are sold but far from standard care; Ryoncil (MSC) net revenue rose 44% year on year in the September 2026 quarter.",
+   "evidence": [
+    {
+     "url": "https://www.sharecafe.com.au/2026/10/16/mesoblast-reports-strong-q1-fy26-with-soaring-ryoncil-revenue-and-improved-cash-position/",
+     "title": "Mesoblast quarterly report (2026)",
+     "shows": "Ryoncil net revenue up 44%"
+    },
+    {
+     "url": "https://www.patsnap.com/resources/blog/articles/japan-ipsc-approvals-feb-2026/",
+     "title": "Japan iPSC approvals 2026",
+     "shows": "First two iPSC therapies approved"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-087",
+   "source_id": "envisioning-technology",
+   "label": "Biomaterials",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Bio-based plastics are about 0.5% of 431 million tonnes of plastics a year (2025); European Bioplastics reports capacity still rising.",
+   "evidence": [
+    {
+     "url": "https://docs.european-bioplastics.org/PR/2025/EUBP_Press_Release_Market_data_2025.pdf",
+     "title": "European Bioplastics market data 2025",
+     "shows": "About 0.5% share; capacity 2.31 Mt in 2025; growth in several segments."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-088",
+   "source_id": "envisioning-technology",
+   "label": "Biomechanical harvesting",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Battery-free switches that run on the energy of a button press are sold commercially. Devices that harvest walking or joint movement are not common, and no figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://www.enocean.com/en/products/kinetic-switches/",
+     "title": "EnOcean kinetic switches",
+     "shows": "Commercial battery-free switches and harvester modules"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-089",
+   "source_id": "envisioning-technology",
+   "label": "Vertical farming",
+   "published": 2012,
+   "target": 2026,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Vertical farms sell produce but supply a tiny share of food, and large operators such as Plenty (2025) and Bowery (2024) failed.",
+   "evidence": [
+    {
+     "url": "https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b",
+     "title": "Plenty files for bankruptcy (2025)",
+     "shows": "Bankruptcies across the sector"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-014",
+   "source_id": "envisioning-education",
+   "label": "Formal communication #backchannels",
+   "published": 2012,
+   "target": 2015,
+   "verdict": "partial",
+   "state": "unknown",
+   "group": "unknown",
+   "kind": "digital",
+   "reason": "Classroom backchannels are a described practice, but no current figure shows how many teachers or schools use them as a formal channel.",
+   "evidence": [],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-016",
+   "source_id": "envisioning-education",
+   "label": "Student-designed learning mechanics",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "partial",
+   "state": "unknown",
+   "group": "unknown",
+   "kind": "digital",
+   "reason": "No figure shows how many learners or schools have students design their own learning rules or game mechanics.",
+   "evidence": [],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-023",
+   "source_id": "envisioning-education",
+   "label": "Cascading knowledge maps",
+   "published": 2012,
+   "target": 2019,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "Expandable subject maps are available to students, for example the mind maps in Google's study notebook tool, but no figure shows 5% of learners using them or a rise.",
+   "evidence": [
+    {
+     "url": "https://services.google.com/fh/files/misc/gemininotebook_gfe_one_pager.pdf",
+     "title": "Gemini Notebook for education (Google)",
+     "shows": "Offers interactive branching diagrams of class material."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Concept_map",
+     "title": "Concept map (Wikipedia)",
+     "shows": "Concept maps are widely used in education; no share is given."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-education-2012-024",
+   "source_id": "envisioning-education",
+   "label": "Desk-sized screens",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Multi-touch tables for classrooms are still sold, but the best-known early product, the Samsung SUR40, ended in 2013. No figure shows 5% use or a rise.",
+   "evidence": [
+    {
+     "url": "https://edtechimpact.com/products/touch-table/",
+     "title": "Touch table (EdTech Impact)",
+     "shows": "Multi-touch classroom table offered to schools."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Microsoft_PixelSense",
+     "title": "Microsoft PixelSense (Wikipedia)",
+     "shows": "Samsung SUR40 discontinued in 2013."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-education-2012-025",
+   "source_id": "envisioning-education",
+   "label": "Eye tracking",
+   "published": 2012,
+   "target": 2022,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Eye-tracking reading screening is used in some schools (about 40,000 children screened by Lexplore), far below 5%.",
+   "evidence": [
+    {
+     "url": "https://ki.se/en/collaboration/tracking-the-risk-for-dyslexia-in-children",
+     "title": "Karolinska: tracking dyslexia risk",
+     "shows": "Some 40,000 children screened; used in Sweden, UK, US."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-026",
+   "source_id": "envisioning-education",
+   "label": "Object-embedded intelligence",
+   "published": 2012,
+   "target": 2022,
+   "verdict": "partial",
+   "state": "unknown",
+   "group": "unknown",
+   "kind": "physical",
+   "reason": "No figure shows the share of classrooms with sensors built into everyday objects. The nearest one, from 2026, covers air and sound monitors in US school bathrooms and locker rooms.",
+   "evidence": [
+    {
+     "url": "https://www.edweek.org/leadership/see-which-safety-technologies-schools-are-betting-on/2026/05",
+     "title": "EdWeek: school safety technologies (2026)",
+     "shows": "31% of respondents report monitoring devices in bathrooms and locker rooms; nothing on classroom objects."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-education-2012-028",
+   "source_id": "envisioning-education",
+   "label": "Wall-sized screens",
+   "published": 2012,
+   "target": 2024,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Interactive projectors with images up to 120 inches wide are sold, but classrooms mostly use flat panels. No figure shows wall-wide surfaces rising or reaching 5% of classrooms.",
+   "evidence": [
+    {
+     "url": "https://epson.com/For-Work/Projectors/Classroom/BrightLink-1485Fi-Interactive-1080p-3LCD-Laser-Display/p/V11H919520",
+     "title": "Epson BrightLink 1485Fi",
+     "shows": "Interactive classroom display up to 120 inches wide on sale."
+    },
+    {
+     "url": "https://insights.samsung.com/2025/03/17/how-to-upgrade-from-classroom-projectors-to-interactive-whiteboards-3/",
+     "title": "Samsung: upgrading from classroom projectors",
+     "shows": "Most classrooms moved from projectors to panels."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-001",
+   "source_id": "envisioning-health",
+   "label": "Synthetic blood",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Blood substitutes are approved in a few countries but are not standard care. Perftoran, approved in Russia and elsewhere, has been given to over 35,000 patients; South Africa and Russia approved Hemopure.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12435547/fullTextXML",
+     "title": "Review of artificial oxygen carriers (Blood Science, 2025)",
+     "shows": "Perftoran approved in several countries and given to over 35,000 patients; Hemopure approved in South Africa and Russia."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Blood_substitute",
+     "title": "Blood substitute (Wikipedia)",
+     "shows": "No standard product internationally; several have limited approval."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-health-2012-002",
+   "source_id": "envisioning-health",
+   "label": "Tissue regeneration",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Lab-grown tissue repair reaches a small share of patients but is rising: sales of MACI, a knee cartilage implant grown from the patient's own cells, rose 22% to $189.3 million in the first nine months of 2026.",
+   "evidence": [
+    {
+     "url": "https://finviz.com/news/416855/vericel-reports-third-quarter-2026-financial-results-and-raises-full-year-financial-guidance",
+     "title": "Vericel third quarter 2026 results",
+     "shows": "MACI net revenue up 22% to $189.3 million year to date."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-health-2012-003",
+   "source_id": "envisioning-health",
+   "label": "Artificial vascular system",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "The first lab-grown blood vessel, Symvess, won US approval in December 2024 for arterial injuries. Use is small but rising: 49 hospitals had ordered it by September 2026, up from 34 in June.",
+   "evidence": [
+    {
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-acellular-tissue-engineered-vessel-treat-vascular-trauma-extremities",
+     "title": "FDA approves first acellular tissue engineered vessel (2024)",
+     "shows": "Symvess approved for arterial injury in December 2024."
+    },
+    {
+     "url": "https://finviz.com/news/419855/humacyte-reports-third-quarter-2026-results-highlighted-by-more-than-doubling-symvess-revenue-and-expanding-commercial-adoption",
+     "title": "Humacyte third quarter 2026 results",
+     "shows": "Hospitals that ordered Symvess rose from 34 to 49; quarterly sales reached $1.0 million."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-health-2012-009",
+   "source_id": "envisioning-health",
+   "label": "3D-printed drugs",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "One 3D-printed tablet, the epilepsy drug Spritam, has been approved in the US since 2015. Other printed medicines are in development, and no figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/3D_drug_printing",
+     "title": "3D printed medication (Wikipedia)",
+     "shows": "Spritam was the first 3D-printed tablet with FDA approval."
+    },
+    {
+     "url": "https://3dprint.com/317159/3d-printed-pill-could-make-life-easier-for-millions-with-afib/",
+     "title": "3DPrint.com: Triastek T20G (2025)",
+     "shows": "First approval in 2015; about a dozen companies are developing others."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-health-2012-011",
+   "source_id": "envisioning-health",
+   "label": "Prenatal gene manipulation",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Editing embryo genes is banned in more than 70 countries. One related treatment, replacing an embryo's faulty mitochondria, is offered at a single licensed UK clinic: 35 patients were approved and eight babies born by July 2025.",
+   "evidence": [
+    {
+     "url": "https://www.hfea.gov.uk/about-us/news-and-press-releases/2025/hfea-comments-on-the-news-that-eight-babies-have-been-born-after-mitochondrial-donation-treatment",
+     "title": "HFEA statement, July 2025",
+     "shows": "35 patients approved for mitochondrial donation treatment as of 1 July 2025; eight babies born."
+    },
+    {
+     "url": "https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/",
+     "title": "Mitochondrial donation treatment (HFEA)",
+     "shows": "Only Newcastle Fertility Centre is licensed to treat patients."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_germline_engineering",
+     "title": "Human germline engineering (Wikipedia)",
+     "shows": "Prohibited by law in more than 70 countries."
+    }
+   ],
+   "state_before_reading_check": "lab",
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-health-2012-026",
+   "source_id": "envisioning-health",
+   "label": "AR surgery assistance",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "AR guidance is in clinical use but in a tiny share of operations: Augmedics went from 10,000 treated patients (April 2025) to over 12,000 (November 2025).",
+   "evidence": [
+    {
+     "url": "https://today.uconn.edu/2025/04/augmedics-completes-10000th-augmented-reality-spine-surgery-performed-at-uconn-health/",
+     "title": "10,000th AR spine surgery",
+     "shows": "10,000 patients treated by April 2025."
+    },
+    {
+     "url": "https://hig.com/news/augmedics-announces-fda-clearance-of-its-next-generation-ar-headset-x2/",
+     "title": "Augmedics FDA clearance of X2",
+     "shows": "Over 12,000 patients treated, November 2025."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-033",
+   "source_id": "envisioning-health",
+   "label": "Non-invasive glucose sensors",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "FDA has authorized no smartwatch or ring that measures blood glucose without piercing the skin (safety communication, 2024).",
+   "evidence": [
+    {
+     "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication",
+     "title": "FDA safety communication",
+     "shows": "No such device authorized."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-035",
+   "source_id": "envisioning-health",
+   "label": "Epidermal sensors",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Soft wireless skin sensors are used on a small share of patients, but use is rising: Sibel Health reports more than 15,000 patients monitored in over 20 countries, up from about 2,000 people in 2022.",
+   "evidence": [
+    {
+     "url": "https://www.sibelhealth.com/",
+     "title": "Sibel Health",
+     "shows": "More than 5,000 systems deployed, over 20 countries, more than 15,000 patients monitored."
+    },
+    {
+     "url": "https://solve.mit.edu/solutions/64404",
+     "title": "ANNE One (MIT Solve, 2022)",
+     "shows": "More than 2,000 subjects monitored in five low- and middle-income countries."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-health-2012-036",
+   "source_id": "envisioning-health",
+   "label": "Question answering computing systems",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "OpenEvidence alone logged queries from 556,200 physicians between 2024 and mid-2026, far above 5% of clinicians.",
+   "evidence": [
+    {
+     "url": "https://www.healthcaredive.com/news/AI-based-clinical-intelligence-is-all-the-rage-But-who-is-using-it/881373/",
+     "title": "AI-based clinical intelligence: who is using it?",
+     "shows": "271M queries from 952,008 clinicians, 556,200 physicians"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-037",
+   "source_id": "envisioning-health",
+   "label": "Ingestible sensors",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Swallowed sensors have small uses. Proteus, maker of the first approved digital pill, went bankrupt in 2020. A gas-sensing capsule that measures gut transit was cleared for US sale in 2025. No figure shows use rising.",
+   "evidence": [
+    {
+     "url": "https://mtpconnect.org.au/atmo-biosciences-receives-us-fda-clearance-for-ingestible-gas-sensing-capsule/",
+     "title": "Atmo Gas Capsule clearance (MTPConnect)",
+     "shows": "US clearance, with commercial availability from July 2025."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Digital_pill",
+     "title": "Digital pill (Wikipedia)",
+     "shows": "First digital pill approved in November 2017, with a sensor by Proteus."
+    },
+    {
+     "url": "https://www.statnews.com/2020/08/19/otsuka-approved-proteus-sale-abilify-mycite/",
+     "title": "Otsuka approved to buy Proteus assets (STAT, 2020)",
+     "shows": "Proteus filed for bankruptcy in 2020 and Otsuka bought its assets."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-040",
+   "source_id": "envisioning-health",
+   "label": "Data-driven patient communities",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "Data-pooling communities such as PatientsLikeMe (about 830,000 members) operate, but reach far below 5% of patients and no rise was found.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/PatientsLikeMe",
+     "title": "PatientsLikeMe",
+     "shows": "Over 830,000 members"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-041",
+   "source_id": "envisioning-health",
+   "label": "Tissue-embedded sensors",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Sensors placed fully under the skin serve a small share of patients but are rising: sales of the Eversense implanted glucose sensor grew about 140% year on year to $19.6 million in the third quarter of 2026.",
+   "evidence": [
+    {
+     "url": "https://finviz.com/news/419453/senseonics-holdings-inc-reports-third-quarter-2026-financial-results",
+     "title": "Senseonics third quarter 2026 results",
+     "shows": "Revenue of $19.6 million, up about 140% from $8.1 million."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-health-2012-046",
+   "source_id": "envisioning-health",
+   "label": "Hybrid assisted limbs",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "HAL is used in a small share of rehabilitation settings; medical lower-limb units rose from 368 (2022) to 558 (March 2026).",
+   "evidence": [
+    {
+     "url": "https://envalith.com/en/companies/7779/overview",
+     "title": "Cyberdyne company overview (2026)",
+     "shows": "Medical HAL units 368 to 558"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-047",
+   "source_id": "envisioning-health",
+   "label": "Auditory vision substitution",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Tools that turn camera images into sound for blind people are available, such as The vOICe on Android phones and smart glasses. No figure shows use near 5% or a rise.",
+   "evidence": [
+    {
+     "url": "https://www.seeingwithsound.com/",
+     "title": "The vOICe",
+     "shows": "Runs on Android smart glasses, phones and tablets."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sensory_substitution",
+     "title": "Sensory substitution (Wikipedia)",
+     "shows": "Describes auditory vision substitution systems, with no sign of mass use."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-health-2012-049",
+   "source_id": "envisioning-health",
+   "label": "Exoskeletons",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Exoskeletons are in clinical use by a minority of institutions; units in operation at Cyberdyne are rising (3,297 by March 2026).",
+   "evidence": [
+    {
+     "url": "https://envalith.com/en/companies/7779/overview",
+     "title": "Cyberdyne company overview (2026)",
+     "shows": "Rising installed units, including medical"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-050",
+   "source_id": "envisioning-health",
+   "label": "Augmented olfaction",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Devices that extend the human sense of smell exist as research prototypes, such as a scent necklace from MIT and a 2026 remote-smelling interface.",
+   "evidence": [
+    {
+     "url": "https://www.media.mit.edu/projects/essence/overview/",
+     "title": "MIT Media Lab: Essence",
+     "shows": "Prototype olfactory necklace."
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=EXT_ID:42905806",
+     "title": "Scentronic: olfactory interface (2026)",
+     "shows": "Research paper on a prototype olfactory interface."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-horizons-2014-014",
+   "source_id": "envisioning-horizons",
+   "label": "High-resolution fMRI",
+   "published": 2014,
+   "target": 2019,
+   "verdict": "partial",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Hospitals and institutes can buy 7 tesla magnetic resonance scanners, such as the Siemens MAGNETOM Terra.X, which support high-resolution functional imaging.",
+   "evidence": [
+    {
+     "url": "https://www.siemens-healthineers.com/magnetic-resonance-imaging/7t-mri-scanner/magnetom-terra",
+     "title": "MAGNETOM Terra.X (Siemens Healthineers)",
+     "shows": "7T scanner on offer, with gradients described as enabling functional MRI."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-horizons-2014-018",
+   "source_id": "envisioning-horizons",
+   "label": "Machine-augmented cognition",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "digital",
+   "reason": "Devices that read brain signals and respond with stimulation are few. Elemind sells a $399 headband that tracks brain waves and plays timed sound to bring on sleep. No figure shows sales rising.",
+   "evidence": [
+    {
+     "url": "https://elemindtech.com/products/elemind",
+     "title": "Elemind headband",
+     "shows": "On sale at $399; EEG sensing with phase-locked sound stimulation for sleep."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-022",
+   "source_id": "envisioning-horizons",
+   "label": "Prenatal gene manipulation",
+   "published": 2014,
+   "target": 2024,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Editing embryos is research only; heritable editing is prohibited in more than 70 countries.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_germline_engineering",
+     "title": "Human germline engineering",
+     "shows": "Prohibited by law in more than 70 countries."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-024",
+   "source_id": "envisioning-horizons",
+   "label": "Organ printing",
+   "published": 2014,
+   "target": 2019,
+   "verdict": "partial",
+   "state": "niche",
+   "group": "niche",
+   "kind": "physical",
+   "reason": "Laboratories can buy bioprinters and printing materials for making living tissue, but no printed organ is available to patients. Kidney printing was still a funded research project in 2026.",
+   "evidence": [
+    {
+     "url": "https://www.cellink.com/",
+     "title": "CELLINK",
+     "shows": "Bioprinters and bioinks on sale to researchers."
+    },
+    {
+     "url": "https://newsroom.wakehealth.edu/news-releases/2026/01/arpa-h-print-program-supports-wfirm-led-award",
+     "title": "ARPA-H PRINT award (2026)",
+     "shows": "5-year programme to develop bioprinted kidney tissue"
+    }
+   ],
+   "state_before_reading_check": "lab",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-036",
+   "source_id": "envisioning-horizons",
+   "label": "Genetically designed food",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Food plants designed from scratch are still research. A Cambridge-led team funded in 2025 is trying to build the first artificial plant chromosome, starting in moss before moving to potato.",
+   "evidence": [
+    {
+     "url": "https://www.cam.ac.uk/research/news/cambridge-researchers-awarded-ps7-5-million-to-build-programmable-plants",
+     "title": "Programmable plants (University of Cambridge, 2025)",
+     "shows": "First attempt to build a plant chromosome from scratch, in moss and then potato."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-044",
+   "source_id": "envisioning-horizons",
+   "label": "Closed ecological systems",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Closed systems that recycle waste into air, water and food for people remain research. The European Space Agency's MELiSSA project, begun in 1989, is still developing the technology for long space missions.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/MELiSSA",
+     "title": "MELiSSA (Wikipedia)",
+     "shows": "ESA initiative begun in 1989 to develop a future regenerative life support system."
+    },
+    {
+     "url": "https://www.esa.int/articles/a-decade-long-quest-to-build-an-ecosystem-in-a-room",
+     "title": "A decade-long quest to build an ecosystem in a room (ESA)",
+     "shows": "Pilot plant demonstrates parts of the loop; the full system for humans is not there yet."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-046",
+   "source_id": "envisioning-horizons",
+   "label": "Thermo-bimetals",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "partial",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Self-shading windows made with thermobimetal have been built and field tested as prototypes. Their inventor formed a company to sell them, but no product that customers can order was found.",
+   "evidence": [
+    {
+     "url": "https://www.architectmagazine.com/?p=349711",
+     "title": "InVert Self-Shading Windows (Architect Magazine)",
+     "shows": "Field test of two prototypes; plan to manufacture for the commercial market."
+    },
+    {
+     "url": "https://core77.com/posts/115704/Architects-Brilliant-Use-of-Materials-Yields-Self-Shading-Windows",
+     "title": "Self-shading windows (Core77)",
+     "shows": "A company, TBM Designs, was formed to commercialise the technology."
+    },
+    {
+     "url": "https://today.usc.edu/?p=21840",
+     "title": "USC Today: Doris Sung's self-shading window",
+     "shows": "Calls the window commercially available but shows only a test container."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-horizons-2014-056",
+   "source_id": "envisioning-horizons",
+   "label": "Controlled self-assembly",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Molecular machines that build DNA, proteins or copies of themselves atom by atom do not exist as products. No synthetic molecular assembler has ever been constructed.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Molecular_assembler",
+     "title": "Molecular assembler (Wikipedia)",
+     "shows": "Synthetic molecular assemblers have never been constructed."
+    }
+   ],
+   "state_before_reading_check": "arrived",
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-059",
+   "source_id": "envisioning-horizons",
+   "label": "Lithium-air batteries",
+   "published": 2014,
+   "target": 2020,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Lithium-air batteries are still research. The battery maker CATL named them as a long-term direction in 2026, and no commercial product exists.",
+   "evidence": [
+    {
+     "url": "https://chargedevs.com/newswire/catls-next-generation-ev-battery-research-focuses-on-lithium-air-technology/",
+     "title": "CATL research focuses on lithium-air (2026)",
+     "shows": "CATL presents lithium-air as a future research path."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lithium%E2%80%93air_battery",
+     "title": "Lithium-air battery (Wikipedia)",
+     "shows": "Significant advances are still needed for a commercial version."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-horizons-2014-061",
+   "source_id": "envisioning-horizons",
+   "label": "Hydrogen energy storage & transport",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "partial",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Grid-scale hydrogen storage and transport for power is at first-of-a-kind projects such as ACES Delta in Utah (2026).",
+   "evidence": [
+    {
+     "url": "https://www.turbomachinerymag.com/view/utah-hydrogen-project-links-storage-gas-turbines-and-transmission",
+     "title": "Utah hydrogen project (2026)",
+     "shows": "First-of-a-kind salt cavern and turbine project"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-069",
+   "source_id": "envisioning-horizons",
+   "label": "Micro-nuclear reactors",
+   "published": 2014,
+   "target": 2024,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Microreactors are at the test stage. Several US designs first sustained a chain reaction in 2026, and no ordinary customer can buy one yet.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Nuclear_microreactor",
+     "title": "Nuclear microreactor (Wikipedia)",
+     "shows": "Three new US designs reached criticality without power output in 2026; deployment is still ahead."
+    },
+    {
+     "url": "https://www.ans.org/news/article-8677/marvel-microreactor-goes-critical/",
+     "title": "MARVEL microreactor goes critical (ANS, 2026)",
+     "shows": "The MARVEL test reactor reached first criticality."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-horizons-2014-070",
+   "source_id": "envisioning-horizons",
+   "label": "Inertial confinement fusion",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "miss",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Inertial confinement fusion achieved ignition in research (NIF, 2022) but no product or power service uses it.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Inertial_confinement_fusion",
+     "title": "Inertial confinement fusion",
+     "shows": "Research stage"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-072",
+   "source_id": "envisioning-horizons",
+   "label": "Tidal turbines",
+   "published": 2014,
+   "target": 2018,
+   "verdict": "partial",
+   "state": "growing",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Tidal turbines feed grids (MeyGen, Shetland) and the UK added 20.9 MW of contracts in 2026, but arrays remain subsidised, early-commercial projects, not general purchase.",
+   "evidence": [
+    {
+     "url": "https://ore.catapult.org.uk/resource-hub/blog/allocation-round-7a-ar7a-tidal-stream-results-analysis",
+     "title": "ORE Catapult: AR7a tidal results",
+     "shows": "20.9 MW new contracts; pipeline over 140 MW."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/MeyGen",
+     "title": "MeyGen, Wikipedia",
+     "shows": "Operating tidal array, 80 GWh cumulative by August 2025."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-074",
+   "source_id": "envisioning-horizons",
+   "label": "Solar panel positioning robots",
+   "published": 2014,
+   "target": 2017,
+   "verdict": "miss",
+   "state": "overtaken",
+   "group": "overtaken",
+   "kind": "physical",
+   "reason": "QBotix, which made robots that moved along rows to aim solar panels, closed in August 2015. Motor-driven trackers built into the panel rows do the job.",
+   "evidence": [
+    {
+     "url": "https://fortune.com/2015/09/22/robot-solar-startup-shut-down/",
+     "title": "Fortune: solar startup shuts down (2015)",
+     "shows": "QBotix ceased operations in August 2015."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Solar_tracker",
+     "title": "Solar tracker (Wikipedia)",
+     "shows": "Describes motor-driven single-axis trackers as a common design."
+    }
+   ],
+   "status": "adjudicated"
+  }
+ ],
+ "control_rows": [
+  {
+   "id": "envisioning-education-2012-011",
+   "source_id": "envisioning-education",
+   "label": "Digitization of books",
+   "published": 2012,
+   "target": 2013,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "88% of US college students used digital course materials in the past year (NACS Student Watch).",
+   "evidence": [
+    {
+     "url": "https://www.nacs.org/student-watch-report-course-materials-spending-stable",
+     "title": "NACS Student Watch",
+     "shows": "88% used digital materials; digital top format preference"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-049",
+   "source_id": "envisioning-horizons",
+   "label": "Superomniphobic materials",
+   "published": 2014,
+   "target": 2015,
+   "verdict": "hit",
+   "state": "lab",
+   "group": "lab",
+   "kind": "physical",
+   "reason": "Superomniphobic surfaces remain research: CSU's tape was patent-filed with durability unsolved. The sold coating I opened (Ultra-Ever Dry) is superhydrophobic only.",
+   "evidence": [
+    {
+     "url": "https://source.colostate.edu/liquid-repellant-tape-latest-innovation-csu-materials-lab",
+     "title": "CSU: liquid-repellant tape",
+     "shows": "Research-stage superomniphobic tape; durability a major challenge."
+    },
+    {
+     "url": "https://ultraeverdry.com/",
+     "title": "Ultra-Ever Dry",
+     "shows": "Sold coating repels water-based liquids."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-024",
+   "source_id": "envisioning-health",
+   "label": "App-driven diagnostics",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "growing",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Smartphone diagnosis is in use but below clear 5% use across care: AliveCor reports 6.4 million patients over seven years and 1.3 million ECGs a week (2026).",
+   "evidence": [
+    {
+     "url": "https://medcitynews.com/2026/09/medcity-pivot-podcast-a-conversation-with-alivecors-priya-abani/",
+     "title": "MedCity Pivot: AliveCor's Priya Abani",
+     "shows": "6.4 million patients reached over seven years; 1 million quarterly active users."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-004",
+   "source_id": "envisioning-education",
+   "label": "Achievements & badges",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "ClassDojo's behaviour points are used in over 90% of US schools, and digital badges issued reached 320 million in 2025.",
+   "evidence": [
+    {
+     "url": "https://www.classdojo.com/llms.txt",
+     "title": "ClassDojo overview",
+     "shows": "Used in over 90% of US schools; behaviour points."
+    },
+    {
+     "url": "https://www.1edtech.org/1edtech-article/2025-badge-count-shows-accelerating-momentum-in-digital-credentials/411353",
+     "title": "2025 Badge Count",
+     "shows": "320.4 million badges issued, from 74.7 million in 2022."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-078",
+   "source_id": "envisioning-horizons",
+   "label": "Botsourcing",
+   "published": 2014,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Anyone can buy software agents that do online tasks formerly done by people; ChatGPT alone had 900 million weekly users in February 2026.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/ChatGPT",
+     "title": "ChatGPT, Wikipedia",
+     "shows": "900 million weekly active users in February 2026."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-025",
+   "source_id": "envisioning-technology",
+   "label": "4G",
+   "published": 2012,
+   "target": 2016,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "4G carried about 54% of the world's mobile subscriptions at the end of 2024, around 5 billion connections. Numbers are now falling as people move to 5G.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_countries_by_4G_LTE_penetration",
+     "title": "List of countries by 4G LTE penetration (Wikipedia)",
+     "shows": "About 54% of global mobile subscriptions at end 2024."
+    },
+    {
+     "url": "https://pliki.telepolis.pl/file/240242/original.pdf",
+     "title": "Ericsson Mobility Report, November 2025",
+     "shows": "4G subscriptions continue to decline as subscribers migrate to 5G."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-horizons-2014-087",
+   "source_id": "envisioning-horizons",
+   "label": "Annotated-reality glasses",
+   "published": 2014,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Consumers can buy glasses with a built-in display (Meta Ray-Ban Display, $799), though supply was limited in early 2026.",
+   "evidence": [
+    {
+     "url": "https://www.tubefilter.com/2026/01/08/meta-ray-ban-smart-glasses-wearable-supply-demand/",
+     "title": "Tubefilter: Meta Ray-Ban supply",
+     "shows": "Display glasses on sale; demand exceeds supply."
+    },
+    {
+     "url": "https://heise.de/-11173680",
+     "title": "Meta sold seven million smart glasses",
+     "shows": "Over 7 million smart glasses sold in 2025."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-055",
+   "source_id": "envisioning-technology",
+   "label": "5G",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "5G was one third of all mobile subscriptions in Ericsson's November 2025 report.",
+   "evidence": [
+    {
+     "url": "https://techblog.comsoc.org/2025/11/20/highlights-of-ericssons-mobility-report-november-2025/",
+     "title": "Highlights of Ericsson Mobility Report, November 2025",
+     "shows": "5G subscriptions are one third of total mobile subscriptions."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-003",
+   "source_id": "envisioning-technology",
+   "label": "Multi touch",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Multi-touch screens are the standard smartphone interface, and 91% of US adults own a smartphone (2026).",
+   "evidence": [
+    {
+     "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+     "title": "Pew mobile fact sheet (2026)",
+     "shows": "91% of US adults own a smartphone."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Smartphone",
+     "title": "Smartphone (Wikipedia)",
+     "shows": "Most smartphones have multi-touch screens."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "id": "envisioning-technology-2012-015",
+   "source_id": "envisioning-technology",
+   "label": "Near-field communication",
+   "published": 2012,
+   "target": 2014,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Tap-to-pay by phone is ordinary: 31% of US consumers used a mobile wallet in a store in the past week (PYMNTS, 2025).",
+   "evidence": [
+    {
+     "url": "https://pymnts.com/mobile/2025/five-factors-driving-digital-wallets-from-trial-to-habit/",
+     "title": "Five Factors Driving Digital Wallets (2025)",
+     "shows": "31% used a mobile wallet in store in last 7 days"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-073",
+   "source_id": "envisioning-technology",
+   "label": "Commercial UAVs",
+   "published": 2012,
+   "target": 2022,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "36.1% of surveyed US construction contractors (ABC, 2026) use drones on jobsites, above the 20% industry line.",
+   "evidence": [
+    {
+     "url": "https://www.constructionowners.com/news/abc-report-finds-36-of-contractor-members-use-drones-on-jobsites",
+     "title": "ABC drone usage survey",
+     "shows": "36.1% of contractor members use drones."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-education-2012-009",
+   "source_id": "envisioning-education",
+   "label": "Electronic paper screens",
+   "published": 2012,
+   "target": 2012,
+   "verdict": "hit",
+   "state": "overtaken",
+   "group": "overtaken",
+   "kind": "physical",
+   "reason": "School laptops and tablets now meet the need for reading on screen in class: 88% of US public schools gave every student a device in 2024-25. E-paper readers are still sold for study.",
+   "evidence": [
+    {
+     "url": "https://nces.ed.gov/whatsnew/press_releases/2_19_2025.asp",
+     "title": "NCES School Pulse Panel (2025)",
+     "shows": "88% of public schools have a one-to-one programme, mostly laptops."
+    },
+    {
+     "url": "https://blog.eink.com/e-ink-in-education",
+     "title": "E Ink in Education (2025)",
+     "shows": "The maker still promotes e-paper devices to schools and gives no adoption figure."
+    }
+   ],
+   "status": "adjudicated"
+  },
+  {
+   "id": "envisioning-technology-2012-059",
+   "source_id": "envisioning-technology",
+   "label": "Personalized medicine",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Biomarker testing is routine in oncology (58% of advanced lung cancer patients had NGS within a year) and personalized drugs were 36% of new FDA molecules in 2025.",
+   "evidence": [
+    {
+     "url": "https://reachmd.com/news/most-patients-with-advanced-cancer-still-arent-getting-genomic-testing/2486838/",
+     "title": "Most Patients With Advanced Cancer Still Aren't Getting Genomic Testing",
+     "shows": "1-year NGS 58.3% NSCLC, 56.3% colorectal"
+    },
+    {
+     "url": "https://www.personalizedmedicinecoalition.org/new-pmc-report-shows-fda-advancing-a-new-era-of-personalized-patient-centered-care/",
+     "title": "PMC report on 2025 FDA approvals",
+     "shows": "16 personalized medicines, about 36% of new molecular entities"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-013",
+   "source_id": "envisioning-horizons",
+   "label": "Transcranial magnetic stimulation",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "rTMS devices are FDA cleared and used in clinics for depression and OCD.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation",
+     "title": "Transcranial magnetic stimulation, Wikipedia",
+     "shows": "FDA clearances since 2009; clinical treatment use."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-082",
+   "source_id": "envisioning-horizons",
+   "label": "5G",
+   "published": 2014,
+   "target": 2022,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Commercial 5G networks operate across all regions and consumers can buy 5G service.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_5G_NR_networks",
+     "title": "List of 5G NR networks",
+     "shows": "Commercial deployments worldwide"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-075",
+   "source_id": "envisioning-technology",
+   "label": "Computational photography",
+   "published": 2012,
+   "target": 2023,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "Multi-frame HDR, night mode and computational processing are standard on current smartphones, for example the iPhone 17.",
+   "evidence": [
+    {
+     "url": "https://www.apple.com/iphone-17/specs/",
+     "title": "iPhone 17 technical specifications",
+     "shows": "Photonic Engine, Deep Fusion, Smart HDR 5, Night mode"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-horizons-2014-060",
+   "source_id": "envisioning-horizons",
+   "label": "Fuel cells",
+   "published": 2014,
+   "target": 2016,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Fuel cell products, including cars such as the Toyota Mirai and stationary units, are on sale to ordinary customers.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fuel_cell",
+     "title": "Fuel cell",
+     "shows": "Commercial fuel cell vehicles and systems"
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-025",
+   "source_id": "envisioning-health",
+   "label": "Natural language processing",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "digital",
+   "reason": "62.6% of US hospitals on Epic had adopted ambient AI documentation by 2025.",
+   "evidence": [
+    {
+     "url": "https://www.ajmc.com/view/ambient-ai-tool-adoption-in-us-hospitals-and-associated-factors",
+     "title": "AJMC: Ambient AI tool adoption in US hospitals",
+     "shows": "Nearly two thirds of Epic hospitals use ambient AI."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-health-2012-023",
+   "source_id": "envisioning-health",
+   "label": "Robotic surgery",
+   "published": 2012,
+   "target": 2020,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Intuitive's da Vinci procedures grew 18% in 2025, and robotic surgery was already 15.1% of studied general surgery procedures in Michigan in 2018.",
+   "evidence": [
+    {
+     "url": "https://seekingalpha.com/pr/20373894",
+     "title": "Intuitive Q4 2025 earnings",
+     "shows": "Da Vinci procedures grew 18% in 2025."
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31922557&resultType=core&format=json",
+     "title": "Sheetz et al., JAMA Netw Open 2020",
+     "shows": "Robotic use rose from 1.8% to 15.1% (2012-2018)."
+    }
+   ],
+   "status": "agreed"
+  },
+  {
+   "id": "envisioning-technology-2012-034",
+   "source_id": "envisioning-technology",
+   "label": "Boards",
+   "published": 2012,
+   "target": 2017,
+   "verdict": "hit",
+   "state": "arrived",
+   "group": "early",
+   "kind": "physical",
+   "reason": "Interactive flat panels are about three quarters of school display spend and leading markets (US, China, Western Europe) are near saturation (Futuresource, 2025).",
+   "evidence": [
+    {
+     "url": "https://www.futuresource-consulting.com/the-source/industry-pulse/education-display-market-holds-steady-as-led-growth-offsets-global-sector-strain/",
+     "title": "Education Display Market Holds Steady in 2025",
+     "shows": "Interactive panels about 3/4 of spend; saturation in USA, China, Western Europe"
+    }
+   ],
+   "status": "agreed"
+  }
+ ]
+}

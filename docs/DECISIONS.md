@@ -1215,3 +1215,34 @@ These histories are partial, and some name an event that is not the earliest. Th
 **Cost.** Nobody outside can rebuild the rating totals. The page says that too. The 2012 and 2018 editions asked slightly different questions (mainstream, widespread worldwide use), and ten subjects is a small set.
 
 **Overturned by.** Permission from clients to publish their radars, which would let readers check the totals.
+
+## D77: Where our missed and partial forecasts stand today
+
+*Recorded 2026-12-23, before any reader started. MZ asked whether "too optimistic but heading the right way" differs from wrong. Seen before this rule: the verdicts, and one informal sort by the coordinating session of the 34 missed or partial forecasts about physical technology on the technology posters (most looked niche or still in the lab). No other state was known.*
+
+**Decision.** Every Envisioning poster forecast with the final verdict `miss` or `partial` (technology 2011 and 2012, education 2012, health 2012, Horizons 2014) also gets the state of the technology in December 2026. Forecasts of a number (a disk size, a price) are left out: a number has no state. The state is a second fact. It never changes a verdict or a hit rate.
+
+- `arrived`: it now meets the level its forecast is graded on (D16, D37), after the date.
+- `growing`: in sale or regular use, below that level, and an opened source from 2023 or later shows its use rising.
+- `niche`: in sale or regular use, below that level, and no opened source shows a rise.
+- `lab`: only research, prototypes, trials or pilots.
+- `overtaken`: another technology meets the need, or the products were withdrawn and nobody of note still works on it.
+- `unknown`: no opened source settles it. It leaves the shares, and its count is shown.
+
+The page calls `arrived` and `growing` together **early**. It never calls `lab` wrong: a forecast there was wrong about the date, and nobody can say yet about the technology.
+
+**Kind.** Each reader also marks the forecast `physical` (a device, machine, material, organism, treatment or energy source) or `digital` (software, data, media, networks or a way of working). Shares by kind are shown only where both kinds have at least 20 forecasts with a known state.
+
+**Process.** Two readers work blind, without the verdict, the target year or each other's calls. Twenty of our hits, drawn by a fixed seed, are mixed in as a control. They are not marked, and they are not counted in any share. One adjudicator settles every disagreement and also checks 20 agreed calls, drawn by seed; a correction replaces the call. Prompts: `docs/grading/state-reader.md` and `docs/grading/state-adjudicator.md`. The script is `src/measure/own-shortfalls.ts`.
+
+*Added after the readers finished, 2026-12-23, before their calls were compared.* Search results showed two readers text from our own claim pages for four rows (`hz-2014-046`, `health-2012-035`, `hz-2014-074`, `edu-2012-024`). Those rows leave the kappa and always go to the adjudicator.
+
+*Added after a first result was seen, 2026-12-23, and before any was published.* The rows the readers saw carried only the short reading of each label. Several `arrived` calls rested on products older than the forecast, which its graders had set aside (dental bone grafts for tissue regeneration, engineered corn for genetically designed food). The state and the verdict were then about two technologies, mostly to our advantage. So one more agent checks all rows, in every state, against what the graders took the label to mean, and gives the state of that technology (`docs/grading/state-reading.md`). It sees the graders' reasons, so this step is not blind. `final.json` keeps the state before the check wherever it changed. The gate stays on the blind step.
+
+**Gate.** The result is published only if kappa on the four groups (early, niche, lab, overtaken; `unknown` is a fifth) is at least 0.6 and the final state of at least 16 of the 20 control hits is `arrived`. Shares carry Wilson 95% intervals (D11).
+
+**Why.** A technology that came late and one that lost to something else are both misses. A reader who plans with forecasts needs to know which.
+
+**Cost.** We sort our own misses, and a kind label helps us. That is why the verdict stays first on the page and every row is listed with its source. `growing` against `niche` depends on finding a recent source, so a rise nobody wrote about counts as niche.
+
+**Overturned by.** A check by people that moves more than one call in ten to another group.

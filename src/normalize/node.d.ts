@@ -37,4 +37,9 @@ declare const console: {
 
 declare const process: {
   exitCode: number | undefined;
+  readonly argv: string[];
 };
+
+declare module "node:crypto" {
+  export function createHash(algorithm: "sha256"): { update(s: string): { digest(encoding: "hex"): string } };
+}
