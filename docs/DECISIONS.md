@@ -1172,3 +1172,17 @@ The record is a paraphrase with a link. It names a company or an organisation an
 **Cost.** Matched targets drop forecasts that have no short-horizon twin. Judgment buckets still mix easier and harder subjects.
 
 **Overturned by.** Enough repeated judgment claims on one target to match those too.
+
+## D75: Audit every verdict of a source, and widen the interval only for the verdicts nobody audited (amends D11, D28)
+
+*Recorded 2026-12-23, before the first full audit. MZ asked for tighter audits.*
+
+**Decision.** The D11 sample stays as drawn. A source can also get a full audit: an auditor checks every remaining verdict in its published rate, both those the two graders agreed on and those an adjudicator settled. The records are in `audit-d11-full.json` and never change an earlier record. A correction replaces the verdict and a contest removes it, as in D20.
+
+The D28 widening was meant for errors that are still in the published rate. An error the audit found is already corrected or removed. So the widening becomes `e × u`: `e` is the error rate over all audited verdicts, as before, and `u` is the share of the verdicts in the rate (hit, partial, miss) that no auditor has checked. A source with nothing left to check shows its count interval. A source with a sample only still widens for the rest. `e` and `u` are both published.
+
+**Why.** Under D28 a source paid for its audit errors twice: the verdict was corrected, and the interval still widened by the full rate. More auditing could not narrow an interval, whatever it found.
+
+**Cost.** Every interval of a judgment source gets narrower on the same data, and we grade ourselves with the same rule. The auditor is an agent and can share the graders' blind spots; an interval does not cover that. A check by people is the test of it.
+
+**Overturned by.** A check by people that finds errors in audited verdicts at a rate that matters. That rate then widens the intervals again.
