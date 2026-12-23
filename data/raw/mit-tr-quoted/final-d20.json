@@ -1,6 +1,6 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.8889,
  "n": 44,
  "counts": {
@@ -20,20 +20,26 @@
    0.392
   ],
   "audit_adjusted95": [
-   0.127,
-   0.395
+   0.13,
+   0.392
   ]
  },
  "hit_or_partial_rate": 0.4211,
  "adjudicated": 3,
  "audit": {
-  "sample": 39,
-  "audited": 39,
-  "confirmed": 35,
+  "sample": 40,
+  "audited": 40,
+  "confirmed": 36,
   "corrected": 2,
   "contested": 2,
-  "error_rate": 0.103,
-  "unaudited_share": 0.026
+  "error_rate": 0.1,
+  "full": {
+   "audited": 1,
+   "confirmed": 1,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -172,7 +178,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "D30: no such product from a named backer is documented in 2009; their 2009 support was prototype or experimental firmware. NEC's OpenFlow switches were in limited-release availability by 2010-11-03, the year after, which counts as shipment: partial. A firm outside the named backers already offered an OpenFlow-enabled switch by 2009-10-01, which is at most 'in part' and also gives partial on the source sentence. Grader B set the line at general availability (2011); the claim says 'ship products', not general availability. The record's paraphrase drops 'of these companies' (any equipment company): read that way, the 2009 switch would give hit, so the paraphrase needs the words restored."
+   "reason": "D30: no such product from a named backer is documented in 2009; their 2009 support was prototype or experimental firmware. NEC's OpenFlow switches were in limited-release availability by 2010-11-03, the year after, which counts as shipment: partial. A firm outside the named backers already offered an OpenFlow-enabled switch by 2009-10-01, which is at most 'in part' and also gives partial on the source sentence. Grader B set the line at general availability (2011); the claim says 'ship products', not general availability. The record's paraphrase drops 'of these companies' (any equipment company): read that way, the 2009 switch would give hit, so the paraphrase needs the words restored.",
+   "audit": "confirm"
   },
   {
    "id": "mit-tr-quoted-2010-001",

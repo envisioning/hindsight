@@ -1,6 +1,6 @@
 {
  "rule": "D37",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.8777,
  "n": 28,
  "counts": {
@@ -17,20 +17,26 @@
    0.609
   ],
   "audit_adjusted95": [
-   0.262,
-   0.612
+   0.265,
+   0.609
   ]
  },
  "hit_or_partial_rate": 0.8929,
  "adjudicated": 2,
  "audit": {
-  "sample": 26,
-  "audited": 26,
-  "confirmed": 25,
+  "sample": 28,
+  "audited": 28,
+  "confirmed": 27,
   "corrected": 1,
   "contested": 0,
-  "error_rate": 0.038,
-  "unaudited_share": 0.071
+  "error_rate": 0.036,
+  "full": {
+   "audited": 2,
+   "confirmed": 2,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -66,7 +72,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "CRISPR editing of embryos (He Jiankui, 2018) was criminalised and abandoned. But Newcastle has held a clinical licence for mitochondrial donation by pronuclear transfer since 2017, inside the NHS pathway though framed as a research study, and eight babies were reported in 2025. Licensed, tiny-scale use within the window = D37 partial. A misses this path; a strict nuclear-editing reading would give miss, which is why this call is less certain."
+   "reason": "CRISPR editing of embryos (He Jiankui, 2018) was criminalised and abandoned. But Newcastle has held a clinical licence for mitochondrial donation by pronuclear transfer since 2017, inside the NHS pathway though framed as a research study, and eight babies were reported in 2025. Licensed, tiny-scale use within the window = D37 partial. A misses this path; a strict nuclear-editing reading would give miss, which is why this call is less certain.",
+   "audit": "confirm"
   },
   {
    "id": "health-2012-012",
@@ -159,7 +166,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "The vOICe has been free since the 1990s, and a handful of blind individuals use it daily, but reviews describe these devices as used mainly in research, not in practical rehabilitation. No rehab service or care pathway adopted them by 2025. Scattered self-use by a few individuals is not use in health care. A's own evidence shows availability, not use in care."
+   "reason": "The vOICe has been free since the 1990s, and a handful of blind individuals use it daily, but reviews describe these devices as used mainly in research, not in practical rehabilitation. No rehab service or care pathway adopted them by 2025. Scattered self-use by a few individuals is not use in health care. A's own evidence shows availability, not use in care.",
+   "audit": "confirm"
   },
   {
    "id": "health-2012-048",

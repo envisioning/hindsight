@@ -1,0 +1,116 @@
+{
+ "rule": "D75",
+ "auditor": "agent (D20)",
+ "records": {
+  "nic-global-trends-1997-001": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json",
+   "note": "World Bank: 5.91 bn in 1997 and 7.00 bn in 2010; the increase of 1.09 bn is within 10% of 1.2 bn, and over 90% of it was outside high-income countries.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-002": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/WLD/indicator/SP.URB.TOTL.IN.ZS?format=json",
+   "note": "Urban share was 51.8% in 2010, 45.3% in 1997. Borderline: a strict 50-point reading under D18 gives a miss, but 'about half' is a band; the 'one-third today' baseline is not a forecast.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-010": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/EUU/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+   "note": "EU real growth averaged about 1.9% a year to 2010, under the 'at best' ceiling of 2-3% and within 0.5 points of the floor.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-011": {
+   "decision": "confirm",
+   "source_opened": "https://en.wikipedia.org/wiki/International_Security_Assistance_Force",
+   "note": "NATO took command of ISAF in August 2003 and enlarged, but the 2003 Iraq coalition was assembled outside NATO. Borderline: hit is also arguable because the source speaks of Europe's security role; partial is allowable.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-012": {
+   "decision": "confirm",
+   "source_opened": "http://www.dni.gov/nic/special_globaltrends2010.html",
+   "note": "The source's Middle East section defines the change: Saddam gone in Iraq and a second generation of leaders in Iran. Iraq's regime fell in 2003 and Iran's presidency passed to a second-generation figure in 2005.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-013": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+   "note": "Weakness held in 1998-99 and 2009 (-7.8%), but real GDP grew 4.7-10% a year in 1999-2008. Borderline between partial and miss; the source frames weakness as economic means for great-power status, so partial is allowable.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-014": {
+   "decision": "confirm",
+   "source_opened": "https://en.wikipedia.org/wiki/Russian_intervention_in_the_Syrian_civil_war",
+   "note": "Russia's combat operations up to 2010 were in Chechnya and neighbouring Georgia; the Syria intervention began in September 2015.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-015": {
+   "decision": "confirm",
+   "source_opened": "https://ourworldindata.org/grapher/military-spending-sipri.csv",
+   "note": "SIPRI 2010: China USD 132 bn against USD 1,062 bn for the United States; China's first carrier was commissioned in September 2012.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-1997-016": {
+   "decision": "confirm",
+   "source_opened": "https://en.wikipedia.org/wiki/Cross-Strait_relations",
+   "note": "No war and no settlement of Taiwan's status by 2010; the 2010 ECFA was a trade agreement.",
+   "at": "2026-12-23T11:07:13Z"
+  },
+  "nic-global-trends-2000-005": {
+   "decision": "confirm",
+   "source_opened": "https://web.archive.org/web/20030617174230id_/http://www.cia.gov:80/cia/reports/globaltrends2015/globaltrends2015.pdf",
+   "note": "Demand rose 36-37% from 2000 to 2015 (Energy Institute 1.37, World Bank energy per capita times population 1.36) and supply met it; the 1.5x level is just under 10% high. Borderline: hit and partial are close; the level rule gives hit on the median.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2000-010": {
+   "decision": "confirm",
+   "source_opened": "https://ourworldindata.org/grapher/number-of-armed-conflicts.csv",
+   "note": "UCDP intrastate conflicts: 38 in 2000, 31 in 2010, 53 in 2015.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2000-011": {
+   "decision": "correct",
+   "corrected_verdict": "ungradable",
+   "source_opened": "https://web.archive.org/web/20030617174230id_/http://www.cia.gov:80/cia/reports/globaltrends2015/globaltrends2015.pdf",
+   "note": "The claim forecasts that the likelihood of WMD use rises; no public series measures that likelihood (D22). The hit rests on single incidents, a one-sided test: no incident would not have shown the likelihood did not rise.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2000-012": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/USA;CHN/indicator/NY.GDP.MKTP.CD?format=json&date=2015",
+   "note": "2015: US GDP USD 18.3 tn against China 11.3 tn; SIPRI military spending about four times China's.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2000-014": {
+   "decision": "confirm",
+   "source_opened": "https://web.archive.org/web/20030617174230id_/http://www.cia.gov:80/cia/reports/globaltrends2015/globaltrends2015.pdf",
+   "note": "The source ties internal weakness to reduced resources and domestic ills, which held with the 2015 recession; the UNSC-seat-only part failed given WTO, G20 and BRICS.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2000-015": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&date=2015",
+   "note": "India had 1.33 bn people in 2015; 1.2 bn is within 10%, and the source also says 'more than 1.2 billion'.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2004-006": {
+   "decision": "confirm",
+   "source_opened": "https://web.archive.org/web/2006id_/http://www.dni.gov:80/nic/NIC_globaltrend2020_es.html",
+   "note": "World Bank 2020 over 2000: GDP 1.71 (market) and 1.88 (PPP), per capita 1.34 and 1.47; the medians 1.79 and 1.41 are within 10% of 1.8 and 1.5.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2008-001": {
+   "decision": "correct",
+   "corrected_verdict": "hit",
+   "source_opened": "https://web.archive.org/web/20081122005637id_/http://www.dni.gov/nic/PDF_2025/2025_Global_Trends_Final_Report.pdf",
+   "note": "The report restates it: by 2025 the international community is composed of many actors besides nation-states, is multipolar and lacks an overarching approach to governance. That held; the partial rested on the UN still operating, which this reading does not deny.",
+   "at": "2026-12-23T11:10:14Z"
+  },
+  "nic-global-trends-2008-009": {
+   "decision": "confirm",
+   "source_opened": "https://api.worldbank.org/v2/country/BOL;HTI;LCN;VEN/indicator/NY.GDP.PCAP.KD?format=json&date=2008:2024",
+   "note": "Real GDP per capita 2008-2024: Venezuela 4,657 to 1,502, Haiti 1,357 to 1,155; Bolivia 3,046 against a regional 8,875. Brazil and Mexico are upper-middle income.",
+   "at": "2026-12-23T11:10:14Z"
+  }
+ }
+}

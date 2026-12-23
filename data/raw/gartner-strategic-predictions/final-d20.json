@@ -1,6 +1,6 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.8843,
  "n": 186,
  "counts": {
@@ -19,8 +19,8 @@
    0.432
   ],
   "audit_adjusted95": [
-   0.155,
-   0.459
+   0.176,
+   0.438
   ]
  },
  "hit_or_partial_rate": 0.3958,
@@ -33,13 +33,19 @@
   "adjudicated-d20-pass4.json"
  ],
  "audit": {
-  "sample": 42,
-  "audited": 42,
-  "confirmed": 37,
+  "sample": 50,
+  "audited": 50,
+  "confirmed": 45,
   "corrected": 1,
   "contested": 4,
-  "error_rate": 0.119,
-  "unaudited_share": 0.229
+  "error_rate": 0.1,
+  "full": {
+   "audited": 8,
+   "confirmed": 8,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0.063
  },
  "verdicts": [
   {
@@ -95,7 +101,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "D16 quantitative rule on the US measure. Forecast about 12.2% (2 x 6.1%). Actual 2011: IDC full year 10.73%; Gartner quarters 9.3%, 12.9% (Q3), 11.6% (Q4), annual level about 11%. Error vs forecast 10-14% of the actual (ratio 1.76x-1.82x vs 2.0x): outside the 10% hit band, inside 25%: partial. Western Europe not verified by either grader. Grader A error: its cited MacDailyNews page (2011-10-12) gives no Western Europe share; the 7.6% vs 5.7% figure is not on the page, so A's 'both regions about doubled' is unsupported. A also rounded an about-11% annual US level to 'within 10% of 12%', which holds only at the top of the range."
+   "reason": "D16 quantitative rule on the US measure. Forecast about 12.2% (2 x 6.1%). Actual 2011: IDC full year 10.73%; Gartner quarters 9.3%, 12.9% (Q3), 11.6% (Q4), annual level about 11%. Error vs forecast 10-14% of the actual (ratio 1.76x-1.82x vs 2.0x): outside the 10% hit band, inside 25%: partial. Western Europe not verified by either grader. Grader A error: its cited MacDailyNews page (2011-10-12) gives no Western Europe share; the 7.6% vs 5.7% figure is not on the page, so A's 'both regions about doubled' is unsupported. A also rounded an about-11% annual US level to 'within 10% of 12%', which holds only at the top of the range.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2008-002",
@@ -183,7 +190,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "A public measure exists: Cisco VNI (May 2013) puts all machine-to-machine traffic, a superset of sensor traffic, at 0.5% of global IP traffic in 2012. Even if non-video traffic were only 40% of IP traffic, M2M would be at most about 1.25% of non-video traffic, an order of magnitude below 20%. An upper bound this far below the forecast settles the claim; it is not a proxy of another quantity (D23). Miss. Grader B's ungradable rested on Cisco VNI being unreachable; the 2013 Cisco release is reachable."
+   "reason": "A public measure exists: Cisco VNI (May 2013) puts all machine-to-machine traffic, a superset of sensor traffic, at 0.5% of global IP traffic in 2012. Even if non-video traffic were only 40% of IP traffic, M2M would be at most about 1.25% of non-video traffic, an order of magnitude below 20%. An upper bound this far below the forecast settles the claim; it is not a proxy of another quantity (D23). Miss. Grader B's ungradable rested on Cisco VNI being unreachable; the 2013 Cisco release is reachable.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2010-01-001",
@@ -303,7 +311,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Full-year 2014 all mobile phones (Gartner, via Wikipedia table): Samsung 392.5M, Apple 191.4M, Microsoft 185.7M, Lenovo/Motorola 84.0M, LG 76.1M, then Huawei 70.5M: one Chinese vendor in the top five. Full-year 2014 smartphones: Samsung, Apple, Lenovo, Huawei, LG: two. Only the Q4 2014 smartphone quarter (Apple, Samsung, Lenovo, Huawei, Xiaomi) has three. Three Chinese vendors in the full-year top five came in 2015 (smartphones: Huawei 104.1M, Lenovo 72.7M, BBK 72.4M). Not met on the dominant measure in 2014; met on the year-end quarter of a sub-measure and on full-year smartphones one year late: partial, following the late-arrival practice both graders used for event claims. Grader A graded a single-quarter smartphone ranking, a narrower reading than 'handset vendors by year-end 2014'. Grader B reading error: it listed Huawei in the 2014 all-phone top five, but its own figures put LG (76.1M) above Huawei (70.5M), so the count is one, not two."
+   "reason": "Full-year 2014 all mobile phones (Gartner, via Wikipedia table): Samsung 392.5M, Apple 191.4M, Microsoft 185.7M, Lenovo/Motorola 84.0M, LG 76.1M, then Huawei 70.5M: one Chinese vendor in the top five. Full-year 2014 smartphones: Samsung, Apple, Lenovo, Huawei, LG: two. Only the Q4 2014 smartphone quarter (Apple, Samsung, Lenovo, Huawei, Xiaomi) has three. Three Chinese vendors in the full-year top five came in 2015 (smartphones: Huawei 104.1M, Lenovo 72.7M, BBK 72.4M). Not met on the dominant measure in 2014; met on the year-end quarter of a sub-measure and on full-year smartphones one year late: partial, following the late-arrival practice both graders used for event claims. Grader A graded a single-quarter smartphone ranking, a narrower reading than 'handset vendors by year-end 2014'. Grader B reading error: it listed Huawei in the 2014 all-phone top five, but its own figures put LG (76.1M) above Huawei (70.5M), so the count is one, not two.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2012-004",
@@ -357,7 +366,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "hit",
-   "reason": "A public measure of fitment exists: in Japan, where low-priced kei cars got low-cost AEB from 2012 (Daihatsu Smart Assist, Mazda SCBS), 41% of new passenger cars sold in 2014 had collision mitigation braking, up from launches in 2012. The direction stated is met by 2014: hit. Caveat: the Japanese figure counts fitment, not only standard fitment. Grader A's ungradable rested on not finding a series; the omitted amount leaves a direction claim, which is gradable. Grader B's citation of UNECE R131 is weak: that regulation covers heavy vehicles, not economy cars; its other evidence (sensor demand, Honda/Toyota announcements) is indirect."
+   "reason": "A public measure of fitment exists: in Japan, where low-priced kei cars got low-cost AEB from 2012 (Daihatsu Smart Assist, Mazda SCBS), 41% of new passenger cars sold in 2014 had collision mitigation braking, up from launches in 2012. The direction stated is met by 2014: hit. Caveat: the Japanese figure counts fitment, not only standard fitment. Grader A's ungradable rested on not finding a series; the omitted amount leaves a direction claim, which is gradable. Grader B's citation of UNECE R131 is weak: that regulation covers heavy vehicles, not economy cars; its other evidence (sensor demand, Honda/Toyota announcements) is indirect.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2014-003",
@@ -382,7 +392,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "Public measures exist. Digital Commerce 360 / eMarketer put mobile at nearly 35% (34.5%) of US e-commerce sales in 2017; comScore put mobile at 21% of total digital commerce dollars in Q4 2016 (the year before). Estimates span 21-35%, a factor under 2 (D23); median about 28%; even the high estimate is 30% below 50%. Miss. Grader A's ungradable was a retrieval gap, not an absence of measures; A itself recalled about one third."
+   "reason": "Public measures exist. Digital Commerce 360 / eMarketer put mobile at nearly 35% (34.5%) of US e-commerce sales in 2017; comScore put mobile at 21% of total digital commerce dollars in Q4 2016 (the year before). Estimates span 21-35%, a factor under 2 (D23); median about 28%; even the high estimate is 30% below 50%. Miss. Grader A's ungradable was a retrieval gap, not an absence of measures; A itself recalled about one third.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2014-012",
@@ -438,7 +449,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "Measured consumption of false news in a mature economy exists: Allen et al. (2020), on a representative US panel of TV, desktop and mobile use, find fake news at 0.15% of the daily media diet and news overall at most 14.2%. For false information to exceed true for most people, the share would have to exceed half; the measured share is orders of magnitude lower, and no later study reports a share near that. Miss. Grader A's Reuters DNR evidence measures concern, not consumption, as A said; but the consumption measure exists, so ungradable does not apply. Data years precede 2022; the gap is too large for the vintage to change the verdict."
+   "reason": "Measured consumption of false news in a mature economy exists: Allen et al. (2020), on a representative US panel of TV, desktop and mobile use, find fake news at 0.15% of the daily media diet and news overall at most 14.2%. For false information to exceed true for most people, the share would have to exceed half; the measured share is orders of magnitude lower, and no later study reports a share near that. Miss. Grader A's Reuters DNR evidence measures concern, not consumption, as A said; but the consumption measure exists, so ungradable does not apply. Data years precede 2022; the gap is too large for the vintage to change the verdict.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2017-005",
@@ -493,7 +505,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "Graded as an adoption claim under D16 (below 5% = miss). The news industry's provenance effort converged on C2PA (founded with BBC, Microsoft, Adobe, and the New York Times' involvement), which secures provenance with hash codes and certified digital signatures, not a blockchain. Blockchain authentication of news stayed at pilot or single-outlet scale, which bounds the share far below 5% of world news and video. No survey gives a share, but adoption at this scale is evident from what was deployed, as for other D16 adoption calls; ungradable would require that no measure of the claim's state exists. Least certain call in this set on the ungradable boundary."
+   "reason": "Graded as an adoption claim under D16 (below 5% = miss). The news industry's provenance effort converged on C2PA (founded with BBC, Microsoft, Adobe, and the New York Times' involvement), which secures provenance with hash codes and certified digital signatures, not a blockchain. Blockchain authentication of news stayed at pilot or single-outlet scale, which bounds the share far below 5% of world news and video. No survey gives a share, but adoption at this scale is evident from what was deployed, as for other D16 adoption calls; ungradable would require that no measure of the claim's state exists. Least certain call in this set on the ungradable boundary.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2019-010",
@@ -511,7 +524,8 @@
    "status": "adjudicated",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "The claim names its own measure, a CEO survey. Gartner's 2024 CEO and senior executive survey (416 respondents) reports top business priorities with shares (growth 62%, then technology and workforce); content moderation is not among the reported priorities, so its share is well below 30%. Miss. The survey release itself returned 403 and the archive was blocked; the priority list is from search summaries cited by grader B. Grader A looked for the item and found it absent, which is evidence of a miss rather than of no measure."
+   "reason": "The claim names its own measure, a CEO survey. Gartner's 2024 CEO and senior executive survey (416 respondents) reports top business priorities with shares (growth 62%, then technology and workforce); content moderation is not among the reported priorities, so its share is well below 30%. Miss. The survey release itself returned 403 and the archive was blocked; the priority list is from search summaries cited by grader B. Grader A looked for the item and found it absent, which is evidence of a miss rather than of no measure.",
+   "audit": "confirm"
   },
   {
    "id": "gartner-strategic-predictions-2021-004",

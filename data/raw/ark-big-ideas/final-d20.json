@@ -1,6 +1,6 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.8863,
  "n": 75,
  "counts": {
@@ -19,8 +19,8 @@
    0.311
   ],
   "audit_adjusted95": [
-   0.076,
-   0.312
+   0.077,
+   0.311
   ]
  },
  "hit_or_partial_rate": 0.1622,
@@ -31,13 +31,19 @@
   "adjudicated-d20-pass2.json"
  ],
  "audit": {
-  "sample": 41,
-  "audited": 41,
-  "confirmed": 40,
+  "sample": 42,
+  "audited": 42,
+  "confirmed": 41,
   "corrected": 0,
   "contested": 1,
   "error_rate": 0.024,
-  "unaudited_share": 0.027
+  "full": {
+   "audited": 1,
+   "confirmed": 1,
+   "corrected": 0,
+   "contested": 0
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -235,7 +241,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "ungradable",
-   "reason": "D23 same-quantity clause: NHGRI's cost per genome measures the same quantity, the all-in price or cost of one whole genome, by a different method (production cost at funded centres). ARK's own baseline confirms this: its 2018 ASP of USD 1,600 sits inside NHGRI's 2018 points (USD 1,232 to 1,467 per quarter, USD 1,844 in late 2017). The edition also cites NHGRI for its cost charts (pp61-62). The last NHGRI point is USD 525 (Feb and May 2022), in the year before the target year, which D23 allows. (200 - 525) / 525 = -62%, so a miss. Grader B treated the cost-versus-ASP method difference as a different quantity; D23 asks graders to state such a difference and still grade. Vendor list claims of USD 100-200 (NovaSeq X, Ultima) are consumable costs on one platform at full throughput, a proxy and not a market average, so they are not a second estimate."
+   "reason": "D23 same-quantity clause: NHGRI's cost per genome measures the same quantity, the all-in price or cost of one whole genome, by a different method (production cost at funded centres). ARK's own baseline confirms this: its 2018 ASP of USD 1,600 sits inside NHGRI's 2018 points (USD 1,232 to 1,467 per quarter, USD 1,844 in late 2017). The edition also cites NHGRI for its cost charts (pp61-62). The last NHGRI point is USD 525 (Feb and May 2022), in the year before the target year, which D23 allows. (200 - 525) / 525 = -62%, so a miss. Grader B treated the cost-versus-ASP method difference as a different quantity; D23 asks graders to state such a difference and still grade. Vendor list claims of USD 100-200 (NovaSeq X, Ultima) are consumable costs on one platform at full throughput, a proxy and not a market average, so they are not a second estimate.",
+   "audit": "confirm"
   },
   {
    "id": "ark-big-ideas-2019-020",

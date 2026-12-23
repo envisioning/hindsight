@@ -1,38 +1,44 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.7541,
  "n": 113,
  "counts": {
-  "hit": 49,
-  "miss": 46,
-  "contested": 3,
-  "partial": 13,
+  "hit": 45,
+  "miss": 47,
+  "contested": 4,
+  "partial": 15,
   "unfalsifiable": 2
  },
  "hit_rate": {
-  "hits": 49,
-  "of_graded_hit_partial_miss": 108,
-  "rate": 0.4537,
+  "hits": 45,
+  "of_graded_hit_partial_miss": 107,
+  "rate": 0.4206,
   "wilson95": [
-   0.363,
-   0.548
+   0.331,
+   0.515
   ],
   "audit_adjusted95": [
-   0.318,
-   0.593
+   0.331,
+   0.515
   ]
  },
- "hit_or_partial_rate": 0.5741,
+ "hit_or_partial_rate": 0.5607,
  "adjudicated": 18,
  "audit": {
-  "sample": 50,
-  "audited": 50,
-  "confirmed": 46,
-  "corrected": 1,
-  "contested": 3,
-  "error_rate": 0.08,
-  "unaudited_share": 0.565
+  "sample": 111,
+  "audited": 111,
+  "confirmed": 101,
+  "corrected": 6,
+  "contested": 4,
+  "error_rate": 0.09,
+  "full": {
+   "audited": 61,
+   "confirmed": 55,
+   "corrected": 5,
+   "contested": 1
+  },
+  "unaudited_share": 0
  },
  "verdicts": [
   {
@@ -58,7 +64,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Both graders use the same reading. Under that reading the target is energy storage in general. Ultracapacitors stayed far below 5% of it: Maxwell, the largest Western maker, had 114.5M USD ultracapacitor revenue in 2015, and the whole supercapacitor market stays under 5B USD against a lithium-ion market above 300B USD. The 65% share of electric wind-pitch systems (grader B) is a share of one sub-niche, not of the target users of the reading. A sub-niche share does not meet the D16 partial floor for the claim as read. Miss, window closed 2020."
+   "reason": "Both graders use the same reading. Under that reading the target is energy storage in general. Ultracapacitors stayed far below 5% of it: Maxwell, the largest Western maker, had 114.5M USD ultracapacitor revenue in 2015, and the whole supercapacitor market stays under 5B USD against a lithium-ion market above 300B USD. The 65% share of electric wind-pitch systems (grader B) is a share of one sub-niche, not of the target users of the reading. A sub-niche share does not meet the D16 partial floor for the claim as read. Miss, window closed 2020.",
+   "audit": "confirm"
   },
   {
    "id": "et-2011-014",
@@ -66,7 +73,8 @@
    "status": "adjudicated",
    "graderA": "unfalsifiable",
    "graderB": "miss",
-   "reason": "The label says 'of media' and sits in the MEDIA track. That wording rules out grader A's second reading (game elements in apps in general). The media reading dominates. Under it the 2011 wave failed: GetGlue/tvtag, the lead social-TV badge app, shut on 2015-01-01, and Gartner put gamification into the trough of disillusionment in 2014. No source shows 5% of media consumption gamified by 2020. Miss, window closed 2020."
+   "reason": "The label says 'of media' and sits in the MEDIA track. That wording rules out grader A's second reading (game elements in apps in general). The media reading dominates. Under it the 2011 wave failed: GetGlue/tvtag, the lead social-TV badge app, shut on 2015-01-01, and Gartner put gamification into the trough of disillusionment in 2014. No source shows 5% of media consumption gamified by 2020. Miss, window closed 2020.",
+   "audit": "confirm"
   },
   {
    "id": "et-2011-015",
@@ -76,12 +84,12 @@
   {
    "id": "et-2011-025",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-028",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-030",
@@ -101,42 +109,42 @@
   {
    "id": "et-2011-042",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-047",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-049",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-050",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-053",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-055",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-056",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-059",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-061",
@@ -158,70 +166,71 @@
   {
    "id": "et-2011-070",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2011-073",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-001",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-002",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-003",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-004",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-005",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-006",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-007",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The D16 industry test is routine use by at least 20% of the relevant industry. The PwC/SME 2014 survey of large US manufacturers found two-thirds used 3D printing in some way, 24.6% in prototyping and a further 9.6% in prototyping and production. About 34% routine use in 2014 is within 2 years of 2012. Grader B restricted the reading to production use only (9.6%, partial); the label 'additive manufacturing' covers prototyping, which was the main industrial use in 2012. Hit."
+   "reason": "The reading is a normal production method in industry and in homes. PwC 2014 shows only 9.6% of manufacturers using it for production (24.6% prototyping only, most others experimenting), and no source shows home use near 20%; the hit counted prototyping, so this is a measurable share only.",
+   "was": "hit"
   },
   {
    "id": "et-2012-008",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-009",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-010",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-012",
@@ -229,80 +238,82 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Both graders use the same reading. D16 allows the device-feature test: at least 50% of new units shipping with it. By 2014 a built-in assistant shipped on iOS (Siri, 2011) and Android (Google Now, 2012) phones, and Windows Phone added Cortana in 2014. iOS and Android together were well over 90% of new smartphones, so the feature test was met at the placed year. Grader B applied only the user test and had no figure before 2017 (46% of US adults, Pew). The device-feature test is valid for this reading. Hit."
+   "reason": "Both graders use the same reading. D16 allows the device-feature test: at least 50% of new units shipping with it. By 2014 a built-in assistant shipped on iOS (Siri, 2011) and Android (Google Now, 2012) phones, and Windows Phone added Cortana in 2014. iOS and Android together were well over 90% of new smartphones, so the feature test was met at the placed year. Grader B applied only the user test and had no figure before 2017 (46% of US adults, Pew). The device-feature test is valid for this reading. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-013",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-014",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-015",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-016",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-017",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-018",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-019",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-020",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-021",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-022",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-023",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-024",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-025",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-026",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Two readings exist. Plastic-substrate OLED panels inside rigid curved or notchless phones gave about 3% of phones in 2016 and passed 20% about 2021 (partial). Displays that bend in use reached consumers only as foldables from 2019, about 1.4-1.6% of smartphones in 2023 (miss). I grade the user-facing reading: 'flexible screens' in a UBICOMP track describes what the user gets, and a rigid curved phone is not a flexible screen to its user. The panel reading is an industry-internal sense. Under 5% within 5 years of 2016. Miss, window closed 2021. Low certainty: the panel reading is also plausible."
+   "reason": "The published reading is plastic-substrate panels, not only foldables. DSCC: flexible AMOLED was 55% of 644 million AMOLED phone panels in 2021, about 26% of 1.35 billion smartphones: mainstream 5 years after 2016, so partial.",
+   "was": "miss"
   },
   {
    "id": "et-2012-027",
@@ -310,17 +321,18 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Fleet telematics is the core use of the term. Berg Insight put fleet-management penetration at 22.9% of non-privately owned commercial vehicles in North America in 2016, above the 20% industry threshold at the placed year. Grader B used only the worldwide new-car device test (51% in 2019, 3 years late); North America was already at 37% of new cars in 2015. The industry test in a major market is met in 2016. Hit."
+   "reason": "Fleet telematics is the core use of the term. Berg Insight put fleet-management penetration at 22.9% of non-privately owned commercial vehicles in North America in 2016, above the 20% industry threshold at the placed year. Grader B used only the worldwide new-car device test (51% in 2019, 3 years late); North America was already at 37% of new cars in 2015. The industry test in a major market is met in 2016. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-028",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-029",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-030",
@@ -328,7 +340,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Commercial satellite launch by established operators (Arianespace, commercial Proton) was routine since the 1980s; it was not the new thing a 2012 futures poster placed at 2016. The 2012 term meant private NewSpace, including people. Private NewSpace launch had a measurable share at 2016 (Falcon 9 about 9-15% of about 85-91 orbital launches a year, 2016-2018). SpaceX alone passed 20% of launches only in 2020-2022, and private crew flights began in 2020 (Crew Dragon) and 2021 (Inspiration4, New Shepard). Mainstream 4-5 years after 2016 gives partial. Grader B's FAA-licensed count (25% in 2017) mixes in established commercial launch."
+   "reason": "Commercial satellite launch by established operators (Arianespace, commercial Proton) was routine since the 1980s; it was not the new thing a 2012 futures poster placed at 2016. The 2012 term meant private NewSpace, including people. Private NewSpace launch had a measurable share at 2016 (Falcon 9 about 9-15% of about 85-91 orbital launches a year, 2016-2018). SpaceX alone passed 20% of launches only in 2020-2022, and private crew flights began in 2020 (Crew Dragon) and 2021 (Inspiration4, New Shepard). Mainstream 4-5 years after 2016 gives partial. Grader B's FAA-licensed count (25% in 2017) mixes in established commercial launch.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-031",
@@ -341,7 +354,7 @@
   {
    "id": "et-2012-032",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-033",
@@ -375,11 +388,12 @@
   },
   {
    "id": "et-2012-038",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The label is the generic field name 'Photonics' in the INTERNET track, not 'silicon photonics'. The generic reading is the most faithful to the text. Under it the user-facing test is met at the placed year: fibre passed 25% of fixed broadband subscriptions across the OECD in mid-2018, above 70% in Korea and Japan. D16 does not penalise early arrival of the backbone use. The narrower silicon-photonics reading (grader B's miss case) gives partial at worst, since silicon photonics shipped in volume from 2018; it is a sub-reading, not an equal rival. Hit."
+   "reason": "The published reading is silicon photonics and integrated optical interconnects; the hit rests on fibre-to-the-home, universal technology already in 2012. LightCounting: silicon photonics was 14% of transceiver modules in 2018-2019, measurable but below mainstream, so partial.",
+   "was": "hit"
   },
   {
    "id": "et-2012-039",
@@ -402,7 +416,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Both graders use the same reading and the same study. The D16 industry test is routine use by at least 20% of the relevant industry; the industry is surgeons and hospitals, not procedures. In 73 Michigan hospitals 35.1% of general surgeons performed robotic surgery in 2018, up from 8.7% in 2012. Robot-assisted prostatectomy was already the most common US approach by 2013. Procedure share (15.1% of general surgery in 2018) is a stricter test than D16 names. Hit."
+   "reason": "Both graders use the same reading and the same study. The D16 industry test is routine use by at least 20% of the relevant industry; the industry is surgeons and hospitals, not procedures. In 73 Michigan hospitals 35.1% of general surgeons performed robotic surgery in 2018, up from 8.7% in 2012. Robot-assisted prostatectomy was already the most common US approach by 2013. Procedure share (15.1% of general surgery in 2018) is a stricter test than D16 names. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-043",
@@ -435,7 +450,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The SENSORS track fixes the reading to biomarker sensing, not the biomarker concept. Two of the three readings give hit: clinical biomarker tests were routine before 2019 (early arrival), and CGM use in US type 1 diabetes rose from 7% (2010-2012) to 30% (2016-2018), 51% in children under 6, and became standard of care. Only a narrow reading (multi-analyte sweat or breath wearables for the general public) gives miss, and the label does not name that. Unfalsifiable needs equally faithful readings with different verdicts; that is not the case here. Hit."
+   "reason": "The SENSORS track fixes the reading to biomarker sensing, not the biomarker concept. Two of the three readings give hit: clinical biomarker tests were routine before 2019 (early arrival), and CGM use in US type 1 diabetes rose from 7% (2010-2012) to 30% (2016-2018), 51% in children under 6, and became standard of care. Only a narrow reading (multi-analyte sweat or breath wearables for the general public) gives miss, and the label does not name that. Unfalsifiable needs equally faithful readings with different verdicts; that is not the case here. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-049",
@@ -449,11 +465,12 @@
   },
   {
    "id": "et-2012-051",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "contested",
+   "status": "contested",
    "graderA": "partial",
    "graderB": "unfalsifiable",
-   "reason": "'Smart drugs' in common 2012 use meant cognitive enhancers (the 2011 film Limitless, press on students and modafinil). Targeted drug delivery is normally called 'targeted' or 'smart drug delivery', not 'smart drugs'. The popular sense dominates. Under it the Global Drug Survey found past-year use for cognitive enhancement rose from 5% (2015) to 14% (2017) across 15 countries, 23% in the UK. The sample is self-selected and overstates population use, but it shows a measurable share above 5% by 2019, with no representative figure at 20%. Partial."
+   "reason": "Under the published reading, the 14% figure comes from a self-selected survey of drug users, while the representative NSDUH 2015-2016 data give about 2% of US adults misusing prescription stimulants (not a full measure of nootropic use). The evidence conflicts across the 5% line.",
+   "was": "partial"
   },
   {
    "id": "et-2012-052",
@@ -471,7 +488,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "The label sits in the AI track, not a games track, so AI story and role-play tools count; grader B limited it to game titles. Generated narrative was niche at 2020 (AI Dungeon, RimWorld). By 2025 a representative NORC survey for Common Sense Media found 72% of US teens had used AI companions and about a third used them for social interaction including role-play; Pew found 22% of US adults used ChatGPT for entertainment. That is mainstream in a target group about 5 years after the placed year, which is partial. Not hit: no mainstream use by 2022."
+   "reason": "The label sits in the AI track, not a games track, so AI story and role-play tools count; grader B limited it to game titles. Generated narrative was niche at 2020 (AI Dungeon, RimWorld). By 2025 a representative NORC survey for Common Sense Media found 72% of US teens had used AI companions and about a third used them for social interaction including role-play; Pew found 22% of US adults used ChatGPT for entertainment. That is mainstream in a target group about 5 years after the placed year, which is partial. Not hit: no mainstream use by 2022.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-055",
@@ -551,7 +569,7 @@
   {
    "id": "et-2012-070",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-071",
@@ -562,28 +580,30 @@
   },
   {
    "id": "et-2012-072",
-   "verdict": "hit",
-   "status": "agreed"
+   "verdict": "miss",
+   "status": "corrected",
+   "was": "hit",
+   "reason": "The published reading is portable reputation scores used across services; the graders measured reading of ratings instead. The 2012 source for the term says reputation data did not transfer between verticals, and no measure shows 5% use since; provisional miss, window closes 2027."
   },
   {
    "id": "et-2012-073",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-074",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-075",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-076",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-077",
@@ -591,7 +611,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The label is the generic material. The D16 industry test is routine use by at least 20% of the relevant industry. CNT conductive agent was in 31.8% of Chinese power lithium batteries in 2018 (GaoGong data via Industrial Securities), forecast to 80% by 2025; China makes most of the world's EV batteries, and CNT conductive paste shipments in China were projected above 120,000 t in 2022. Routine use before the placed year gives hit by early arrival. Grader B had no share figure; this figure fills the gap. Caveat: the 31.8% figure comes through a CNT maker's blog, not the primary report."
+   "reason": "The label is the generic material. The D16 industry test is routine use by at least 20% of the relevant industry. CNT conductive agent was in 31.8% of Chinese power lithium batteries in 2018 (GaoGong data via Industrial Securities), forecast to 80% by 2025; China makes most of the world's EV batteries, and CNT conductive paste shipments in China were projected above 120,000 t in 2022. Routine use before the placed year gives hit by early arrival. Grader B had no share figure; this figure fills the gap. Caveat: the 31.8% figure comes through a CNT maker's blog, not the primary report.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-078",
@@ -599,12 +620,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "In 2012 'telepresence' named a product class defined against ordinary video calls (Cisco TelePresence rooms, Double and iRobot Ava robots); Skype already had hundreds of millions of users, so a 2024 placement cannot mean plain video calls. The term's meaning at publication dominates. Under it no source shows 5% adoption of immersive telepresence or telepresence robots by 2024; Google Beam/Starline is early commercial. Grader A graded the video-call reading (81% of US adults, Pew 2021), which is the thing the term was defined against. Provisional miss, window closes 2029."
+   "reason": "In 2012 'telepresence' named a product class defined against ordinary video calls (Cisco TelePresence rooms, Double and iRobot Ava robots); Skype already had hundreds of millions of users, so a 2024 placement cannot mean plain video calls. The term's meaning at publication dominates. Under it no source shows 5% adoption of immersive telepresence or telepresence robots by 2024; Google Beam/Starline is early commercial. Grader A graded the video-call reading (81% of US adults, Pew 2021), which is the thing the term was defined against. Provisional miss, window closes 2029.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-079",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "et-2012-080",
@@ -632,15 +654,17 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "In 2012 'reprogrammable chips' named FPGA-class reconfigurable logic; that is the plain meaning of the label. Grader B dropped this reading because FPGAs were already routine in 2012, but D16 does not penalise early arrival and does not allow the placed year to exclude a reading. Under the plain reading the industry test is met: FPGAs are standard in telecom base stations and networking, Microsoft deployed them across Azure from 2018, and the FPGA market was about 9.8B USD in 2020. Grader B's narrower reading (user-reconfigurable logic in everyday devices) would give miss, but the label does not state it. Hit."
+   "reason": "In 2012 'reprogrammable chips' named FPGA-class reconfigurable logic; that is the plain meaning of the label. Grader B dropped this reading because FPGAs were already routine in 2012, but D16 does not penalise early arrival and does not allow the placed year to exclude a reading. Under the plain reading the industry test is met: FPGAs are standard in telecom base stations and networking, Microsoft deployed them across Azure from 2018, and the FPGA market was about 9.8B USD in 2020. Grader B's narrower reading (user-reconfigurable logic in everyday devices) would give miss, but the label does not state it. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "et-2012-085",
-   "verdict": "hit",
-   "status": "adjudicated",
+   "verdict": "miss",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Both graders use this reading; it matches the standard industry category name (IFR 'domestic robots' counts floor-cleaning and lawn-mowing robots). Robots were about 20% of worldwide vacuum-cleaner sales in 2016 (iRobot) and iRobot alone sold over 40M units by 2021. Market estimates put US household ownership of robot vacuums at about 20-25% in 2024 and Germany at about 18-22% in 2026. Mainstream (20% of households in major markets) at or within 2 years of 2026. Hit. Caveat: the household figures come from market-research summaries, not a representative survey; if a survey shows under 20% through 2028 the verdict falls to partial."
+   "reason": "The published reading is general-purpose home robots, not single-purpose appliances. All the hit evidence counts robot vacuums, which the reading excludes, and no source shows general-purpose home robots near 5% by 2026; the miss is provisional to 2031.",
+   "was": "hit"
   },
   {
    "id": "et-2012-086",

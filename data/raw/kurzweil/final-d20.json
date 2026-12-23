@@ -1,47 +1,53 @@
 {
  "rule": "D16",
- "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11) and of every other verdict in the rate (D75)",
  "kappa": 0.7193,
  "n": 271,
  "counts": {
-  "hit": 94,
-  "partial": 79,
+  "hit": 96,
+  "partial": 76,
   "miss": 85,
   "contested": 3,
-  "ungradable": 7,
+  "ungradable": 8,
   "unfalsifiable": 3
  },
  "hit_rate": {
-  "hits": 94,
-  "of_graded_hit_partial_miss": 258,
-  "rate": 0.3643,
+  "hits": 96,
+  "of_graded_hit_partial_miss": 257,
+  "rate": 0.3735,
   "wilson95": [
-   0.308,
-   0.425
+   0.317,
+   0.434
   ],
   "audit_adjusted95": [
-   0.277,
-   0.456
+   0.316,
+   0.435
   ]
  },
- "hit_or_partial_rate": 0.6705,
+ "hit_or_partial_rate": 0.6693,
  "adjudicated": 45,
  "rechecked": 9,
  "recheck_passes": [
   "adjudicated-d20-pass1.json"
  ],
  "audit": {
-  "sample": 100,
-  "audited": 100,
-  "confirmed": 95,
-  "corrected": 2,
+  "sample": 255,
+  "audited": 255,
+  "confirmed": 244,
+  "corrected": 8,
   "contested": 3,
   "waves": [
    "w1",
    "w2"
   ],
-  "error_rate": 0.05,
-  "unaudited_share": 0.624
+  "error_rate": 0.043,
+  "full": {
+   "audited": 155,
+   "confirmed": 149,
+   "corrected": 6,
+   "contested": 0
+  },
+  "unaudited_share": 0.023
  },
  "verdicts": [
   {
@@ -70,7 +76,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Both graders agree on the fact: Google Translate's Android Conversation Mode launched January 2011 (English-Spanish; 14 languages by October 2011). D16 grades hit if true by target_year + 2; January 2011 is well inside the 2010+2 window, and the rule does not penalise arrival within two years. Grader B applied a late-arrival penalty that D16 does not impose inside the +2 window. Hit."
+   "reason": "Both graders agree on the fact: Google Translate's Android Conversation Mode launched January 2011 (English-Spanish; 14 languages by October 2011). D16 grades hit if true by target_year + 2; January 2011 is well inside the 2010+2 window, and the rule does not penalise arrival within two years. Grader B applied a late-arrival penalty that D16 does not impose inside the +2 window. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-001",
@@ -90,7 +97,7 @@
   {
    "id": "kurzweil-1999-004",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-005",
@@ -103,12 +110,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The sentence follows the body-LAN sentence and says 'these truly personal computers', so the referent is the small carried devices, not notebooks. In 2009 phones and smartphones used flash memory only, and most music players were flash (nano, shuffle, touch). This meets the device test (more than 50% of new units). Notebooks still used hard disks, but the text does not refer to them. Grader B's notebook reading is less faithful to the antecedent."
+   "reason": "The sentence follows the body-LAN sentence and says 'these truly personal computers', so the referent is the small carried devices, not notebooks. In 2009 phones and smartphones used flash memory only, and most music players were flash (nano, shuffle, touch). This meets the device test (more than 50% of new units). Notebooks still used hard disks, but the text does not refer to them. Grader B's notebook reading is less faithful to the antecedent.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-007",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-008",
@@ -173,27 +181,27 @@
   {
    "id": "kurzweil-1999-020",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-021",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-022",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-023",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-024",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-025",
@@ -201,17 +209,18 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Grader B says no such device existed by 2009. That is wrong. Benenson and Shapiro demonstrated a programmable autonomous molecular computer in 2001 and in 2004 an autonomous DNA automaton that evaluated cancer-gene expression and on its own released an antisense drug molecule. Autonomous DNA walkers were shown in 2003-2004. Nanoengineering was not a practical technology in 2009. Both halves hold. The devices are molecular, not Drexler-style atom-by-atom assemblers; the text's 'molecule by molecule' covers them."
+   "reason": "Grader B says no such device existed by 2009. That is wrong. Benenson and Shapiro demonstrated a programmable autonomous molecular computer in 2001 and in 2004 an autonomous DNA automaton that evaluated cancer-gene expression and on its own released an antisense drug molecule. Autonomous DNA walkers were shown in 2003-2004. Nanoengineering was not a practical technology in 2009. Both halves hold. The devices are molecular, not Drexler-style atom-by-atom assemblers; the text's 'molecule by molecule' covers them.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-026",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-027",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-028",
@@ -219,12 +228,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Routine-use test: more than 20% of the relevant industry. In 2009, 94% of US public school teachers used grading systems, 96% word processing and 94% the internet for instruction or administration; 97% of schools had classroom computers. 'All facets' is an overstatement, but routine use far above the 20% threshold across teaching and administration meets the rule. B's 'computer-centred instruction' test adds a condition the text does not state."
+   "reason": "Routine-use test: more than 20% of the relevant industry. In 2009, 94% of US public school teachers used grading systems, 96% word processing and 94% the internet for instruction or administration; 97% of schools had classroom computers. 'All facets' is an overstatement, but routine use far above the 20% threshold across teaching and administration meets the rule. B's 'computer-centred instruction' test adds a condition the text does not state.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-029",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-030",
@@ -232,7 +242,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Both trends were real by 2009. World printing and writing paper production peaked in 2007 at about 120 Mt and fell in 2008-2009, and has not regained the peak. Google had scanned about 7 million books by November 2008 and 12 million by June 2010. Grader A tested completion (share of all titles scanned), but the text claims a rate, not completion."
+   "reason": "Both trends were real by 2009. World printing and writing paper production peaked in 2007 at about 120 Mt and fell in 2008-2009, and has not regained the peak. Google had scanned about 7 million books by November 2008 and 12 million by June 2010. Grader A tested completion (share of all titles scanned), but the text claims a rate, not completion.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-031",
@@ -245,7 +256,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "In 2009 the share was near zero, so no hit and no 'measurable by 2009' partial. The question is the 3-5 year window. Sub-pound high-resolution tablets arrived in 2012-2013 (iPad mini 0.68 lb, Nexus 7, Kindle Fire HD). Pearson's 2013 survey found about three in ten US students in grades 4-12 owned a tablet, with younger students more likely; 42% of high-school students used tablets regularly in 2014. A large part of the tablets children owned were 7-8 inch models under a pound. This puts ownership of a matching device near the 20% line in 2013-2014. Grader A's claim of under 5% by 2014 is not supported. Low certainty: no source splits student tablet ownership by weight."
+   "reason": "In 2009 the share was near zero, so no hit and no 'measurable by 2009' partial. The question is the 3-5 year window. Sub-pound high-resolution tablets arrived in 2012-2013 (iPad mini 0.68 lb, Nexus 7, Kindle Fire HD). Pearson's 2013 survey found about three in ten US students in grades 4-12 owned a tablet, with younger students more likely; 42% of high-school students used tablets regularly in 2014. A large part of the tablets children owned were 7-8 inch models under a pound. This puts ownership of a matching device near the 20% line in 2013-2014. Grader A's claim of under 5% by 2014 is not supported. Low certainty: no source splits student tablet ownership by weight.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-033",
@@ -263,12 +275,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The text says materials 'are accessed through wireless communication'; it does not say 'mainly'. Routine-use test (20% of the relevant industry): in fall 2008, 39% of US public schools had whole-school wireless and 30% partial wireless, 58% had laptop carts, and 94% of teachers used the internet for instruction or administration. Wireless access to learning materials was routine in well over 20% of schools. B's 'mainly wireless' test adds a word the text does not contain."
+   "reason": "The text says materials 'are accessed through wireless communication'; it does not say 'mainly'. Routine-use test (20% of the relevant industry): in fall 2008, 39% of US public schools had whole-school wireless and 30% partial wireless, 58% had laptop carts, and 94% of teachers used the internet for instruction or administration. Wireless access to learning materials was routine in well over 20% of schools. B's 'mainly wireless' test adds a word the text does not contain.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-036",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-037",
@@ -281,7 +294,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The claim has three parts. Part 1 (teacher-led instruction still prevalent) is true. Part 2 (increasing reliance on software approaches) has a measurable share: 55% of US school districts had students in distance-education courses in 2009-10, with about 1.8 million enrollments, and cognitive tutors ran in thousands of schools. Part 3 (teachers attend primarily to motivation and well-being) did not happen by 2014. A measurable share above 5% but below mainstream by 2009 fits partial. A's miss grades only part 3."
+   "reason": "The claim has three parts. Part 1 (teacher-led instruction still prevalent) is true. Part 2 (increasing reliance on software approaches) has a measurable share: 55% of US school districts had students in distance-education courses in 2009-10, with about 1.8 million enrollments, and cognitive tutors ran in thousands of schools. Part 3 (teachers attend primarily to motivation and well-being) did not happen by 2014. A measurable share above 5% but below mainstream by 2009 fits partial. A's miss grades only part 3.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-039",
@@ -291,35 +305,36 @@
   {
    "id": "kurzweil-1999-040",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-041",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-042",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-043",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "miss",
+   "status": "corrected",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Acceptance is measurable where the systems were used. Print-to-speech software (Kurzweil 3000 and similar) was used and accepted among students with learning disabilities. The LeapFrog Tag, a pen that reads printed children's books aloud, sold more than 2 million readers in 2008-2009, a share above 5% of US children of the target age. General routine use by most children (claim 040) did not happen. Measurable, below mainstream, gives partial. A's miss rests on 'under 5%' without a source and ignores consumer read-aloud devices."
+   "reason": "'Such systems' are the screen-based print-to-speech software of items 040-041. The 2 million read-aloud pens in the release are not that software; without them only pupils with learning differences used it, below 5% of children, so there was no general acceptance.",
+   "was": "partial"
   },
   {
    "id": "kurzweil-1999-044",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-045",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-046",
@@ -327,7 +342,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The only measured quantity is formal learning time: about 32 hours per employee per year around 2009-2011, about 1.6% of a 2,000-hour year, and flat, not growing. No source shows learning as a significant share of work time in most jobs, by 2009 or by 2014. B's test (share of workers who get some training) measures a different claim (see 047). Informal learning is not measured, so it cannot support a hit or partial."
+   "reason": "The only measured quantity is formal learning time: about 32 hours per employee per year around 2009-2011, about 1.6% of a 2,000-hour year, and flat, not growing. No source shows learning as a significant share of work time in most jobs, by 2009 or by 2014. B's test (share of workers who get some training) measures a different claim (see 047). Informal learning is not measured, so it cannot support a hit or partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-047",
@@ -343,22 +359,22 @@
   {
    "id": "kurzweil-1999-048",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-049",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-050",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-051",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-052",
@@ -366,65 +382,67 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The verb is 'have been introduced'. Talking GPS devices for blind travellers were on sale: Trekker (reviewed 2003), BrailleNote GPS, and Trekker Breeze ($895, reviewed March 2009), which announced streets and intersections and guided users back to route. In the sentence, GPS attaches most naturally to 'finding their way around'; separate electronic obstacle aids also existed. GPS did not detect obstacles, which is a weakness in wording, not a failure of the main claim."
+   "reason": "The verb is 'have been introduced'. Talking GPS devices for blind travellers were on sale: Trekker (reviewed 2003), BrailleNote GPS, and Trekker Breeze ($895, reviewed March 2009), which announced streets and intersections and guided users back to route. In the sentence, GPS attaches most naturally to 'finding their way around'; separate electronic obstacle aids also existed. GPS did not detect obstacles, which is a weakness in wording, not a failure of the main claim.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-053",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-054",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-055",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "partial",
+   "status": "corrected",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "No real-time speech translation was in common use in 2009, so the share was under 5% at the placed year. Google Translate added speech input in 2010 and an experimental English-Spanish conversation mode in January 2011; use stayed far below 20% through 2014. Neither partial condition holds: no 5% share by 2009, and no mainstream use in 2012-2014. B's partial rests on 'likely above 5% of smartphone users trying it', which is not a D16 condition."
+   "reason": "D66 rule 1 gives two parts: real-time spoken translation, and common use by hearing people. An offline speech-to-speech translation app was on sale from September 2009 (Google conversation mode January 2011), so the first part holds and the second fails.",
+   "was": "miss"
   },
   {
    "id": "kurzweil-1999-056",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-057",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-058",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-059",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-060",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-061",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-062",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-063",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-064",
@@ -432,52 +450,53 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "User test (20% of target users in major markets). By April 2009, 56% of US adults had gone online wirelessly (Wi-Fi or mobile), and Kindle and iPhone delivered books, music and apps over the air. A used mobile broadband subscriptions worldwide (13%), which excludes Wi-Fi and averages in non-major markets. 'Ever-present, high-bandwidth' overstates 2009 coverage, but wireless delivery was mainstream in major markets."
+   "reason": "User test (20% of target users in major markets). By April 2009, 56% of US adults had gone online wirelessly (Wi-Fi or mobile), and Kindle and iPhone delivered books, music and apps over the air. A used mobile broadband subscriptions worldwide (13%), which excludes Wi-Fi and averages in non-major markets. 'Ever-present, high-bandwidth' overstates 2009 coverage, but wireless delivery was mainstream in major markets.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-065",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-066",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-067",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-068",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-069",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-070",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-071",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-072",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-073",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-074",
@@ -485,12 +504,13 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "The book itself places this as a non-mainstream practice, so the mainstream test does not apply; the test is presence at a measurable level. Remote sexual activity was practised in 2009: webcam sex, cybersex, and avatar sex in Second Life adult regions (peak 88,200 concurrent users in 2009). In 2012, 6% of US adult cell owners had sent and 15% had received a sext. A's VR-mainstream reading contradicts the author's own next sentence."
+   "reason": "The book itself places this as a non-mainstream practice, so the mainstream test does not apply; the test is presence at a measurable level. Remote sexual activity was practised in 2009: webcam sex, cybersex, and avatar sex in Second Life adult regions (peak 88,200 concurrent users in 2009). In 2012, 6% of US adult cell owners had sent and 15% had received a sext. A's VR-mainstream reading contradicts the author's own next sentence.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-075",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-076",
@@ -498,22 +518,23 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Popular means mainstream here. No source shows virtual-partner use at 5% or more of adults in major markets by 2009 or by 2014. LovePlus (Japan only, September 2009) and adult areas of Second Life were niches. Both graders agree use was niche; B gives partial without a 5% figure, and D16 partial needs a measurable share of at least 5%."
+   "reason": "Popular means mainstream here. No source shows virtual-partner use at 5% or more of adults in major markets by 2009 or by 2014. LovePlus (Japan only, September 2009) and adult areas of Second Life were niches. Both graders agree use was niche; B gives partial without a 5% figure, and D16 partial needs a measurable share of at least 5%.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-077",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-078",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-079",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-080",
@@ -531,7 +552,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The observable part has a dominant reading and data: a 2007 Duke/Berkeley study found a foreign-born key founder in 25.3% of US engineering and technology companies founded 1995-2005, with $52bn in 2005 sales. The 'ideal heritage' explanation is opinion and cannot be tested, but an untestable explanation does not give a different verdict; no faithful reading of the text gives a miss. D16 allows unfalsifiable only when readings give different verdicts."
+   "reason": "The observable part has a dominant reading and data: a 2007 Duke/Berkeley study found a foreign-born key founder in 25.3% of US engineering and technology companies founded 1995-2005, with $52bn in 2005 sales. The 'ideal heritage' explanation is opinion and cannot be tested, but an untestable explanation does not give a different verdict; no faithful reading of the text gives a miss. D16 allows unfalsifiable only when readings give different verdicts.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-083",
@@ -544,7 +566,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Mixed. OECD 2009 data name Israel, Sweden, Switzerland, the UK and the US as the developed venture-capital markets; Japan is not among them and only 2% of Japanese start-ups got VC, so Europe ahead of Japan holds. Korea is a counterexample: OECD ranks it among the leading countries in VC as a share of GDP. Venture capital stayed under 0.05% of GDP in most countries in 2009, so 'popular throughout the world' is only partly true, though VC and employee share schemes existed in many countries. One comparison holds, one fails: partial."
+   "reason": "Mixed. OECD 2009 data name Israel, Sweden, Switzerland, the UK and the US as the developed venture-capital markets; Japan is not among them and only 2% of Japanese start-ups got VC, so Europe ahead of Japan holds. Korea is a counterexample: OECD ranks it among the leading countries in VC as a share of GDP. Venture capital stayed under 0.05% of GDP in most countries in 2009, so 'popular throughout the world' is only partly true, though VC and employee share schemes existed in many countries. One comparison holds, one fails: partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-085",
@@ -567,7 +590,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Mainstream test (20% of target users). By 2009 the iTunes Store was the largest US music vendor (from April 2008), had previews and secure checkout, and was on iPhone over Wi-Fi and 3G from 2007; the App Store passed 1 billion downloads in April 2009. Download over home Wi-Fi to laptops was common (56% of US adults online wirelessly in 2009). A's own test, 35% smartphone ownership in May 2011, is within 2 years and above 20%, which D16 grades as a hit."
+   "reason": "Mainstream test (20% of target users). By 2009 the iTunes Store was the largest US music vendor (from April 2008), had previews and secure checkout, and was on iPhone over Wi-Fi and 3G from 2007; the App Store passed 1 billion downloads in April 2009. Download over home Wi-Fi to laptops was common (56% of US adults online wirelessly in 2009). A's own test, 35% smartphone ownership in May 2011, is within 2 years and above 20%, which D16 grades as a hit.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-089",
@@ -614,7 +638,7 @@
   {
    "id": "kurzweil-1999-097",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-098",
@@ -629,12 +653,12 @@
   {
    "id": "kurzweil-1999-100",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-101",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-102",
@@ -647,7 +671,7 @@
   {
    "id": "kurzweil-1999-103",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-104",
@@ -662,12 +686,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "unfalsifiable",
-   "reason": "The observable state held: the poor did not form a significant political movement in 2009-2011, and public assistance expanded (ARRA raised SNAP benefits from April 2009; participation peaked at 47.6 million in 2013). The 2009 recession raised poverty to 14.3%, but US income per head stayed among the highest in the world, so 'generally high level of affluence' is weakened, not false. Occupy (2011) was not an underclass movement. The mechanism cannot be tested, but no faithful reading gives a miss on the observable state. Low-to-medium certainty."
+   "reason": "The observable state held: the poor did not form a significant political movement in 2009-2011, and public assistance expanded (ARRA raised SNAP benefits from April 2009; participation peaked at 47.6 million in 2013). The 2009 recession raised poverty to 14.3%, but US income per head stayed among the highest in the world, so 'generally high level of affluence' is weakened, not false. Occupy (2011) was not an underclass movement. The mechanism cannot be tested, but no faithful reading gives a miss on the observable state. Low-to-medium certainty.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-106",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-107",
@@ -677,7 +702,7 @@
   {
    "id": "kurzweil-1999-108",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-109",
@@ -693,12 +718,12 @@
   {
    "id": "kurzweil-1999-110",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-111",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-112",
@@ -706,12 +731,13 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The software existed by 2009: Band-in-a-Box, GarageBand with Magic GarageBand (bundled with every Mac), and Microsoft Songsmith (early 2009), which generates accompaniment for a sung melody. Under D16 the claim reads as mainstream use, and no source shows 20% of non-musician music lovers creating music with such software by 2011. Products on sale and bundled at scale, with thousands of shared user songs, show measurable use below mainstream. B's availability reading ignores the D16 frame."
+   "reason": "The software existed by 2009: Band-in-a-Box, GarageBand with Magic GarageBand (bundled with every Mac), and Microsoft Songsmith (early 2009), which generates accompaniment for a sung melody. Under D16 the claim reads as mainstream use, and no source shows 20% of non-musician music lovers creating music with such software by 2011. Products on sale and bundled at scale, with thousands of shared user songs, show measurable use below mainstream. B's availability reading ignores the D16 frame.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-113",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-114",
@@ -727,12 +753,12 @@
   {
    "id": "kurzweil-1999-115",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-116",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-117",
@@ -742,12 +768,12 @@
   {
    "id": "kurzweil-1999-118",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-119",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-120",
@@ -776,7 +802,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "In the book's 2009 chapter, virtual environments are screen and eyeglass based (claims 010, 017, 073); immersive direct-eye VR is placed in the 2019 chapter. So the dominant 2009 reading is interactive environments as software, which covers games and simulations. In 2008, 53% of US adults and 97% of teens played video games, and World of Warcraft had over 10 million subscribers. That clears the 20% mainstream test. The rafting and movie-star examples are illustrative; the movie-star example did not occur."
+   "reason": "In the book's 2009 chapter, virtual environments are screen and eyeglass based (claims 010, 017, 073); immersive direct-eye VR is placed in the 2019 chapter. So the dominant 2009 reading is interactive environments as software, which covers games and simulations. In 2008, 53% of US adults and 97% of teens played video games, and World of Warcraft had over 10 million subscribers. That clears the 20% mainstream test. The rafting and movie-star examples are illustrative; the movie-star example did not occur.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-124",
@@ -812,7 +839,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Dominance was not reached: in 2009 the wars were fought mainly by about 186,000 US ground troops and manned aircraft, and drones were remotely piloted, not autonomous. But unmanned aircraft had a large measurable share: DoD inventory grew from 167 in 2002 to nearly 7,500 in 2010, and the unmanned share of DoD aircraft rose from 5% in 2005 to about 41% by 2010-2012. A measurable share well above 5% but short of dominance by the placed year gives partial."
+   "reason": "Dominance was not reached: in 2009 the wars were fought mainly by about 186,000 US ground troops and manned aircraft, and drones were remotely piloted, not autonomous. But unmanned aircraft had a large measurable share: DoD inventory grew from 167 in 2002 to nearly 7,500 in 2010, and the unmanned share of DoD aircraft rose from 5% in 2005 to about 41% by 2010-2012. A measurable share well above 5% but short of dominance by the placed year gives partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-129",
@@ -822,52 +850,52 @@
   {
    "id": "kurzweil-1999-130",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-131",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-132",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-133",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-134",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-135",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-136",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-137",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-138",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-139",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-140",
@@ -875,7 +903,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Computerised records were mainstream among office physicians by 2011 (57% any EMR, 34% basic), so the loose reading is a hit. But the text says lifetime records. Longitudinal lifetime records existed only in integrated systems (VA, Kaiser) and some small national systems; records elsewhere stayed fragmented across providers through 2014. A measurable share (more than 5% of US patients in VA and Kaiser alone is near the line) below mainstream gives partial. B's reading drops the word that makes the claim a forecast."
+   "reason": "Computerised records were mainstream among office physicians by 2011 (57% any EMR, 34% basic), so the loose reading is a hit. But the text says lifetime records. Longitudinal lifetime records existed only in integrated systems (VA, Kaiser) and some small national systems; records elsewhere stayed fragmented across providers through 2014. A measurable share (more than 5% of US patients in VA and Kaiser alone is near the line) below mainstream gives partial. B's reading drops the word that makes the claim a forecast.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-141",
@@ -898,7 +927,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Attention rose around 2008-2009. Springer published 'Parsing the Turing Test' (January 2008), a 518-page multi-author volume with a Dennett foreword. The 2008 Loebner Prize at the University of Reading, where programs fooled 3 of 12 judges, drew wide press coverage. The 2012 centenary was larger, but 'renewed interest' needs a visible rise, not a peak, and the rise is dated 2008. Medium certainty: no attention index was retrieved."
+   "reason": "Attention rose around 2008-2009. Springer published 'Parsing the Turing Test' (January 2008), a 518-page multi-author volume with a Dennett foreword. The 2008 Loebner Prize at the University of Reading, where programs fooled 3 of 12 judges, drew wide press coverage. The 2012 centenary was larger, but 'renewed interest' needs a visible rise, not a peak, and the rise is dated 2008. Medium certainty: no attention index was retrieved.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-145",
@@ -916,52 +946,52 @@
   {
    "id": "kurzweil-1999-148",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-149",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-150",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-151",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-152",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-153",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-154",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-155",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-156",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-157",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-158",
@@ -980,12 +1010,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Compound claim. The communication half held strongly (93% of world population within 3G+ reach, 95% mobile-broadband coverage by 2021; 4G speeds orders above 1999 dial-up). The 'computing embedded everywhere' half (ubiquitous computing in objects) was only partly realised by 2021 (see the separate 148 claim). One half mainstream, one half below it = partly true. Partial."
+   "reason": "Compound claim. The communication half held strongly (93% of world population within 3G+ reach, 95% mobile-broadband coverage by 2021; 4G speeds orders above 1999 dial-up). The 'computing embedded everywhere' half (ubiquitous computing in objects) was only partly realised by 2021 (see the separate 148 claim). One half mainstream, one half below it = partly true. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-160",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-161",
@@ -1009,31 +1040,32 @@
   },
   {
    "id": "kurzweil-1999-165",
-   "verdict": "miss",
-   "status": "adjudicated",
+   "verdict": "ungradable",
+   "status": "corrected",
    "graderA": "ungradable",
    "graderB": "miss",
-   "reason": "Grader A called it ungradable for want of a direct workload-share series, but the claim is a 'majority' (>50%) threshold that bounding evidence clearly falsifies: in 2019-2024 the overwhelming bulk of executed compute ran conventional software (OS, web, databases, business apps), AI-accelerated servers were a minority even of data-centre growth, and genetic algorithms are marginal. A threshold this far from met does not need a precise series to be graded, so D22 ungradable does not apply. Miss."
+   "reason": "The page gives data-centre electricity, not the share of computation, and no measure of the share of operations on neural nets was found. D66 rule 2 makes a 'majority' claim with no measure ungradable.",
+   "was": "miss"
   },
   {
    "id": "kurzweil-1999-166",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-167",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-168",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-169",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-170",
@@ -1048,7 +1080,7 @@
   {
    "id": "kurzweil-1999-172",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-173",
@@ -1063,7 +1095,7 @@
   {
    "id": "kurzweil-1999-175",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-176",
@@ -1071,7 +1103,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "The sentence predicts two modes: reading on hand-held screens and, as the more common mode, direct-eye displays. Hand-held reading became routine and mainstream (phones, tablets, e-readers carried the majority of reading). The 'more commonly direct-eye' mode failed (AR/retinal eyewear stayed niche). One named mode held at mainstream, the dominant mode failed = partly true. Grader A graded only the failed direct-eye mode; the hand-held clause is part of the forecast and held. Partial."
+   "reason": "The sentence predicts two modes: reading on hand-held screens and, as the more common mode, direct-eye displays. Hand-held reading became routine and mainstream (phones, tablets, e-readers carried the majority of reading). The 'more commonly direct-eye' mode failed (AR/retinal eyewear stayed niche). One named mode held at mainstream, the dominant mode failed = partly true. Grader A graded only the failed direct-eye mode; the hand-held clause is part of the forecast and held. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-177",
@@ -1091,67 +1124,71 @@
   {
    "id": "kurzweil-1999-180",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-182",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-183",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-184",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-185",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-186",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-187",
-   "verdict": "partial",
-   "status": "agreed"
+   "verdict": "hit",
+   "status": "corrected",
+   "was": "partial",
+   "reason": "Glasses-mounted readers of real-world text were sold from 2015. \"Since most print is now electronic\" is a cause, which D66 leaves out (paper use is graded in its own claim); the reduced requirement has no public measure, so the capability alone is graded."
   },
   {
    "id": "kurzweil-1999-188",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-189",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-190",
-   "verdict": "partial",
-   "status": "agreed"
+   "verdict": "miss",
+   "status": "corrected",
+   "was": "partial",
+   "reason": "\"These systems\" are the eyeglass-mounted reading-navigation systems of the preceding forecast. Sighted people did not widely use such eyewear by 2024; phone apps such as Google Lens are not that system, and the referent itself was graded miss."
   },
   {
    "id": "kurzweil-1999-191",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-192",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-193",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-194",
@@ -1167,22 +1204,22 @@
   {
    "id": "kurzweil-1999-195",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-196",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-197",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-198",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-199",
@@ -1190,7 +1227,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The verb is 'have emerged' - an existence/appearance claim, not a mainstream-adoption claim. Commercial glasses-free 'holographic' light-field displays existed by 2018 (Looking Glass shipped December 2018), satisfying emergence. Grader B graded down because true diffraction holograms remained prototypes, but that imposes a stricter definition than the label's 'emerged'. The dominant reading of the claim is met. Hit."
+   "reason": "The verb is 'have emerged' - an existence/appearance claim, not a mainstream-adoption claim. Commercial glasses-free 'holographic' light-field displays existed by 2018 (Looking Glass shipped December 2018), satisfying emergence. Grader B graded down because true diffraction holograms remained prototypes, but that imposes a stricter definition than the label's 'emerged'. The dominant reading of the claim is met. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-200",
@@ -1229,7 +1267,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Two components. The 'all done through the ever-present web' component held near-universally (streaming, web-delivered media and calls were ubiquitous by 2019). The 'via worn/direct-eye devices' delivery mechanism failed (media ran on phones/PCs/TVs; AR/VR headsets 11.2M shipments in 2021, far below any share threshold; 3D calls niche). One component true at mainstream, the specific delivery mechanism below 5% = partly true. Grader A graded only the worn-device mechanism; the web-delivery of these activities is real and massive. Partial."
+   "reason": "Two components. The 'all done through the ever-present web' component held near-universally (streaming, web-delivered media and calls were ubiquitous by 2019). The 'via worn/direct-eye devices' delivery mechanism failed (media ran on phones/PCs/TVs; AR/VR headsets 11.2M shipments in 2021, far below any share threshold; 3D calls niche). One component true at mainstream, the specific delivery mechanism below 5% = partly true. Grader A graded only the worn-device mechanism; the web-delivery of these activities is real and massive. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-206",
@@ -1259,17 +1298,17 @@
   {
    "id": "kurzweil-1999-211",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-212",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-213",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-214",
@@ -1279,7 +1318,7 @@
   {
    "id": "kurzweil-1999-215",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-216",
@@ -1294,17 +1333,17 @@
   {
    "id": "kurzweil-1999-218",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-219",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-220",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-221",
@@ -1312,7 +1351,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The claim is modest ('superior in SOME ways, such as...') and names two specific advantages: very reliable memory and programmable personalities. Both held by 2019-2021: assistants and companion apps (Replika, voice assistants used by ~1 billion people) had exact recall of stored data and configurable, scripted personas. Grader A graded down on conversational-memory limits, but the claim's 'very reliable memories' points to stored-data recall, which digital systems trivially have. The stated narrow superiorities held. Hit."
+   "reason": "The claim is modest ('superior in SOME ways, such as...') and names two specific advantages: very reliable memory and programmable personalities. Both held by 2019-2021: assistants and companion apps (Replika, voice assistants used by ~1 billion people) had exact recall of stored data and configurable, scripted personas. Grader A graded down on conversational-memory limits, but the claim's 'very reliable memories' points to stored-data recall, which digital systems trivially have. The stated narrow superiorities held. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-222",
@@ -1328,7 +1368,7 @@
   {
    "id": "kurzweil-1999-223",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-1999-224",
@@ -1367,11 +1407,12 @@
   },
   {
    "id": "kurzweil-1999-231",
-   "verdict": "partial",
-   "status": "adjudicated",
+   "verdict": "hit",
+   "status": "corrected",
    "graderA": "partial",
    "graderB": "unfalsifiable",
-   "reason": "The dominant reading of 'sufficient prosperity to provide' is a capacity claim, not a claim that necessities are universally provided, so this is not a case of two equally faithful readings diverging - D16 unfalsifiable does not apply, and Grader B's call is set aside. Under the dominant (capacity) reading: the controversies-persist clause held (welfare/responsibility debates continued), and aggregate world output could cover basic necessities at modest cost; but necessities were in fact not secured for ~700 million people in extreme poverty, so the implied state of affairs was only partly realised. Partly true. Partial."
+   "reason": "Under the adopted capacity reading both parts held: output could cover necessities and the controversies persisted. The 11% extreme poverty tests universal provision, which that reading excludes, so no part failed.",
+   "was": "partial"
   },
   {
    "id": "kurzweil-1999-232",
@@ -1387,7 +1428,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "By 2018-2019 AI artists were emerging and taken seriously in visual art (Edmond de Belamy sold at Christie's for $432,500, 2018) and music (AIVA recognised by SACEM, 2016), but critics largely treated these as novelty, and 'all of the arts' (literature and others) lagged. Wide serious engagement across the arts arrived with the 2022-2024 generative-AI wave (within the 3-5-year window). The claim's qualifiers ('all', 'taken seriously') were only partly met by 2021. Grader A's hit undervalues those qualifiers. Partial."
+   "reason": "By 2018-2019 AI artists were emerging and taken seriously in visual art (Edmond de Belamy sold at Christie's for $432,500, 2018) and music (AIVA recognised by SACEM, 2016), but critics largely treated these as novelty, and 'all of the arts' (literature and others) lagged. Wide serious engagement across the arts arrived with the 2022-2024 generative-AI wave (within the 3-5-year window). The claim's qualifiers ('all', 'taken seriously') were only partly met by 2021. Grader A's hit undervalues those qualifiers. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-235",
@@ -1412,7 +1454,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Video games clearly surpassed film and recorded music by revenue (US games matched US film at ~$43bn in 2018; global games ~$179bn 2020, ~$191bn 2021, roughly double film). But the claim is 'the type ... in greatest demand ... continues to be', i.e. the single largest over all entertainment, and television/video (pay-TV plus advertising plus streaming) remains a larger aggregate that neither grader shows smaller. Games is the largest discrete interactive product but not clearly the single greatest entertainment product overall. Partly true. Partial."
+   "reason": "Video games clearly surpassed film and recorded music by revenue (US games matched US film at ~$43bn in 2018; global games ~$179bn 2020, ~$191bn 2021, roughly double film). But the claim is 'the type ... in greatest demand ... continues to be', i.e. the single largest over all entertainment, and television/video (pay-TV plus advertising plus streaming) remains a larger aggregate that neither grader shows smaller. Games is the largest discrete interactive product but not clearly the single greatest entertainment product overall. Partly true. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-239",
@@ -1460,7 +1503,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "ungradable",
-   "reason": "The claim has checkable components, so D22 ungradable (Grader B) does not apply. The 'major focus of international security agencies' component is falsifiable and largely failed pre-COVID (the 2018 US National Defense Strategy centred on great-power competition, not biothreats); bioengineered countermeasures did advance (mRNA design in days; first authorisation Dec 2020) but were not recognised as a 'comparable' offset and biosecurity was not the agencies' major focus in 2019. Part true, part false. Partial."
+   "reason": "The claim has checkable components, so D22 ungradable (Grader B) does not apply. The 'major focus of international security agencies' component is falsifiable and largely failed pre-COVID (the 2018 US National Defense Strategy centred on great-power competition, not biothreats); bioengineered countermeasures did advance (mRNA design in days; first authorisation Dec 2020) but were not recognised as a 'comparable' offset and biosecurity was not the agencies' major focus in 2019. Part true, part false. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-247",
@@ -1478,7 +1522,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The 'do not meet expert criteria' clause held strongly (Eugene Goostman's 2014 'pass' widely rejected by experts). But the 'prevalent reports' clause was not met by 2019: Turing-pass reports were occasional (Goostman and a few chatbot claims), not prevalent, until the generative-AI wave of 2022-2023, 3-4 years after target (within the 3-5-year window). Grader A's hit understates 'prevalent'. Partly true. Partial."
+   "reason": "The 'do not meet expert criteria' clause held strongly (Eugene Goostman's 2014 'pass' widely rejected by experts). But the 'prevalent reports' clause was not met by 2019: Turing-pass reports were occasional (Goostman and a few chatbot claims), not prevalent, until the generative-AI wave of 2022-2023, 3-4 years after target (within the 3-5-year window). Grader A's hit understates 'prevalent'. Partly true. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-250",
@@ -1486,7 +1531,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "The consensus clause ('not yet passed') held firmly through 2019-2021. The 'growing controversy' clause, read as a genuine live dispute over whether machines had passed a valid test, materialised with large language models in 2022-2024 (LaMDA sentience claim June 2022; 'ChatGPT broke the Turing test' 2023; GPT-4/GPT-4.5 pass studies 2024-2025), 3-5 years after target. In 2019-2021 the matter was relatively settled among experts. Partly true (consensus held; the growing controversy came in the 3-5-year window). Partial."
+   "reason": "The consensus clause ('not yet passed') held firmly through 2019-2021. The 'growing controversy' clause, read as a genuine live dispute over whether machines had passed a valid test, materialised with large language models in 2022-2024 (LaMDA sentience claim June 2022; 'ChatGPT broke the Turing test' 2023; GPT-4/GPT-4.5 pass studies 2024-2025), 3-5 years after target. In 2019-2021 the matter was relatively settled among experts. Partly true (consensus held; the growing controversy came in the 3-5-year window). Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-1999-251",
@@ -1509,7 +1555,8 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "The dominant reading - devices tapping vast remote compute and memory over high-speed links - was realised by 2010-2012 via cloud computing (AWS 2006, Azure 2010) plus mobile broadband, with mobile apps routinely offloading to the cloud. The parenthetical 'mesh' (every device becoming a web server in a peer supercomputer) is Kurzweil's gloss on the architecture and did not form, but the substantive claim held. Grader B weights the failed peer-mesh detail over the realised substance. Hit."
+   "reason": "The dominant reading - devices tapping vast remote compute and memory over high-speed links - was realised by 2010-2012 via cloud computing (AWS 2006, Azure 2010) plus mobile broadband, with mobile apps routinely offloading to the cloud. The parenthetical 'mesh' (every device becoming a web server in a peer supercomputer) is Kurzweil's gloss on the architecture and did not form, but the substantive claim held. Grader B weights the failed peer-mesh detail over the realised substance. Hit.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-2005-003",
@@ -1517,12 +1564,13 @@
    "status": "adjudicated",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Always-on wireless Internet was arriving (3G smartphones gave constant connectivity, LTE launched Dec 2009), satisfying 'at all times'. But 'very high-bandwidth' is the load-bearing qualifier: around 2010-2012 most mobile data still ran on 3G (a few Mbps), and very-high-bandwidth 4G/LTE did not reach mainstream (~20% of users in major markets) until ~2013-2014 - mainstream 3-5 years after the placed year. Grader A counts the LTE launch but it was not widespread by 2012. Partly true. Partial."
+   "reason": "Always-on wireless Internet was arriving (3G smartphones gave constant connectivity, LTE launched Dec 2009), satisfying 'at all times'. But 'very high-bandwidth' is the load-bearing qualifier: around 2010-2012 most mobile data still ran on 3G (a few Mbps), and very-high-bandwidth 4G/LTE did not reach mainstream (~20% of users in major markets) until ~2013-2014 - mainstream 3-5 years after the placed year. Grader A counts the LTE launch but it was not widespread by 2012. Partly true. Partial.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-2005-004",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-005",
@@ -1530,7 +1578,8 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Read in context (items 004-007 describe tiny displays projecting images, AR overlays and augmented perception), 'project auditory environments' means immersive/spatial soundscapes, not ordinary stereo earphones. Immersive spatial audio in tiny earbuds arrived ~2020 (AirPods Pro spatial audio), ten years late and beyond the 5-year window. The trivial 'personal audio' reading that Grader B uses treats the prediction as the already-mundane earphone, which is not the dominant contextual reading. Miss."
+   "reason": "Read in context (items 004-007 describe tiny displays projecting images, AR overlays and augmented perception), 'project auditory environments' means immersive/spatial soundscapes, not ordinary stereo earphones. Immersive spatial audio in tiny earbuds arrived ~2020 (AirPods Pro spatial audio), ten years late and beyond the 5-year window. The trivial 'personal audio' reading that Grader B uses treats the prediction as the already-mundane earphone, which is not the dominant contextual reading. Miss.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-2005-006",
@@ -1543,32 +1592,33 @@
    "status": "adjudicated",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Around 2010 AR existed only as niche smartphone apps (Layar/Wikitude 2009, Word Lens Dec 2010), well below the D16 5% partial floor, and mass AR use (Pokemon Go) did not arrive until July 2016 - six years later, outside the 3-5-year mainstream window. Neither D16 partial condition is met (no >=5% share by 2010-2012; mainstream not reached within 3-5 years). Grader B granted partial on the mere existence of AR apps without a 5% share. Miss."
+   "reason": "Around 2010 AR existed only as niche smartphone apps (Layar/Wikitude 2009, Word Lens Dec 2010), well below the D16 5% partial floor, and mass AR use (Pokemon Go) did not arrive until July 2016 - six years later, outside the 3-5-year mainstream window. Neither D16 partial condition is met (no >=5% share by 2010-2012; mainstream not reached within 3-5 years). Grader B granted partial on the mere existence of AR apps without a 5% share. Miss.",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-2005-008",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-009",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-010",
    "verdict": "partial",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-011",
    "verdict": "hit",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-012",
    "verdict": "miss",
-   "status": "agreed"
+   "status": "audited"
   },
   {
    "id": "kurzweil-2005-013",
@@ -1576,7 +1626,8 @@
    "status": "adjudicated",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "The claim's mechanism is brain scanning contributing to the model. By 2025-2026 it has not: the effective AI systems of the period (LLMs/GPT-4) are trained on text, not derived from brain scans, and connectomics remains at fruit-fly / ~1 mm3-mouse scale with no scan-derived model of human intelligence. Grader A graded partial by crediting LLMs, but LLMs do not satisfy 'brain scanning contributes'. The stated route did not deliver; a reversal by 2027-2030 is not supported by current connectomics. Miss (window nominally open to 2030, but the brain-scanning mechanism shows no sign of delivering)."
+   "reason": "The claim's mechanism is brain scanning contributing to the model. By 2025-2026 it has not: the effective AI systems of the period (LLMs/GPT-4) are trained on text, not derived from brain scans, and connectomics remains at fruit-fly / ~1 mm3-mouse scale with no scan-derived model of human intelligence. Grader A graded partial by crediting LLMs, but LLMs do not satisfy 'brain scanning contributes'. The stated route did not deliver; a reversal by 2027-2030 is not supported by current connectomics. Miss (window nominally open to 2030, but the brain-scanning mechanism shows no sign of delivering).",
+   "audit": "confirm"
   },
   {
    "id": "kurzweil-2010-001",

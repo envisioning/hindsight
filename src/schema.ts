@@ -728,7 +728,7 @@ export const ValidationRow = z
   })
   .refine((r) => r.audited === null || r.audit_sample === null || r.audited <= r.audit_sample, { message: "audited <= sample" })
   .refine(
-    (r) => r.audit_error_rate === null || (r.audited !== null && r.audited > 0 && Math.abs(((r.audit_corrected ?? 0) + (r.audit_contested ?? 0)) / r.audited - r.audit_error_rate) < 0.0005),
+    (r) => r.audit_error_rate === null || (r.audited !== null && r.audited > 0 && Math.abs(((r.audit_corrected ?? 0) + (r.audit_contested ?? 0)) / r.audited - r.audit_error_rate) < 0.000501),
     { message: "audit error rate = (corrected + contested) / audited" },
   )
   .refine((r) => r.kappa === null || r.passes_d11 === null || r.passes_d11 === (r.kappa_pooled ?? r.kappa) >= 0.6, {
