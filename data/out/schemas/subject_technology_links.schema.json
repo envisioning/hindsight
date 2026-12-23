@@ -1,0 +1,52 @@
+{
+ "$ref": "#/definitions/subject_technology_links",
+ "definitions": {
+  "subject_technology_links": {
+   "type": "object",
+   "properties": {
+    "subject_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "technology_id": {
+     "type": "string",
+     "format": "uuid"
+    },
+    "canonical_id": {
+     "type": "string",
+     "format": "uuid"
+    },
+    "research_slug": {
+     "type": "string",
+     "minLength": 1
+    },
+    "original_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "relation": {
+     "type": "string",
+     "enum": [
+      "same",
+      "broader",
+      "narrower"
+     ]
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "subject_id",
+    "technology_id",
+    "research_slug",
+    "original_id",
+    "relation",
+    "title"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "$schema": "http://json-schema.org/draft-07/schema#"
+}

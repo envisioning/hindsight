@@ -8,7 +8,7 @@ Hindsight is made by [Envisioning](https://www.envisioning.com).
 
 ## Status
 
-Latest dataset release: `hindsight-2026.2` (2 October 2026). It holds 28,306 dated claims from 36 sources (consultancies, analysts, central banks, international bodies, trend reports, scenario sets, and Envisioning's own posters from 2011 to 2014), with every published verdict, every numeric grade, and a validation table that gives the sample sizes, grader agreement, audit results and intervals behind each rate. The files are in `data/out` (JSON, CSV, JSON Schemas, `datapackage.json`). The site is at [envisioning.com/hindsight](https://www.envisioning.com/hindsight).
+Latest dataset release: `hindsight-2026.3` (2026-12-23). It holds 28,920 dated claims from 40 sources (consultancies, analysts, central banks, international bodies, trend reports, scenario sets, Hacker News discussions, technologies depicted in fiction, and Envisioning's own work from 2011 to 2018), with every published verdict, every numeric grade, the links from forecast subjects to our research database, and a validation table that gives the sample sizes, grader agreement, audit results and intervals behind each rate. The files are in `data/out` (JSON, CSV, JSON Schemas, `datapackage.json`). The site is at [envisioning.com/hindsight](https://www.envisioning.com/hindsight).
 
 The [Ask HN sample](data/raw/hacker-news/INDEX.md) checks dated forecasts from Hacker News discussions. We separate the linked annual threads from other discussions and count independent forecasts within each comment. We publish no scores for individual readers.
 
@@ -38,7 +38,7 @@ If you think a verdict is wrong, [open a dispute](../../issues/new?template=disp
 
 Cite the dataset release you used:
 
-> Envisioning (2026). *Envisioning Hindsight: published forecasts, graded against what happened* (Version 2026.2) [Data set]. https://github.com/envisioning/hindsight/releases/tag/hindsight-2026.2
+> Envisioning (2026). *Envisioning Hindsight: published forecasts, graded against what happened* (Version 2026.3) [Data set]. https://github.com/envisioning/hindsight/releases/tag/hindsight-2026.3
 
 To cite a single claim, use its stable id and the date of its verdict: "Hindsight, claim `<id>`, `<verdict>` as of `<date>`. Envisioning." with the claim's page on [envisioning.com/hindsight](https://www.envisioning.com/hindsight). Machine-readable metadata is in [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button reads it.
 

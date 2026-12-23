@@ -247,6 +247,12 @@ export const SubjectTechnologyLink = z.object({
   created_at: z.string().datetime(),
 });
 
+/** One published link in the dataset release (D72): the pairs of `by-technology.json`, one row each. */
+export const PublishedLink = SubjectTechnologyLink.pick({ subject_id: true, technology_id: true, canonical_id: true, research_slug: true, original_id: true, relation: true }).extend({
+  /** Title of the technology when the links were last built. */
+  title: z.string().min(1),
+});
+
 /** A forecast about a linked subject, as listed in `by-technology.json` (D48, #59). */
 export const LinkedClaim = z.object({
   /** The claim id, as on envisioning.com/hindsight/claims/<id>. */

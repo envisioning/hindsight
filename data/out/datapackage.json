@@ -14,7 +14,7 @@
    "title": "Open Database License 1.0 (rows of bcb-focus only, see NOTICE.md)"
   }
  ],
- "created": "2026-10-02T18:54:26.467Z",
+ "created": "2026-12-23T10:14:53.957Z",
  "resources": [
   {
    "name": "sources-json",
@@ -23,7 +23,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/sources.schema.json",
-   "rows": 36
+   "rows": 40
   },
   {
    "name": "sources-csv",
@@ -32,7 +32,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/sources.schema.json",
-   "rows": 36
+   "rows": 40
   },
   {
    "name": "institutions-json",
@@ -41,7 +41,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/institutions.schema.json",
-   "rows": 31
+   "rows": 1672
   },
   {
    "name": "institutions-csv",
@@ -50,7 +50,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/institutions.schema.json",
-   "rows": 31
+   "rows": 1672
   },
   {
    "name": "source_editions-json",
@@ -59,7 +59,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/source_editions.schema.json",
-   "rows": 1072
+   "rows": 4323
   },
   {
    "name": "source_editions-csv",
@@ -68,7 +68,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/source_editions.schema.json",
-   "rows": 1072
+   "rows": 4323
   },
   {
    "name": "subjects-json",
@@ -77,7 +77,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/subjects.schema.json",
-   "rows": 5899
+   "rows": 6225
   },
   {
    "name": "subjects-csv",
@@ -86,7 +86,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/subjects.schema.json",
-   "rows": 5899
+   "rows": 6225
   },
   {
    "name": "subject_aliases-json",
@@ -95,7 +95,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/subject_aliases.schema.json",
-   "rows": 6297
+   "rows": 6654
   },
   {
    "name": "subject_aliases-csv",
@@ -104,7 +104,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/subject_aliases.schema.json",
-   "rows": 6297
+   "rows": 6654
   },
   {
    "name": "claims-json",
@@ -113,7 +113,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/claims.schema.json",
-   "rows": 28306
+   "rows": 28920
   },
   {
    "name": "claims-csv",
@@ -122,7 +122,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/claims.schema.json",
-   "rows": 28306
+   "rows": 28920
   },
   {
    "name": "revisions-json",
@@ -149,7 +149,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/verdicts.schema.json",
-   "rows": 1952
+   "rows": 2213
   },
   {
    "name": "verdicts-csv",
@@ -158,7 +158,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/verdicts.schema.json",
-   "rows": 1952
+   "rows": 2213
   },
   {
    "name": "numeric_grades-json",
@@ -167,7 +167,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/numeric_grades.schema.json",
-   "rows": 18751
+   "rows": 18809
   },
   {
    "name": "numeric_grades-csv",
@@ -176,7 +176,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/numeric_grades.schema.json",
-   "rows": 18751
+   "rows": 18809
   },
   {
    "name": "validation-json",
@@ -185,7 +185,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/validation.schema.json",
-   "rows": 68
+   "rows": 75
   },
   {
    "name": "validation-csv",
@@ -194,7 +194,25 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/validation.schema.json",
-   "rows": 68
+   "rows": 75
+  },
+  {
+   "name": "subject_technology_links-json",
+   "title": "Subjects linked to technologies in Envisioning's research database (D48, D72)",
+   "path": "subject_technology_links.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "jsonSchema": "schemas/subject_technology_links.schema.json",
+   "rows": 1532
+  },
+  {
+   "name": "subject_technology_links-csv",
+   "title": "Subjects linked to technologies in Envisioning's research database (D48, D72)",
+   "path": "subject_technology_links.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "jsonSchema": "schemas/subject_technology_links.schema.json",
+   "rows": 1532
   }
  ]
 }

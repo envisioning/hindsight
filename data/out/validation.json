@@ -491,24 +491,24 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 75,
-  "n_graded": 42,
+  "n_graded": 37,
   "k": 6,
-  "share": 0.1429,
+  "share": 0.1622,
   "ci95": [
-   0.067,
-   0.278
+   0.077,
+   0.311
   ],
   "ci95_audit_adjusted": [
-   0.043,
-   0.302
+   0.053,
+   0.335
   ],
   "rate_withheld": null,
   "counts": {
    "hit": 6,
-   "miss": 34,
-   "partial": 2,
+   "miss": 31,
+   "unfalsifiable": 6,
    "contested": 1,
-   "ungradable": 32
+   "ungradable": 31
   },
   "kappa": 0.8863,
   "kappa_pooled": null,
@@ -516,7 +516,7 @@
   "agreement_agreed": 70,
   "raw_agreement": 0.9333,
   "passes_d11": true,
-  "adjudicated": 5,
+  "adjudicated": 4,
   "audit_seed": "d11:ark-big-ideas:d16",
   "audit_sample": 41,
   "audited": 41,
@@ -528,13 +528,16 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": null,
+  "rechecked": 34,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
   "waves": [],
   "in_published_rate": null,
-  "passes": [],
+  "passes": [
+   "adjudicated-d20-pass1.json",
+   "adjudicated-d20-pass2.json"
+  ],
   "inputs": [
    "data/raw/ark-big-ideas/final-d20.json",
    "data/raw/ark-big-ideas/agreement-d16.json",
@@ -547,7 +550,7 @@
   "scope": "all",
   "rule": "D19",
   "measure": "hit_rate",
-  "n": 811,
+  "n": 819,
   "n_graded": 779,
   "k": 298,
   "share": 0.3825,
@@ -565,7 +568,7 @@
    "partial": 168,
    "miss": 313,
    "ungradable": 0,
-   "open": 32,
+   "open": 40,
    "excluded": 0
   },
   "kappa": null,
@@ -1040,25 +1043,25 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 450,
-  "n_graded": 245,
-  "k": 171,
-  "share": 0.698,
+  "n_graded": 219,
+  "k": 154,
+  "share": 0.7032,
   "ci95": [
-   0.638,
-   0.752
+   0.64,
+   0.76
   ],
   "ci95_audit_adjusted": [
-   0.563,
-   0.827
+   0.565,
+   0.835
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 171,
-   "miss": 43,
-   "partial": 31,
+   "hit": 154,
+   "miss": 35,
+   "partial": 30,
+   "unfalsifiable": 25,
    "contested": 7,
-   "ungradable": 195,
-   "unfalsifiable": 3
+   "ungradable": 199
   },
   "kappa": 0.7345,
   "kappa_pooled": null,
@@ -1066,7 +1069,7 @@
   "agreement_agreed": 376,
   "raw_agreement": 0.8356,
   "passes_d11": true,
-  "adjudicated": 72,
+  "adjudicated": 57,
   "audit_seed": "d11:deloitte-tmt-predictions:d16 + d11:deloitte-tmt-predictions:d16:w2 + d11:deloitte-tmt-predictions:d16:w3",
   "audit_sample": 107,
   "audited": 107,
@@ -1078,7 +1081,7 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": 35,
+  "rechecked": 71,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
@@ -1090,7 +1093,8 @@
   "in_published_rate": null,
   "passes": [
    "adjudicated-d20-pass1.json",
-   "adjudicated-d20-pass2.json"
+   "adjudicated-d20-pass2.json",
+   "adjudicated-d20-pass3.json"
   ],
   "inputs": [
    "data/raw/deloitte-tmt-predictions/final-d20.json",
@@ -1301,23 +1305,23 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 148,
-  "n_graded": 127,
+  "n_graded": 128,
   "k": 75,
-  "share": 0.5906,
+  "share": 0.5859,
   "ci95": [
-   0.504,
-   0.672
+   0.499,
+   0.668
   ],
   "ci95_audit_adjusted": [
-   0.424,
-   0.752
+   0.419,
+   0.748
   ],
   "rate_withheld": null,
   "counts": {
    "hit": 75,
    "partial": 23,
-   "contested": 3,
-   "miss": 29,
+   "miss": 30,
+   "contested": 2,
    "unfalsifiable": 17,
    "ungradable": 1
   },
@@ -1339,13 +1343,15 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": null,
+  "rechecked": 1,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
   "waves": [],
   "in_published_rate": null,
-  "passes": [],
+  "passes": [
+   "adjudicated-d20-pass1.json"
+  ],
   "inputs": [
    "data/raw/economist-world-ahead/final-d20.json",
    "data/raw/economist-world-ahead/agreement-d16.json",
@@ -1863,22 +1869,22 @@
   "rule": "D33",
   "measure": "persisted_share",
   "n": 4185,
-  "n_graded": 2750,
-  "k": 1566,
-  "share": 0.5695,
+  "n_graded": 2749,
+  "k": 1564,
+  "share": 0.5689,
   "ci95": [
-   0.551,
-   0.588
+   0.55,
+   0.587
   ],
   "ci95_audit_adjusted": [
-   0.446,
-   0.693
+   0.494,
+   0.643
   ],
   "rate_withheld": null,
   "counts": {
-   "renamed": 557,
-   "persisted": 1566,
-   "gap": 54,
+   "renamed": 558,
+   "persisted": 1564,
+   "gap": 55,
    "recycled": 8,
    "faded": 619,
    "open": 1381
@@ -1892,12 +1898,12 @@
   "adjudicated": null,
   "audit_seed": "d11:ftsg-tech-trends:d33 + d11:ftsg-tech-trends:d33:pass2",
   "audit_sample": 100,
-  "audited": 19,
+  "audited": 18,
   "audit_confirmed": 17,
-  "audit_corrected": 2,
+  "audit_corrected": 1,
   "audit_contested": 0,
-  "audit_error_rate": 0.105,
-  "audit_residual_error_rate": 0.105,
+  "audit_error_rate": 0.056,
+  "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
@@ -1940,7 +1946,11 @@
    "renames-d33-checkerA-pass7.json",
    "renames-d33-checkerB-pass7.json",
    "renames-adjudicated-d33-pass7.json",
-   "renames-audit-d33-pass7.json"
+   "renames-audit-d33-pass7.json",
+   "renames-d33-pass8-scope.json",
+   "renames-d33-checkerA-pass8.json",
+   "renames-d33-checkerB-pass8.json",
+   "renames-audit-d33-pass8.json"
   ],
   "inputs": [
    "data/raw/ftsg-tech-trends/final-d33.json",
@@ -1955,22 +1965,22 @@
   "rule": "D33",
   "measure": "renamed_share",
   "n": 4185,
-  "n_graded": 2750,
-  "k": 557,
-  "share": 0.2025,
+  "n_graded": 2749,
+  "k": 558,
+  "share": 0.203,
   "ci95": [
    0.188,
    0.218
   ],
   "ci95_audit_adjusted": [
-   0.083,
-   0.323
+   0.132,
+   0.274
   ],
   "rate_withheld": null,
   "counts": {
-   "renamed": 557,
-   "persisted": 1566,
-   "gap": 54,
+   "renamed": 558,
+   "persisted": 1564,
+   "gap": 55,
    "recycled": 8,
    "faded": 619,
    "open": 1381
@@ -1984,12 +1994,12 @@
   "adjudicated": null,
   "audit_seed": "d11:ftsg-tech-trends:d33 + d11:ftsg-tech-trends:d33:pass2",
   "audit_sample": 100,
-  "audited": 19,
+  "audited": 18,
   "audit_confirmed": 17,
-  "audit_corrected": 2,
+  "audit_corrected": 1,
   "audit_contested": 0,
-  "audit_error_rate": 0.105,
-  "audit_residual_error_rate": 0.105,
+  "audit_error_rate": 0.056,
+  "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
@@ -2032,7 +2042,11 @@
    "renames-d33-checkerA-pass7.json",
    "renames-d33-checkerB-pass7.json",
    "renames-adjudicated-d33-pass7.json",
-   "renames-audit-d33-pass7.json"
+   "renames-audit-d33-pass7.json",
+   "renames-d33-pass8-scope.json",
+   "renames-d33-checkerA-pass8.json",
+   "renames-d33-checkerB-pass8.json",
+   "renames-audit-d33-pass8.json"
   ],
   "inputs": [
    "data/raw/ftsg-tech-trends/final-d33.json",
@@ -2047,22 +2061,22 @@
   "rule": "D33",
   "measure": "faded_share",
   "n": 4185,
-  "n_graded": 2750,
+  "n_graded": 2749,
   "k": 619,
-  "share": 0.2251,
+  "share": 0.2252,
   "ci95": [
    0.21,
    0.241
   ],
   "ci95_audit_adjusted": [
-   0.105,
-   0.346
+   0.154,
+   0.297
   ],
   "rate_withheld": null,
   "counts": {
-   "renamed": 557,
-   "persisted": 1566,
-   "gap": 54,
+   "renamed": 558,
+   "persisted": 1564,
+   "gap": 55,
    "recycled": 8,
    "faded": 619,
    "open": 1381
@@ -2076,12 +2090,12 @@
   "adjudicated": null,
   "audit_seed": "d11:ftsg-tech-trends:d33 + d11:ftsg-tech-trends:d33:pass2",
   "audit_sample": 100,
-  "audited": 19,
+  "audited": 18,
   "audit_confirmed": 17,
-  "audit_corrected": 2,
+  "audit_corrected": 1,
   "audit_contested": 0,
-  "audit_error_rate": 0.105,
-  "audit_residual_error_rate": 0.105,
+  "audit_error_rate": 0.056,
+  "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
@@ -2124,7 +2138,11 @@
    "renames-d33-checkerA-pass7.json",
    "renames-d33-checkerB-pass7.json",
    "renames-adjudicated-d33-pass7.json",
-   "renames-audit-d33-pass7.json"
+   "renames-audit-d33-pass7.json",
+   "renames-d33-pass8-scope.json",
+   "renames-d33-checkerA-pass8.json",
+   "renames-d33-checkerB-pass8.json",
+   "renames-audit-d33-pass8.json"
   ],
   "inputs": [
    "data/raw/ftsg-tech-trends/final-d33.json",
@@ -2139,7 +2157,7 @@
   "rule": "D33",
   "measure": "recycled_share",
   "n": 4185,
-  "n_graded": 2750,
+  "n_graded": 2749,
   "k": 8,
   "share": 0.0029,
   "ci95": [
@@ -2148,13 +2166,13 @@
   ],
   "ci95_audit_adjusted": [
    0,
-   0.111
+   0.062
   ],
   "rate_withheld": null,
   "counts": {
-   "renamed": 557,
-   "persisted": 1566,
-   "gap": 54,
+   "renamed": 558,
+   "persisted": 1564,
+   "gap": 55,
    "recycled": 8,
    "faded": 619,
    "open": 1381
@@ -2168,12 +2186,12 @@
   "adjudicated": null,
   "audit_seed": "d11:ftsg-tech-trends:d33 + d11:ftsg-tech-trends:d33:pass2",
   "audit_sample": 100,
-  "audited": 19,
+  "audited": 18,
   "audit_confirmed": 17,
-  "audit_corrected": 2,
+  "audit_corrected": 1,
   "audit_contested": 0,
-  "audit_error_rate": 0.105,
-  "audit_residual_error_rate": 0.105,
+  "audit_error_rate": 0.056,
+  "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
@@ -2216,7 +2234,11 @@
    "renames-d33-checkerA-pass7.json",
    "renames-d33-checkerB-pass7.json",
    "renames-adjudicated-d33-pass7.json",
-   "renames-audit-d33-pass7.json"
+   "renames-audit-d33-pass7.json",
+   "renames-d33-pass8-scope.json",
+   "renames-d33-checkerA-pass8.json",
+   "renames-d33-checkerB-pass8.json",
+   "renames-audit-d33-pass8.json"
   ],
   "inputs": [
    "data/raw/ftsg-tech-trends/final-d33.json",
@@ -2305,9 +2327,9 @@
   "rate_withheld": null,
   "counts": {
    "hit": 14,
-   "miss": 30,
+   "miss": 29,
    "contested": 4,
-   "partial": 4,
+   "partial": 5,
    "ungradable": 134
   },
   "kappa": 0.8843,
@@ -2328,7 +2350,7 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": 20,
+  "rechecked": 21,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
@@ -2337,12 +2359,213 @@
   "passes": [
    "adjudicated-d20-pass1.json",
    "adjudicated-d20-pass2.json",
-   "adjudicated-d20-pass3.json"
+   "adjudicated-d20-pass3.json",
+   "adjudicated-d20-pass4.json"
   ],
   "inputs": [
    "data/raw/gartner-strategic-predictions/final-d20.json",
    "data/raw/gartner-strategic-predictions/agreement-d16.json",
    "data/raw/gartner-strategic-predictions/audit-d11.json"
+  ]
+ },
+ {
+  "source_id": "hacker-news",
+  "kind": "judgment",
+  "scope": "all",
+  "rule": "D16",
+  "measure": "hit_rate",
+  "n": 179,
+  "n_graded": 178,
+  "k": 75,
+  "share": 0.4213,
+  "ci95": [
+   0.351,
+   0.495
+  ],
+  "ci95_audit_adjusted": [
+   0.336,
+   0.51
+  ],
+  "rate_withheld": null,
+  "counts": {
+   "miss": 98,
+   "partial": 5,
+   "hit": 75,
+   "ungradable": 1
+  },
+  "kappa": 0.9676,
+  "kappa_pooled": null,
+  "agreement_n": 179,
+  "agreement_agreed": 176,
+  "raw_agreement": 0.9832,
+  "passes_d11": true,
+  "adjudicated": 3,
+  "audit_seed": "d11:hacker-news:d16 + d11:hacker-news:d16:w2 + d11:hacker-news:d16:w3",
+  "audit_sample": 136,
+  "audited": 136,
+  "audit_confirmed": 134,
+  "audit_corrected": 2,
+  "audit_contested": 0,
+  "audit_error_rate": 0.015,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "in_published_rate": null,
+  "passes": [],
+  "inputs": [
+   "data/raw/hacker-news/final-d20.json",
+   "data/raw/hacker-news/agreement-d16.json",
+   "data/raw/hacker-news/audit-d11-w2.json",
+   "data/raw/hacker-news/audit-d11-w3.json",
+   "data/raw/hacker-news/audit-d11.json"
+  ]
+ },
+ {
+  "source_id": "hacker-news",
+  "kind": "judgment",
+  "scope": "w1",
+  "rule": "D16",
+  "measure": null,
+  "n": 43,
+  "n_graded": null,
+  "k": null,
+  "share": null,
+  "ci95": null,
+  "ci95_audit_adjusted": null,
+  "rate_withheld": null,
+  "counts": {},
+  "kappa": 1,
+  "kappa_pooled": null,
+  "agreement_n": 43,
+  "agreement_agreed": 43,
+  "raw_agreement": 1,
+  "passes_d11": true,
+  "adjudicated": null,
+  "audit_seed": "d11:hacker-news:d16",
+  "audit_sample": 42,
+  "audited": 42,
+  "audit_confirmed": 41,
+  "audit_corrected": 1,
+  "audit_contested": 0,
+  "audit_error_rate": 0.024,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w1"
+  ],
+  "in_published_rate": true,
+  "passes": [],
+  "inputs": [
+   "data/raw/hacker-news/agreement-d16.json",
+   "data/raw/hacker-news/audit-d11.json"
+  ]
+ },
+ {
+  "source_id": "hacker-news",
+  "kind": "judgment",
+  "scope": "w2",
+  "rule": "D16",
+  "measure": null,
+  "n": 44,
+  "n_graded": null,
+  "k": null,
+  "share": null,
+  "ci95": null,
+  "ci95_audit_adjusted": null,
+  "rate_withheld": null,
+  "counts": {},
+  "kappa": 1,
+  "kappa_pooled": null,
+  "agreement_n": 44,
+  "agreement_agreed": 44,
+  "raw_agreement": 1,
+  "passes_d11": true,
+  "adjudicated": null,
+  "audit_seed": "d11:hacker-news:d16:w2",
+  "audit_sample": 44,
+  "audited": 44,
+  "audit_confirmed": 44,
+  "audit_corrected": 0,
+  "audit_contested": 0,
+  "audit_error_rate": 0,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w2"
+  ],
+  "in_published_rate": true,
+  "passes": [],
+  "inputs": [
+   "data/raw/hacker-news/agreement-d16.json",
+   "data/raw/hacker-news/audit-d11-w2.json"
+  ]
+ },
+ {
+  "source_id": "hacker-news",
+  "kind": "judgment",
+  "scope": "w3",
+  "rule": "D16",
+  "measure": null,
+  "n": 92,
+  "n_graded": null,
+  "k": null,
+  "share": null,
+  "ci95": null,
+  "ci95_audit_adjusted": null,
+  "rate_withheld": null,
+  "counts": {},
+  "kappa": 0.938,
+  "kappa_pooled": null,
+  "agreement_n": 92,
+  "agreement_agreed": 89,
+  "raw_agreement": 0.9674,
+  "passes_d11": true,
+  "adjudicated": null,
+  "audit_seed": "d11:hacker-news:d16:w3",
+  "audit_sample": 50,
+  "audited": 50,
+  "audit_confirmed": 49,
+  "audit_corrected": 1,
+  "audit_contested": 0,
+  "audit_error_rate": 0.02,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w3"
+  ],
+  "in_published_rate": true,
+  "passes": [],
+  "inputs": [
+   "data/raw/hacker-news/agreement-d16.json",
+   "data/raw/hacker-news/audit-d11-w3.json"
   ]
  },
  {
@@ -2460,25 +2683,25 @@
   "scope": "all",
   "rule": "D19",
   "measure": "hit_rate",
-  "n": 1560,
+  "n": 1582,
   "n_graded": 1420,
-  "k": 576,
-  "share": 0.4056,
+  "k": 562,
+  "share": 0.3958,
   "ci95": [
-   0.3804,
-   0.4314
+   0.3707,
+   0.4215
   ],
   "ci95_audit_adjusted": [
-   0.3804,
-   0.4314
+   0.3707,
+   0.4215
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 576,
-   "partial": 293,
-   "miss": 551,
+   "hit": 562,
+   "partial": 303,
+   "miss": 555,
    "ungradable": 96,
-   "open": 44,
+   "open": 66,
    "excluded": 0
   },
   "kappa": null,
@@ -2502,7 +2725,7 @@
   "rechecked": 11,
   "recheck_confirmed": 11,
   "recheck_corrected": 0,
-  "pending_recheck": 0,
+  "pending_recheck": 135,
   "waves": [],
   "in_published_rate": null,
   "passes": [],
@@ -2568,24 +2791,24 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 271,
-  "n_graded": 262,
-  "k": 99,
-  "share": 0.3779,
+  "n_graded": 258,
+  "k": 94,
+  "share": 0.3643,
   "ci95": [
-   0.321,
-   0.438
+   0.308,
+   0.425
   ],
   "ci95_audit_adjusted": [
-   0.271,
-   0.488
+   0.258,
+   0.475
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 99,
-   "partial": 78,
+   "hit": 94,
+   "partial": 79,
    "miss": 85,
    "contested": 3,
-   "ungradable": 3,
+   "ungradable": 7,
    "unfalsifiable": 3
   },
   "kappa": 0.7193,
@@ -2594,7 +2817,7 @@
   "agreement_agreed": 219,
   "raw_agreement": 0.8081,
   "passes_d11": true,
-  "adjudicated": 52,
+  "adjudicated": 45,
   "audit_seed": "d11:kurzweil:d16 + d11:kurzweil:d16:w2",
   "audit_sample": 100,
   "audited": 100,
@@ -2606,7 +2829,7 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": null,
+  "rechecked": 9,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
@@ -2615,7 +2838,9 @@
    "w2"
   ],
   "in_published_rate": null,
-  "passes": [],
+  "passes": [
+   "adjudicated-d20-pass1.json"
+  ],
   "inputs": [
    "data/raw/kurzweil/final-d20.json",
    "data/raw/kurzweil/agreement-d16.json",
@@ -2992,40 +3217,40 @@
   "scope": "all",
   "rule": "D16",
   "measure": "hit_rate",
-  "n": 71,
-  "n_graded": 65,
-  "k": 31,
-  "share": 0.4769,
+  "n": 84,
+  "n_graded": 77,
+  "k": 34,
+  "share": 0.4416,
   "ci95": [
-   0.36,
-   0.596
+   0.336,
+   0.553
   ],
   "ci95_audit_adjusted": [
-   0.309,
-   0.647
+   0.294,
+   0.595
   ],
   "rate_withheld": null,
   "counts": {
-   "miss": 23,
+   "miss": 27,
    "contested": 3,
-   "partial": 11,
-   "hit": 31,
-   "ungradable": 3
+   "partial": 16,
+   "hit": 34,
+   "ungradable": 4
   },
-  "kappa": 0.7667,
+  "kappa": 0.8076,
   "kappa_pooled": null,
-  "agreement_n": 71,
-  "agreement_agreed": 60,
-  "raw_agreement": 0.8451,
+  "agreement_n": 84,
+  "agreement_agreed": 73,
+  "raw_agreement": 0.869,
   "passes_d11": true,
   "adjudicated": 11,
-  "audit_seed": "d11:mit-tr-10-breakthrough:d16 + d11:mit-tr-10-breakthrough:d16:w2",
-  "audit_sample": 59,
-  "audited": 59,
-  "audit_confirmed": 56,
+  "audit_seed": "d11:mit-tr-10-breakthrough:d16 + d11:mit-tr-10-breakthrough:d16:w2 + d11:mit-tr-10-breakthrough:d16:w3 + d11:mit-tr-10-breakthrough:d16:w4",
+  "audit_sample": 71,
+  "audited": 71,
+  "audit_confirmed": 68,
   "audit_corrected": 0,
   "audit_contested": 3,
-  "audit_error_rate": 0.051,
+  "audit_error_rate": 0.042,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3036,7 +3261,9 @@
   "pending_recheck": null,
   "waves": [
    "w1",
-   "w2"
+   "w2",
+   "w3",
+   "w4"
   ],
   "in_published_rate": null,
   "passes": [],
@@ -3044,6 +3271,8 @@
    "data/raw/mit-tr-10-breakthrough/final-d20.json",
    "data/raw/mit-tr-10-breakthrough/agreement-d16.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11-w2.json",
+   "data/raw/mit-tr-10-breakthrough/audit-d11-w3.json",
+   "data/raw/mit-tr-10-breakthrough/audit-d11-w4.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11.json"
   ]
  },
@@ -3137,6 +3366,156 @@
   "inputs": [
    "data/raw/mit-tr-10-breakthrough/agreement-d16.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11-w2.json"
+  ]
+ },
+ {
+  "source_id": "mit-tr-10-breakthrough",
+  "kind": "judgment",
+  "scope": "w3",
+  "rule": "D16",
+  "measure": null,
+  "n": 11,
+  "n_graded": null,
+  "k": null,
+  "share": null,
+  "ci95": null,
+  "ci95_audit_adjusted": null,
+  "rate_withheld": null,
+  "counts": {},
+  "kappa": 1,
+  "kappa_pooled": 0.929,
+  "agreement_n": 11,
+  "agreement_agreed": 11,
+  "raw_agreement": 1,
+  "passes_d11": true,
+  "adjudicated": null,
+  "audit_seed": "d11:mit-tr-10-breakthrough:d16:w3",
+  "audit_sample": 10,
+  "audited": 10,
+  "audit_confirmed": 10,
+  "audit_corrected": 0,
+  "audit_contested": 0,
+  "audit_error_rate": 0,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w3"
+  ],
+  "in_published_rate": true,
+  "passes": [],
+  "inputs": [
+   "data/raw/mit-tr-10-breakthrough/agreement-d16.json",
+   "data/raw/mit-tr-10-breakthrough/audit-d11-w3.json"
+  ]
+ },
+ {
+  "source_id": "mit-tr-10-breakthrough",
+  "kind": "judgment",
+  "scope": "w4",
+  "rule": "D16",
+  "measure": null,
+  "n": 2,
+  "n_graded": null,
+  "k": null,
+  "share": null,
+  "ci95": null,
+  "ci95_audit_adjusted": null,
+  "rate_withheld": null,
+  "counts": {},
+  "kappa": 1,
+  "kappa_pooled": 1,
+  "agreement_n": 2,
+  "agreement_agreed": 2,
+  "raw_agreement": 1,
+  "passes_d11": true,
+  "adjudicated": null,
+  "audit_seed": "d11:mit-tr-10-breakthrough:d16:w4",
+  "audit_sample": 2,
+  "audited": 2,
+  "audit_confirmed": 2,
+  "audit_corrected": 0,
+  "audit_contested": 0,
+  "audit_error_rate": 0,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [
+   "w4"
+  ],
+  "in_published_rate": true,
+  "passes": [],
+  "inputs": [
+   "data/raw/mit-tr-10-breakthrough/agreement-d16.json",
+   "data/raw/mit-tr-10-breakthrough/audit-d11-w4.json"
+  ]
+ },
+ {
+  "source_id": "mit-tr-quoted",
+  "kind": "judgment",
+  "scope": "all",
+  "rule": "D16",
+  "measure": "hit_rate",
+  "n": 44,
+  "n_graded": 38,
+  "k": 9,
+  "share": 0.2368,
+  "ci95": [
+   0.13,
+   0.392
+  ],
+  "ci95_audit_adjusted": [
+   0.027,
+   0.495
+  ],
+  "rate_withheld": null,
+  "counts": {
+   "contested": 2,
+   "miss": 22,
+   "partial": 7,
+   "hit": 9,
+   "ungradable": 3,
+   "unfalsifiable": 1
+  },
+  "kappa": 0.8889,
+  "kappa_pooled": null,
+  "agreement_n": 44,
+  "agreement_agreed": 41,
+  "raw_agreement": 0.9318,
+  "passes_d11": true,
+  "adjudicated": 3,
+  "audit_seed": "d11:mit-tr-quoted:d16",
+  "audit_sample": 39,
+  "audited": 39,
+  "audit_confirmed": 35,
+  "audit_corrected": 2,
+  "audit_contested": 2,
+  "audit_error_rate": 0.103,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [],
+  "in_published_rate": null,
+  "passes": [],
+  "inputs": [
+   "data/raw/mit-tr-quoted/final-d20.json",
+   "data/raw/mit-tr-quoted/agreement-d16.json",
+   "data/raw/mit-tr-quoted/audit-d11.json"
   ]
  },
  {
@@ -3254,26 +3633,26 @@
   "scope": "all",
   "rule": "D19",
   "measure": "hit_rate",
-  "n": 892,
+  "n": 920,
   "n_graded": 376,
-  "k": 126,
-  "share": 0.3351,
+  "k": 118,
+  "share": 0.3138,
   "ci95": [
-   0.2893,
-   0.3843
+   0.269,
+   0.3624
   ],
   "ci95_audit_adjusted": [
-   0.2893,
-   0.3843
+   0.269,
+   0.3624
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 126,
-   "partial": 84,
-   "miss": 166,
+   "hit": 118,
+   "partial": 96,
+   "miss": 162,
    "ungradable": 240,
-   "open": 144,
-   "excluded": 132
+   "open": 168,
+   "excluded": 136
   },
   "kappa": null,
   "kappa_pooled": null,
@@ -3296,7 +3675,7 @@
   "rechecked": 44,
   "recheck_confirmed": 44,
   "recheck_corrected": 0,
-  "pending_recheck": 0,
+  "pending_recheck": 17,
   "waves": [],
   "in_published_rate": null,
   "passes": [],
@@ -3392,7 +3771,7 @@
   "agreement_agreed": 39,
   "raw_agreement": 0.7358,
   "passes_d11": true,
-  "adjudicated": 14,
+  "adjudicated": 13,
   "audit_seed": "d11:pew-elon-imagining:d16",
   "audit_sample": 35,
   "audited": 35,
@@ -3404,13 +3783,15 @@
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
   "audit_residual_errors": null,
-  "rechecked": null,
+  "rechecked": 1,
   "recheck_confirmed": null,
   "recheck_corrected": null,
   "pending_recheck": null,
   "waves": [],
   "in_published_rate": null,
-  "passes": [],
+  "passes": [
+   "adjudicated-d20-pass1.json"
+  ],
   "inputs": [
    "data/raw/pew-elon-imagining/final-d20.json",
    "data/raw/pew-elon-imagining/agreement-d16.json",

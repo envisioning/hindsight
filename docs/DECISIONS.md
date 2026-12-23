@@ -1122,3 +1122,15 @@ The record is a paraphrase with a link. It names a company or an organisation an
 **Cost.** The magazine chose whom to quote, so the sample is not what all inventors expected. Several parties sell what they forecast. A plan and a forecast are different kinds of statement and share one rate; the counts of each are published beside it.
 
 **Overturned by.** Coders who disagree on many sentences, or evidence that the articles misreport what the parties said.
+
+## D72: The release carries the subject-technology links
+
+*Recorded 2026-12-23. MZ approved release 2026.3; the links table was planned in #76.*
+
+**Decision.** The export writes `subject_technology_links`, one row per pair the site shows. It is built from `data/links/by-technology.json`, not from the append-only `research.json`, so retracted and held links stay out and the release matches the site. Verifier names, run ids and similarity stay in `data/links`.
+
+**Why.** A reader who downloads the dataset can join a forecast to the technology page about the same thing.
+
+**Cost.** The slug and title are those of the last links build. A technology that moved since keeps its old slug in the release; `canonical_id` names the current node.
+
+**Overturned by.** A links format that no longer maps one subject to one technology per row.
