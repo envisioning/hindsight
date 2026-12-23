@@ -1,0 +1,220 @@
+{
+ "rule": "D16",
+ "grader": "A",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-10-breakthrough-2003-004",
+   "verdict": "miss",
+   "reading": "Within 5 to 10 years, electromechanical brake-by-wire (no hydraulic cylinders or fluid lines, software between pedal and brake) replaces hydraulic braking in cars.",
+   "mainstream_test": "D16 device feature: at least 50% of new cars hit, 5% partial; window to 2018 (2013 + 5).",
+   "reason": "Electromechanical brakes were in no production vehicle as of 2020, after the window closed, so the share was below 5%. The software part is the control layer of the same by-wire system and depends on it, so it earns no separate credit (ABS-type software over hydraulic brakes is not what the sentence forecasts). Electric parking brakes do not do the slowing named.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brake-by-wire",
+     "title": "Brake-by-wire",
+     "date": "retrieved 2026-12-23",
+     "shows": "Electromechanical brakes without hydraulic fluid had 'yet to be successfully introduced in production vehicles' as of 2020; electro-hydraulic systems only small-scale."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2003-005",
+   "verdict": "partial",
+   "reading": "The TeraGrid is completed in 2003, then runs about 21 teraflops and ranks among the fastest computing systems.",
+   "mainstream_test": "D30 event: completed in 2003 hit; in part in 2003 or in full in 2004 partial.",
+   "reason": "Only the first phase (4.5 teraflops) was in production in January 2004; phase two hardware was installed in December 2003 and became available in 2004. Construction was completed in October 2004, the year after.",
+   "evidence": [
+    {
+     "url": "https://www.sdsc.edu/news/2004/PR012604.html",
+     "title": "First Phase of TeraGrid Goes into Production at SDSC and other sites",
+     "date": "2004-01-25",
+     "shows": "4.5 teraflops in production; completed system to exceed 20 teraflops; phase two installed December 2003, available in spring 2004."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/TeraGrid",
+     "title": "TeraGrid",
+     "date": "retrieved 2026-12-23",
+     "shows": "Construction completed in October 2004, when full production began."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2009-007",
+   "verdict": "partial",
+   "reading": "A first version of the Siri assistant for mobile users, doing a few task types, is released in 2009.",
+   "mainstream_test": "D30 event: released in 2009 hit; in 2010 partial.",
+   "reason": "The Siri iPhone app launched in February 2010 with restaurant booking and similar functions: in full, in the year after.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2017/https://techcrunch.com/2010/02/04/siri-iphone-personal-assistant/",
+     "title": "Siri's IPhone App Puts A Personal Assistant In Your Pocket (TechCrunch)",
+     "date": "2010-02-04",
+     "shows": "Siri brings its assistant app to the iPhone after nearly a year in development, with booking through partner APIs."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-005",
+   "verdict": "miss",
+   "reading": "Suntech's plasmonic thin-film cells are ready for production by 2014.",
+   "mainstream_test": "D30 event: ready by end 2014 hit; in 2015 partial.",
+   "reason": "In February 2012 the work was still lab research (8.1% cell) and commercial availability was expected by 2017. Suntech's main unit went into insolvency in March 2013. No plasmonic product from the company appeared in 2014 or 2015.",
+   "evidence": [
+    {
+     "url": "https://www.theregister.co.uk/2012/02/16/swinburne_suntech_efficiency_win/",
+     "title": "Swinburne, Suntech solar efficiency result (The Register)",
+     "date": "2012-02-16",
+     "shows": "The company expected cells based on the Swinburne technology to be commercially available by 2017."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Suntech_Power",
+     "title": "Suntech Power",
+     "date": "retrieved 2026-12-23",
+     "shows": "Bond default and bankruptcy of the main subsidiary in March 2013; acquired by Shunfeng in 2014."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-010",
+   "verdict": "partial",
+   "reading": "Hellerstein's group releases the Bloom language in late 2010.",
+   "mainstream_test": "D30 event: released in 2010 hit; in 2011 partial.",
+   "reason": "The group launched the alpha of Bud, the first fully functional release of Bloom, in April 2011. RubyGems shows the earliest listed versions in April 2011.",
+   "evidence": [
+    {
+     "url": "http://web.archive.org/web/201105/http://databeta.wordpress.com/",
+     "title": "Data Beta blog (J. Hellerstein)",
+     "date": "2011-04-08",
+     "shows": "'Today... we launched the alpha version of Bud... the first fully-functional release of Bloom.'"
+    },
+    {
+     "url": "https://rubygems.org/api/v1/versions/bud.json",
+     "title": "RubyGems version list for bud",
+     "date": "2011-04-06",
+     "shows": "Earliest listed version 0.0.2 dated 2011-04-06."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2012-008",
+   "verdict": "miss",
+   "reading": "Oxford Nanopore starts shipping its new products, including the USB portable sequencer, in 2012.",
+   "mainstream_test": "D30 event: shipping in 2012 hit; in 2013 partial.",
+   "reason": "Nothing shipped in 2012 or 2013. MinION reached users through the early Access Programme from April 2014 and was sold commercially from 2015.",
+   "evidence": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4722697/",
+     "title": "MinION Analysis and Reference Consortium: Phase 1 data release and analysis",
+     "date": "2015-10-15",
+     "shows": "The MinION Access Programme was initiated in April 2014."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxford_Nanopore_Technologies",
+     "title": "Oxford Nanopore Technologies",
+     "date": "retrieved 2026-12-23",
+     "shows": "MinION commercially available since May 2015; desktop GridION since March 2017."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2013-006",
+   "verdict": "hit",
+   "reading": "LEAP engines with 3-D-printed nozzles go into aircraft in late 2015 or early 2016.",
+   "mainstream_test": "D30 event at year precision, target 2016 (placed year).",
+   "reason": "The nozzle was certified, and LEAP-1A engines went into delivered A320neos in July 2016 and into airline service on 2 August 2016, inside the placed year. The delivery is months after 'early 2016'; D30 reads targets as years. The order value and production rate are not graded.",
+   "evidence": [
+    {
+     "url": "https://www.geaerospace.com/news/press-releases/joint-ventures/pegasus-airlines-enjoys-smooth-entry-service-leap-1a",
+     "title": "Pegasus Airlines Enjoys Smooth Entry into Service with LEAP-1A",
+     "date": "2016-09-27",
+     "shows": "Pegasus began operating LEAP-1A powered A320neo on 2 August."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/CFM_International_LEAP",
+     "title": "CFM International LEAP",
+     "date": "retrieved 2026-12-23",
+     "shows": "Includes FAA-certified 3D-printed components; introduced August 2016; 77 engines delivered in 2016."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2014-008",
+   "verdict": "partial",
+   "reading": "The retail Rift launches in 2014 or early 2015 with more than 1920x1080 pixels per eye.",
+   "mainstream_test": "D30 event, two parts (D66): launch by 2015; resolution of the retail unit.",
+   "reason": "Launch: the retail Rift shipped in March 2016, the year after the 2015 bound, so partial. Resolution: 1080x1200 per eye, below the stated figure, so miss. Overall partial.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Oculus_Rift_CV1",
+     "title": "Oculus Rift CV1",
+     "date": "retrieved 2026-12-23",
+     "shows": "First consumer shipments 25 to 28 March 2016; 1080x1200 resolution per eye."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-003",
+   "verdict": "hit",
+   "reading": "Vehicle-to-vehicle warning systems start appearing in production cars by about 2017.",
+   "mainstream_test": "D30 / D66 existence: at least one production car with V2V by end 2017.",
+   "reason": "Toyota offered V2V (ITS Connect) on three models in Japan by end 2015, and GM made V2V standard on the 2017 Cadillac CTS from March 2017.",
+   "evidence": [
+    {
+     "url": "https://global.toyota/en/detail/9676551",
+     "title": "Toyota to make ITS Connect available on three models",
+     "date": "2015-09-30",
+     "shows": "V2V and V2I package on three models in Japan by end 2015."
+    },
+    {
+     "url": "https://fortune.com/2017/03/09/cadillac-cts-sedan-v2v",
+     "title": "Cadillac CTS sedan gets V2V (Fortune)",
+     "date": "2017-03-09",
+     "shows": "V2V standard on 2017 CTS in the US and Canada, introduced that month."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-010",
+   "verdict": "ungradable",
+   "reading": "In 2015 the physicians of the patient in the article start sending that patient's genetic data over the internet to search for matches.",
+   "mainstream_test": "D30 event for one patient; D22 if no public record.",
+   "reason": "No public record states whether this patient's data was submitted in 2015. Looked for: a case report or follow-up naming the patient, and Matchmaker Exchange publications. The exchange itself launched in 2015 with PhenomeCentral (Canada) as a node, but that is a proxy for the platform, not for the event claimed.",
+   "evidence": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4610002/",
+     "title": "The Matchmaker Exchange: a platform for rare disease gene discovery",
+     "date": "2015-10",
+     "shows": "PhenomeCentral, GeneMatcher and DECIPHER connected; no statement on this patient."
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9133175/",
+     "title": "Matchmaker Exchange review, seven years on",
+     "date": "2022",
+     "shows": "MME launched in 2015 with three nodes including PhenomeCentral."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2016-007",
+   "verdict": "partial",
+   "reading": "The Buffalo solar factory begins full-scale production in 2017.",
+   "mainstream_test": "D30 event: full-scale in 2017 hit; smaller or slower version in 2017, or full-scale in 2018, partial.",
+   "reason": "Production started at the end of August 2017, at first assembling modules from imported cells. Full scale (about 1 GW a year) was not reached in 2017 or 2018. A limited start is a smaller version of the event.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Giga_New_York",
+     "title": "Gigafactory New York",
+     "date": "retrieved 2026-12-23",
+     "shows": "Panasonic started production at the end of August 2017 with imported cells; cell production from February 2018."
+    },
+    {
+     "url": "https://electrek.co/2018/08/08/tesla-solar-roofs-delays-panasonic-new-buyers-cells-gigafactory-2/",
+     "title": "Tesla solar roof delays; Panasonic seeks other buyers (Electrek)",
+     "date": "2018-08-08",
+     "shows": "Slow production ramp in 2018 against an aim of over 1 GW."
+    }
+   ]
+  }
+ ]
+}

@@ -171,7 +171,7 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"within five years\". Extraction confidence: medium.",
+  "note": "No availability stated: the entry cannot be graded on timing. No availability field and no forward timing in body text. Corrected 2026-12-23: the captured \"within five years\" is from the Mechatronics article on the same page. Extraction confidence: medium.",
   "status": "open",
   "published": true
  },
@@ -187,7 +187,7 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"within the decade\"; \"clinical trials are two years away\". Quote is a researcher, as cited on the page. Extraction confidence: medium.",
+  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"within the decade\". Quote is a researcher, as cited on the page. Corrected 2026-12-23: \"clinical trials are two years away\" is from the Molecular Imaging article on the same page. Extraction confidence: medium.",
   "status": "open",
   "published": true
  },
@@ -210,8 +210,8 @@
  {
   "id": "mit-tr-10-breakthrough-2003-004",
   "source_edition_id": "mit-tr-10-breakthrough-2003",
-  "quote": "Integration of familiar mechanical systems with new electronic components and intelligent-software control.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2003: Mechatronics.",
+  "quote": "In the next five to 10 years, electromechanical actuators will replace hydraulic cylinders; wires will replace brake fluid lines; and software will mediate between the driver’s foot and the action that slows the car.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2003: Mechatronics, expected by 2013.",
   "statement_generated": true,
   "position": "list position 4",
   "subject_ids": [
@@ -219,15 +219,16 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"In the next five to 10 years\". Extraction confidence: medium.",
+  "target_date": "2013",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). No availability field. Body text timing: \"In the next five to 10 years\".",
   "status": "open",
   "published": true
  },
  {
   "id": "mit-tr-10-breakthrough-2003-005",
   "source_edition_id": "mit-tr-10-breakthrough-2003",
-  "quote": "Seamless and ubiquitous access to unfathomable computer power.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2003: Grid Computing.",
+  "quote": "When it’s completed later this year, the general-purpose, distributed supercomputer will be capable of some 21 trillion floating-point operations per second, making it one of the fastest computational systems on Earth.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2003: Grid Computing, expected by 2003.",
   "statement_generated": true,
   "position": "list position 5",
   "subject_ids": [
@@ -235,7 +236,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"later this year\". Extraction confidence: medium.",
+  "target_date": "2003",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). No availability field. Body text timing: \"later this year\".",
   "status": "open",
   "published": true
  },
@@ -251,7 +253,7 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timing: \"10 years down the road\". Extraction confidence: medium.",
+  "note": "No availability stated: the entry cannot be graded on timing. No availability field. Body text timings: \"10 years down the road\"; \"clinical trials are two years away\". Extraction confidence: medium.",
   "status": "open",
   "published": true
  },
@@ -1218,8 +1220,8 @@
  {
   "id": "mit-tr-10-breakthrough-2009-007",
   "source_edition_id": "mit-tr-10-breakthrough-2009",
-  "quote": "Adam Cheyer is leading the design of powerful software that acts as a personal aide.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2009: Intelligent Software Assistant.",
+  "quote": "The initial version, to be released this year, will be aimed at mobile users and will perform only specific types of functions, such as helping make reservations at restaurants, check flight status, or plan weekend activities.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2009: Intelligent Software Assistant, expected by 2009.",
   "statement_generated": true,
   "position": "list position 7",
   "subject_ids": [
@@ -1227,7 +1229,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Body text timing: \"in five years\". Extraction confidence: medium.",
+  "target_date": "2009",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Body text timing: \"in five years\".",
   "status": "open",
   "published": true
  },
@@ -1346,8 +1349,8 @@
  {
   "id": "mit-tr-10-breakthrough-2010-005",
   "source_edition_id": "mit-tr-10-breakthrough-2010",
-  "quote": "Nanoparticles boost solar power's prospects.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2010: Light-Trapping Photovoltaics.",
+  "quote": "The company’s plasmonic photovoltaics are expected to be ready for production within four years.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2010: Light-Trapping Photovoltaics, expected by 2014.",
   "statement_generated": true,
   "position": "list position 5",
   "subject_ids": [
@@ -1355,7 +1358,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Body text timing: \"within four years\". Extraction confidence: medium.",
+  "target_date": "2014",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Body text timing: \"within four years\".",
   "status": "open",
   "published": true
  },
@@ -1426,8 +1430,8 @@
  {
   "id": "mit-tr-10-breakthrough-2010-010",
   "source_edition_id": "mit-tr-10-breakthrough-2010",
-  "quote": "A new language will improve online applications.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2010: Cloud Programming.",
+  "quote": "Hellerstein’s group is getting Bloom ready for a release in late 2010.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2010: Cloud Programming, expected by 2010.",
   "statement_generated": true,
   "position": "list position 10",
   "subject_ids": [
@@ -1435,7 +1439,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Body text timing: \"late 2010\". Extraction confidence: medium.",
+  "target_date": "2010",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Body text timing: \"late 2010\".",
   "status": "open",
   "published": true
  },
@@ -1714,8 +1719,8 @@
  {
   "id": "mit-tr-10-breakthrough-2012-008",
   "source_edition_id": "mit-tr-10-breakthrough-2012",
-  "quote": "Simple and direct analysis of DNA will make genetic testing routine in more situations.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2012: Nanopore Sequencing.",
+  "quote": "Oxford Nanopore’s new product line (which will begin shipping later this year) will include a miniaturized portable device, roughly the size of two decks of cards, that can plug directly into a computer’s USB port and is capable of sequencing small volumes of DNA.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2012: Nanopore Sequencing, expected by 2012.",
   "statement_generated": true,
   "position": "list position 8",
   "subject_ids": [
@@ -1723,7 +1728,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Body text: \"will begin shipping later this year\". Extraction confidence: medium.",
+  "target_date": "2012",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Body text: \"will begin shipping later this year\".",
   "status": "open",
   "published": true
  },
@@ -1842,8 +1848,8 @@
  {
   "id": "mit-tr-10-breakthrough-2013-006",
   "source_edition_id": "mit-tr-10-breakthrough-2013",
-  "quote": "GE, the world's largest manufacturer, is on the verge of using 3-D printing to make jet parts.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2013: Additive Manufacturing.",
+  "quote": "CFM International, GE’s joint venture with France’s Snecma, will use the 3-D-printed nozzles in its LEAP jet engine, due to go into planes in late 2015 or early 2016 (CFM says it already has commitments of $22 billion).",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2013: Additive Manufacturing, expected by 2016.",
   "statement_generated": true,
   "position": "list position 6",
   "subject_ids": [
@@ -1851,7 +1857,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Organizations in article: GE Aviation, CFM International. Body text: nozzles \"due to go into planes in late 2015 or early 2016\". Extraction confidence: medium.",
+  "target_date": "2016",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Organizations in article: GE Aviation, CFM International. Body text: nozzles \"due to go into planes in late 2015 or early 2016\".",
   "status": "open",
   "published": true
  },
@@ -2034,8 +2041,8 @@
  {
   "id": "mit-tr-10-breakthrough-2014-008",
   "source_edition_id": "mit-tr-10-breakthrough-2014",
-  "quote": "Thirty years after virtual-reality goggles and immersive virtual worlds made their debut, the technology finally seems poised for widespread use.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2014: Oculus Rift.",
+  "quote": "The retail version, which is expected to launch later this year or early next, will offer resolution higher than 1,920 by 1,080 pixels per eye.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2014: Oculus Rift, expected by 2015.",
   "statement_generated": true,
   "position": "list position 8",
   "subject_ids": [
@@ -2043,7 +2050,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Breakthrough field: \"High-quality virtual-reality hardware that is cheap enough for the consumer market.\" Extraction confidence: medium.",
+  "target_date": "2015",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Breakthrough field: \"High-quality virtual-reality hardware that is cheap enough for the consumer market.\"",
   "status": "open",
   "published": true
  },
@@ -2114,8 +2122,8 @@
  {
   "id": "mit-tr-10-breakthrough-2015-003",
   "source_edition_id": "mit-tr-10-breakthrough-2015",
-  "quote": "A simple wireless technology promises to make driving much safer.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2015: Car-to-Car Communication.",
+  "quote": "The technology that warned of the impending collision will start appearing in cars in just a couple of years.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2015: Car-to-Car Communication, expected by 2017.",
   "statement_generated": true,
   "position": "list position 3",
   "subject_ids": [
@@ -2123,7 +2131,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Body text: GM committed to the technology in a 2017-model Cadillac. Extraction confidence: medium.",
+  "target_date": "2017",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70). Body text: GM committed to the technology in a 2017-model Cadillac.",
   "status": "open",
   "published": true
  },
@@ -2226,8 +2235,8 @@
  {
   "id": "mit-tr-10-breakthrough-2015-010",
   "source_edition_id": "mit-tr-10-breakthrough-2015",
-  "quote": "A global network of millions of genomes could be medicine's next great advance.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2015: Internet of DNA.",
+  "quote": "This year, his physicians will begin sending his genetic information across the Internet to see if there’s anyone, anywhere, in the world like him.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2015: Internet of DNA, expected by 2015.",
   "statement_generated": true,
   "position": "list position 10",
   "subject_ids": [
@@ -2235,7 +2244,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Extraction confidence: medium.",
+  "target_date": "2015",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70).",
   "status": "open",
   "published": true
  },
@@ -2338,8 +2348,8 @@
  {
   "id": "mit-tr-10-breakthrough-2016-007",
   "source_edition_id": "mit-tr-10-breakthrough-2016",
-  "quote": "A $750 million solar facility in Buffalo will produce a gigawatt of high-efficiency solar panels per year and make the technology far more attractive to homeowners.",
-  "statement": "MIT Technology Review 10 Breakthrough Technologies 2016: SolarCity's Gigafactory.",
+  "quote": "Top image: The massive solar manufacturing facility, shown above in late December, is scheduled to begin full-scale production sometime next year.",
+  "statement": "MIT Technology Review 10 Breakthrough Technologies 2016: SolarCity's Gigafactory, expected by 2017.",
   "statement_generated": true,
   "position": "list position 7",
   "subject_ids": [
@@ -2347,7 +2357,8 @@
   ],
   "claim_type": "forecast",
   "direction": "arrive",
-  "note": "No availability stated: the entry cannot be graded on timing. Extraction confidence: medium.",
+  "target_date": "2017",
+  "note": "No Availability line. Graded on the quoted sentence of the article (D70).",
   "status": "open",
   "published": true
  },

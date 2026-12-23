@@ -41,6 +41,8 @@ export function mitBreakthrough(): Bundle {
       const label = String(e.label);
       const horizon = str(e.horizon);
       const band = horizon === undefined ? undefined : horizon.replace(/^(\d+)-(\d+)/, "$1 to $2");
+      // A dated sentence of the article in the magazine's own voice (D70): the quote is that sentence.
+      const placed = str(e.availability) ? undefined : year(e.placed_year);
       b.drafts.push({
         key: label,
         index: i + 1,
@@ -49,14 +51,19 @@ export function mitBreakthrough(): Bundle {
         quantityIds: [],
         claim: clean({
           quote: str(e.quote) ?? label,
-          statement: `MIT Technology Review 10 Breakthrough Technologies ${ed}: ${label}${band ? `, availability ${band}` : ""}.`,
+          statement: `MIT Technology Review 10 Breakthrough Technologies ${ed}: ${label}${band ? `, availability ${band}` : placed ? `, expected by ${placed}` : ""}.`,
           statement_generated: true,
           position: `list position ${e.rank}`,
           claim_type: "forecast" as const,
+          target_date: placed,
           horizon_band: band,
           direction: "arrive" as const,
           note: joinNotes(
-            str(e.availability) ? `Availability as printed: "${e.availability}".` : "No availability stated: the entry cannot be graded on timing.",
+            str(e.availability)
+              ? `Availability as printed: "${e.availability}".`
+              : placed
+                ? "No Availability line. Graded on the quoted sentence of the article (D70)."
+                : "No availability stated: the entry cannot be graded on timing.",
             str(e.note),
             conf(e),
           ),

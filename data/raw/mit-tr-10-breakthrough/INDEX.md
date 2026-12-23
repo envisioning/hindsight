@@ -14,6 +14,12 @@ Facts only: label, availability as stated, key players (organizations only), a s
 
 `rank` (list order on the page, not a ranking), `label`, `availability` (verbatim, null if the edition has no availability statement), `horizon` (parsed band, only where clear), `key_players` (organizations only), `quote`, `source_url`, `confidence`, `note`.
 
+## Body-text pass, 2001 to 2016 (2026-12-23, D70)
+
+- The raw HTML of all 150 articles was read. 410 sentences carry a timing word. Two coders, blind to each other, chose the dated statements in the magazine's own voice: they agreed on 10, and each had one more. 11 entries are graded; 82 more have a timing that fails a test, most often because it is credited to a researcher or a company. All of it is in `body-timings-d70.json`.
+- In a graded entry, `quote` is the graded sentence, `placed_year` its year, and `tagline_quote` the line captured first.
+- Two notes in 2003 held timings from a neighbouring article on the same page (Wireless Sensor Networks, Injectable Tissue Engineering). Corrected in the notes.
+
 ## Open problems (not read, and why)
 
 - **2021, 2023-2026 availability pass (2026-10-02, #6).** Every editors' article page read from raw HTML with curl (no WebFetch), parsed by `scripts/mit-tr-10-breakthrough/when-who.mjs`: 49 entries filled, availability and key players verbatim (`availability_confidence: high`). Entry `confidence` stays as it was, since it covers the quote. 2021 `source_url` now points to each article; its quote is still from the list page. Reader-voted 11th entries (Hydrogen planes 2023, Thermal batteries 2024, Brain-computer interfaces 2025) have no WHEN line and stay without availability.

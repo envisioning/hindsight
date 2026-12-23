@@ -1,0 +1,244 @@
+{
+ "rule": "D16",
+ "grader": "B",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-10-breakthrough-2003-004",
+   "verdict": "miss",
+   "reading": "Within 5 to 10 years (by 2013) brake-by-wire with electromechanical actuators and wires replaces hydraulic cylinders and brake fluid lines in cars, with software between pedal and braking.",
+   "mainstream_test": "D16: at least 50% of new cars for hit, 5% for partial, window to 2018.",
+   "reason": "Dry electromechanical brakes had no production car as of 2020, so both replacement parts miss through 2018. The software clause is left out as credit: software already intervened between pedal and braking (anti-lock control) in 2003 and the clause otherwise describes the failed brake-by-wire system (D66). Electro-hydraulic and stability-control systems keep the fluid.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brake-by-wire",
+     "title": "Brake-by-wire",
+     "date": "accessed 2026-12-23",
+     "shows": "Electro-mechanical brakes without fluid had not been introduced in production vehicles as of 2020; electro-hydraulic brakes only small-scale."
+    },
+    {
+     "url": "https://www.thedrive.com/news/the-first-modern-car-without-hydraulic-brakes-is-headed-to-production",
+     "title": "The First Modern Car Without Hydraulic Brakes Is Headed to Production",
+     "date": "2026-05-05",
+     "shows": "A fluid-free system was only then entering series production."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2003-005",
+   "verdict": "partial",
+   "reading": "The TeraGrid is completed later in 2003 as a distributed supercomputer of about 21 teraflops.",
+   "mainstream_test": "D30 event: completion within 2003; in full in 2004 is partial.",
+   "reason": "The first phase (4.5 teraflops) was switched on in January 2004. Construction finished and full production began in October 2004, at over 40 teraflops.",
+   "evidence": [
+    {
+     "url": "https://www.washingtontechnology.com/2004/02/return-of-the-supercomputers/347098/",
+     "title": "Return of the supercomputers",
+     "date": "2004-02",
+     "shows": "Phase one, 4.5 teraflops, switched on late January 2004; more than 20 expected after phase two."
+    },
+    {
+     "url": "https://www.caltech.edu/about/news/world-network-speed-record-shattered-third-consecutive-year-1082",
+     "title": "World Network Speed Record Shattered for Third Consecutive Year",
+     "date": "2004",
+     "shows": "TeraGrid entered full production in October 2004 with over 40 teraflops."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/TeraGrid",
+     "title": "TeraGrid",
+     "date": "accessed 2026-12-23",
+     "shows": "Construction completed October 2004."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2009-007",
+   "verdict": "partial",
+   "reading": "An initial Siri version for mobile users, doing specific tasks, is released in 2009.",
+   "mainstream_test": "D30 event: release within 2009; release in 2010 is partial.",
+   "reason": "The Siri iPhone app reached the App Store on 2010-02-04/05 with restaurant, event and travel tasks: in full, in the year after.",
+   "evidence": [
+    {
+     "url": "https://technologizer.com/2010/02/05/siri/",
+     "title": "Siri, a Promising Virtual Personal Assistant for the iPhone 3GS",
+     "date": "2010-02-05",
+     "shows": "Siri now available in the App Store, task-oriented."
+    },
+    {
+     "url": "https://opusresearch.net/2010/02/04/siri-debuts-on-iphone-speech-based-virtual-personal-assistant/",
+     "title": "Siri Debuts on iPhone",
+     "date": "2010-02-04",
+     "shows": "App Store begins distributing Siri that day."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-005",
+   "verdict": "miss",
+   "reading": "Suntech's plasmonic thin-film silicon cells are ready for production by 2014.",
+   "mainstream_test": "D30 event: production-ready by end of 2014, or in 2015 for partial.",
+   "reason": "In 2012 the Suntech-Swinburne work was still research with commercial cells expected by 2017. Suntech's main unit went insolvent in 2013. No production-ready plasmonic product was found.",
+   "evidence": [
+    {
+     "url": "https://www.theregister.com/offbeat/2012/02/16/lumpy-nanoparticles-improve-thin-film-solar-cells/607638",
+     "title": "Lumpy nanoparticles improve thin film solar cells",
+     "date": "2012-02-16",
+     "shows": "Still a research result; Suntech expected commercial availability by 2017."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Suntech_Power",
+     "title": "Suntech Power",
+     "date": "accessed 2026-12-23",
+     "shows": "Default and insolvency in 2013."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-010",
+   "verdict": "partial",
+   "reading": "Hellerstein's group releases Bloom in late 2010.",
+   "mainstream_test": "D30 event: public release within 2010; 2011 is partial.",
+   "reason": "The code repository had commits in December 2010, but the first published gem found is bud 0.0.2 of 2011-04-06 and the project announced an alpha release in 2011. No 2010 release was found.",
+   "evidence": [
+    {
+     "url": "https://rubygems.org/api/v1/versions/bud.json",
+     "title": "bud gem versions",
+     "date": "2011-04-06",
+     "shows": "Earliest listed version 0.0.2, April 2011."
+    },
+    {
+     "url": "http://web.archive.org/web/20111102053448/http://boom.cs.berkeley.edu/",
+     "title": "BOOM project home",
+     "date": "2011-11-02",
+     "shows": "Bloom available in an alpha release as the Bud DSL."
+    },
+    {
+     "url": "https://api.github.com/repos/bloom-lang/bud/commits?until=2011-01-01T00:00:00Z&per_page=2",
+     "title": "bud commits before 2011",
+     "date": "2010-12",
+     "shows": "Development commits in December 2010, not a release."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2012-008",
+   "verdict": "miss",
+   "reading": "Oxford Nanopore's new products, including the USB portable sequencer, start shipping later in 2012.",
+   "mainstream_test": "D30 event: shipping in 2012, or in 2013 for partial.",
+   "reason": "Nothing shipped in 2012 or 2013. MinION early access began spring 2014; commercial sale May 2015.",
+   "evidence": [
+    {
+     "url": "https://nanoporetech.com/about/continuous-development-and-improvement",
+     "title": "Continuous development and improvement",
+     "date": "accessed 2026-12-23",
+     "shows": "MinION early access spring 2014, commercial May 2015."
+    },
+    {
+     "url": "https://nanoporetech.com/about/history",
+     "title": "Company history",
+     "date": "accessed 2026-12-23",
+     "shows": "Data presented February 2012; access programme spring 2014."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2013-006",
+   "verdict": "hit",
+   "reading": "CFM's LEAP engine with 3-D-printed fuel nozzles goes into aircraft in late 2015 or early 2016.",
+   "mainstream_test": "D30 event; range placed at its upper bound (D70), so service in 2016.",
+   "reason": "LEAP-1A engines with the printed nozzle flew passengers from 2016-08-02 after certification; production engines were in aircraft within the placed year 2016. August is later than 'early 2016'.",
+   "evidence": [
+    {
+     "url": "https://www.geaerospace.com/news/press-releases/joint-ventures/pegasus-airlines-enjoys-smooth-entry-service-leap-1a",
+     "title": "Pegasus Airlines Enjoys Smooth Entry Into Service With LEAP-1A",
+     "date": "2016-09-27",
+     "shows": "First LEAP-1A airline service on 2016-08-02."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/CFM_International_LEAP",
+     "title": "CFM International LEAP",
+     "date": "accessed 2026-12-23",
+     "shows": "LEAP carries FAA-certified 3D-printed components."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2014-008",
+   "verdict": "partial",
+   "reading": "The retail Oculus Rift launches in 2014 or early 2015 (placed 2015).",
+   "mainstream_test": "D30 event: launch by end of 2015; 2016 is partial. The resolution detail is not timed; if graded it misses and the verdict stays partial.",
+   "reason": "Consumer Rift shipped 2016-03-28, the year after. Its panels were 1080x1200 per eye, below the stated resolution.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Oculus_Rift_CV1",
+     "title": "Oculus Rift CV1",
+     "date": "accessed 2026-12-23",
+     "shows": "Released 2016-03-28; 1080x1200 per eye."
+    },
+    {
+     "url": "https://www.engadget.com/2016-03-24-oculus-rift-ships.html",
+     "title": "Oculus starts shipping the finished Rift headset",
+     "date": "2016-03-24",
+     "shows": "First retail units arriving 2016-03-28."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-003",
+   "verdict": "hit",
+   "reading": "Vehicle-to-vehicle communication starts appearing in cars by about 2017.",
+   "mainstream_test": "D30 event: at least one production car with V2V by end of 2017.",
+   "reason": "Toyota offered ITS Connect (V2V) on models in Japan from late 2015, and Cadillac made V2V standard on the 2017 CTS in March 2017.",
+   "evidence": [
+    {
+     "url": "https://global.toyota/en/detail/9676551",
+     "title": "Toyota Bringing Advanced ITS Technology to Mass-market Models",
+     "date": "2015-09-30",
+     "shows": "V2V package on three models in Japan by end of 2015."
+    },
+    {
+     "url": "https://www.automotiveworld.com/news/v2v-safety-technology-now-standard-cadillac-cts-sedans/",
+     "title": "V2V safety technology now standard on Cadillac CTS sedans",
+     "date": "2017-03-09",
+     "shows": "V2V standard on 2017 CTS in US and Canada."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-010",
+   "verdict": "ungradable",
+   "reading": "In 2015 the patient's physicians begin sending this patient's genetic information over the matchmaking network to look for a similar case.",
+   "mainstream_test": "D30 event: a public record that this patient's data was submitted in 2015.",
+   "reason": "Looked for a follow-up on the patient, CHEO or Care4Rare reports of the case, and Matchmaker Exchange publications. None identifies this patient's submission. The network itself was live in 2015 with CHEO researchers among its authors; that is a proxy (D22). A grader who accepts the network as the test would record hit.",
+   "evidence": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4610002/",
+     "title": "The Matchmaker Exchange: A Platform for Rare Disease Gene Discovery",
+     "date": "2015-10",
+     "shows": "Federated platform launched; PhenomeCentral, GeneMatcher and DECIPHER return queries. No patient-level record for this case."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2016-007",
+   "verdict": "partial",
+   "reading": "SolarCity's Buffalo plant begins full-scale production during 2017.",
+   "mainstream_test": "D30 event: full-scale production (about 1 GW a year, 10,000 panels a day) in 2017; production in part within 2017 is partial.",
+   "reason": "Production began at the end of August 2017 at small scale, assembling modules from imported cells. Full scale was not reached in 2017 or 2018 (about 1,900 panels a day by mid-2018).",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gigafactory_New_York",
+     "title": "Gigafactory New York",
+     "date": "accessed 2026-12-23",
+     "shows": "Production started August 2017; cells from February 2018; about 1,900 panels a day in mid-2018."
+    },
+    {
+     "url": "https://www.technologyreview.com/2019/05/15/135368/teslas-trumpeted-solar-shingles-are-a-flop/",
+     "title": "Tesla's trumpeted solar shingles are a flop",
+     "date": "2019-05-15",
+     "shows": "Factory still ran far below plan."
+    }
+   ]
+  }
+ ]
+}
