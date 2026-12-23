@@ -34,6 +34,9 @@ const Call = z
 type Call = z.infer<typeof Call>;
 const CallFile = z.object({ batch: z.string(), role: z.enum(["A", "B", "adjudicator"]), calls: z.array(Call) });
 
+/** A reader's search results showed text of our own claim pages for these rows, so they always go to the adjudicator. */
+const NOT_BLIND = new Set(["hz-2014-046", "health-2012-035", "hz-2014-074", "edu-2012-024"]);
+
 const hash = (s: string) => createHash("sha256").update(`${SEED}:${s}`).digest("hex");
 const bySeed = (salt: string) => (a: { id: string }, b: { id: string }) => (hash(salt + a.id) < hash(salt + b.id) ? -1 : 1);
 const round = (x: number) => Math.round(x * 1000) / 1000;
@@ -89,11 +92,13 @@ function readers() {
   const A = index([...load("reader-A-b1"), ...load("reader-A-b2")], sample, "reader A");
   const B = index([...load("reader-B-b1"), ...load("reader-B-b2")], sample, "reader B");
   const rows = sample.map((r) => ({ r, a: A.get(r.id)!, b: B.get(r.id)! }));
-  const contested = rows.filter(({ a, b }) => a.state !== b.state || a.kind !== b.kind);
-  const agreed = rows.filter(({ a, b }) => a.state === b.state && a.kind === b.kind);
+  const same = ({ r, a, b }: (typeof rows)[number]) => a.state === b.state && a.kind === b.kind && !NOT_BLIND.has(r.id);
+  const contested = rows.filter((x) => !same(x));
+  const agreed = rows.filter(same);
   const check = agreed.sort((x, y) => bySeed("check:")(x.r, y.r)).slice(0, 20);
-  const group = kappa(rows.map(({ a, b }) => [GROUP[a.state], GROUP[b.state]]));
-  const agreement = { rule: "D77", gate: "kappa on group >= 0.6", passes: group.kappa >= 0.6, group, state: kappa(rows.map(({ a, b }) => [a.state, b.state])), kind: kappa(rows.map(({ a, b }) => [a.kind, b.kind])), contested: contested.length, agreed: agreed.length };
+  const blindRows = rows.filter(({ r }) => !NOT_BLIND.has(r.id));
+  const group = kappa(blindRows.map(({ a, b }) => [GROUP[a.state], GROUP[b.state]]));
+  const agreement = { rule: "D77", gate: "kappa on group >= 0.6", passes: group.kappa >= 0.6, group, state: kappa(blindRows.map(({ a, b }) => [a.state, b.state])), kind: kappa(blindRows.map(({ a, b }) => [a.kind, b.kind])), contested: contested.length, agreed: agreed.length, not_blind: [...NOT_BLIND] };
   return { A, contested, check, agreement };
 }
 

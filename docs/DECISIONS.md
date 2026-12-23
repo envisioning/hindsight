@@ -1235,6 +1235,8 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 
 **Process.** Two readers work blind, without the verdict, the target year or each other's calls. Twenty of our hits, drawn by a fixed seed, are mixed in as a control. They are not marked, and they are not counted in any share. One adjudicator settles every disagreement and also checks 20 agreed calls, drawn by seed; a correction replaces the call. Prompts: `docs/grading/state-reader.md` and `docs/grading/state-adjudicator.md`. The script is `src/measure/own-shortfalls.ts`.
 
+*Added after the readers finished, 2026-12-23, before their calls were compared.* Search results showed two readers text from our own claim pages for four rows (`hz-2014-046`, `health-2012-035`, `hz-2014-074`, `edu-2012-024`). Those rows leave the kappa and always go to the adjudicator.
+
 **Gate.** The result is published only if kappa on the four groups (early, niche, lab, overtaken; `unknown` is a fifth) is at least 0.6 and the final state of at least 16 of the 20 control hits is `arrived`. Shares carry Wilson 95% intervals (D11).
 
 **Why.** A technology that came late and one that lost to something else are both misses. A reader who plans with forecasts needs to know which.
