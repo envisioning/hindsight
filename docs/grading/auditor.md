@@ -23,3 +23,7 @@ Write <output path> after every 5 claims. Format, exactly:
 {"rule":"D11","auditor":"agent (D20)","seed":"<seed>","sample":[...],"records":{"<id>":{"decision":"confirm|correct|contest","corrected_verdict"?:"hit|partial|miss|unfalsifiable","note":"<one or two sentences with the source>","at":"<ISO time>"}}}
 
 Reply with the counts per decision, the error rate ((correct + contest) / 50), and each correction with one line of reason, in short technical English.
+
+## Full audit (D75)
+
+The packet holds every verdict in the source's rate that the D11 sample did not cover, agreed or adjudicated. The steps are the same. A note that starts `Reading:` binds: grade that reading. Write `data/raw/<source>/audit-d11-full.json`: `{"rule":"D75","auditor":"agent (D20)","records":{...}}`, each record with `source_opened`, the page that settles it or null. Then run `node scripts/final-d20.mjs <source>`.

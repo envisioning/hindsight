@@ -19,12 +19,12 @@
    0.642
   ],
   "audit_adjusted95": [
-   0.447,
-   0.742
+   0.459,
+   0.73
   ]
  },
  "hit_or_partial_rate": 0.7767,
- "adjudicated": 86,
+ "adjudicated": 2,
  "audit": {
   "sample": 50,
   "audited": 50,
@@ -35,7 +35,8 @@
    1,
    2
   ],
-  "error_rate": 0.1
+  "error_rate": 0.1,
+  "unaudited_share": 0.883
  },
  "verdicts": [
   {
@@ -66,10 +67,11 @@
   {
    "id": "gartner-hype-cycle-1999-007",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2007, 3 to 5 years after the placed year 2004. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect."
+   "reason": "Mainstream in 2007, 3 to 5 years after the placed year 2004. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-1999-008",
@@ -79,10 +81,11 @@
   {
    "id": "gartner-hype-cycle-1999-009",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2002, placed year 2001: within 2 years after, or earlier. Builder A was closer. Jupiter Research (reported by InfoWorld, January 2004) found 80% of companies surveyed had already deployed portals or planned to deploy them soon; Forrester 2006 found 46% of large companies using an employee portal. Packaged portal products date from 1998. The 20% crossing among large and medium organisations is therefore no later than 2006 and most likely by 2002-2003, given the deployed-or-planned share at the end of 2003. An Answerthink survey (October 2002) reported in pass 1 as more than 50% of companies with portals could not be opened. 2002 is kept as an estimate inside the bound; the placed year 2001 needs mainstream by 2003 for a hit, so the verdict rests on that estimate with medium-low certainty. Builder B's 2004 interpolated from the 2006 figure without an earlier data point. year_5pct 1999 is a bound (packaged products from 1998)."
+   "reason": "Mainstream in 2002, placed year 2001: within 2 years after, or earlier. Builder A was closer. Jupiter Research (reported by InfoWorld, January 2004) found 80% of companies surveyed had already deployed portals or planned to deploy them soon; Forrester 2006 found 46% of large companies using an employee portal. Packaged portal products date from 1998. The 20% crossing among large and medium organisations is therefore no later than 2006 and most likely by 2002-2003, given the deployed-or-planned share at the end of 2003. An Answerthink survey (October 2002) reported in pass 1 as more than 50% of companies with portals could not be opened. 2002 is kept as an estimate inside the bound; the placed year 2001 needs mainstream by 2003 for a hit, so the verdict rests on that estimate with medium-low certainty. Builder B's 2004 interpolated from the 2006 figure without an earlier data point. year_5pct 1999 is a bound (packaged products from 1998).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-1999-010",
@@ -102,10 +105,11 @@
   {
    "id": "gartner-hype-cycle-1999-013",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2004: within 2 years after, or earlier. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004)."
+   "reason": "Mainstream in 2006, placed year 2004: within 2 years after, or earlier. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-1999-014",
@@ -137,10 +141,11 @@
   {
    "id": "gartner-hype-cycle-1999-019",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2004, placed year 2004: within 2 years after, or earlier. Closer to A. year_mainstream 2004 is an upper bound (no later than 2004), which is all the 1999 claim (placed 2004, hit if mainstream by 2006) needs. GAO-04-548 (May 2004) found 52 of 128 surveyed US federal agencies using or planning data mining, with 199 efforts of which 131 were operational: well above 20% of a large-organisation population by 2004, and the commercial heavy users (credit scoring, telecom churn, retail basket analysis) were earlier than government. B's 2014 used the wrong denominator and object: TDWI/Eurostat measure predictive analytics or big-data analysis across all companies of all sizes, a later and broader technology, not data mining among organisations with large customer databases. A's evidence (Wikipedia) carries no share figure, so the year rests on the GAO count. Low-to-moderate certainty."
+   "reason": "Mainstream in 2004, placed year 2004: within 2 years after, or earlier. Closer to A. year_mainstream 2004 is an upper bound (no later than 2004), which is all the 1999 claim (placed 2004, hit if mainstream by 2006) needs. GAO-04-548 (May 2004) found 52 of 128 surveyed US federal agencies using or planning data mining, with 199 efforts of which 131 were operational: well above 20% of a large-organisation population by 2004, and the commercial heavy users (credit scoring, telecom churn, retail basket analysis) were earlier than government. B's 2014 used the wrong denominator and object: TDWI/Eurostat measure predictive analytics or big-data analysis across all companies of all sizes, a later and broader technology, not data mining among organisations with large customer databases. A's evidence (Wikipedia) carries no share figure, so the year rests on the GAO count. Low-to-moderate certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-1999-020",
@@ -155,10 +160,11 @@
   {
    "id": "gartner-hype-cycle-2000-002",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Mainstream in 2015, 3 to 5 years after the placed year 2010. Revised in pass 2; follows the DMG data. Reading and test as pass 1 (contact-centre speech analytics). DMG Consulting counted 25 commercial implementations in 2004 and 1,764 at end-2008, forecast 40-45% growth a year for 2009-2011 and at least 25-30% of all contact-centre seats within five to seven years (2014-2016). DMG's 2015-2016 report counts 2,889,031 speech-analytics seats in May 2014 and 3,507,795 in March 2015. Against a world base of roughly 12-17 million contact-centre seats, that is about 17-24% in 2014 and 20-29% in 2015, so the 20% crossing is set at 2015 (bounded 2014-2016). Back-casting the seat count at 30-40% growth puts 5% of seats at about 2010, so year_5pct 2010 stays. Pass 1's 2012 rested on a ContactBabel figure (24% of contact-centre organisations in 2012) that could not be found on any opened page. The builders' 2019 has no data point. For the 2000 claim (placed 2010) both 2012 and 2015 are within reach of the rule only as: 5% by the placed year (partial) or mainstream 5 years after (partial); a hit would need 20% by 2012, which the opened sources do not show."
+   "reason": "Mainstream in 2015, 3 to 5 years after the placed year 2010. Revised in pass 2; follows the DMG data. Reading and test as pass 1 (contact-centre speech analytics). DMG Consulting counted 25 commercial implementations in 2004 and 1,764 at end-2008, forecast 40-45% growth a year for 2009-2011 and at least 25-30% of all contact-centre seats within five to seven years (2014-2016). DMG's 2015-2016 report counts 2,889,031 speech-analytics seats in May 2014 and 3,507,795 in March 2015. Against a world base of roughly 12-17 million contact-centre seats, that is about 17-24% in 2014 and 20-29% in 2015, so the 20% crossing is set at 2015 (bounded 2014-2016). Back-casting the seat count at 30-40% growth puts 5% of seats at about 2010, so year_5pct 2010 stays. Pass 1's 2012 rested on a ContactBabel figure (24% of contact-centre organisations in 2012) that could not be found on any opened page. The builders' 2019 has no data point. For the 2000 claim (placed 2010) both 2012 and 2015 are within reach of the rule only as: 5% by the placed year (partial) or mainstream 5 years after (partial); a hit would need 20% by 2012, which the opened sources do not show.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2000-003",
@@ -188,10 +194,11 @@
   {
    "id": "gartner-hype-cycle-2000-008",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Reached 5% only in 2005; not mainstream by 2007 (placed year 2002 plus 5). Neither builder. Pass 1 dated mainstream to 2009 from Forrester's software survey (Q4 2009, published 2010: 25% of North American companies using SaaS); that page is now dead (404) and the figure could not be re-confirmed. The opened Eurostat release bounds it: in 2014, 19% of all EU enterprises with 10+ staff bought cloud services (mostly SaaS: e-mail, files, office software), and large enterprises (250+) were at about 35% (56% in 2018 after a 21-point rise since 2014). So 20% of organisations in a major market is reached no later than 2014 for large firms; 2009 lies inside that bound and is kept. B's 2016 used the all-enterprise EU average including 10-49 staff firms. year_5pct 2005 is an estimate (no measured series before 2007); the 2000 claim (P=2002) is a miss under any year_5pct after 2002, which no source supports. Verdicts: 2000 claim miss, 2001 claim partial. Low-to-moderate certainty: a mainstream year of 2012 or later together with a 5% year after 2006 would turn the 2001 claim into a miss."
+   "reason": "Reached 5% only in 2005; not mainstream by 2007 (placed year 2002 plus 5). Neither builder. Pass 1 dated mainstream to 2009 from Forrester's software survey (Q4 2009, published 2010: 25% of North American companies using SaaS); that page is now dead (404) and the figure could not be re-confirmed. The opened Eurostat release bounds it: in 2014, 19% of all EU enterprises with 10+ staff bought cloud services (mostly SaaS: e-mail, files, office software), and large enterprises (250+) were at about 35% (56% in 2018 after a 21-point rise since 2014). So 20% of organisations in a major market is reached no later than 2014 for large firms; 2009 lies inside that bound and is kept. B's 2016 used the all-enterprise EU average including 10-49 staff firms. year_5pct 2005 is an estimate (no measured series before 2007); the 2000 claim (P=2002) is a miss under any year_5pct after 2002, which no source supports. Verdicts: 2000 claim miss, 2001 claim partial. Low-to-moderate certainty: a mainstream year of 2012 or later together with a 5% year after 2006 would turn the 2001 claim into a miss.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2000-009",
@@ -201,10 +208,11 @@
   {
    "id": "gartner-hype-cycle-2000-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2007, placed year 2005: within 2 years after, or earlier. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect."
+   "reason": "Mainstream in 2007, placed year 2005: within 2 years after, or earlier. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2000-011",
@@ -224,18 +232,20 @@
   {
    "id": "gartner-hype-cycle-2000-014",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Never reached 5%; not mainstream by 2015 (placed year 2010 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument."
+   "reason": "Never reached 5%; not mainstream by 2015 (placed year 2010 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2000-015",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Mainstream in 2006, 3 to 5 years after the placed year 2002. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004)."
+   "reason": "Mainstream in 2006, 3 to 5 years after the placed year 2002. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2000-016",
@@ -275,10 +285,11 @@
   {
    "id": "gartner-hype-cycle-2001-003",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Mainstream in 2013, placed year 2011: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014."
+   "reason": "Mainstream in 2013, placed year 2011: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2001-004",
@@ -288,10 +299,11 @@
   {
    "id": "gartner-hype-cycle-2001-005",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2006. Builder B. A applied the 50%-of-new-units device-feature test globally (crossed 2013), but a PDA phone is a device class bought by users, so D16's 20%-of-target-users test fits; Pew measured 35% of US adults owning a smartphone in 2011, so 2011 is an upper bound (comScore-type subscriber data suggest 2010). Smartphones were above 5% of global phone sales by 2006 (estimate; builder B's figure of about 10% in 2007 was not re-confirmed on an opened page). Any year_mainstream from 2010 to 2011 gives partial for both claims (placed 2006 and 2007); only a crossing by 2009 would turn the 2002 claim into a hit, and Pew's first measure (35% in 2011) with US smartphone ownership rising fast from about 2009 makes 2010-2011 the likely crossing."
+   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2006. Builder B. A applied the 50%-of-new-units device-feature test globally (crossed 2013), but a PDA phone is a device class bought by users, so D16's 20%-of-target-users test fits; Pew measured 35% of US adults owning a smartphone in 2011, so 2011 is an upper bound (comScore-type subscriber data suggest 2010). Smartphones were above 5% of global phone sales by 2006 (estimate; builder B's figure of about 10% in 2007 was not re-confirmed on an opened page). Any year_mainstream from 2010 to 2011 gives partial for both claims (placed 2006 and 2007); only a crossing by 2009 would turn the 2002 claim into a hit, and Pew's first measure (35% in 2011) with US smartphone ownership rising fast from about 2009 makes 2010-2011 the likely crossing.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2001-006",
@@ -301,10 +313,11 @@
   {
    "id": "gartner-hype-cycle-2001-007",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Mainstream in 2005, placed year 2003: within 2 years after, or earlier. Follows B. B's sources are primary analyst surveys: Nemertes 2005, 76% of medium and large companies use some IM and 58% of corporate IM users are on an enterprise-class model; Osterman, about 93% of North American organisations use IM in some form. B's ~44% of companies is a derived figure (it multiplies a share of users by a share of companies), but even a cautious reading puts enterprise-class deployments above 20% of medium and large firms by 2005. Under the broader reading (any IM used in the enterprise), the crossing is earlier still (Radicati 2004: 85% of North American companies). Both readings give a hit for the 2001 claim placed at 2003, which needs mainstream by 2005. A's 2006 is from general knowledge and cites no share. year_mainstream 2005 is an upper bound."
+   "reason": "Mainstream in 2005, placed year 2003: within 2 years after, or earlier. Follows B. B's sources are primary analyst surveys: Nemertes 2005, 76% of medium and large companies use some IM and 58% of corporate IM users are on an enterprise-class model; Osterman, about 93% of North American organisations use IM in some form. B's ~44% of companies is a derived figure (it multiplies a share of users by a share of companies), but even a cautious reading puts enterprise-class deployments above 20% of medium and large firms by 2005. Under the broader reading (any IM used in the enterprise), the crossing is earlier still (Radicati 2004: 85% of North American companies). Both readings give a hit for the 2001 claim placed at 2003, which needs mainstream by 2005. A's 2006 is from general knowledge and cites no share. year_mainstream 2005 is an upper bound.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2001-008",
@@ -334,18 +347,20 @@
   {
    "id": "gartner-hype-cycle-2001-013",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Mainstream in 2009, 3 to 5 years after the placed year 2006. Neither builder. Pass 1 dated mainstream to 2009 from Forrester's software survey (Q4 2009, published 2010: 25% of North American companies using SaaS); that page is now dead (404) and the figure could not be re-confirmed. The opened Eurostat release bounds it: in 2014, 19% of all EU enterprises with 10+ staff bought cloud services (mostly SaaS: e-mail, files, office software), and large enterprises (250+) were at about 35% (56% in 2018 after a 21-point rise since 2014). So 20% of organisations in a major market is reached no later than 2014 for large firms; 2009 lies inside that bound and is kept. B's 2016 used the all-enterprise EU average including 10-49 staff firms. year_5pct 2005 is an estimate (no measured series before 2007); the 2000 claim (P=2002) is a miss under any year_5pct after 2002, which no source supports. Verdicts: 2000 claim miss, 2001 claim partial. Low-to-moderate certainty: a mainstream year of 2012 or later together with a 5% year after 2006 would turn the 2001 claim into a miss."
+   "reason": "Mainstream in 2009, 3 to 5 years after the placed year 2006. Neither builder. Pass 1 dated mainstream to 2009 from Forrester's software survey (Q4 2009, published 2010: 25% of North American companies using SaaS); that page is now dead (404) and the figure could not be re-confirmed. The opened Eurostat release bounds it: in 2014, 19% of all EU enterprises with 10+ staff bought cloud services (mostly SaaS: e-mail, files, office software), and large enterprises (250+) were at about 35% (56% in 2018 after a 21-point rise since 2014). So 20% of organisations in a major market is reached no later than 2014 for large firms; 2009 lies inside that bound and is kept. B's 2016 used the all-enterprise EU average including 10-49 staff firms. year_5pct 2005 is an estimate (no measured series before 2007); the 2000 claim (P=2002) is a miss under any year_5pct after 2002, which no source supports. Verdicts: 2000 claim miss, 2001 claim partial. Low-to-moderate certainty: a mainstream year of 2012 or later together with a 5% year after 2006 would turn the 2001 claim into a miss.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2001-014",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2007, placed year 2006: within 2 years after, or earlier. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect."
+   "reason": "Mainstream in 2007, placed year 2006: within 2 years after, or earlier. Neither builder. A's 2006 is contradicted by Nokia's figures: 133M Bluetooth phones in 2005 against a handset market of about 780M (~17%), 220M forecast for 2006 (well under half globally). B's 2009 extrapolates global growth and ignores major-market data: NPD counted 53% of US phones sold with Bluetooth in Q4 2006 and 72% in Q4 2007. 2007 is the first full year above 50% in a major market; the US crossed on a quarterly basis at the end of 2006, so the year is bounded between late 2006 and 2007. Global (incl. low-end emerging-market phones) crossed later, but D16 asks for major markets. year_5pct 2003 only needs to be <=2004 and is not contested in effect.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2001-015",
@@ -370,10 +385,11 @@
   {
    "id": "gartner-hype-cycle-2001-019",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2004, placed year 2003: within 2 years after, or earlier. Builder A was closer. In 2003, the year Centrino launched (March 2003, with integrated Intel PRO/Wireless), In-Stat/MDR counted about 16 million Wi-Fi-enabled notebooks sold to businesses and Strategy Analytics about 8 million worldwide, against roughly 40 million notebooks shipped (20-40%). Analysts forecast integrated WLAN in 95% (In-Stat/MDR, 2005), 90% (Strategy Analytics, 2008) and 80% (Forrester, 2008) of notebooks; by 2005 the majority of Intel Mobility Group revenue came from Centrino, which includes the Wi-Fi radio. Half of new notebooks is reached in 2004 or 2005 at the latest. Builder B used a household test without early household data and set 2006 by estimate; households are not the dominant target on an enterprise-oriented chart, and the device-feature test is the one D16 names for a built-in radio. 2004 is an estimate inside the 2004-2005 bound; only placed year 2003 matters (hit if mainstream by 2005), so the verdict holds either way."
+   "reason": "Mainstream in 2004, placed year 2003: within 2 years after, or earlier. Builder A was closer. In 2003, the year Centrino launched (March 2003, with integrated Intel PRO/Wireless), In-Stat/MDR counted about 16 million Wi-Fi-enabled notebooks sold to businesses and Strategy Analytics about 8 million worldwide, against roughly 40 million notebooks shipped (20-40%). Analysts forecast integrated WLAN in 95% (In-Stat/MDR, 2005), 90% (Strategy Analytics, 2008) and 80% (Forrester, 2008) of notebooks; by 2005 the majority of Intel Mobility Group revenue came from Centrino, which includes the Wi-Fi radio. Half of new notebooks is reached in 2004 or 2005 at the latest. Builder B used a household test without early household data and set 2006 by estimate; households are not the dominant target on an enterprise-oriented chart, and the device-feature test is the one D16 names for a built-in radio. 2004 is an estimate inside the 2004-2005 bound; only placed year 2003 matters (hit if mainstream by 2005), so the verdict holds either way.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-001",
@@ -391,18 +407,20 @@
   {
    "id": "gartner-hype-cycle-2002-004",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2007. Builder B's verdict (partial), but via an earlier mainstream year, not via B's 2002 5% year. Both builders guessed 2013 without evidence. Janrain's Social Identity study by Blue Research (US consumers, reported January 2012) found that 41% of social media users chose social login to sign in to websites in 2011, up from 28% in 2010 (77% said sites should offer it). With Facebook alone at 54% of US adults in 2012 (Pew), about two-thirds of internet users, that is roughly a quarter of US internet users, so mainstream by 2011. This is a vendor-commissioned survey that measures the preferred sign-in method, so 2011 has low-medium confidence; it is within P+5 (2012) by one year. B's year_5pct 2002 counted Passport accounts used mostly on Microsoft's own services, which is not third-party sign-in: eBay and Monster cancelled their Passport agreements in 2004. year_5pct 2009 is an estimate (social login at 28% of social media users in 2010) and does not affect the verdict."
+   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2007. Builder B's verdict (partial), but via an earlier mainstream year, not via B's 2002 5% year. Both builders guessed 2013 without evidence. Janrain's Social Identity study by Blue Research (US consumers, reported January 2012) found that 41% of social media users chose social login to sign in to websites in 2011, up from 28% in 2010 (77% said sites should offer it). With Facebook alone at 54% of US adults in 2012 (Pew), about two-thirds of internet users, that is roughly a quarter of US internet users, so mainstream by 2011. This is a vendor-commissioned survey that measures the preferred sign-in method, so 2011 has low-medium confidence; it is within P+5 (2012) by one year. B's year_5pct 2002 counted Passport accounts used mostly on Microsoft's own services, which is not third-party sign-in: eBay and Monster cancelled their Passport agreements in 2004. year_5pct 2009 is an estimate (social login at 28% of social media users in 2010) and does not affect the verdict.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-005",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "At least 5% from 2001, below mainstream by the placed year 2007 (mainstream only in 2013). Closer to A. Both builders define the label as 'Ask Jeeves style', so Ask Jeeves usage counts toward the 5% floor. comScore Media Metrix put Ask Jeeves sites at about 6% of US searches through July 2004 and 6.1% in July 2005 (with its acquired engines); Ask Jeeves alone was about 2-3.5% of searches. Its share of searchers (monthly reach) was higher than its share of queries, so 5% of searchers is met no later than 2004-2005; 2001 is kept as the pass-1 value inside that bound. B's 2019 (BERT) moves the test to back-end language understanding on Google and ignores the Ask Jeeves base that B's own reading names. year_mainstream: Hummingbird 2013 (A) or BERT 2019-20 (B); both are later than 2012, so the 2002 claim (placed 2007) is a partial either way. Only the 5% year decides it, and every candidate year is before 2007."
+   "reason": "At least 5% from 2001, below mainstream by the placed year 2007 (mainstream only in 2013). Closer to A. Both builders define the label as 'Ask Jeeves style', so Ask Jeeves usage counts toward the 5% floor. comScore Media Metrix put Ask Jeeves sites at about 6% of US searches through July 2004 and 6.1% in July 2005 (with its acquired engines); Ask Jeeves alone was about 2-3.5% of searches. Its share of searchers (monthly reach) was higher than its share of queries, so 5% of searchers is met no later than 2004-2005; 2001 is kept as the pass-1 value inside that bound. B's 2019 (BERT) moves the test to back-end language understanding on Google and ignores the Ask Jeeves base that B's own reading names. year_mainstream: Hummingbird 2013 (A) or BERT 2019-20 (B); both are later than 2012, so the 2002 claim (placed 2007) is a partial either way. Only the 5% year decides it, and every candidate year is before 2007.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-006",
@@ -412,10 +430,11 @@
   {
    "id": "gartner-hype-cycle-2002-007",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2012: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year."
+   "reason": "Mainstream in 2006, placed year 2012: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-008",
@@ -430,10 +449,11 @@
   {
    "id": "gartner-hype-cycle-2002-010",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "unfalsifiable",
-   "reason": "Abandoned in 2013 without reaching mainstream within 5 years after the placed year 2012. Builder A. B's two readings are not equally faithful: consumer file sharing was already mass-market in 2002 (Kazaa), so Gartner placing 'Peer-to-peer computing' 5-10 years from the plateau only makes sense for the enterprise computing model, which is what an Emerging Technologies chart addresses. The enterprise model never showed a measured 5% share; its flagship product (Groove, Microsoft Office Groove, SharePoint Workspace 2010) was dropped from Office 2013 in favour of cloud sync. Abandoned year 2013 (A had ~2015); either gives miss for P=2012."
+   "reason": "Abandoned in 2013 without reaching mainstream within 5 years after the placed year 2012. Builder A. B's two readings are not equally faithful: consumer file sharing was already mass-market in 2002 (Kazaa), so Gartner placing 'Peer-to-peer computing' 5-10 years from the plateau only makes sense for the enterprise computing model, which is what an Emerging Technologies chart addresses. The enterprise model never showed a measured 5% share; its flagship product (Groove, Microsoft Office Groove, SharePoint Workspace 2010) was dropped from Office 2013 in favour of cloud sync. Abandoned year 2013 (A had ~2015); either gives miss for P=2012.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-011",
@@ -458,10 +478,11 @@
   {
    "id": "gartner-hype-cycle-2002-015",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2000, below mainstream by the placed year 2007 (mainstream only in 2017). Follows B. A's denominator is wrong: 'websites serving HTTPS by default' measures the web-TLS end state, not organisations deploying PKI. It led A to a 5% year of 2013, although SSL server certificates for e-commerce and large government PKIs (the DoD Common Access Card from 2001) put organisational use well above 5% by 2000-2002. The mainstream year is a late bound. Enterprise PKI with user certificates was widely judged a disappointment through the 2000s, and no survey found shows 20% of organisations running it routinely by 2009 (the hit threshold for the 2002 claim placed at 2007). The 2015-2017 HTTPS shift is the first clearly evidenced mass use. Low certainty on the upper side: if an organisation holding any SSL certificate counted as 'using PKI', the crossing would be in the 2000s and the verdict a hit. Search found no 2006-2008 survey to settle it."
+   "reason": "At least 5% from 2000, below mainstream by the placed year 2007 (mainstream only in 2017). Follows B. A's denominator is wrong: 'websites serving HTTPS by default' measures the web-TLS end state, not organisations deploying PKI. It led A to a 5% year of 2013, although SSL server certificates for e-commerce and large government PKIs (the DoD Common Access Card from 2001) put organisational use well above 5% by 2000-2002. The mainstream year is a late bound. Enterprise PKI with user certificates was widely judged a disappointment through the 2000s, and no survey found shows 20% of organisations running it routinely by 2009 (the hit threshold for the 2002 claim placed at 2007). The 2015-2017 HTTPS shift is the first clearly evidenced mass use. Low certainty on the upper side: if an organisation holding any SSL certificate counted as 'using PKI', the crossing would be in the 2000s and the verdict a hit. Search found no 2006-2008 survey to settle it.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2002-016",
@@ -526,18 +547,20 @@
   {
    "id": "gartner-hype-cycle-2003-009",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2008. Builder B was closer, narrowly. Forrester reported in July 2008 that the number of UC trials at firms had jumped more than 20% in a year but with little conversion into actual deployments, and did not expect full deployments within the next year; its Q1 2008 European data had 81% of enterprises 'at some stage' of UC implementation, which counts plans and pilots, and builder A's own 2009 Forrester figure is 22% of enterprises 'implemented or implementing', which includes projects still in progress. Production use by 20% therefore lands after 2009, most likely 2010-2011; Infonetics described VoIP services (with hosted UC growing) as mainstream in many developed countries by 2012. A took the implemented-or-implementing figure as production use one year later; that overcounts. 2011 is an estimate within 2010-2012; the 2003 claim (placed 2008) is a hit only if the crossing is 2010, so that call is close; the 2004 claim (placed 2009) is a hit at 2011."
+   "reason": "Mainstream in 2011, 3 to 5 years after the placed year 2008. Builder B was closer, narrowly. Forrester reported in July 2008 that the number of UC trials at firms had jumped more than 20% in a year but with little conversion into actual deployments, and did not expect full deployments within the next year; its Q1 2008 European data had 81% of enterprises 'at some stage' of UC implementation, which counts plans and pilots, and builder A's own 2009 Forrester figure is 22% of enterprises 'implemented or implementing', which includes projects still in progress. Production use by 20% therefore lands after 2009, most likely 2010-2011; Infonetics described VoIP services (with hosted UC growing) as mainstream in many developed countries by 2012. A took the implemented-or-implementing figure as production use one year later; that overcounts. 2011 is an estimate within 2010-2012; the 2003 claim (placed 2008) is a hit only if the crossing is 2010, so that call is close; the 2004 claim (placed 2009) is a hit at 2011.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2003-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2013, placed year 2013: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014."
+   "reason": "Mainstream in 2013, placed year 2013: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2003-011",
@@ -582,10 +605,11 @@
   {
    "id": "gartner-hype-cycle-2003-020",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Mainstream in 2008, placed year 2008: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. Both builders looked only at the US SEC phase-in (2009-2011). Japan's FSA made XBRL mandatory for all EDINET filers (about 5,000 companies) for fiscal years starting on or after April 2008, so all Japanese listed companies were filing XBRL from 2008 quarterly reports. A's 2011 was a wrong-market error. Any year up to 2010 gives hit for P=2008; China's exchanges mandated XBRL even earlier (2004-2005, not retrieved)."
+   "reason": "Mainstream in 2008, placed year 2008: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. Both builders looked only at the US SEC phase-in (2009-2011). Japan's FSA made XBRL mandatory for all EDINET filers (about 5,000 companies) for fiscal years starting on or after April 2008, so all Japanese listed companies were filing XBRL from 2008 quarterly reports. A's 2011 was a wrong-market error. Any year up to 2010 gives hit for P=2008; China's exchanges mandated XBRL even earlier (2004-2005, not retrieved).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2003-021",
@@ -595,10 +619,11 @@
   {
    "id": "gartner-hype-cycle-2003-022",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Mainstream in 2010, 3 to 5 years after the placed year 2005. Neither builder. Mainstream follows A. Nielsen counted 28% of US mobile subscribers with a smartphone in Q3 2010 and 41% of recent buyers choosing one; Pew measured 35% of US adults in 2011. 20% was crossed in 2010. B's own Pew 35% figure contradicts its choice of 2011 as the first year. The 5% year follows B: Gartner counted smartphones at 11% of global handset sales in 2008 and 14% in 2009, lower in earlier years, and the owned base lags sales, so 5% of adults in major markets is first clear in 2006. A's 2005 is an unsupported estimate. year_5pct is moderately uncertain: Western Europe (Symbian) may have reached 5% ownership in 2005."
+   "reason": "Mainstream in 2010, 3 to 5 years after the placed year 2005. Neither builder. Mainstream follows A. Nielsen counted 28% of US mobile subscribers with a smartphone in Q3 2010 and 41% of recent buyers choosing one; Pew measured 35% of US adults in 2011. 20% was crossed in 2010. B's own Pew 35% figure contradicts its choice of 2011 as the first year. The 5% year follows B: Gartner counted smartphones at 11% of global handset sales in 2008 and 14% in 2009, lower in earlier years, and the owned base lags sales, so 5% of adults in major markets is first clear in 2006. A's 2005 is an unsupported estimate. year_5pct is moderately uncertain: Western Europe (Symbian) may have reached 5% ownership in 2005.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2003-023",
@@ -628,10 +653,11 @@
   {
    "id": "gartner-hype-cycle-2003-029",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2005: within 2 years after, or earlier. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004)."
+   "reason": "Mainstream in 2006, placed year 2005: within 2 years after, or earlier. Builder A's verdicts stand but on a different test. A used IP-capable PBX line shipments (hybrid lines are not VoIP use), B used US residential voice connections only. France is a major market: ARCEP counted about 6.6M broadband-voice subscriptions at end 2006 (about a quarter of ~26M households) and 10.8M at end 2007 (27.4% of all phone subscriptions), adding about a million a quarter, so the 20% line was passed in 2006. In-Stat/MDR: US businesses using VoIP 3% (2003) to 12% (2004), so 5% in 2004. B's error: restricting the denominator to the US and missing France/Japan, which crossed 2-3 years earlier. Enterprise use alone was slower: Forrester counted IP PBXs at 14% of North American enterprises in 2006 and 23% in 2007, hosted VoIP 3% and 8%. year_mainstream is precise to about a year; 2006 vs 2007 only changes the 1999 claim (P=2004).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2003-030",
@@ -661,10 +687,11 @@
   {
    "id": "gartner-hype-cycle-2004-010",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2014. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2014. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2004-011",
@@ -699,10 +726,11 @@
   {
    "id": "gartner-hype-cycle-2004-017",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2013, placed year 2014: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014."
+   "reason": "Mainstream in 2013, placed year 2014: within 2 years after, or earlier. Neither builder; closer to A. Web Data Commons (Meusel et al., ISWC 2014) measured the share of Common Crawl HTML pages carrying RDFa, microdata or microformats at 5.76% (2010), 12.29% (2012) and 26.33% (2013). So 5% by 2010 and 20% crossed in 2013. Builder B's 2012/2019 interpolation is wrong by six years on the mainstream year: B inferred from schema.org's 2011 launch and the 2022-2024 Almanac without the WDC series. Builder A's 2014 is one year late. Caveats: crawls differ in composition between years, and the share includes microformats; RDFa (Open Graph) plus microdata alone also grew fast after 2010-2011, so the 2013 crossing is a reasonable point estimate. The strict RDF/OWL agents vision would give null, but that reading does not dominate a label graded on web adoption. All three placed years (2011, 2013, 2014) give hit: 2013 is within 2 years after 2011 and before 2013 and 2014.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2004-018",
@@ -752,10 +780,11 @@
   {
    "id": "gartner-hype-cycle-2004-027",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2014. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate."
+   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2014. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2004-028",
@@ -780,10 +809,11 @@
   {
    "id": "gartner-hype-cycle-2004-032",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2011, placed year 2009: within 2 years after, or earlier. Follows A. Pew's 2011 location-based services report (May 2011 survey) found 28% of US cell owners using their phone for directions or recommendations based on location. That is about 23% of all adults, already above 20% in 2011. B used the 2013 Pew figure (74% of smartphone owners) and an ownership ramp to date the crossing at 2012, without checking the 2011 Pew measure. The crossing may have happened in 2010, so 2011 is an upper bound. That is enough for the 2004 claim placed at 2009: a hit needs mainstream by 2011."
+   "reason": "Mainstream in 2011, placed year 2009: within 2 years after, or earlier. Follows A. Pew's 2011 location-based services report (May 2011 survey) found 28% of US cell owners using their phone for directions or recommendations based on location. That is about 23% of all adults, already above 20% in 2011. B used the 2013 Pew figure (74% of smartphone owners) and an ownership ramp to date the crossing at 2012, without checking the 2011 Pew measure. The crossing may have happened in 2010, so 2011 is an upper bound. That is enough for the 2004 claim placed at 2009: a hit needs mainstream by 2011.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2004-033",
@@ -793,10 +823,11 @@
   {
    "id": "gartner-hype-cycle-2004-034",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2006: within 2 years after, or earlier. Builder A was closer, consistent with the grid-computing call. Internal compute grids (Platform LSF/Symphony, DataSynapse, Sun Grid Engine, United Devices Grid MP) were the practical, adopted part of the grid wave: grid-scheduled compute farms were routine at large banks, chip designers and pharma by the mid-2000s, and the practice continued as HPC clusters and then cloud. Builder B agreed on the practice but set mainstream null for want of a survey; absence of a published share is not evidence of non-adoption when the relevant industry plainly ran it. No survey found (shared with grid-computing searches). 2006 is an estimate; placed year 2006 needs mainstream by 2008 for a hit, so a crossing as late as 2008 gives the same verdict. Low certainty."
+   "reason": "Mainstream in 2006, placed year 2006: within 2 years after, or earlier. Builder A was closer, consistent with the grid-computing call. Internal compute grids (Platform LSF/Symphony, DataSynapse, Sun Grid Engine, United Devices Grid MP) were the practical, adopted part of the grid wave: grid-scheduled compute farms were routine at large banks, chip designers and pharma by the mid-2000s, and the practice continued as HPC clusters and then cloud. Builder B agreed on the practice but set mainstream null for want of a survey; absence of a published share is not evidence of non-adoption when the relevant industry plainly ran it. No survey found (shared with grid-computing searches). 2006 is an estimate; placed year 2006 needs mainstream by 2008 for a hit, so a crossing as late as 2008 gives the same verdict. Low certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2004-035",
@@ -816,10 +847,11 @@
   {
    "id": "gartner-hype-cycle-2005-003",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2007, placed year 2015: within 2 years after, or earlier. Builder B. A called the label ambiguous, but Gartner's description of collective intelligence at the time (group knowledge produced with no central authority, enabled by wikis and Web 2.0) gives a dominant reading, and its main forms (Wikipedia, enterprise wikis, user ratings) were all mainstream well before P+2=2017; only the narrow prediction-market reading would fail, and it did not dominate. Pew: 36% of US online adults consulted Wikipedia in Feb 2007, 53% in 2010. Any year before 2017 gives hit for P=2015."
+   "reason": "Mainstream in 2007, placed year 2015: within 2 years after, or earlier. Builder B. A called the label ambiguous, but Gartner's description of collective intelligence at the time (group knowledge produced with no central authority, enabled by wikis and Web 2.0) gives a dominant reading, and its main forms (Wikipedia, enterprise wikis, user ratings) were all mainstream well before P+2=2017; only the narrow prediction-market reading would fail, and it did not dominate. Pew: 36% of US online adults consulted Wikipedia in Feb 2007, 53% in 2010. Any year before 2017 gives hit for P=2015.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-005",
@@ -854,10 +886,11 @@
   {
    "id": "gartner-hype-cycle-2005-012",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2006, below mainstream by the placed year 2015. Follows B. A's 'no measurable 5% share' is wrong. The Torchiano et al. 2012-13 survey of 155 Italian software professionals (online questionnaire February-April 2011) reports that of 155 respondents 105 model (13% always, 55% sometimes) and 44% of those 105 modellers use code generation, 16% model interpretation; so about 30% of all respondents (46 of 155) use code generation at least sometimes. With a self-selected sample and occasional use, that is still clearly above 5% before 2015, and model-based code generation was routine in automotive and embedded work from the mid-2000s. A judged the 5% floor from the Wikipedia statement that MDA never gained 'mainstream industry acceptance', which concerns 20%, not 5%. Mainstream stays null. The same survey finds only 13% of companies model 'always' and models used mainly for documentation, and the MDE literature reports low industrial adoption, so routine model-driven generation by 20% of software organisations is not shown by 2021 (the latest hit year for the claims). year_5pct 2006 is an estimate; it is bounded at no later than 2011 by the survey date. Risk: if the ~30% of respondents using code generation is read as routine use by organisations, the verdict would rise to hit."
+   "reason": "At least 5% from 2006, below mainstream by the placed year 2015. Follows B. A's 'no measurable 5% share' is wrong. The Torchiano et al. 2012-13 survey of 155 Italian software professionals (online questionnaire February-April 2011) reports that of 155 respondents 105 model (13% always, 55% sometimes) and 44% of those 105 modellers use code generation, 16% model interpretation; so about 30% of all respondents (46 of 155) use code generation at least sometimes. With a self-selected sample and occasional use, that is still clearly above 5% before 2015, and model-based code generation was routine in automotive and embedded work from the mid-2000s. A judged the 5% floor from the Wikipedia statement that MDA never gained 'mainstream industry acceptance', which concerns 20%, not 5%. Mainstream stays null. The same survey finds only 13% of companies model 'always' and models used mainly for documentation, and the MDE literature reports low industrial adoption, so routine model-driven generation by 20% of software organisations is not shown by 2021 (the latest hit year for the claims). year_5pct 2006 is an estimate; it is bounded at no later than 2011 by the survey date. Risk: if the ~30% of respondents using code generation is read as routine use by organisations, the verdict would rise to hit.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-013",
@@ -867,10 +900,11 @@
   {
    "id": "gartner-hype-cycle-2005-014",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Neither builder on years; the verdict follows A. Functional inkjet reached volume in display manufacturing, which is the relevant industry (builder B's printed-electronics denominator, still mostly prototyping, is the wrong one). Two uses: inkjet thin-film encapsulation for flexible OLED, which debuted in manufacturing in 2014 and by September 2016 had won 'the vast majority of available TFE orders' from the largest panel makers in three Asian regions (Kateeva, Semiconductor Digest); and inkjet coating of polyimide alignment layers in LCD fabs, which a BOE patent filed in 2016-2017 describes as 'recently applied in an inkjet manner, which gradually replaces a conventional coating manner'. Pass 1 put mainstream at 2012 on the claim that every major panel maker ran inkjet PI lines by 2010-2012; that claim rested on a search summary and the BOE text contradicts it (still 'recently' and 'gradually' in 2016). Routine inkjet use by at least 20% of the large panel makers is therefore set at 2016, when inkjet TFE had most of the market and inkjet PI was spreading at BOE and others. year_5pct 2008 is kept as an estimate (early inkjet PI and colour-filter use; no figure fixes it). The 2005 claim (placed 2015) is a hit for any mainstream year up to 2017, so the verdict is unchanged. Medium-low certainty."
+   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Neither builder on years; the verdict follows A. Functional inkjet reached volume in display manufacturing, which is the relevant industry (builder B's printed-electronics denominator, still mostly prototyping, is the wrong one). Two uses: inkjet thin-film encapsulation for flexible OLED, which debuted in manufacturing in 2014 and by September 2016 had won 'the vast majority of available TFE orders' from the largest panel makers in three Asian regions (Kateeva, Semiconductor Digest); and inkjet coating of polyimide alignment layers in LCD fabs, which a BOE patent filed in 2016-2017 describes as 'recently applied in an inkjet manner, which gradually replaces a conventional coating manner'. Pass 1 put mainstream at 2012 on the claim that every major panel maker ran inkjet PI lines by 2010-2012; that claim rested on a search summary and the BOE text contradicts it (still 'recently' and 'gradually' in 2016). Routine inkjet use by at least 20% of the large panel makers is therefore set at 2016, when inkjet TFE had most of the market and inkjet PI was spreading at BOE and others. year_5pct 2008 is kept as an estimate (early inkjet PI and colour-filter use; no figure fixes it). The 2005 claim (placed 2015) is a hit for any mainstream year up to 2017, so the verdict is unchanged. Medium-low certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-015",
@@ -905,18 +939,20 @@
   {
    "id": "gartner-hype-cycle-2005-023",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2010: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year."
+   "reason": "Mainstream in 2006, placed year 2010: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-024",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2009, placed year 2007: within 2 years after, or earlier. Builder A. The UMass Dartmouth series (Barnes) gives 16% (2008) and 23% (2010, confirmed on a UMass page); the 2009 value of 22% comes from a summary page that is now dead, and B read 2009 as ~17%. The crossing is therefore 2009 or 2010; 2009 is kept. Mainstream 2009 is within P+2 for every placed year (2007, 2008, 2010, 2011), so hit; a 2010 crossing would turn the 2005 claim (placed 2007) into a partial. year_5pct 2006 is an estimate and does not affect the verdict."
+   "reason": "Mainstream in 2009, placed year 2007: within 2 years after, or earlier. Builder A. The UMass Dartmouth series (Barnes) gives 16% (2008) and 23% (2010, confirmed on a UMass page); the 2009 value of 22% comes from a summary page that is now dead, and B read 2009 as ~17%. The crossing is therefore 2009 or 2010; 2009 is kept. Mainstream 2009 is within P+2 for every placed year (2007, 2008, 2010, 2011), so hit; a 2010 crossing would turn the 2005 claim (placed 2007) into a partial. year_5pct 2006 is an estimate and does not affect the verdict.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-025",
@@ -936,10 +972,11 @@
   {
    "id": "gartner-hype-cycle-2005-028",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2012, placed year 2010: within 2 years after, or earlier. Closer to A on the decisive year. B's 2014 is only the earliest survey it found. On the utility side, EIA-861 counts 20.3M AMI meters in 2010, 37.3M in 2011 and 43.2M in 2012, against about 138M meters in total (2013, the first year EIA counts meters), so AMI, much of it RF mesh, went from about 15% of US meters in 2010 to about 27% in 2011 and 31% in 2012. On the industrial side, the ISA/ON World surveys show 62% of process-automation respondents with wireless mesh nodes deployed by 2014 (80% by 2016); the 2012 wave of the same survey already reports standard preferences among adopters, but its adoption share was not found. The evidence bounds mainstream between 2011 (utilities) and 2014 (industrial survey); 2012 sits inside that bound and is kept, with medium-low certainty (survey samples overstate population shares). A's smart-meter-only 2008 5% year is unsupported, so year_5pct follows B (2009). That matters because the 2005 claim (placed 2010) is a hit only if mainstream came by 2012."
+   "reason": "Mainstream in 2012, placed year 2010: within 2 years after, or earlier. Closer to A on the decisive year. B's 2014 is only the earliest survey it found. On the utility side, EIA-861 counts 20.3M AMI meters in 2010, 37.3M in 2011 and 43.2M in 2012, against about 138M meters in total (2013, the first year EIA counts meters), so AMI, much of it RF mesh, went from about 15% of US meters in 2010 to about 27% in 2011 and 31% in 2012. On the industrial side, the ISA/ON World surveys show 62% of process-automation respondents with wireless mesh nodes deployed by 2014 (80% by 2016); the 2012 wave of the same survey already reports standard preferences among adopters, but its adoption share was not found. The evidence bounds mainstream between 2011 (utilities) and 2014 (industrial survey); 2012 sits inside that bound and is kept, with medium-low certainty (survey samples overstate population shares). A's smart-meter-only 2008 5% year is unsupported, so year_5pct follows B (2009). That matters because the 2005 claim (placed 2010) is a hit only if mainstream came by 2012.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-029",
@@ -959,10 +996,11 @@
   {
    "id": "gartner-hype-cycle-2005-032",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Never reached 5%; not mainstream by 2020 (placed year 2015 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument."
+   "reason": "Never reached 5%; not mainstream by 2020 (placed year 2015 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-033",
@@ -987,18 +1025,20 @@
   {
    "id": "gartner-hype-cycle-2005-037",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2010. Builder A was closer. iiMedia Research measured the first-choice input method of Chinese mobile input-method users in the first half of 2014: pinyin 76.7% (nine-key 53.5%, full keyboard 23.2%), handwriting 10.5%, stroke 5.1%, voice 4.6% (handwriting share as cited by Qiu et al., SCUT, from the same report). China is a major market, so handwriting as the preferred method of about a tenth of mobile users clears 5% by 2014 at the latest. Before 2014, stylus and resistive-touch phones with handwriting input (Hanvon and others) were common in China, so the share was unlikely to be lower in 2010; Palm Graffiti and Pocket PC handwriting were also routine among PDA users in the early 2000s. year_5pct 2010 is kept as an estimate inside the bound (no later than 2014), with low-medium certainty. Keyboards and voice dominate, so mainstream is null."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2010. Builder A was closer. iiMedia Research measured the first-choice input method of Chinese mobile input-method users in the first half of 2014: pinyin 76.7% (nine-key 53.5%, full keyboard 23.2%), handwriting 10.5%, stroke 5.1%, voice 4.6% (handwriting share as cited by Qiu et al., SCUT, from the same report). China is a major market, so handwriting as the preferred method of about a tenth of mobile users clears 5% by 2014 at the latest. Before 2014, stylus and resistive-touch phones with handwriting input (Hanvon and others) were common in China, so the share was unlikely to be lower in 2010; Palm Graffiti and Pocket PC handwriting were also routine among PDA users in the early 2000s. year_5pct 2010 is kept as an estimate inside the bound (no later than 2014), with low-medium certainty. Keyboards and voice dominate, so mainstream is null.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-038",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2009, placed year 2010: within 2 years after, or earlier. Builder A's verdict (hit), with a later year. Pass 1 placed mainstream at 2009 on a Forrester Q4 2009 survey (25% of North American companies using SaaS), reported in a Forrester blog that is no longer online and could not be re-opened. The official series starts later: Eurostat's first measurement (2014) shows 24% of UK enterprises with 10 or more staff buying cloud services (mostly e-mail, office software and file storage, i.e. SaaS), 54% of UK and 35% of EU-28 large enterprises, and an EU-28 average of 19%. A crossing among UK enterprises no later than 2014, with large enterprises far above 20% already in 2014, bounds mainstream at 2014 or earlier; 2009 is kept inside that bound. The verdict for P=2010 (hit, needs 2012 or earlier) therefore rests on the unconfirmed Forrester figure; low-medium certainty. A's 2006 rested on a paraphrased Gartner survey not retrieved. B used Eurostat's all-enterprise EU average as the only denominator, which includes 10-49 staff firms. year_5pct is an estimate and does not affect this claim."
+   "reason": "Mainstream in 2009, placed year 2010: within 2 years after, or earlier. Builder A's verdict (hit), with a later year. Pass 1 placed mainstream at 2009 on a Forrester Q4 2009 survey (25% of North American companies using SaaS), reported in a Forrester blog that is no longer online and could not be re-opened. The official series starts later: Eurostat's first measurement (2014) shows 24% of UK enterprises with 10 or more staff buying cloud services (mostly e-mail, office software and file storage, i.e. SaaS), 54% of UK and 35% of EU-28 large enterprises, and an EU-28 average of 19%. A crossing among UK enterprises no later than 2014, with large enterprises far above 20% already in 2014, bounds mainstream at 2014 or earlier; 2009 is kept inside that bound. The verdict for P=2010 (hit, needs 2012 or earlier) therefore rests on the unconfirmed Forrester figure; low-medium certainty. A's 2006 rested on a paraphrased Gartner survey not retrieved. B used Eurostat's all-enterprise EU average as the only denominator, which includes 10-49 staff firms. year_5pct is an estimate and does not affect this claim.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2005-039",
@@ -1057,18 +1097,20 @@
   {
    "id": "gartner-hype-cycle-2006-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2007, placed year 2016: within 2 years after, or earlier. Follows B. A's ambiguity flag does not meet D20: the readings do not give different verdicts for claims placed at 2016 and 2017. Gartner's 2006 description (groups working without central authority to produce content, metadata, software and services; blogs, wikis and RSS as enabling technologies) is the dominant reading. Under it, consumer use was mainstream by 2007: Pew found 25% of US adults using Wikipedia in February 2007. Business use of wikis and of open-source collaborative production was routine in more than 20% of large organisations well before 2016. Only a narrow 'enterprise prediction markets' reading would give a miss, and prediction markets were one example inside the category, not its meaning. Hit under every faithful reading."
+   "reason": "Mainstream in 2007, placed year 2016: within 2 years after, or earlier. Follows B. A's ambiguity flag does not meet D20: the readings do not give different verdicts for claims placed at 2016 and 2017. Gartner's 2006 description (groups working without central authority to produce content, metadata, software and services; blogs, wikis and RSS as enabling technologies) is the dominant reading. Under it, consumer use was mainstream by 2007: Pew found 25% of US adults using Wikipedia in February 2007. Business use of wikis and of open-source collaborative production was routine in more than 20% of large organisations well before 2016. Only a narrow 'enterprise prediction markets' reading would give a miss, and prediction markets were one example inside the category, not its meaning. Hit under every faithful reading.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-011",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2006, below mainstream by the placed year 2016. Follows B. A's 'no measurable 5% share' is wrong. The Torchiano et al. 2012-13 survey of 155 Italian software professionals (online questionnaire February-April 2011) reports that of 155 respondents 105 model (13% always, 55% sometimes) and 44% of those 105 modellers use code generation, 16% model interpretation; so about 30% of all respondents (46 of 155) use code generation at least sometimes. With a self-selected sample and occasional use, that is still clearly above 5% before 2015, and model-based code generation was routine in automotive and embedded work from the mid-2000s. A judged the 5% floor from the Wikipedia statement that MDA never gained 'mainstream industry acceptance', which concerns 20%, not 5%. Mainstream stays null. The same survey finds only 13% of companies model 'always' and models used mainly for documentation, and the MDE literature reports low industrial adoption, so routine model-driven generation by 20% of software organisations is not shown by 2021 (the latest hit year for the claims). year_5pct 2006 is an estimate; it is bounded at no later than 2011 by the survey date. Risk: if the ~30% of respondents using code generation is read as routine use by organisations, the verdict would rise to hit."
+   "reason": "At least 5% from 2006, below mainstream by the placed year 2016. Follows B. A's 'no measurable 5% share' is wrong. The Torchiano et al. 2012-13 survey of 155 Italian software professionals (online questionnaire February-April 2011) reports that of 155 respondents 105 model (13% always, 55% sometimes) and 44% of those 105 modellers use code generation, 16% model interpretation; so about 30% of all respondents (46 of 155) use code generation at least sometimes. With a self-selected sample and occasional use, that is still clearly above 5% before 2015, and model-based code generation was routine in automotive and embedded work from the mid-2000s. A judged the 5% floor from the Wikipedia statement that MDA never gained 'mainstream industry acceptance', which concerns 20%, not 5%. Mainstream stays null. The same survey finds only 13% of companies model 'always' and models used mainly for documentation, and the MDE literature reports low industrial adoption, so routine model-driven generation by 20% of software organisations is not shown by 2021 (the latest hit year for the claims). year_5pct 2006 is an estimate; it is bounded at no later than 2011 by the survey date. Risk: if the ~30% of respondents using code generation is read as routine use by organisations, the verdict would rise to hit.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-012",
@@ -1123,10 +1165,11 @@
   {
    "id": "gartner-hype-cycle-2006-022",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2011: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year."
+   "reason": "Mainstream in 2006, placed year 2011: within 2 years after, or earlier. Builder A was closer, on reading rather than on retrieved data. No survey with an organisation share was found (three searches in pass 1 and 2). The call rests on the shape of the market: Celent (February 2006) judged that grid computing in financial services had 'finally hit the tipping point', changing how firms model risk, with grid spending forecast to rise from just over US$100 million to nearly US$500 million between 2006 and 2010; grid-scheduled compute farms were also routine at pharma and chip designers, and the practice continued into HPC clusters and cloud rather than being abandoned. Builder B left mainstream null for lack of evidence, which grades the absence of a survey as the absence of adoption; that is the wrong default when the relevant industry plainly runs the technology. year_mainstream 2006 is an estimate; for the claims it only needs to be no later than 2012 (placed years 2010, 2011, 2012), which is the confident part. Low certainty on the exact year.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-023",
@@ -1136,10 +1179,11 @@
   {
    "id": "gartner-hype-cycle-2006-024",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2016. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate."
+   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2016. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-025",
@@ -1169,10 +1213,11 @@
   {
    "id": "gartner-hype-cycle-2006-031",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2008: within 2 years after, or earlier. Builder A was closer. The co-listed 'Location-Aware Applications' label (2-5 years, same editions) settles the reading: 'Location-Aware Technology' is the capability in handsets and networks, so the D16 device-feature test applies. In the US, FCC E911 Phase II required handset-based carriers (Verizon, Sprint) to have 95% of in-service phones location-capable by end-2005, and AT&T moved to embedded GPS in every voice device from 2006, so more than half of new US phones were location-capable by 2006. Builder B used adult use of location features (Pew), which measures the applications label, not this one, and said itself the device test fits better. 2006 is an estimate; for a hit the placed years 2008 and 2009 only need mainstream by 2010."
+   "reason": "Mainstream in 2006, placed year 2008: within 2 years after, or earlier. Builder A was closer. The co-listed 'Location-Aware Applications' label (2-5 years, same editions) settles the reading: 'Location-Aware Technology' is the capability in handsets and networks, so the D16 device-feature test applies. In the US, FCC E911 Phase II required handset-based carriers (Verizon, Sprint) to have 95% of in-service phones location-capable by end-2005, and AT&T moved to embedded GPS in every voice device from 2006, so more than half of new US phones were location-capable by 2006. Builder B used adult use of location features (Pew), which measures the applications label, not this one, and said itself the device test fits better. 2006 is an estimate; for a hit the placed years 2008 and 2009 only need mainstream by 2010.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-032",
@@ -1187,10 +1232,11 @@
   {
    "id": "gartner-hype-cycle-2006-034",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2010, placed year 2008: within 2 years after, or earlier. Neither builder. Mainstream follows A. Nielsen counted 28% of US mobile subscribers with a smartphone in Q3 2010 and 41% of recent buyers choosing one; Pew measured 35% of US adults in 2011. 20% was crossed in 2010. B's own Pew 35% figure contradicts its choice of 2011 as the first year. The 5% year follows B: Gartner counted smartphones at 11% of global handset sales in 2008 and 14% in 2009, lower in earlier years, and the owned base lags sales, so 5% of adults in major markets is first clear in 2006. A's 2005 is an unsupported estimate. year_5pct is moderately uncertain: Western Europe (Symbian) may have reached 5% ownership in 2005."
+   "reason": "Mainstream in 2010, placed year 2008: within 2 years after, or earlier. Neither builder. Mainstream follows A. Nielsen counted 28% of US mobile subscribers with a smartphone in Q3 2010 and 41% of recent buyers choosing one; Pew measured 35% of US adults in 2011. 20% was crossed in 2010. B's own Pew 35% figure contradicts its choice of 2011 as the first year. The 5% year follows B: Gartner counted smartphones at 11% of global handset sales in 2008 and 14% in 2009, lower in earlier years, and the owned base lags sales, so 5% of adults in major markets is first clear in 2006. A's 2005 is an unsupported estimate. year_5pct is moderately uncertain: Western Europe (Symbian) may have reached 5% ownership in 2005.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2006-035",
@@ -1205,10 +1251,11 @@
   {
    "id": "gartner-hype-cycle-2007-002",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2008, placed year 2017: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. A treated the label as ambiguous, but the academic-field reading is not an adoption reading on a technology chart; the applied readings (business choice architecture, public-policy nudge units) dominate and both reach mainstream well before P+2 (2019-2020). Vanguard How America Saves 2017 (Figure 15): automatic enrollment in 15% of Vanguard plans with employee-elective contributions at year-end 2007, 20% in 2008, 24% in 2009, 27% in 2010 and 45% in 2016. 20% is first reached in 2008. year_5pct 2006 is inside the bound set by 15% in 2007. Government nudge units followed: UK Behavioural Insights Team 2010, NSW 2012, Australia's BETA and Canada 2016, plus Germany, Japan, World Bank, UN and the European Commission. Any mainstream year up to 2019 gives hit for both claims (placed 2017 and 2018)."
+   "reason": "Mainstream in 2008, placed year 2017: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. A treated the label as ambiguous, but the academic-field reading is not an adoption reading on a technology chart; the applied readings (business choice architecture, public-policy nudge units) dominate and both reach mainstream well before P+2 (2019-2020). Vanguard How America Saves 2017 (Figure 15): automatic enrollment in 15% of Vanguard plans with employee-elective contributions at year-end 2007, 20% in 2008, 24% in 2009, 27% in 2010 and 45% in 2016. 20% is first reached in 2008. year_5pct 2006 is inside the bound set by 15% in 2007. Government nudge units followed: UK Behavioural Insights Team 2010, NSW 2012, Australia's BETA and Canada 2016, plus Germany, Japan, World Bank, UN and the European Commission. Any mainstream year up to 2019 gives hit for both claims (placed 2017 and 2018).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-004",
@@ -1226,50 +1273,56 @@
   {
    "id": "gartner-hype-cycle-2007-006",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2012, placed year 2012: within 2 years after, or earlier. Follows B. A treats three readings as equal, but the cross-world-avatar reading is a minority one. Gartner carried 'portable personality' on its Consumer Technologies (2007) and PC Technologies (2008) Hype Cycles, which places the label with a user's identity, profile and settings moving across services and devices, not with virtual-world avatars. Under that reading, federated or social login and account-based sync were mainstream by 2012-2014: Gigya surveys of US adults aged 18-55 found 77% had used social logins in 2014, 'a 45% increase over a 2012 survey' (so about 53% in 2012), and 65.5% used them often or whenever offered in 2014 against 35% in 2012. These are vendor surveys and likely overstate use, but the margin over 20% is large. Settings sync via Google, Apple and Microsoft accounts was in mass use by 2012-2014. The 2007 claim (placed 2012) is a hit if mainstream came by 2014, which holds even if 2012 is a year early. The avatar reading would give a miss, but it did not dominate."
+   "reason": "Mainstream in 2012, placed year 2012: within 2 years after, or earlier. Follows B. A treats three readings as equal, but the cross-world-avatar reading is a minority one. Gartner carried 'portable personality' on its Consumer Technologies (2007) and PC Technologies (2008) Hype Cycles, which places the label with a user's identity, profile and settings moving across services and devices, not with virtual-world avatars. Under that reading, federated or social login and account-based sync were mainstream by 2012-2014: Gigya surveys of US adults aged 18-55 found 77% had used social logins in 2014, 'a 45% increase over a 2012 survey' (so about 53% in 2012), and 65.5% used them often or whenever offered in 2014 against 35% in 2012. These are vendor surveys and likely overstate use, but the margin over 20% is large. Settings sync via Google, Apple and Microsoft accounts was in mass use by 2012-2014. The 2007 claim (placed 2012) is a hit if mainstream came by 2014, which holds even if 2012 is a year early. The avatar reading would give a miss, but it did not dominate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-007",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Mainstream in 2014, placed year 2017: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data."
+   "reason": "Mainstream in 2014, placed year 2017: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-008",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "At least 5% from 2012, below mainstream by the placed year 2012 (mainstream only in 2024). Builder B. Eurostat (isoc_eb_ai, indicator text mining) measures 2.48% (2021), 2.90% (2023), 6.88% (2024) and 11.75% (2025) of all EU enterprises; among large enterprises (250+) 9.92% (2021), 11.93% (2023), 21.44% (2024) and 35.04% (2025), so the 20% line for the most favourable denominator is 2024. A's 2014 was an unevidenced estimate. year_5pct 2012 is an estimate for large-firm use (text analytics market ~US$1bn in 2011, social listening at big brands); it decides partial vs miss for the 2007 claim (P=2012) and is the weakest point. Verdicts: partial for both claims."
+   "reason": "At least 5% from 2012, below mainstream by the placed year 2012 (mainstream only in 2024). Builder B. Eurostat (isoc_eb_ai, indicator text mining) measures 2.48% (2021), 2.90% (2023), 6.88% (2024) and 11.75% (2025) of all EU enterprises; among large enterprises (250+) 9.92% (2021), 11.93% (2023), 21.44% (2024) and 35.04% (2025), so the 20% line for the most favourable denominator is 2024. A's 2014 was an unevidenced estimate. year_5pct 2012 is an estimate for large-firm use (text analytics market ~US$1bn in 2011, social listening at big brands); it decides partial vs miss for the 2007 claim (P=2012) and is the weakest point. Verdicts: partial for both claims.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-009",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2009, below mainstream by the placed year 2012. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold."
+   "reason": "At least 5% from 2009, below mainstream by the placed year 2012. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2007, placed year 2017: within 2 years after, or earlier. Follows B. A's ambiguity flag does not meet D20: the readings do not give different verdicts for claims placed at 2016 and 2017. Gartner's 2006 description (groups working without central authority to produce content, metadata, software and services; blogs, wikis and RSS as enabling technologies) is the dominant reading. Under it, consumer use was mainstream by 2007: Pew found 25% of US adults using Wikipedia in February 2007. Business use of wikis and of open-source collaborative production was routine in more than 20% of large organisations well before 2016. Only a narrow 'enterprise prediction markets' reading would give a miss, and prediction markets were one example inside the category, not its meaning. Hit under every faithful reading."
+   "reason": "Mainstream in 2007, placed year 2017: within 2 years after, or earlier. Follows B. A's ambiguity flag does not meet D20: the readings do not give different verdicts for claims placed at 2016 and 2017. Gartner's 2006 description (groups working without central authority to produce content, metadata, software and services; blogs, wikis and RSS as enabling technologies) is the dominant reading. Under it, consumer use was mainstream by 2007: Pew found 25% of US adults using Wikipedia in February 2007. Business use of wikis and of open-source collaborative production was routine in more than 20% of large organisations well before 2016. Only a narrow 'enterprise prediction markets' reading would give a miss, and prediction markets were one example inside the category, not its meaning. Hit under every faithful reading.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-011",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2012. Builder B was closer. Gartner's label is 'Expertise Location and Management', a capability, not a product category, so expertise search delivered inside enterprise portals and social software counts. By 2010 people/expertise search with skills profiles shipped in widely deployed collaboration suites (SharePoint My Sites with 'Ask Me About' skills search, IBM Connections Profiles, Yammer-era enterprise social) and dedicated systems were standard in professional-services and law firms, so routine use by at least 5% of organisations by 2010-2012 is the conservative call. Builder A restricted the test to dedicated systems and then set null for lack of data, which is a narrower reading than the label and turns missing data into a miss. Routine use by 20% of organisations as an expertise-location practice is not evidenced, so mainstream is null. year_5pct 2010 is a bound (no later than 2012). No search spent; low-medium certainty."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2012. Builder B was closer. Gartner's label is 'Expertise Location and Management', a capability, not a product category, so expertise search delivered inside enterprise portals and social software counts. By 2010 people/expertise search with skills profiles shipped in widely deployed collaboration suites (SharePoint My Sites with 'Ask Me About' skills search, IBM Connections Profiles, Yammer-era enterprise social) and dedicated systems were standard in professional-services and law firms, so routine use by at least 5% of organisations by 2010-2012 is the conservative call. Builder A restricted the test to dedicated systems and then set null for lack of data, which is a narrower reading than the label and turns missing data into a miss. Routine use by 20% of organisations as an expertise-location practice is not evidenced, so mainstream is null. year_5pct 2010 is a bound (no later than 2012). No search spent; low-medium certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-012",
@@ -1316,10 +1369,11 @@
   {
    "id": "gartner-hype-cycle-2007-021",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2012. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2012. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-022",
@@ -1329,10 +1383,11 @@
   {
    "id": "gartner-hype-cycle-2007-023",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2017. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate."
+   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2017. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-024",
@@ -1347,10 +1402,11 @@
   {
    "id": "gartner-hype-cycle-2007-027",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2006, placed year 2009: within 2 years after, or earlier. Builder A was closer. The co-listed 'Location-Aware Applications' label (2-5 years, same editions) settles the reading: 'Location-Aware Technology' is the capability in handsets and networks, so the D16 device-feature test applies. In the US, FCC E911 Phase II required handset-based carriers (Verizon, Sprint) to have 95% of in-service phones location-capable by end-2005, and AT&T moved to embedded GPS in every voice device from 2006, so more than half of new US phones were location-capable by 2006. Builder B used adult use of location features (Pew), which measures the applications label, not this one, and said itself the device test fits better. 2006 is an estimate; for a hit the placed years 2008 and 2009 only need mainstream by 2010."
+   "reason": "Mainstream in 2006, placed year 2009: within 2 years after, or earlier. Builder A was closer. The co-listed 'Location-Aware Applications' label (2-5 years, same editions) settles the reading: 'Location-Aware Technology' is the capability in handsets and networks, so the D16 device-feature test applies. In the US, FCC E911 Phase II required handset-based carriers (Verizon, Sprint) to have 95% of in-service phones location-capable by end-2005, and AT&T moved to embedded GPS in every voice device from 2006, so more than half of new US phones were location-capable by 2006. Builder B used adult use of location features (Pew), which measures the applications label, not this one, and said itself the device test fits better. 2006 is an estimate; for a hit the placed years 2008 and 2009 only need mainstream by 2010.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2007-028",
@@ -1370,10 +1426,11 @@
   {
    "id": "gartner-hype-cycle-2008-003",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2008, placed year 2018: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. A treated the label as ambiguous, but the academic-field reading is not an adoption reading on a technology chart; the applied readings (business choice architecture, public-policy nudge units) dominate and both reach mainstream well before P+2 (2019-2020). Vanguard How America Saves 2017 (Figure 15): automatic enrollment in 15% of Vanguard plans with employee-elective contributions at year-end 2007, 20% in 2008, 24% in 2009, 27% in 2010 and 45% in 2016. 20% is first reached in 2008. year_5pct 2006 is inside the bound set by 15% in 2007. Government nudge units followed: UK Behavioural Insights Team 2010, NSW 2012, Australia's BETA and Canada 2016, plus Germany, Japan, World Bank, UN and the European Commission. Any mainstream year up to 2019 gives hit for both claims (placed 2017 and 2018)."
+   "reason": "Mainstream in 2008, placed year 2018: within 2 years after, or earlier. Builder B's verdict (hit), with an earlier year. A treated the label as ambiguous, but the academic-field reading is not an adoption reading on a technology chart; the applied readings (business choice architecture, public-policy nudge units) dominate and both reach mainstream well before P+2 (2019-2020). Vanguard How America Saves 2017 (Figure 15): automatic enrollment in 15% of Vanguard plans with employee-elective contributions at year-end 2007, 20% in 2008, 24% in 2009, 27% in 2010 and 45% in 2016. 20% is first reached in 2008. year_5pct 2006 is inside the bound set by 15% in 2007. Government nudge units followed: UK Behavioural Insights Team 2010, NSW 2012, Australia's BETA and Canada 2016, plus Germany, Japan, World Bank, UN and the European Commission. Any mainstream year up to 2019 gives hit for both claims (placed 2017 and 2018).",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-006",
@@ -1383,18 +1440,20 @@
   {
    "id": "gartner-hype-cycle-2008-007",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2014, placed year 2013: within 2 years after, or earlier. Builder A. Eurostat's first measurement (2014) already shows the United Kingdom at 24% of enterprises with 10 or more staff buying cloud services (Finland 51%; EU-28 average 19%; UK large enterprises 54%), so a major market was above 20% in 2014; B required the EU-wide average and so moved the crossing to 2016, which ignores the 'major markets' wording of D16. 2014 is an upper bound (no earlier official series). Hit for P=2013 either way. year_5pct is an estimate."
+   "reason": "Mainstream in 2014, placed year 2013: within 2 years after, or earlier. Builder A. Eurostat's first measurement (2014) already shows the United Kingdom at 24% of enterprises with 10 or more staff buying cloud services (Finland 51%; EU-28 average 19%; UK large enterprises 54%), so a major market was above 20% in 2014; B required the EU-wide average and so moved the crossing to 2016, which ignores the 'major markets' wording of D16. 2014 is an upper bound (no earlier official series). Hit for P=2013 either way. year_5pct is an estimate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-008",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Mainstream in 2014, placed year 2018: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data."
+   "reason": "Mainstream in 2014, placed year 2018: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-009",
@@ -1404,10 +1463,11 @@
   {
    "id": "gartner-hype-cycle-2008-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2008, placed year 2013: within 2 years after, or earlier. Follows B. A's ambiguity flag fails the D20 test, because its three readings do not give different verdicts for claims placed at 2013 and 2014 (hit if mainstream by 2015-2016). Data-centre energy efficiency and virtualisation, green procurement and e-waste policy, and IT-enabled footprint reduction were each routine in well over 20% of large organisations by 2013-2016. A CDW survey of 557 companies (May 2008) found a third had initiated a green initiative to reduce energy consumption in their department or company. Forrester (20% of major companies implementing a comprehensive green IT plan in April 2008, 28% in 2009) and Symantec's 2009 Green IT Report (45% had implemented initiatives) point the same way but their pages could not be opened. 2008 is the first year at 20% and only needs to be no later than 2015. Later absorption into ESG and sustainable IT is a change of name, not abandonment."
+   "reason": "Mainstream in 2008, placed year 2013: within 2 years after, or earlier. Follows B. A's ambiguity flag fails the D20 test, because its three readings do not give different verdicts for claims placed at 2013 and 2014 (hit if mainstream by 2015-2016). Data-centre energy efficiency and virtualisation, green procurement and e-waste policy, and IT-enabled footprint reduction were each routine in well over 20% of large organisations by 2013-2016. A CDW survey of 557 companies (May 2008) found a third had initiated a green initiative to reduce energy consumption in their department or company. Forrester (20% of major companies implementing a comprehensive green IT plan in April 2008, 28% in 2009) and Symantec's 2009 Green IT Report (45% had implemented initiatives) point the same way but their pages could not be opened. 2008 is the first year at 20% and only needs to be no later than 2015. Later absorption into ESG and sustainable IT is a change of name, not abandonment.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-011",
@@ -1417,10 +1477,11 @@
   {
    "id": "gartner-hype-cycle-2008-012",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2009, below mainstream by the placed year 2013. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold."
+   "reason": "At least 5% from 2009, below mainstream by the placed year 2013. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-013",
@@ -1440,10 +1501,11 @@
   {
    "id": "gartner-hype-cycle-2008-016",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "unfalsifiable",
-   "reason": "At least 5% from 2008, below mainstream by the placed year 2013. Builder A was closer. 'Service-oriented business applications' (SOBA) was Gartner's own coined category for packaged applications built on SOA, so the label had a dominant meaning at publication: Builder B's ambiguity flag does not meet D16, which needs no reading to dominate. Under that reading, vendor suites re-architected on services were in customer production from 2007-2008 (SAP ERP 6.0 enterprise services, Business ByDesign; SOA foundations widely adopted in large firms by 2007-2008), which clears 5% by the placed year 2013. No survey measures a distinct SOBA share reaching 20% before the term faded into SaaS-with-APIs, so mainstream is null (not evidenced, not shown to be absent). No search spent; medium-low certainty on whether a broader count of service-based suites would reach 20% by 2015."
+   "reason": "At least 5% from 2008, below mainstream by the placed year 2013. Builder A was closer. 'Service-oriented business applications' (SOBA) was Gartner's own coined category for packaged applications built on SOA, so the label had a dominant meaning at publication: Builder B's ambiguity flag does not meet D16, which needs no reading to dominate. Under that reading, vendor suites re-architected on services were in customer production from 2007-2008 (SAP ERP 6.0 enterprise services, Business ByDesign; SOA foundations widely adopted in large firms by 2007-2008), which clears 5% by the placed year 2013. No survey measures a distinct SOBA share reaching 20% before the term faded into SaaS-with-APIs, so mainstream is null (not evidenced, not shown to be absent). No search spent; medium-low certainty on whether a broader count of service-based suites would reach 20% by 2015.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-017",
@@ -1453,10 +1515,11 @@
   {
    "id": "gartner-hype-cycle-2008-018",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2018. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate."
+   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2018. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-019",
@@ -1473,10 +1536,11 @@
   {
    "id": "gartner-hype-cycle-2008-021",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2013. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2013. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2008-022",
@@ -1536,10 +1600,11 @@
   {
    "id": "gartner-hype-cycle-2009-010",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Mainstream in 2014, placed year 2019: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data."
+   "reason": "Mainstream in 2014, placed year 2019: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-011",
@@ -1574,18 +1639,20 @@
   {
    "id": "gartner-hype-cycle-2009-017",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2008, placed year 2014: within 2 years after, or earlier. Follows B. A's ambiguity flag fails the D20 test, because its three readings do not give different verdicts for claims placed at 2013 and 2014 (hit if mainstream by 2015-2016). Data-centre energy efficiency and virtualisation, green procurement and e-waste policy, and IT-enabled footprint reduction were each routine in well over 20% of large organisations by 2013-2016. A CDW survey of 557 companies (May 2008) found a third had initiated a green initiative to reduce energy consumption in their department or company. Forrester (20% of major companies implementing a comprehensive green IT plan in April 2008, 28% in 2009) and Symantec's 2009 Green IT Report (45% had implemented initiatives) point the same way but their pages could not be opened. 2008 is the first year at 20% and only needs to be no later than 2015. Later absorption into ESG and sustainable IT is a change of name, not abandonment."
+   "reason": "Mainstream in 2008, placed year 2014: within 2 years after, or earlier. Follows B. A's ambiguity flag fails the D20 test, because its three readings do not give different verdicts for claims placed at 2013 and 2014 (hit if mainstream by 2015-2016). Data-centre energy efficiency and virtualisation, green procurement and e-waste policy, and IT-enabled footprint reduction were each routine in well over 20% of large organisations by 2013-2016. A CDW survey of 557 companies (May 2008) found a third had initiated a green initiative to reduce energy consumption in their department or company. Forrester (20% of major companies implementing a comprehensive green IT plan in April 2008, 28% in 2009) and Symantec's 2009 Green IT Report (45% had implemented initiatives) point the same way but their pages could not be opened. 2008 is the first year at 20% and only needs to be no later than 2015. Later absorption into ESG and sustainable IT is a change of name, not abandonment.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-018",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2009, below mainstream by the placed year 2014. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold."
+   "reason": "At least 5% from 2009, below mainstream by the placed year 2014. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-020",
@@ -1595,10 +1662,11 @@
   {
    "id": "gartner-hype-cycle-2009-021",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Never reached 5%; not mainstream by 2024 (placed year 2019 plus 5). Builder A's verdict (miss), with a stricter 5% year. The label names a technology used in the home, so the adopters are patients, not hospitals. B's test (33% of US hospitals offering RPM in 2018) is a supply-side availability measure, a denominator error. HHS OIG: 55,000 Medicare enrollees received RPM in 2019 and 570,000 in 2022, under 1% of ~65M enrollees. A's 5% year of 2020 is not supported; no evidence of 5% of target patients by 2024, so set null. Consumer fitness wearables are a different technology. Miss for P=2019, window closes 2024."
+   "reason": "Never reached 5%; not mainstream by 2024 (placed year 2019 plus 5). Builder A's verdict (miss), with a stricter 5% year. The label names a technology used in the home, so the adopters are patients, not hospitals. B's test (33% of US hospitals offering RPM in 2018) is a supply-side availability measure, a denominator error. HHS OIG: 55,000 Medicare enrollees received RPM in 2019 and 570,000 in 2022, under 1% of ~65M enrollees. A's 5% year of 2020 is not supported; no evidence of 5% of target patients by 2024, so set null. Consumer fitness wearables are a different technology. Miss for P=2019, window closes 2024.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-022",
@@ -1608,10 +1676,11 @@
   {
    "id": "gartner-hype-cycle-2009-023",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2019. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate."
+   "reason": "Abandoned in 2009 without reaching mainstream within 5 years after the placed year 2019. Builder B. Gartner's label deliberately isolates the case/pallet application. The retail mandates stalled in 2007-2009 and Walmart moved to item-level tagging (apparel, later home goods and hardlines); the later RFID growth (GS1 US 2015 survey: 47% of goods received by RFID-aware retailers tagged) is item-level source tagging, which is a different application. A kept it 'not abandoned' on the strength of DoD and niche logistics use, but gave no evidence of a sustained 5% share of the relevant suppliers after 2009; even the 5% year is generous (a few hundred mandated suppliers out of tens of thousands). Any of 'abandoned 2009' or 'never reached 5%' gives miss for all five claims (P=2014-2019); abandoned year approximate.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-024",
@@ -1621,10 +1690,11 @@
   {
    "id": "gartner-hype-cycle-2009-025",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2010, below mainstream by the placed year 2014. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty."
+   "reason": "At least 5% from 2010, below mainstream by the placed year 2014. Builder B was closer. Both builders agree there is no organisation-share series and that SNA is routine in identifiable niches; they differ only on whether that niche use clears 5%. It does on the relevant denominator: link and network analysis was standard in intelligence and law enforcement (i2-style link analysis) well before 2010, network-based fraud detection shipped in mainstream bank/insurer fraud suites from about 2009, and telecoms used calling-network analysis for churn. Five per cent of relevant large organisations by 2010-2012 is the conservative reading of that. Builder A set year_5pct null 'for lack of evidence, not because it failed', which turns missing data into a miss; that is the error. Mainstream (20% of organisations using it as a distinct practice) is not evidenced through 2019, so null. year_5pct 2010 is a bound (no later than 2012, the earliest placed year). No search spent here; low-medium certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2009-026",
@@ -1679,10 +1749,11 @@
   {
    "id": "gartner-hype-cycle-2010-006",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Mainstream in 2018, placed year 2020: within 2 years after, or earlier. Closer to A. B made a reading error: it marked XTP abandoned in 2012 because the analyst label faded. D16 grades the technology, and the architecture it named (scale-out transaction processing on in-memory data grids and distributed caches: Coherence, GemFire, Hazelcast, GigaSpaces, Redis-backed services) did not go away; it spread under the names in-memory computing and cloud-native scaling. A 2013 Gartner release is reported to have put in-memory computing at under 10% of midsize and large organisations in 2012 (not confirmed on an opened page), so 5% is about 2012. Its 2016 market guide described the in-memory data grid market as nearing mainstream; that is analyst context, not adoption evidence. Among high-volume transaction processors, which is a narrower and earlier-adopting population, routine use by 20% by 2018 is a low-confidence estimate. The verdict needs only mainstream by 2022 for the 2010 claim placed at 2020. A's 2015 and 2008 are unsupported; its evidence rows show titles only. No independent adoption survey exists for the concept as labelled; low certainty."
+   "reason": "Mainstream in 2018, placed year 2020: within 2 years after, or earlier. Closer to A. B made a reading error: it marked XTP abandoned in 2012 because the analyst label faded. D16 grades the technology, and the architecture it named (scale-out transaction processing on in-memory data grids and distributed caches: Coherence, GemFire, Hazelcast, GigaSpaces, Redis-backed services) did not go away; it spread under the names in-memory computing and cloud-native scaling. A 2013 Gartner release is reported to have put in-memory computing at under 10% of midsize and large organisations in 2012 (not confirmed on an opened page), so 5% is about 2012. Its 2016 market guide described the in-memory data grid market as nearing mainstream; that is analyst context, not adoption evidence. Among high-volume transaction processors, which is a narrower and earlier-adopting population, routine use by 20% by 2018 is a low-confidence estimate. The verdict needs only mainstream by 2022 for the 2010 claim placed at 2020. A's 2015 and 2008 are unsupported; its evidence rows show titles only. No independent adoption survey exists for the concept as labelled; low certainty.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-008",
@@ -1697,10 +1768,11 @@
   {
    "id": "gartner-hype-cycle-2010-011",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Mainstream in 2014, placed year 2020: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data."
+   "reason": "Mainstream in 2014, placed year 2020: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-012",
@@ -1755,10 +1827,11 @@
   {
    "id": "gartner-hype-cycle-2010-022",
    "verdict": "unfalsifiable",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "miss",
-   "reason": "No dominant reading of the label; the readings give different verdicts (D16). Builder A was closer. The slash label deliberately merges two things, and Gartner carried it on both its cloud and its web/user-interaction hype cycles in 2010, so neither the cloud-hosting reading nor the web-API reading dominated at publication. They give different verdicts: under (a), builder B's Eurostat series (computing power for own software used by 23% of cloud-using EU enterprises in 2018, when 26% of enterprises used cloud: about 6% of all enterprises; about 20% hosting databases in 2021) gives miss for 2015 and partial for 2016; under (b), programmatic use of web platform APIs by developers and enterprises was mainstream before 2015, giving hit. Builder B picked (a) without arguing it dominated, and its denominator (all EU firms of 10+ employees) is also harsh against a large-enterprise chart. Years left null because they depend on the reading."
+   "reason": "No dominant reading of the label; the readings give different verdicts (D16). Builder A was closer. The slash label deliberately merges two things, and Gartner carried it on both its cloud and its web/user-interaction hype cycles in 2010, so neither the cloud-hosting reading nor the web-API reading dominated at publication. They give different verdicts: under (a), builder B's Eurostat series (computing power for own software used by 23% of cloud-using EU enterprises in 2018, when 26% of enterprises used cloud: about 6% of all enterprises; about 20% hosting databases in 2021) gives miss for 2015 and partial for 2016; under (b), programmatic use of web platform APIs by developers and enterprises was mainstream before 2015, giving hit. Builder B picked (a) without arguing it dominated, and its denominator (all EU firms of 10+ employees) is also harsh against a large-enterprise chart. Years left null because they depend on the reading.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-023",
@@ -1778,10 +1851,11 @@
   {
    "id": "gartner-hype-cycle-2010-027",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "partial",
-   "reason": "At least 5% from 2009, below mainstream by the placed year 2015. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold."
+   "reason": "At least 5% from 2009, below mainstream by the placed year 2015. Follows B on the verdict-relevant facts. A says no source shows 5% of organisations, but it did not consider Cisco's own deployment figures. Cisco reported in September 2009 that over 350 organisations had chosen Cisco TelePresence (2,500 systems) and that more than a quarter of the Fortune 100 used intercompany TelePresence. With HP, Polycom and Teliris customers added, that is above 5% of large organisations by 2009. B dates it to 2008; 2009 is the first evidenced year, and either year sits before every placed year (2012-2015). Mainstream stays null: immersive rooms remained confined to the largest firms, and the use case moved to cheaper HD rooms and cloud meetings (Zoom, Teams), which are a different reading. Not abandoned, since immersive rooms are still sold.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-029",
@@ -1816,18 +1890,20 @@
   {
    "id": "gartner-hype-cycle-2010-035",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Never reached 5%; not mainstream by 2020 (placed year 2015 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument."
+   "reason": "Never reached 5%; not mainstream by 2020 (placed year 2015 plus 5). Follows B. The dominant reading is the dedicated micropayment system. The decisive point is Gartner's own placement: in 2010 it still placed Internet Micropayment Systems 2-5 years from the plateau (on the Slope of Enlightenment), two years after the App Store and seven after the iTunes 99-cent store. So app-store and in-game purchases were not what the label referred to; counting them, as A does, makes the 2010 placement describe something already near mainstream. A says itself that under the dedicated-system reading the answer is never mainstream. No dedicated system (Millicent, IBM Micro Payments, BitPass, Flattr, Blendle, which moved to subscriptions in 2019) reached even 5% of internet users. Not marked abandoned, because new attempts keep appearing. A Gartner definition of the 2010 entry could not be retrieved, so this rests on the placement argument.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-036",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Builder B. A listed several readings but they do not give different verdicts: pay-TV on-demand and programme guides were already widespread before 2010, and smart-TV apps crossed half of shipments in 2016; only broadcast-linked interactivity (ATSC 3.0, t-commerce) lags, and it was not the dominant meaning in 2010. IHS: more than half of TV sets shipped worldwide in Q1 2016 were smart TVs (North America 56%); its 2018 release (now offline) reported under 50% in 2015 and 70% in 2018. 2016 is within P+2=2017, so hit."
+   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Builder B. A listed several readings but they do not give different verdicts: pay-TV on-demand and programme guides were already widespread before 2010, and smart-TV apps crossed half of shipments in 2016; only broadcast-linked interactivity (ATSC 3.0, t-commerce) lags, and it was not the dominant meaning in 2010. IHS: more than half of TV sets shipped worldwide in Q1 2016 were smart TVs (North America 56%); its 2018 release (now offline) reported under 50% in 2015 and 70% in 2018. 2016 is within P+2=2017, so hit.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2010-037",
@@ -1857,10 +1933,11 @@
   {
    "id": "gartner-hype-cycle-2011-005",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "miss",
-   "reason": "Reached 5% only in 2022; not mainstream by 2026 (placed year 2021 plus 5). Follows B on the verdict. A's mainstream year rests on an undated, unsourced vendor statistic ('nearly 50% of retailers', a Pelco blog citing another vendor). The primary survey contradicts it: ECR Retail Loss (May 2024, 70 retailers) found an overall deployed video-analytics utilisation of 10% (18% planned or trialling), store environment 15%, store checkout 10%, store entrance 7%, shopfloor 4%; the top deployed uses are security and loss (intruder detection, self-checkout non-scanning). Customer-service video analytics therefore sat below 20% in 2024 and near the 5% line at most. Counting the 15% store-environment figure suggests 5% around 2022, still after the placed year 2021. year_5pct is a bound (after 2021). The claim is a provisional miss: its 5-year window closes in 2026."
+   "reason": "Reached 5% only in 2022; not mainstream by 2026 (placed year 2021 plus 5). Follows B on the verdict. A's mainstream year rests on an undated, unsourced vendor statistic ('nearly 50% of retailers', a Pelco blog citing another vendor). The primary survey contradicts it: ECR Retail Loss (May 2024, 70 retailers) found an overall deployed video-analytics utilisation of 10% (18% planned or trialling), store environment 15%, store checkout 10%, store entrance 7%, shopfloor 4%; the top deployed uses are security and loss (intruder detection, self-checkout non-scanning). Customer-service video analytics therefore sat below 20% in 2024 and near the 5% line at most. Counting the 15% store-environment figure suggests 5% around 2022, still after the placed year 2021. year_5pct is a bound (after 2021). The claim is a provisional miss: its 5-year window closes in 2026.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2011-006",
@@ -1900,18 +1977,20 @@
   {
    "id": "gartner-hype-cycle-2011-014",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "miss",
    "graderB": "hit",
-   "reason": "Mainstream in 2014, placed year 2021: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data."
+   "reason": "Mainstream in 2014, placed year 2021: within 2 years after, or earlier. Builder B was closer. On a chart about enterprise and consumer adoption, the 2007-2011 label 'Three-D/3D Printing' predates the consumer printer market (RepRap 2007, MakerBot 2009) and Gartner only introduced a separate 'Consumer 3D Printing' label in 2013, next to 'Enterprise 3D Printing'; the general label at first listing therefore reads as the enterprise technology. Builder A asserted a 'consumer and general-purpose framing' without a source and graded households, which is the later spin-off label. PwC and Zpryme survey of US manufacturers (February 2014, 114 respondents to the usage question; published with the Manufacturing Institute): 24.6% prototyping only, 9.6% prototyping and production, 2.6% products not otherwise makeable, 0.9% final parts only, so about 38% using 3D printing, so 20% is crossed by 2014 at the latest. That year is an upper bound; the hit for placed years 2017-2021 holds for any crossing up to 2019. year_5pct 2007 is a judgement (rapid prototyping long established). Medium certainty: the reading is the contested part, not the data.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2011-015",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2019, placed year 2021: within 2 years after, or earlier. Neither builder on years; the verdict follows A. Builder A's 2014 mainstream year rests on Gartner's own 2011 prediction (70% of Global 2000 by 2014), which is a forecast, not evidence. Builder B rightly rejected it but then left mainstream null. TalentLMS's 2019 survey (published 2019-08-19, almost 900 employees): 57% had noticed gamification elements in an app or software they use at work, and 61% of those received gamified training, i.e. about 35% of all employees surveyed (vendor survey, online sample). Game mechanics were by then standard in mass consumer apps (language learning, fitness, loyalty tiers). Routine use at 20%+ by 2019 is the best-supported year; it is an estimate with a vendor-survey basis, and the placed year 2021 only needs a crossing by 2023 for a hit. year_5pct 2012 follows the 2010-2012 vendor wave (B); Wikipedia: the term spread from 2010, when half of consumer-software start-ups seeking funding mentioned game design."
+   "reason": "Mainstream in 2019, placed year 2021: within 2 years after, or earlier. Neither builder on years; the verdict follows A. Builder A's 2014 mainstream year rests on Gartner's own 2011 prediction (70% of Global 2000 by 2014), which is a forecast, not evidence. Builder B rightly rejected it but then left mainstream null. TalentLMS's 2019 survey (published 2019-08-19, almost 900 employees): 57% had noticed gamification elements in an app or software they use at work, and 61% of those received gamified training, i.e. about 35% of all employees surveyed (vendor survey, online sample). Game mechanics were by then standard in mass consumer apps (language learning, fitness, loyalty tiers). Routine use at 20%+ by 2019 is the best-supported year; it is an estimate with a vendor-survey basis, and the placed year 2021 only needs a crossing by 2023 for a hit. year_5pct 2012 follows the 2010-2012 vendor wave (B); Wikipedia: the term spread from 2010, when half of consumer-software start-ups seeking funding mentioned game design.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2011-016",
@@ -1986,10 +2065,11 @@
   {
    "id": "gartner-hype-cycle-2011-031",
    "verdict": "unfalsifiable",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "partial",
-   "reason": "No dominant reading of the label; the readings give different verdicts (D16). Builder A was closer. The slash label deliberately merges two things, and Gartner carried it on both its cloud and its web/user-interaction hype cycles in 2010, so neither the cloud-hosting reading nor the web-API reading dominated at publication. They give different verdicts: under (a), builder B's Eurostat series (computing power for own software used by 23% of cloud-using EU enterprises in 2018, when 26% of enterprises used cloud: about 6% of all enterprises; about 20% hosting databases in 2021) gives miss for 2015 and partial for 2016; under (b), programmatic use of web platform APIs by developers and enterprises was mainstream before 2015, giving hit. Builder B picked (a) without arguing it dominated, and its denominator (all EU firms of 10+ employees) is also harsh against a large-enterprise chart. Years left null because they depend on the reading."
+   "reason": "No dominant reading of the label; the readings give different verdicts (D16). Builder A was closer. The slash label deliberately merges two things, and Gartner carried it on both its cloud and its web/user-interaction hype cycles in 2010, so neither the cloud-hosting reading nor the web-API reading dominated at publication. They give different verdicts: under (a), builder B's Eurostat series (computing power for own software used by 23% of cloud-using EU enterprises in 2018, when 26% of enterprises used cloud: about 6% of all enterprises; about 20% hosting databases in 2021) gives miss for 2015 and partial for 2016; under (b), programmatic use of web platform APIs by developers and enterprises was mainstream before 2015, giving hit. Builder B picked (a) without arguing it dominated, and its denominator (all EU firms of 10+ employees) is also harsh against a large-enterprise chart. Years left null because they depend on the reading.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2011-032",
@@ -2204,10 +2284,11 @@
   {
    "id": "gartner-hype-cycle-2013-041",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "hit",
-   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Builder B, low certainty. A read Dresner's 'penetration remains modest' (share of users inside an organisation: in 2015, 70% of respondents had under 10% of staff using LI) as organisation-level adoption; that is a denominator error. The same figure implies the respondents' organisations already used LI, and 30% had at least 10% internal penetration in 2015. Map visualisation was standard in mainstream BI tools by the mid-2010s and GIS use in government and utilities was long established. No clean organisation-share series exists; 2016 is an estimate and an upper bound in spirit (2015-2016). Hit for P=2015 needs 2017 or earlier."
+   "reason": "Mainstream in 2016, placed year 2015: within 2 years after, or earlier. Builder B, low certainty. A read Dresner's 'penetration remains modest' (share of users inside an organisation: in 2015, 70% of respondents had under 10% of staff using LI) as organisation-level adoption; that is a denominator error. The same figure implies the respondents' organisations already used LI, and 30% had at least 10% internal penetration in 2015. Map visualisation was standard in mainstream BI tools by the mid-2010s and GIS use in government and utilities was long established. No clean organisation-share series exists; 2016 is an estimate and an upper bound in spirit (2015-2016). Hit for P=2015 needs 2017 or earlier.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2013-042",
@@ -2232,10 +2313,11 @@
   {
    "id": "gartner-hype-cycle-2014-030",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "Mainstream in 2024, 3 to 5 years after the placed year 2019. Builder B. Eurostat (isoc_eb_ai, indicator text mining) measures 2.48% (2021), 2.90% (2023), 6.88% (2024) and 11.75% (2025) of all EU enterprises; among large enterprises (250+) 9.92% (2021), 11.93% (2023), 21.44% (2024) and 35.04% (2025), so the 20% line for the most favourable denominator is 2024. A's 2014 was an unevidenced estimate. year_5pct 2012 is an estimate for large-firm use (text analytics market ~US$1bn in 2011, social listening at big brands); it decides partial vs miss for the 2007 claim (P=2012) and is the weakest point. Verdicts: partial for both claims."
+   "reason": "Mainstream in 2024, 3 to 5 years after the placed year 2019. Builder B. Eurostat (isoc_eb_ai, indicator text mining) measures 2.48% (2021), 2.90% (2023), 6.88% (2024) and 11.75% (2025) of all EU enterprises; among large enterprises (250+) 9.92% (2021), 11.93% (2023), 21.44% (2024) and 35.04% (2025), so the 20% line for the most favourable denominator is 2024. A's 2014 was an unevidenced estimate. year_5pct 2012 is an estimate for large-firm use (text analytics market ~US$1bn in 2011, social listening at big brands); it decides partial vs miss for the 2007 claim (P=2012) and is the weakest point. Verdicts: partial for both claims.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2014-031",
@@ -2275,10 +2357,11 @@
   {
    "id": "gartner-hype-cycle-2014-043",
    "verdict": "miss",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "partial",
    "graderB": "miss",
-   "reason": "Never reached 5%; not mainstream by 2024 (placed year 2019 plus 5). Follows B. A's 5% year depends on counting the iPhone X front TrueDepth camera as a 3D scanner. That sensor is a face-authentication depth camera, and its occasional use for scanning does not make phone buyers 3D-scanner users. The 2014 label sat with 3D printing and referred to scanning devices (MakerBot Digitizer, Structure Sensor, Kinect-based scanners). A also flags its own share figure as from general knowledge and the counting as a judgement call. Standalone consumer scanners stayed niche, and rear LiDAR (Pro iPhones and iPads from 2020) is a minority of shipments and arrived after the placed year 2019. No evidence of 5% of target users by 2019 or of mainstream by 2024."
+   "reason": "Never reached 5%; not mainstream by 2024 (placed year 2019 plus 5). Follows B. A's 5% year depends on counting the iPhone X front TrueDepth camera as a 3D scanner. That sensor is a face-authentication depth camera, and its occasional use for scanning does not make phone buyers 3D-scanner users. The 2014 label sat with 3D printing and referred to scanning devices (MakerBot Digitizer, Structure Sensor, Kinect-based scanners). A also flags its own share figure as from general knowledge and the counting as a judgement call. Standalone consumer scanners stayed niche, and rear LiDAR (Pro iPhones and iPads from 2020) is a minority of shipments and arrived after the placed year 2019. No evidence of 5% of target users by 2019 or of mainstream by 2024.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2014-045",
@@ -2293,10 +2376,11 @@
   {
    "id": "gartner-hype-cycle-2015-022",
    "verdict": "partial",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "hit",
    "graderB": "partial",
-   "reason": "At least 5% from 2014, below mainstream by the placed year 2020. Builder B was closer. BARC/Eckerson (214 companies, published April 2022) found only about 25% of employees actively use BI/analytics tools at all, with minimal growth in seven years, and the self-service drivers it reports are report and dashboard authoring, not model building. That is well short of business users routinely doing predictive analytics in 20% of organisations by 2022. Builder A dated mainstream to 2020 from a Gartner prediction about augmented analytics driving purchases, which is a forecast and a purchasing measure, not adoption. TDWI 2014: 34% of respondents actively using predictive analytics, and in 63% of that active group business analysts build models (about a fifth of a respondent base skewed to analytics adopters), which supports at least 5% by 2014. Mainstream null through 2022 is the call; later AutoML/copilot features may change it but not within the claim's window."
+   "reason": "At least 5% from 2014, below mainstream by the placed year 2020. Builder B was closer. BARC/Eckerson (214 companies, published April 2022) found only about 25% of employees actively use BI/analytics tools at all, with minimal growth in seven years, and the self-service drivers it reports are report and dashboard authoring, not model building. That is well short of business users routinely doing predictive analytics in 20% of organisations by 2022. Builder A dated mainstream to 2020 from a Gartner prediction about augmented analytics driving purchases, which is a forecast and a purchasing measure, not adoption. TDWI 2014: 34% of respondents actively using predictive analytics, and in 63% of that active group business analysts build models (about a fifth of a respondent base skewed to analytics adopters), which supports at least 5% by 2014. Mainstream null through 2022 is the call; later AutoML/copilot features may change it but not within the claim's window.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2015-025",
@@ -2341,10 +2425,11 @@
   {
    "id": "gartner-hype-cycle-2016-030",
    "verdict": "hit",
-   "status": "adjudicated",
+   "status": "rechecked",
    "graderA": "unfalsifiable",
    "graderB": "hit",
-   "reason": "Mainstream in 2020, placed year 2021: within 2 years after, or earlier. Builder B's verdict (hit), with a more conservative year. A called the umbrella ambiguous, but its components moved together and the readings do not give different verdicts. IDG Research for Masergy (May 2019, 100 private firms with 500+ employees, vendor-sponsored) found SD-WAN adoption up from 35% (2017) to 54% (2019). Frost & Sullivan for AT&T (May-June 2023, n=516 US businesses) found large shares of small, mid-size and large firms with SD-WAN deployed in at least one location, in a first deployment or expanding it, together well above 20% in each size class. Mainstream is therefore no later than 2023 on a broad business sample and no later than 2019 among large firms. 2020 is kept as the pass-1 value inside that bound; hit for P=2021 (needs mainstream by 2023) either way."
+   "reason": "Mainstream in 2020, placed year 2021: within 2 years after, or earlier. Builder B's verdict (hit), with a more conservative year. A called the umbrella ambiguous, but its components moved together and the readings do not give different verdicts. IDG Research for Masergy (May 2019, 100 private firms with 500+ employees, vendor-sponsored) found SD-WAN adoption up from 35% (2017) to 54% (2019). Frost & Sullivan for AT&T (May-June 2023, n=516 US businesses) found large shares of small, mid-size and large firms with SD-WAN deployed in at least one location, in a first deployment or expanding it, together well above 20% in each size class. Mainstream is therefore no later than 2023 on a broad business sample and no later than 2019 among large firms. 2020 is kept as the pass-1 value inside that bound; hit for P=2021 (needs mainstream by 2023) either way.",
+   "pass": 2
   },
   {
    "id": "gartner-hype-cycle-2016-031",

@@ -52,7 +52,7 @@ function blank(source_id: string, kind: ValidationRow["kind"], scope: string, ru
   return {
     source_id, kind, scope, rule, measure: null, n: null, n_graded: null, k: null, share: null, ci95: null, ci95_audit_adjusted: null, rate_withheld: null, counts: {},
     kappa: null, kappa_pooled: null, agreement_n: null, agreement_agreed: null, raw_agreement: null, passes_d11: null, adjudicated: null,
-    audit_seed: null, audit_sample: null, audited: null, audit_confirmed: null, audit_corrected: null, audit_contested: null, audit_error_rate: null,
+    audit_seed: null, audit_sample: null, audited: null, audit_confirmed: null, audit_corrected: null, audit_contested: null, audit_error_rate: null, audit_unaudited_share: null,
     audit_residual_error_rate: null, audit_resolved_by_gap_rule: null, audit_fixed_in_code: null, audit_residual_errors: null,
     rechecked: null, recheck_confirmed: null, recheck_corrected: null, pending_recheck: null, waves: [], in_published_rate: null, passes: [], inputs: [],
   };
@@ -67,7 +67,7 @@ function judgmentRows(source: string, warnings: string[]): Row[] {
   const agr = read(join(dir, "agreement-d16.json"));
   const counts = fin.counts as Record<string, number>;
   const graded = (counts.hit ?? 0) + (counts.partial ?? 0) + (counts.miss ?? 0);
-  const auditFiles = readdirSync(dir).filter((f) => /^audit-d11(-pass\d+|-w\d+)?\.json$/.test(f)).sort();
+  const auditFiles = readdirSync(dir).filter((f) => /^audit-d11(-pass\d+|-w\d+|-full)?\.json$/.test(f)).sort();
   const auditPassFiles = auditFiles.filter((f) => /-pass\d+/.test(f));
   const waveIds = agr.waves ? Object.keys(agr.waves).sort((a, b) => Number(a.slice(1)) - Number(b.slice(1))) : [];
   const published = fin.audit?.waves ?? (waveIds.length ? ["w1"] : []);
@@ -100,7 +100,7 @@ function judgmentRows(source: string, warnings: string[]): Row[] {
   }
   if (fin.audit) {
     const a = fin.audit;
-    Object.assign(all, { audit_sample: a.sample, audited: a.audited, audit_confirmed: a.confirmed, audit_corrected: a.corrected, audit_contested: a.contested, audit_error_rate: a.error_rate });
+    Object.assign(all, { audit_sample: a.sample, audited: a.audited, audit_confirmed: a.confirmed, audit_corrected: a.corrected, audit_contested: a.contested, audit_error_rate: a.error_rate, audit_unaudited_share: a.unaudited_share ?? null });
   }
   if (!waveIds.length) {
     if (fin.kappa !== agr.kappa || fin.n !== agr.n) warnings.push(`${source}: final-d20.json (kappa ${fin.kappa}, n ${fin.n}) differs from agreement-d16.json (kappa ${agr.kappa}, n ${agr.n}); re-run scripts/final-d20.mjs`);
@@ -143,10 +143,11 @@ function judgmentRows(source: string, warnings: string[]): Row[] {
     rows.push(row);
   }
   all.audit_seed = seeds.join(" + ") || null;
-  // The pooled audit in final-d20.json is the sum of the wave audits it covers.
+  // The pooled audit in final-d20.json is the sum of the wave audits it covers and the full audit (D75).
   const pooled = rows.filter((r) => r.scope !== "all" && r.in_published_rate === true);
   const sum = (k: string): number => pooled.reduce((s, r) => s + ((r[k] as number | null) ?? 0), 0);
-  if (fin.audit && (sum("audited") !== fin.audit.audited || sum("audit_contested") !== fin.audit.contested || sum("audit_corrected") !== fin.audit.corrected))
+  const full = { audited: 0, corrected: 0, contested: 0, ...fin.audit?.full };
+  if (fin.audit && (sum("audited") + full.audited !== fin.audit.audited || sum("audit_contested") + full.contested !== fin.audit.contested || sum("audit_corrected") + full.corrected !== fin.audit.corrected))
     warnings.push(`${source}: wave audits (${sum("audited")} audited) do not add up to the audit in final-d20.json (${fin.audit.audited})`);
   return rows;
 }

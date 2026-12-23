@@ -1,0 +1,678 @@
+{
+  "rule": "D24 re-check pass of the D11 matching audit (D19, D20)",
+  "auditor": "agent (D20), independent re-check",
+  "seed": "d11:obr-forecasts:numeric",
+  "recheck_of": "data/graded/audit/obr-forecasts.json",
+  "scope": "17 sampled real GDP growth rows of obr-forecasts given to this pass, each checked on its current grade (grade_rechecked).",
+  "how": "Forecasts re-read from the OBR historical official forecasts database, Spring 2026 (Internet Archive snapshot), sheet UKGDP. Actuals recomputed from ONS ABMI levels, release 2026-11-12, the latest release (D18) and the one the stored actuals come from. Each row names release 2026-08-13; that label is wrong (the values of that version differ) and was compared too. Fetched on 2026-12-23, not from repo files; economy, year and definition matched; error and D18 verdict recomputed.",
+  "counts": {
+    "rechecked": 17,
+    "confirm": 17,
+    "correct": 0
+  },
+  "records": {
+    "obr-forecasts-2010-06-023": {
+      "claim_id": "obr-forecasts-2010-06-023",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.2,
+        "actual": 2.449,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.2,
+        "actual": 2.449,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -1.249,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"June 2010\" (row 59), column 2010 = 1.2."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2009 = 2267013, 2010 = 2322531 (GBP m); growth 2.449%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2009 = 2200222, 2010 = 2249959 (GBP m); growth 2.261%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 2.261% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-06-024": {
+      "claim_id": "obr-forecasts-2010-06-024",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.3,
+        "actual": 1.052,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.3,
+        "actual": 1.052,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 1.248,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"June 2010\" (row 59), column 2011 = 2.3."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2010 = 2322531, 2011 = 2346961 (GBP m); growth 1.052%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2010 = 2249959, 2011 = 2269116 (GBP m); growth 0.851%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 0.851% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-06-025": {
+      "claim_id": "obr-forecasts-2010-06-025",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.8,
+        "actual": 1.65,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.8,
+        "actual": 1.65,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 1.15,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"June 2010\" (row 59), column 2012 = 2.8."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2011 = 2346961, 2012 = 2385691 (GBP m); growth 1.650%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2011 = 2269116, 2012 = 2303794 (GBP m); growth 1.528%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.528% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-06-026": {
+      "claim_id": "obr-forecasts-2010-06-026",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.9,
+        "actual": 1.916,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.9,
+        "actual": 1.916,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 0.984,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"June 2010\" (row 59), column 2013 = 2.9."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2012 = 2385691, 2013 = 2431405 (GBP m); growth 1.916%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2012 = 2303794, 2013 = 2343384 (GBP m); growth 1.718%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.718% (verdict miss). Error 0.984 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-023": {
+      "claim_id": "obr-forecasts-2010-11-023",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.8,
+        "actual": 2.449,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.8,
+        "actual": 2.449,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -0.649,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2010 = 1.8."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2009 = 2267013, 2010 = 2322531 (GBP m); growth 2.449%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2009 = 2200222, 2010 = 2249959 (GBP m); growth 2.261%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 2.261% (verdict hit).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-024": {
+      "claim_id": "obr-forecasts-2010-11-024",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.1,
+        "actual": 1.052,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.1,
+        "actual": 1.052,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 1.048,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2011 = 2.1."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2010 = 2322531, 2011 = 2346961 (GBP m); growth 1.052%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2010 = 2249959, 2011 = 2269116 (GBP m); growth 0.851%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 0.851% (verdict miss). Error 1.048 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-025": {
+      "claim_id": "obr-forecasts-2010-11-025",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.6,
+        "actual": 1.65,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.6,
+        "actual": 1.65,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 0.95,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2012 = 2.6."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2011 = 2346961, 2012 = 2385691 (GBP m); growth 1.650%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2011 = 2269116, 2012 = 2303794 (GBP m); growth 1.528%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.528% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-026": {
+      "claim_id": "obr-forecasts-2010-11-026",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.9,
+        "actual": 1.916,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.9,
+        "actual": 1.916,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 0.984,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2013 = 2.9."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2012 = 2385691, 2013 = 2431405 (GBP m); growth 1.916%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2012 = 2303794, 2013 = 2343384 (GBP m); growth 1.718%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.718% (verdict miss). Error 0.984 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-027": {
+      "claim_id": "obr-forecasts-2010-11-027",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.8,
+        "actual": 3.198,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.8,
+        "actual": 3.198,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -0.398,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2014 = 2.8."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2013 = 2431405, 2014 = 2509151 (GBP m); growth 3.198%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2013 = 2343384, 2014 = 2417439 (GBP m); growth 3.160%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 3.160% (verdict hit).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2010-11-028": {
+      "claim_id": "obr-forecasts-2010-11-028",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.7,
+        "actual": 2.175,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.7,
+        "actual": 2.175,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 0.525,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2010\" (row 60), column 2015 = 2.7."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2014 = 2509151, 2015 = 2563721 (GBP m); growth 2.175%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2014 = 2417439, 2015 = 2469182 (GBP m); growth 2.140%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 2.140% (verdict partial). Error 0.525 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2015-11-028": {
+      "claim_id": "obr-forecasts-2015-11-028",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.3,
+        "actual": -10.046,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.3,
+        "actual": -10.046,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 12.346,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"November 2015\" (row 71), column 2020 = 2.3."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2019 = 2790037, 2020 = 2509744 (GBP m); growth -10.046%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2019 = 2673465, 2020 = 2404838 (GBP m); growth -10.048%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives -10.048% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2019-03-036": {
+      "claim_id": "obr-forecasts-2019-03-036",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.229,
+        "actual": 1.39,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.229,
+        "actual": 1.39,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -0.161,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2019\" (row 78), column 2019 = 1.2286431875032866."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2018 = 2751774, 2019 = 2790037 (GBP m); growth 1.390%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2018 = 2640295, 2019 = 2673465 (GBP m); growth 1.256%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.256% (verdict hit).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2019-03-037": {
+      "claim_id": "obr-forecasts-2019-03-037",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.447,
+        "actual": -10.046,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.447,
+        "actual": -10.046,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 11.493,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2019\" (row 78), column 2020 = 1.4465357400781587."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2019 = 2790037, 2020 = 2509744 (GBP m); growth -10.046%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2019 = 2673465, 2020 = 2404838 (GBP m); growth -10.048%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives -10.048% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2019-03-038": {
+      "claim_id": "obr-forecasts-2019-03-038",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.596,
+        "actual": 8.518,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.596,
+        "actual": 8.518,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -6.922,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2019\" (row 78), column 2021 = 1.5957538502831214."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2020 = 2509744, 2021 = 2723513 (GBP m); growth 8.518%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2020 = 2404838, 2021 = 2610286 (GBP m); growth 8.543%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 8.543% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2019-03-039": {
+      "claim_id": "obr-forecasts-2019-03-039",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.601,
+        "actual": 5.021,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.601,
+        "actual": 5.021,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -3.42,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2019\" (row 78), column 2022 = 1.6011434648051104."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2021 = 2723513, 2022 = 2860259 (GBP m); growth 5.021%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2021 = 2610286, 2022 = 2744708 (GBP m); growth 5.150%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 5.150% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2019-03-040": {
+      "claim_id": "obr-forecasts-2019-03-040",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.595,
+        "actual": 0.444,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.595,
+        "actual": 0.444,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": 1.151,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2019\" (row 78), column 2023 = 1.5953476900684382."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2022 = 2860259, 2023 = 2872948 (GBP m); growth 0.444%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2022 = 2744708, 2023 = 2752164 (GBP m); growth 0.272%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 0.272% (verdict miss).",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "obr-forecasts-2025-03-022": {
+      "claim_id": "obr-forecasts-2025-03-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.972,
+        "actual": 1.213,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.972,
+        "actual": 1.213,
+        "actual_series": "ONS ABMI (PN2), release 2026-11-12 (latest), annual growth from levels",
+        "error": -0.241,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260326123133id_/https://obr.uk/docs/dlm_uploads/Historical_official_forecasts_database_Spring_2026.xlsx",
+          "title": "OBR historical official forecasts database, Spring 2026, sheet UKGDP",
+          "date": "2026-03",
+          "shows": "Row \"March 2025\" (row 89), column 2025 = 0.9715930646410298."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+          "title": "ONS time series ABMI (PN2), release 2026-11-12",
+          "date": "2026-11-12",
+          "shows": "ABMI 2024 = 2904950, 2025 = 2940195 (GBP m); growth 1.213%."
+        },
+        {
+          "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2/previous/v46",
+          "title": "ONS time series ABMI (PN2), version of 2026-08-13 (superseded 2026-11-12)",
+          "date": "2026-08-13",
+          "shows": "ABMI 2024 = 2780853, 2025 = 2817414 (GBP m); growth 1.315%."
+        }
+      ],
+      "note": "Vintage label error: the row says ONS release 2026-08-13, but the stored actual is from the 2026-11-12 release. The 2026-08-13 release gives 1.315% (verdict hit).",
+      "at": "2026-12-23T11:07:48+00:00"
+    }
+  }
+}

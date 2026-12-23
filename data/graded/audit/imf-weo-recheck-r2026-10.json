@@ -1,0 +1,4470 @@
+{
+  "rule": "D24 re-check pass of the D11 matching audit (D19, D20)",
+  "auditor": "agent (D20), independent re-check",
+  "seed": "d11:imf-weo:numeric",
+  "recheck_of": "data/graded/audit/imf-weo.json",
+  "scope": "135 sampled real GDP growth rows of imf-weo given to this pass, each checked on its current grade (grade_rechecked).",
+  "how": "Forecasts re-read from the IMF WEO historical forecasts database (April 2025 update; Internet Archive copy of the imf.org file, because imf.org answers 403 to scripts). Actuals re-read from the IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026). Fetched on 2026-12-23, not from repo files; economy, year and definition matched; error and D18 verdict recomputed.",
+  "counts": {
+    "rechecked": 135,
+    "confirm": 135,
+    "correct": 0
+  },
+  "records": {
+    "imf-weo-1991-10-010": {
+      "claim_id": "imf-weo-1991-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.746,
+        "actual": 14.277,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.746,
+        "actual": 14.277,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -8.531,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 1992, column F1991ngdp_rpch = 5.746306."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 1992 = 14.277132."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1991-10-013": {
+      "claim_id": "imf-weo-1991-10-013",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -2.1,
+        "actual": 1.031,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -2.1,
+        "actual": 1.031,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -3.131,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1991, column F1991ngdp_rpch = -2.100200."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1991 = 1.031484."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1993-10-010": {
+      "claim_id": "imf-weo-1993-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 8.811,
+        "actual": 13.102,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 8.811,
+        "actual": 13.102,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -4.291,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 1994, column F1993ngdp_rpch = 8.810736."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 1994 = 13.102223."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-010": {
+      "claim_id": "imf-weo-1994-04-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 9.036,
+        "actual": 11.016,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 9.036,
+        "actual": 11.016,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -1.98,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 1995, column S1994ngdp_rpch = 9.036087."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 1995 = 11.016176."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-013": {
+      "claim_id": "imf-weo-1994-04-013",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2,
+        "actual": 5.334,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.0,
+        "actual": 5.334,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -3.334,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1994, column S1994ngdp_rpch = 1.999867."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1994 = 5.33442."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-014": {
+      "claim_id": "imf-weo-1994-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2,
+        "actual": 4.417,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.0,
+        "actual": 4.417,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -2.417,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1995, column S1994ngdp_rpch = 1.999873."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1995 = 4.416761."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-015": {
+      "claim_id": "imf-weo-1994-04-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.723,
+        "actual": 0.92,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.723,
+        "actual": 0.92,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.197,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1994, column S1994ngdp_rpch = 0.722574."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1994 = 0.9205."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-016": {
+      "claim_id": "imf-weo-1994-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.261,
+        "actual": 2.342,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.261,
+        "actual": 2.342,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.081,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1995, column S1994ngdp_rpch = 2.260657."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1995 = 2.342077."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-018": {
+      "claim_id": "imf-weo-1994-04-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.149,
+        "actual": 1.513,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.149,
+        "actual": 1.513,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 0.636,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 1995, column S1994ngdp_rpch = 2.148583."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 1995 = 1.512869."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1994-04-019": {
+      "claim_id": "imf-weo-1994-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.501,
+        "actual": 3.422,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.501,
+        "actual": 3.422,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.921,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 1994, column S1994ngdp_rpch = 2.501358."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 1994 = 3.421882."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-014": {
+      "claim_id": "imf-weo-1996-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.5,
+        "actual": 3.395,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.5,
+        "actual": 3.395,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 1.105,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1997, column S1996ngdp_rpch = 4.500003."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1997 = 3.394744."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-015": {
+      "claim_id": "imf-weo-1996-04-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.705,
+        "actual": 3.075,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.705,
+        "actual": 3.075,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.37,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1996, column S1996ngdp_rpch = 2.704857."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1996 = 3.075467."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-016": {
+      "claim_id": "imf-weo-1996-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.054,
+        "actual": 1.363,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.054,
+        "actual": 1.363,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 1.691,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1997, column S1996ngdp_rpch = 3.053989."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1997 = 1.36295."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-017": {
+      "claim_id": "imf-weo-1996-04-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.958,
+        "actual": 1.036,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.958,
+        "actual": 1.036,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": -0.078,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 1996, column S1996ngdp_rpch = 0.957954."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 1996 = 1.035727."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-018": {
+      "claim_id": "imf-weo-1996-04-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.937,
+        "actual": 1.855,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.937,
+        "actual": 1.855,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 1.082,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 1997, column S1996ngdp_rpch = 2.937233."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 1997 = 1.855016."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-019": {
+      "claim_id": "imf-weo-1996-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.223,
+        "actual": 2.618,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.223,
+        "actual": 2.618,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.395,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 1996, column S1996ngdp_rpch = 2.222752."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 1996 = 2.618345."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1996-04-020": {
+      "claim_id": "imf-weo-1996-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.705,
+        "actual": 4.898,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.705,
+        "actual": 4.898,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -2.193,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 1997, column S1996ngdp_rpch = 2.704505."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 1997 = 4.897546."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1997-10-010": {
+      "claim_id": "imf-weo-1997-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 9,
+        "actual": 7.934,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 9.0,
+        "actual": 7.934,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": 1.066,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 1998, column F1997ngdp_rpch = 9.000005."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 1998 = 7.933939."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1997-10-014": {
+      "claim_id": "imf-weo-1997-10-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4,
+        "actual": 0.338,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.0,
+        "actual": 0.338,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 3.662,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1998, column F1997ngdp_rpch = 3.999996."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1998 = 0.338167."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1997-10-016": {
+      "claim_id": "imf-weo-1997-10-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.052,
+        "actual": -1.773,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.052,
+        "actual": -1.773,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 3.825,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1998, column F1997ngdp_rpch = 2.052004."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1998 = -1.772621."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1997-10-019": {
+      "claim_id": "imf-weo-1997-10-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.305,
+        "actual": 4.898,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.305,
+        "actual": 4.898,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -1.593,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 1997, column F1997ngdp_rpch = 3.304725."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 1997 = 4.897546."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-04-008": {
+      "claim_id": "imf-weo-1998-04-008",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.166,
+        "actual": 4.788,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.166,
+        "actual": 4.788,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -2.622,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 1999, column S1998ngdp_rpch = 2.165695."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 1999 = 4.788441."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-04-013": {
+      "claim_id": "imf-weo-1998-04-013",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1,
+        "actual": 0.338,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.0,
+        "actual": 0.338,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 0.662,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1998, column S1998ngdp_rpch = 0.999998."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1998 = 0.338167."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-04-014": {
+      "claim_id": "imf-weo-1998-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3,
+        "actual": 0.468,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.0,
+        "actual": 0.468,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 2.532,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 1999, column S1998ngdp_rpch = 2.999997."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 1999 = 0.467937."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-04-015": {
+      "claim_id": "imf-weo-1998-04-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -0.015,
+        "actual": -1.773,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -0.015,
+        "actual": -1.773,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 1.758,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1998, column S1998ngdp_rpch = -0.015292."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1998 = -1.772621."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-04-016": {
+      "claim_id": "imf-weo-1998-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.33,
+        "actual": -0.348,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.33,
+        "actual": -0.348,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 1.678,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 1999, column S1998ngdp_rpch = 1.329778."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 1999 = -0.3476."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-001": {
+      "claim_id": "imf-weo-1998-10-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.993,
+        "actual": 2.608,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.993,
+        "actual": 2.608,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": -0.615,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 1998, column F1998ngdp_rpch = 1.993429."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 1998 = 2.608051."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-002": {
+      "claim_id": "imf-weo-1998-10-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.505,
+        "actual": 3.568,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.505,
+        "actual": 3.568,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": -1.063,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 1999, column F1998ngdp_rpch = 2.505237."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 1999 = 3.568452."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-004": {
+      "claim_id": "imf-weo-1998-10-004",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.936,
+        "actual": 3.587,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.936,
+        "actual": 3.587,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": -1.651,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 1999, column F1998ngdp_rpch = 1.935959."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 1999 = 3.587443."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-007": {
+      "claim_id": "imf-weo-1998-10-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.536,
+        "actual": 4.483,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.536,
+        "actual": 4.483,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -0.947,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 1998, column F1998ngdp_rpch = 3.536346."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 1998 = 4.483117."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-008": {
+      "claim_id": "imf-weo-1998-10-008",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.031,
+        "actual": 4.788,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.031,
+        "actual": 4.788,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -2.757,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 1999, column F1998ngdp_rpch = 2.030878."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 1999 = 4.788441."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-1998-10-009": {
+      "claim_id": "imf-weo-1998-10-009",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.5,
+        "actual": 7.934,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.5,
+        "actual": 7.934,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -2.434,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 1998, column F1998ngdp_rpch = 5.500003."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 1998 = 7.933939."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2001-10-001": {
+      "claim_id": "imf-weo-2001-10-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.604,
+        "actual": 2.484,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.604,
+        "actual": 2.484,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.12,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2001, column F2001ngdp_rpch = 2.603926."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2001 = 2.483621."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2001-10-002": {
+      "claim_id": "imf-weo-2001-10-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.455,
+        "actual": 2.834,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.455,
+        "actual": 2.834,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.621,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2002, column F2001ngdp_rpch = 3.455474."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2002 = 2.834043."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2001-10-003": {
+      "claim_id": "imf-weo-2001-10-003",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.296,
+        "actual": 1.557,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.296,
+        "actual": 1.557,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": -0.261,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2001, column F2001ngdp_rpch = 1.296040."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2001 = 1.557222."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2001-10-004": {
+      "claim_id": "imf-weo-2001-10-004",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.125,
+        "actual": 1.652,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.125,
+        "actual": 1.652,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 0.473,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2002, column F2001ngdp_rpch = 2.125397."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2002 = 1.651849."
+        }
+      ],
+      "note": "Actual uses the current group composition. Error 0.473 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2001-10-007": {
+      "claim_id": "imf-weo-2001-10-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.343,
+        "actual": 0.956,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.343,
+        "actual": 0.956,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": 0.387,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2001, column F2001ngdp_rpch = 1.343082."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2001 = 0.955589."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-04-020": {
+      "claim_id": "imf-weo-2002-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.739,
+        "actual": -0.536,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.739,
+        "actual": -0.536,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 3.275,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2003, column S2002ngdp_rpch = 2.739334."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2003 = -0.536216."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-04-021": {
+      "claim_id": "imf-weo-2002-04-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.971,
+        "actual": 1.711,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.971,
+        "actual": 1.711,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 0.26,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2002, column S2002ngdp_rpch = 1.971197."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2002 = 1.711119."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-04-022": {
+      "claim_id": "imf-weo-2002-04-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.788,
+        "actual": 3.197,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.788,
+        "actual": 3.197,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.409,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2003, column S2002ngdp_rpch = 2.787586."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2003 = 3.196802."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-010": {
+      "claim_id": "imf-weo-2002-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.283,
+        "actual": 0.73,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.283,
+        "actual": 0.73,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 1.553,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2003, column F2002ngdp_rpch = 2.283125."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2003 = 0.730081."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-011": {
+      "claim_id": "imf-weo-2002-10-011",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.5,
+        "actual": 9.214,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.5,
+        "actual": 9.214,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -1.714,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2002, column F2002ngdp_rpch = 7.500000."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2002 = 9.214343."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-012": {
+      "claim_id": "imf-weo-2002-10-012",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.2,
+        "actual": 10.121,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.2,
+        "actual": 10.121,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -2.921,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2003, column F2002ngdp_rpch = 7.200000."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2003 = 10.121313."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-015": {
+      "claim_id": "imf-weo-2002-10-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.496,
+        "actual": 3.053,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.496,
+        "actual": 3.053,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -1.557,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2002, column F2002ngdp_rpch = 1.496425."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2002 = 3.053304."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-016": {
+      "claim_id": "imf-weo-2002-10-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.979,
+        "actual": 1.141,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.979,
+        "actual": 1.141,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 1.838,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2003, column F2002ngdp_rpch = 2.978960."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2003 = 1.141007."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2002-10-017": {
+      "claim_id": "imf-weo-2002-10-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -0.546,
+        "actual": 0.085,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -0.546,
+        "actual": 0.085,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.631,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2002, column F2002ngdp_rpch = -0.546319."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2002 = 0.085009."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2003-04-020": {
+      "claim_id": "imf-weo-2003-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.902,
+        "actual": 1.17,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.902,
+        "actual": 1.17,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 0.732,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2004, column S2003ngdp_rpch = 1.902002."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2004 = 1.170462."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2003-04-021": {
+      "claim_id": "imf-weo-2003-04-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.956,
+        "actual": 3.197,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.956,
+        "actual": 3.197,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -1.241,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2003, column S2003ngdp_rpch = 1.956421."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2003 = 3.196802."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2003-04-022": {
+      "claim_id": "imf-weo-2003-04-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.464,
+        "actual": 2.348,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.464,
+        "actual": 2.348,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 0.116,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2004, column S2003ngdp_rpch = 2.463714."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2004 = 2.347836."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2005-10-020": {
+      "claim_id": "imf-weo-2005-10-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.239,
+        "actual": 3.857,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.239,
+        "actual": 3.857,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": -2.618,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2006, column F2005ngdp_rpch = 1.238809."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2006 = 3.857468."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2005-10-021": {
+      "claim_id": "imf-weo-2005-10-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.95,
+        "actual": 2.745,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.95,
+        "actual": 2.745,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.795,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2005, column F2005ngdp_rpch = 1.949901."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2005 = 2.745482."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2005-10-022": {
+      "claim_id": "imf-weo-2005-10-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.219,
+        "actual": 2.211,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.219,
+        "actual": 2.211,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 0.008,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2006, column F2005ngdp_rpch = 2.219130."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2006 = 2.211393."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-04-020": {
+      "claim_id": "imf-weo-2008-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.037,
+        "actual": -5.546,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.037,
+        "actual": -5.546,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 6.583,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2009, column S2008ngdp_rpch = 1.036772."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2009 = -5.545992."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-04-021": {
+      "claim_id": "imf-weo-2008-04-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.63,
+        "actual": 0.02,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.63,
+        "actual": 0.02,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 1.61,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2008, column S2008ngdp_rpch = 1.629938."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2008 = 0.020305."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-04-022": {
+      "claim_id": "imf-weo-2008-04-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.61,
+        "actual": -4.517,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.61,
+        "actual": -4.517,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 6.127,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2009, column S2008ngdp_rpch = 1.609967."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2009 = -4.516749."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-001": {
+      "claim_id": "imf-weo-2008-10-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.91,
+        "actual": 2.923,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.91,
+        "actual": 2.923,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.987,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2008, column F2008ngdp_rpch = 3.910251."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2008 = 2.923431."
+        }
+      ],
+      "note": "Actual uses the current group composition. Error 0.987 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-002": {
+      "claim_id": "imf-weo-2008-10-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.028,
+        "actual": -0.353,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.028,
+        "actual": -0.353,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 3.381,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2009, column F2008ngdp_rpch = 3.028382."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2009 = -0.352525."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-003": {
+      "claim_id": "imf-weo-2008-10-003",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.511,
+        "actual": 0.351,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.511,
+        "actual": 0.351,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 1.16,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2008, column F2008ngdp_rpch = 1.511289."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2008 = 0.35067."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-004": {
+      "claim_id": "imf-weo-2008-10-004",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.473,
+        "actual": -3.379,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.473,
+        "actual": -3.379,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 3.852,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2009, column F2008ngdp_rpch = 0.473148."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2009 = -3.378713."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-005": {
+      "claim_id": "imf-weo-2008-10-005",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.866,
+        "actual": 5.574,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.866,
+        "actual": 5.574,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 1.292,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2008, column F2008ngdp_rpch = 6.866063."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2008 = 5.573561."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-006": {
+      "claim_id": "imf-weo-2008-10-006",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.05,
+        "actual": 2.593,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.05,
+        "actual": 2.593,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 3.457,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2009, column F2008ngdp_rpch = 6.050078."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2009 = 2.593339."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-007": {
+      "claim_id": "imf-weo-2008-10-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.572,
+        "actual": 0.114,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.572,
+        "actual": 0.114,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": 1.458,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2008, column F2008ngdp_rpch = 1.571817."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2008 = 0.113647."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-008": {
+      "claim_id": "imf-weo-2008-10-008",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.055,
+        "actual": -2.576,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.055,
+        "actual": -2.576,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": 2.631,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2009, column F2008ngdp_rpch = 0.054956."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2009 = -2.576498."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-009": {
+      "claim_id": "imf-weo-2008-10-009",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.3,
+        "actual": 0.431,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.3,
+        "actual": 0.431,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 0.869,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2008, column F2008ngdp_rpch = 1.300069."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2008 = 0.430637."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-010": {
+      "claim_id": "imf-weo-2008-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.183,
+        "actual": -4.455,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.183,
+        "actual": -4.455,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 4.638,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2009, column F2008ngdp_rpch = 0.182851."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2009 = -4.454915."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-016": {
+      "claim_id": "imf-weo-2008-10-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.5,
+        "actual": -0.126,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.5,
+        "actual": -0.126,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 3.626,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2009, column F2008ngdp_rpch = 3.500003."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2009 = -0.125873."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-017": {
+      "claim_id": "imf-weo-2008-10-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.691,
+        "actual": -1.167,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.691,
+        "actual": -1.167,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 1.858,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2008, column F2008ngdp_rpch = 0.691087."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2008 = -1.166604."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-018": {
+      "claim_id": "imf-weo-2008-10-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.465,
+        "actual": -5.936,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.465,
+        "actual": -5.936,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 6.401,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2009, column F2008ngdp_rpch = 0.464593."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2009 = -5.935941."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-019": {
+      "claim_id": "imf-weo-2008-10-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.85,
+        "actual": 0.883,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.85,
+        "actual": 0.883,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 0.967,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2008, column F2008ngdp_rpch = 1.849603."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2008 = 0.883402."
+        }
+      ],
+      "note": "Error 0.967 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-020": {
+      "claim_id": "imf-weo-2008-10-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -0.002,
+        "actual": -5.546,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -0.002,
+        "actual": -5.546,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 5.544,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2009, column F2008ngdp_rpch = -0.002192."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2009 = -5.545992."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2008-10-022": {
+      "claim_id": "imf-weo-2008-10-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -0.128,
+        "actual": -4.517,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -0.128,
+        "actual": -4.517,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 4.389,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2009, column F2008ngdp_rpch = -0.127571."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2009 = -4.516749."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2011-10-022": {
+      "claim_id": "imf-weo-2011-10-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.576,
+        "actual": 1.65,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.576,
+        "actual": 1.65,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.074,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2012, column F2011ngdp_rpch = 1.576401."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2012 = 1.650219."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-001": {
+      "claim_id": "imf-weo-2012-04-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.533,
+        "actual": 3.386,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.533,
+        "actual": 3.386,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.147,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2012, column S2012ngdp_rpch = 3.533371."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2012 = 3.385589."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-002": {
+      "claim_id": "imf-weo-2012-04-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.073,
+        "actual": 3.384,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.073,
+        "actual": 3.384,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.689,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2013, column S2012ngdp_rpch = 4.072903."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2013 = 3.38374."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-003": {
+      "claim_id": "imf-weo-2012-04-003",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.412,
+        "actual": 1.193,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.412,
+        "actual": 1.193,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 0.219,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2012, column S2012ngdp_rpch = 1.411782."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2012 = 1.1928."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-004": {
+      "claim_id": "imf-weo-2012-04-004",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.03,
+        "actual": 1.501,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.03,
+        "actual": 1.501,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 0.529,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2013, column S2012ngdp_rpch = 2.030107."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2013 = 1.500502."
+        }
+      ],
+      "note": "Actual uses the current group composition. Error 0.529 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-005": {
+      "claim_id": "imf-weo-2012-04-005",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.662,
+        "actual": 5.285,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.662,
+        "actual": 5.285,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 0.377,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2012, column S2012ngdp_rpch = 5.661837."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2012 = 5.284854."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-006": {
+      "claim_id": "imf-weo-2012-04-006",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.046,
+        "actual": 4.962,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.046,
+        "actual": 4.962,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 1.084,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2013, column S2012ngdp_rpch = 6.045634."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2013 = 4.962125."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-007": {
+      "claim_id": "imf-weo-2012-04-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.108,
+        "actual": 2.289,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.108,
+        "actual": 2.289,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -0.181,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2012, column S2012ngdp_rpch = 2.108096."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2012 = 2.289267."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-008": {
+      "claim_id": "imf-weo-2012-04-008",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.372,
+        "actual": 2.118,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.372,
+        "actual": 2.118,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": 0.254,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2013, column S2012ngdp_rpch = 2.371734."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2013 = 2.117782."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-009": {
+      "claim_id": "imf-weo-2012-04-009",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -0.317,
+        "actual": -0.937,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -0.317,
+        "actual": -0.937,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 0.62,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2012, column S2012ngdp_rpch = -0.317278."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2012 = -0.936694."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-010": {
+      "claim_id": "imf-weo-2012-04-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.895,
+        "actual": -0.162,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.895,
+        "actual": -0.162,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 1.057,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2013, column S2012ngdp_rpch = 0.894639."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2013 = -0.162258."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-011": {
+      "claim_id": "imf-weo-2012-04-011",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 8.233,
+        "actual": 7.848,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 8.233,
+        "actual": 7.848,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": 0.385,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2012, column S2012ngdp_rpch = 8.233421."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2012 = 7.847656."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-012": {
+      "claim_id": "imf-weo-2012-04-012",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 8.792,
+        "actual": 7.771,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 8.792,
+        "actual": 7.771,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": 1.021,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2013, column S2012ngdp_rpch = 8.791593."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2013 = 7.770638."
+        }
+      ],
+      "note": "Error 1.021 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-015": {
+      "claim_id": "imf-weo-2012-04-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.026,
+        "actual": 1.921,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.026,
+        "actual": 1.921,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 1.105,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2012, column S2012ngdp_rpch = 3.026067."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2012 = 1.92115."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-016": {
+      "claim_id": "imf-weo-2012-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.15,
+        "actual": 3.005,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.15,
+        "actual": 3.005,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 1.145,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2013, column S2012ngdp_rpch = 4.149746."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2013 = 3.004865."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-017": {
+      "claim_id": "imf-weo-2012-04-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.039,
+        "actual": 1.649,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.039,
+        "actual": 1.649,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 0.39,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2012, column S2012ngdp_rpch = 2.039038."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2012 = 1.648935."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-018": {
+      "claim_id": "imf-weo-2012-04-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.707,
+        "actual": 1.997,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.707,
+        "actual": 1.997,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.29,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2013, column S2012ngdp_rpch = 1.706753."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2013 = 1.997258."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-019": {
+      "claim_id": "imf-weo-2012-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.615,
+        "actual": 0.507,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.615,
+        "actual": 0.507,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 0.108,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2012, column S2012ngdp_rpch = 0.614936."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2012 = 0.507158."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-020": {
+      "claim_id": "imf-weo-2012-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.473,
+        "actual": 0.457,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.473,
+        "actual": 0.457,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 1.016,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2013, column S2012ngdp_rpch = 1.472813."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2013 = 0.457059."
+        }
+      ],
+      "note": "Error 1.016 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-021": {
+      "claim_id": "imf-weo-2012-04-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.818,
+        "actual": 1.65,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.818,
+        "actual": 1.65,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -0.832,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2012, column S2012ngdp_rpch = 0.818107."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2012 = 1.650219."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-04-022": {
+      "claim_id": "imf-weo-2012-04-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.034,
+        "actual": 1.916,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.034,
+        "actual": 1.916,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 0.118,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2013, column S2012ngdp_rpch = 2.033527."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2013 = 1.916174."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-001": {
+      "claim_id": "imf-weo-2012-10-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.278,
+        "actual": 3.386,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.278,
+        "actual": 3.386,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": -0.108,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2012, column F2012ngdp_rpch = 3.278159."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2012 = 3.385589."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-002": {
+      "claim_id": "imf-weo-2012-10-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.62,
+        "actual": 3.384,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.62,
+        "actual": 3.384,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.236,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2013, column F2012ngdp_rpch = 3.619590."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2013 = 3.38374."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-003": {
+      "claim_id": "imf-weo-2012-10-003",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.291,
+        "actual": 1.193,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.291,
+        "actual": 1.193,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 0.098,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2012, column F2012ngdp_rpch = 1.290882."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2012 = 1.1928."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-004": {
+      "claim_id": "imf-weo-2012-10-004",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.538,
+        "actual": 1.501,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.538,
+        "actual": 1.501,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": 0.037,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2013, column F2012ngdp_rpch = 1.537899."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2013 = 1.500502."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-005": {
+      "claim_id": "imf-weo-2012-10-005",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.279,
+        "actual": 5.285,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.279,
+        "actual": 5.285,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": -0.006,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2012, column F2012ngdp_rpch = 5.278593."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2012 = 5.284854."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-006": {
+      "claim_id": "imf-weo-2012-10-006",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.635,
+        "actual": 4.962,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.635,
+        "actual": 4.962,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 0.673,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2013, column F2012ngdp_rpch = 5.634692."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2013 = 4.962125."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-007": {
+      "claim_id": "imf-weo-2012-10-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.17,
+        "actual": 2.289,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.17,
+        "actual": 2.289,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -0.119,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2012, column F2012ngdp_rpch = 2.169711."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2012 = 2.289267."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-010": {
+      "claim_id": "imf-weo-2012-10-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.157,
+        "actual": -0.162,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.157,
+        "actual": -0.162,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 0.319,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2013, column F2012ngdp_rpch = 0.156605."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2013 = -0.162258."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-011": {
+      "claim_id": "imf-weo-2012-10-011",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.828,
+        "actual": 7.848,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.828,
+        "actual": 7.848,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -0.02,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2012, column F2012ngdp_rpch = 7.827954."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2012 = 7.847656."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-012": {
+      "claim_id": "imf-weo-2012-10-012",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 8.231,
+        "actual": 7.771,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 8.231,
+        "actual": 7.771,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": 0.46,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2013, column F2012ngdp_rpch = 8.230500."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2013 = 7.770638."
+        }
+      ],
+      "note": "Error 0.46 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-015": {
+      "claim_id": "imf-weo-2012-10-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.474,
+        "actual": 1.921,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.474,
+        "actual": 1.921,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -0.447,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2012, column F2012ngdp_rpch = 1.474246."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2012 = 1.92115."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-016": {
+      "claim_id": "imf-weo-2012-10-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.952,
+        "actual": 3.005,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.952,
+        "actual": 3.005,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 0.947,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2013, column F2012ngdp_rpch = 3.951539."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2013 = 3.004865."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-017": {
+      "claim_id": "imf-weo-2012-10-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.224,
+        "actual": 1.649,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.224,
+        "actual": 1.649,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 0.575,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2012, column F2012ngdp_rpch = 2.223747."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2012 = 1.648935."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2012-10-018": {
+      "claim_id": "imf-weo-2012-10-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.234,
+        "actual": 1.997,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.234,
+        "actual": 1.997,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": -0.763,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2013, column F2012ngdp_rpch = 1.234153."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2013 = 1.997258."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-04-014": {
+      "claim_id": "imf-weo-2017-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.685,
+        "actual": 6.454,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.685,
+        "actual": 6.454,
+        "actual_series": "IMF WEO October 2026, IND NGDP_RPCH, fiscal year",
+        "error": 1.231,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "India (code 534), year 2018, column S2017ngdp_rpch = 7.685328."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "IND 2018 = 6.45387."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-04-019": {
+      "claim_id": "imf-weo-2017-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.634,
+        "actual": 2.893,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.634,
+        "actual": 2.893,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": -1.259,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2017, column S2017ngdp_rpch = 1.633724."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2017 = 2.892777."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-001": {
+      "claim_id": "imf-weo-2017-10-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.618,
+        "actual": 3.862,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.618,
+        "actual": 3.862,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": -0.244,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2017, column F2017ngdp_rpch = 3.618362."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2017 = 3.862409."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-002": {
+      "claim_id": "imf-weo-2017-10-002",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 3.705,
+        "actual": 3.648,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 3.705,
+        "actual": 3.648,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": 0.057,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2018, column F2017ngdp_rpch = 3.704890."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2018 = 3.647736."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-003": {
+      "claim_id": "imf-weo-2017-10-003",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.168,
+        "actual": 2.633,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.168,
+        "actual": 2.633,
+        "actual_series": "IMF WEO October 2026, G110 NGDP_RPCH",
+        "error": -0.465,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Advanced Economies (code 110), year 2017, column F2017ngdp_rpch = 2.168485."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G110 2017 = 2.633183."
+        }
+      ],
+      "note": "Actual uses the current group composition. Error -0.465 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-005": {
+      "claim_id": "imf-weo-2017-10-005",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.638,
+        "actual": 4.809,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.638,
+        "actual": 4.809,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": -0.171,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2017, column F2017ngdp_rpch = 4.637924."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2017 = 4.809328."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-006": {
+      "claim_id": "imf-weo-2017-10-006",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.851,
+        "actual": 4.636,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.851,
+        "actual": 4.636,
+        "actual_series": "IMF WEO October 2026, G200 NGDP_RPCH",
+        "error": 0.215,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Emerging Market and Developing Economies (code 200), year 2018, column F2017ngdp_rpch = 4.851042."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G200 2018 = 4.636113."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2017-10-007": {
+      "claim_id": "imf-weo-2017-10-007",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.181,
+        "actual": 2.458,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.181,
+        "actual": 2.458,
+        "actual_series": "IMF WEO October 2026, USA NGDP_RPCH",
+        "error": -0.277,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United States (code 111), year 2017, column F2017ngdp_rpch = 2.180770."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "USA 2017 = 2.457596."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-010": {
+      "claim_id": "imf-weo-2018-04-010",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.001,
+        "actual": 1.662,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.001,
+        "actual": 1.662,
+        "actual_series": "IMF WEO October 2026, G163 NGDP_RPCH",
+        "error": 0.339,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Euro area (code 163), year 2019, column S2018ngdp_rpch = 2.001039."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G163 2019 = 1.662442."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-011": {
+      "claim_id": "imf-weo-2018-04-011",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.558,
+        "actual": 6.759,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.558,
+        "actual": 6.759,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": -0.201,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2018, column S2018ngdp_rpch = 6.557961."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2018 = 6.758615."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-012": {
+      "claim_id": "imf-weo-2018-04-012",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.408,
+        "actual": 6.065,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.408,
+        "actual": 6.065,
+        "actual_series": "IMF WEO October 2026, CHN NGDP_RPCH",
+        "error": 0.343,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "China (code 924), year 2019, column S2018ngdp_rpch = 6.407988."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "CHN 2019 = 6.064729."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-013": {
+      "claim_id": "imf-weo-2018-04-013",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.355,
+        "actual": 6.454,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.355,
+        "actual": 6.454,
+        "actual_series": "IMF WEO October 2026, IND NGDP_RPCH, fiscal year",
+        "error": 0.901,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "India (code 534), year 2018, column S2018ngdp_rpch = 7.355012."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "IND 2018 = 6.45387."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-014": {
+      "claim_id": "imf-weo-2018-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.785,
+        "actual": 3.871,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.785,
+        "actual": 3.871,
+        "actual_series": "IMF WEO October 2026, IND NGDP_RPCH, fiscal year",
+        "error": 3.914,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "India (code 534), year 2019, column S2018ngdp_rpch = 7.784910."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "IND 2019 = 3.871421."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-015": {
+      "claim_id": "imf-weo-2018-04-015",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.264,
+        "actual": 1.784,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.264,
+        "actual": 1.784,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 0.48,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2018, column S2018ngdp_rpch = 2.263832."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2018 = 1.783708."
+        }
+      ],
+      "note": "Error 0.48 is within 0.05 of a D18 threshold.",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-016": {
+      "claim_id": "imf-weo-2018-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.537,
+        "actual": 1.221,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.537,
+        "actual": 1.221,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": 1.316,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2019, column S2018ngdp_rpch = 2.536773."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2019 = 1.22078."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-017": {
+      "claim_id": "imf-weo-2018-04-017",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 1.213,
+        "actual": 0.834,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 1.213,
+        "actual": 0.834,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 0.379,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2018, column S2018ngdp_rpch = 1.212744."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2018 = 0.834144."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-018": {
+      "claim_id": "imf-weo-2018-04-018",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.924,
+        "actual": -0.308,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.924,
+        "actual": -0.308,
+        "actual_series": "IMF WEO October 2026, JPN NGDP_RPCH",
+        "error": 1.232,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Japan (code 158), year 2019, column S2018ngdp_rpch = 0.924198."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "JPN 2019 = -0.308497."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2018-04-019": {
+      "claim_id": "imf-weo-2018-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.541,
+        "actual": 1.245,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.541,
+        "actual": 1.245,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 1.296,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2018, column S2018ngdp_rpch = 2.541268."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2018 = 1.244888."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-014": {
+      "claim_id": "imf-weo-2020-04-014",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 7.425,
+        "actual": 9.69,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 7.425,
+        "actual": 9.69,
+        "actual_series": "IMF WEO October 2026, IND NGDP_RPCH, fiscal year",
+        "error": -2.265,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "India (code 534), year 2021, column S2020ngdp_rpch = 7.424915."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "IND 2021 = 9.689595."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-016": {
+      "claim_id": "imf-weo-2020-04-016",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.89,
+        "actual": 4.763,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.89,
+        "actual": 4.763,
+        "actual_series": "IMF WEO October 2026, BRA NGDP_RPCH",
+        "error": -1.873,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Brazil (code 223), year 2021, column S2020ngdp_rpch = 2.890475."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "BRA 2021 = 4.762538."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-019": {
+      "claim_id": "imf-weo-2020-04-019",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -6.952,
+        "actual": -4.033,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -6.952,
+        "actual": -4.033,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": -2.919,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2020, column S2020ngdp_rpch = -6.951778."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2020 = -4.033037."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-020": {
+      "claim_id": "imf-weo-2020-04-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 5.151,
+        "actual": 3.96,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 5.151,
+        "actual": 3.96,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 1.191,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2021, column S2020ngdp_rpch = 5.150658."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2021 = 3.960123."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-021": {
+      "claim_id": "imf-weo-2020-04-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": -6.502,
+        "actual": -10.046,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": -6.502,
+        "actual": -10.046,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 3.544,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2020, column S2020ngdp_rpch = -6.502377."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2020 = -10.046211."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2020-04-022": {
+      "claim_id": "imf-weo-2020-04-022",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.035,
+        "actual": 8.518,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.035,
+        "actual": 8.518,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -4.483,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2021, column S2020ngdp_rpch = 4.034798."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2021 = 8.517562."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2021-10-020": {
+      "claim_id": "imf-weo-2021-10-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 4.56,
+        "actual": 1.868,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 4.56,
+        "actual": 1.868,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 2.692,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2022, column F2021ngdp_rpch = 4.560425."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2022 = 1.868401."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2021-10-021": {
+      "claim_id": "imf-weo-2021-10-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 6.763,
+        "actual": 8.518,
+        "verdict": "miss"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 6.763,
+        "actual": 8.518,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": -1.755,
+        "verdict": "miss"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2021, column F2021ngdp_rpch = 6.762620."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2021 = 8.517562."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2023-10-020": {
+      "claim_id": "imf-weo-2023-10-020",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.915,
+        "actual": 0.007,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.915,
+        "actual": 0.007,
+        "actual_series": "IMF WEO October 2026, DEU NGDP_RPCH",
+        "error": 0.908,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "Germany (code 134), year 2024, column F2023ngdp_rpch = 0.914864."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "DEU 2024 = 0.007132."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2023-10-021": {
+      "claim_id": "imf-weo-2023-10-021",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 0.48,
+        "actual": 0.444,
+        "verdict": "hit"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 0.48,
+        "actual": 0.444,
+        "actual_series": "IMF WEO October 2026, GBR NGDP_RPCH",
+        "error": 0.036,
+        "verdict": "hit"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "United Kingdom (code 112), year 2023, column F2023ngdp_rpch = 0.479876."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "GBR 2023 = 0.443631."
+        }
+      ],
+      "note": "",
+      "at": "2026-12-23T11:07:48+00:00"
+    },
+    "imf-weo-2025-04-001": {
+      "claim_id": "imf-weo-2025-04-001",
+      "grade_rechecked": {
+        "status": "graded",
+        "forecast": 2.785,
+        "actual": 3.505,
+        "verdict": "partial"
+      },
+      "decision": "confirm",
+      "checked": {
+        "forecast": 2.785,
+        "actual": 3.505,
+        "actual_series": "IMF WEO October 2026, G001 NGDP_RPCH",
+        "error": -0.72,
+        "verdict": "partial"
+      },
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260403062405/https://www.imf.org/-/media/files/publications/weo/weo-database/2025/april/weohistorical.xlsx",
+          "title": "IMF WEO historical forecasts database (April 2025 update), sheet ngdp_rpch",
+          "date": "2025-04-22",
+          "shows": "World (code 1), year 2025, column S2025ngdp_rpch = 2.785397."
+        },
+        {
+          "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001+G110+G200+USA+G163+CHN+IND+BRA+JPN+DEU+GBR.NGDP_RPCH.A",
+          "title": "IMF SDMX 3.0 API, dataflow IMF.RES:WEO (October 2026), NGDP_RPCH",
+          "date": "2026-10-13",
+          "shows": "G001 2025 = 3.504572."
+        }
+      ],
+      "note": "Actual uses the current group composition.",
+      "at": "2026-12-23T11:07:48+00:00"
+    }
+  }
+}

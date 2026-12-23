@@ -552,6 +552,53 @@ export const NumericSummary = z.object({
   ),
 });
 
+const Ci = z.tuple([z.number(), z.number()]);
+
+/** One group of forecasts against one naive baseline (D73). Rates and intervals are null below 20 pairs or 8 target years. */
+export const BaselineRow = z.object({
+  source_id: Id,
+  baseline: z.enum(["no_change", "recent_pattern"]),
+  /** `all` target years, or `calm`: without 2008, 2009, 2020 and 2021. */
+  years: z.enum(["all", "calm"]),
+  horizon: NumericHorizon,
+  /** A measure family, or `all`. */
+  family: z.string().min(1),
+  /** Graded forecasts in the group, and those that have a baseline. */
+  n_graded: z.number().int().min(0),
+  n_pairs: z.number().int().min(0),
+  target_years: z.number().int().min(0),
+  publisher_hits: z.number().int().min(0),
+  baseline_hits: z.number().int().min(0),
+  publisher_hit_rate: z.number().nullable(),
+  baseline_hit_rate: z.number().nullable(),
+  /** Primary figure: publisher minus baseline hit rate, with the interval over resampled target years. */
+  hit_rate_difference: z.number().nullable(),
+  hit_rate_difference_ci95: Ci.nullable(),
+  /** Publisher over baseline mean absolute error; below 1 the publisher was closer. Null when the group mixes D18 and D16 rows. */
+  mae_ratio: z.number().nullable(),
+  mae_ratio_ci95: Ci.nullable(),
+  /** Share of forecasts where the publisher was closer; a tie counts half. */
+  closer_share: z.number().nullable(),
+  reading: z.enum(["better", "no_clear_difference", "worse"]).nullable(),
+});
+
+/** Accuracy at one horizon (D74). `matched` rows compare the same targets with the current-year forecast. */
+export const HorizonRow = z.object({
+  source_id: Id,
+  kind: z.enum(["matched", "plain"]),
+  horizon: NumericHorizon,
+  /** Matched: shared targets. Plain: graded forecasts. */
+  n: z.number().int().min(0),
+  target_years: z.number().int().min(0),
+  hits: z.number(),
+  hit_rate: z.number().nullable(),
+  hit_rate_ci95: Ci.nullable(),
+  /** Matched only: the current-year hit rate on the same targets, and this horizon minus it. */
+  current_year_hit_rate: z.number().nullable(),
+  difference: z.number().nullable(),
+  difference_ci95: Ci.nullable(),
+});
+
 /**
  * The published verdict of one judgment-source claim, as `scripts/final-d20.mjs` resolves it
  * (D20: graders, adjudicator, audit, re-check passes, disputes). The release export (#3) writes
@@ -643,6 +690,8 @@ export const ValidationRow = z
     audit_contested: Count.nullable(),
     /** (corrected + contested) / audited, as the audit found it. */
     audit_error_rate: z.number().min(0).max(1).nullable(),
+    /** Judgment sources: share of the published rate that no auditor has checked. D75 widens the interval by error rate x this share. */
+    audit_unaudited_share: z.number().min(0).max(1).nullable(),
     /** Trend (D36: contests resolved by the gap rule) and numeric (#53: findings fixed in code) audits: the errors that still stand. */
     audit_residual_error_rate: z.number().min(0).max(1).nullable(),
     /** Trend audits: contests resolved by the partial-edition gap rule (D36). */
@@ -1163,6 +1212,8 @@ export type PublishedVerdict = z.infer<typeof PublishedVerdict>;
 export type NumericAudit = z.infer<typeof NumericAudit>;
 export type NumericGrade = z.infer<typeof NumericGrade>;
 export type NumericHorizon = z.infer<typeof NumericHorizon>;
+export type BaselineRow = z.infer<typeof BaselineRow>;
+export type HorizonRow = z.infer<typeof HorizonRow>;
 export type NumericStats = z.infer<typeof NumericStats>;
 export type NumericSummary = z.infer<typeof NumericSummary>;
 export type NumericComparison = z.infer<typeof NumericComparison>;
