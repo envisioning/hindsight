@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join } from "node:path";
 import type { ZodTypeAny } from "zod";
 import { zodToJsonSchema } from "zod-to-json-schema";
-import { Claim, Institution, LinksByTechnology, NumericGrade, PublishedLink, PublishedVerdict, Revision, Source, SourceEdition, Subject, SubjectAlias, ValidationRow } from "../schema.ts";
+import { BaselineRow, Claim, HorizonRow, Institution, LinksByTechnology, NumericGrade, PublishedLink, PublishedVerdict, Revision, Source, SourceEdition, Subject, SubjectAlias, ValidationRow } from "../schema.ts";
 import { OUT as NORMALIZED, RAW, REPO } from "../normalize/lib.ts";
 import { validationTable } from "./validation.ts";
 
@@ -101,6 +101,8 @@ function main(): void {
     { name: "numeric_grades", title: "Numeric grades (D19)", schema: NumericGrade, rows: numericTable() },
     { name: "validation", title: "Validation figures per source: agreement, audit and intervals (D11, D28, D44); alphabetical, never ranked", schema: ValidationRow, rows: validation.rows },
     { name: "subject_technology_links", title: "Subjects linked to technologies in Envisioning's research database (D48, D72)", schema: PublishedLink, rows: linksTable() },
+    { name: "baseline_comparison", title: "Numeric forecasts against two naive baselines (D73); alphabetical, never ranked", schema: BaselineRow, rows: read(join(REPO, "data", "measures", "skill", "baseline.json")) as Record<string, unknown>[] },
+    { name: "accuracy_by_horizon", title: "Hit rates by forecast horizon (D74); alphabetical, never ranked", schema: HorizonRow, rows: read(join(REPO, "data", "measures", "skill", "horizon.json")) as Record<string, unknown>[] },
   ];
 
   const errors: string[] = [];

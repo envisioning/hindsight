@@ -1139,7 +1139,7 @@ The record is a paraphrase with a link. It names a company or an organisation an
 
 *Recorded 2026-12-23, before any baseline result was computed. MZ asked for the measure.*
 
-**Decision.** Every graded numeric forecast is compared with two forecasts anyone could have made on the day it was published. `pnpm measure:baseline` computes them; no judgment is made.
+**Decision.** Every graded numeric forecast is compared with two forecasts anyone could have made on the day it was published. `pnpm measure:skill` computes them; no judgment is made.
 
 - **No change.** The last complete year before the publication year, repeated for every target year.
 - **Recent pattern.** For rates in percent (D18), the mean of the last five complete years. For levels (D16), the last complete year plus the average yearly change over the five years before it, times the years ahead.
@@ -1160,7 +1160,7 @@ The record is a paraphrase with a link. It names a company or an organisation an
 
 *Recorded 2026-12-23, before the horizon table was computed. MZ asked for the measure. A pooled count by horizon had been seen in chat; this rule replaces it.*
 
-**Decision.** Horizon is target year minus publication year. Buckets are those of the numeric summary: current year, next year, 2 years, 3 to 5, 6 to 10, over 10. `pnpm measure:horizon` writes the table.
+**Decision.** Horizon is target year minus publication year. Buckets are those of the numeric summary: current year, next year, 2 years, 3 to 5, 6 to 10, over 10. `pnpm measure:skill` writes the table.
 
 - **Per source, never pooled.** Sources differ in what they forecast and how they are graded, so one curve over all of them would show the mix, not the horizon.
 - **Matched figure for numeric sources.** The same subject, measure and target year, forecast both in the current year and at a longer horizon by the same publisher. The figure is the hit rate at each horizon over those shared targets. The interval resamples target years as in D73.
