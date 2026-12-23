@@ -9,6 +9,7 @@ Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far
 - Full audit (D75): 14 judgment sources have `audit-d11-full.json`. 510 verdicts checked, 28 corrected, 3 contested. The Hype Cycle and Eurasia have a sample only. Rates below are from before this audit; `final-d20.json` has the current ones.
 - Not checked: `kurzweil-1999-245` (an audit agent could not complete it) and `deloitte-tmt-predictions-2022-008` (no source opened). Both stay in the rate and count as not audited.
 - Our own changes of mind (D76): `pnpm measure:own-changes` writes `data/measures/own-changes/`. Past radars are private and only totals over them are published. The check of past readiness ratings against dated histories is held until the methods paper is out (#120).
+- `pnpm measure:own-timeline` writes `data/measures/own-timeline/rows.json`: every dated forecast we published with its target year and final verdict. The site draws it on the page about our own forecasts. Run it after any regrade of an Envisioning source.
 - The next tagged release (2026.4) carries the new verdicts and the tables `baseline_comparison` and `accuracy_by_horizon`. A release needs MZ's yes.
 
 ## Welcome to 2071
