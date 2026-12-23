@@ -164,7 +164,7 @@ function finish() {
     agreement,
     control: { n: control.length, arrived },
     check: { n: check.length, changed_group: changed },
-    reading_check: { n: rows.length, changed_state: moved.length, to_early: moved.filter((r) => r.group === "early").length, from_early: moved.filter((r) => GROUP[r.state_before_reading_check!] === "early" && r.group !== "early").length },
+    reading_check: { n: rows.length, changed_state: moved.length, to_early: moved.filter((r) => r.group === "early" && GROUP[r.state_before_reading_check!] !== "early").length, from_early: moved.filter((r) => GROUP[r.state_before_reading_check!] === "early" && r.group !== "early").length },
     all: shares(rows),
     by_kind: KINDS.every((k) => kinds[k]!.known >= 20) ? kinds : null,
     by_source: Object.fromEntries(SETS.map((s) => [s.source, shares(rows.filter((r) => r.source_id === s.source)).states])),
