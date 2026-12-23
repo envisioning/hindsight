@@ -1,12 +1,12 @@
 # mit-tr-10-breakthrough scripts
 
-`horizons.mjs` parses the Availability line of each TR10 entry into a band of years after the edition and a placed year (D25). No downloads; it reads `data/raw/mit-tr-10-breakthrough/<edition>.json` and writes `horizons.json` next to them.
+`horizons.mjs` parses the Availability line of each TR10 entry into a band of years after the edition and a placed year (D25). For the 2001 to 2016 editions it takes the coded sentences in `body-timings-d70.json` (D70). No downloads; it reads `data/raw/mit-tr-10-breakthrough/<edition>.json` and writes `horizons.json` next to them.
 
 ```
 node scripts/mit-tr-10-breakthrough/horizons.mjs
 ```
 
-Statuses: `gradable` (placed year 2025 or earlier), `open` (later), `ungradable` (no availability, or no horizon in it), `not graded` (timing only in body text, D25).
+Statuses: `gradable` (placed year 2025 or earlier), `open` (later), `ungradable` (no availability, or no horizon in it), `not graded` (body-text timing that fails a D70 test).
 
 Horizon readings beyond the plain forms: "Later this year" and "N months" (N < 12, January editions) are placed at the edition year, with a parse note.
 

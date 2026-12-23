@@ -4,10 +4,10 @@
   "A",
   "B"
  ],
- "n": 71,
- "agree": 60,
- "raw_agreement": 0.8451,
- "kappa": 0.7667,
+ "n": 82,
+ "agree": 71,
+ "raw_agreement": 0.8659,
+ "kappa": 0.8035,
  "passes_d11": true,
  "waves": {
   "w1": {
@@ -21,33 +21,41 @@
    "agree": 30,
    "kappa": 0.8919,
    "passes_d11": true
+  },
+  "w3": {
+   "n": 11,
+   "agree": 11,
+   "kappa": 1,
+   "gate": "D50: pooled with w2",
+   "kappa_pooled": 0.929,
+   "passes_d11": true
   }
  },
  "graderA": {
-  "hit": 32,
-  "partial": 14,
-  "miss": 20,
+  "hit": 34,
+  "partial": 19,
+  "miss": 23,
   "unfalsifiable": 1,
-  "ungradable": 4
+  "ungradable": 5
  },
  "graderB": {
-  "hit": 32,
-  "partial": 13,
-  "miss": 24,
-  "ungradable": 2
+  "hit": 34,
+  "partial": 18,
+  "miss": 27,
+  "ungradable": 3
  },
  "agreed": {
-  "hit": 29,
-  "partial": 10,
-  "miss": 20,
-  "ungradable": 1
+  "hit": 31,
+  "partial": 15,
+  "miss": 23,
+  "ungradable": 2
  },
  "hit_rate_agreed": {
-  "hits": 29,
-  "of_graded_hit_partial_miss": 59,
+  "hits": 31,
+  "of_graded_hit_partial_miss": 69,
   "wilson95": [
-   0.368,
-   0.616
+   0.338,
+   0.566
   ],
   "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
  },
@@ -405,6 +413,66 @@
    "label": "Cleaner jet fuel",
    "verdict": "miss",
    "wave": "w2"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2003-004",
+   "label": "Mechatronics",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2003-005",
+   "label": "Grid Computing",
+   "verdict": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2009-007",
+   "label": "Intelligent Software Assistant",
+   "verdict": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-005",
+   "label": "Light-Trapping Photovoltaics",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-010",
+   "label": "Cloud Programming",
+   "verdict": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2012-008",
+   "label": "Nanopore Sequencing",
+   "verdict": "miss",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2013-006",
+   "label": "Additive Manufacturing",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2014-008",
+   "label": "Oculus Rift",
+   "verdict": "partial",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-003",
+   "label": "Car-to-Car Communication",
+   "verdict": "hit",
+   "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2016-007",
+   "label": "SolarCity's Gigafactory",
+   "verdict": "partial",
+   "wave": "w3"
   }
  ],
  "unfalsifiable_agreed": [],
@@ -413,6 +481,11 @@
    "id": "mit-tr-10-breakthrough-2025-007",
    "label": "Fast-learning robots",
    "wave": "w2"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-010",
+   "label": "Internet of DNA",
+   "wave": "w3"
   }
  ],
  "contested": [

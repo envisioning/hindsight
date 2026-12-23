@@ -1,43 +1,94 @@
 {
  "rule": "D16",
  "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
- "kappa": 0.7667,
- "n": 71,
+ "kappa": 0.8035,
+ "n": 82,
  "counts": {
-  "miss": 23,
+  "miss": 26,
   "contested": 3,
-  "partial": 11,
-  "hit": 31,
-  "ungradable": 3
+  "partial": 16,
+  "hit": 33,
+  "ungradable": 4
  },
  "hit_rate": {
-  "hits": 31,
-  "of_graded_hit_partial_miss": 65,
-  "rate": 0.4769,
+  "hits": 33,
+  "of_graded_hit_partial_miss": 75,
+  "rate": 0.44,
   "wilson95": [
-   0.36,
-   0.596
+   0.333,
+   0.553
   ],
   "audit_adjusted95": [
-   0.309,
-   0.647
+   0.29,
+   0.596
   ]
  },
- "hit_or_partial_rate": 0.6462,
+ "hit_or_partial_rate": 0.6533,
  "adjudicated": 11,
  "audit": {
-  "sample": 59,
-  "audited": 59,
-  "confirmed": 56,
+  "sample": 69,
+  "audited": 69,
+  "confirmed": 66,
   "corrected": 0,
   "contested": 3,
   "waves": [
    "w1",
-   "w2"
+   "w2",
+   "w3"
   ],
-  "error_rate": 0.051
+  "error_rate": 0.043
  },
  "verdicts": [
+  {
+   "id": "mit-tr-10-breakthrough-2003-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2003-005",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2009-007",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2010-010",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2012-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2013-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2014-008",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2016-007",
+   "verdict": "partial",
+   "status": "audited"
+  },
   {
    "id": "mit-tr-10-breakthrough-2017-003",
    "verdict": "partial",
