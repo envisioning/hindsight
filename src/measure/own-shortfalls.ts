@@ -3,6 +3,7 @@
  *
  *   node src/measure/own-shortfalls.ts sample     writes sample-b1.json and sample-b2.json for the blind readers
  *   node src/measure/own-shortfalls.ts agreement  writes agreement.json and for-adjudicator.json
+ *   node src/measure/own-shortfalls.ts basis      writes for-reading-check.json
  *   node src/measure/own-shortfalls.ts            writes final.json and README.md
  *
  * Reads data/raw/<source>/final-d20.json and data/normalized/claims/<source>.json. Deterministic: the same inputs give the same files.
@@ -32,7 +33,7 @@ const Call = z
   .object({ id: z.string(), state: State, kind: z.enum(KINDS), reason: z.string().min(1).max(400), evidence: z.array(z.object({ url: z.string().url(), title: z.string().min(1), shows: z.string().min(1) })) })
   .refine((c) => c.state === "unknown" || c.evidence.length > 0, { message: "a known state needs a source" });
 type Call = z.infer<typeof Call>;
-const CallFile = z.object({ batch: z.string(), role: z.enum(["A", "B", "adjudicator"]), calls: z.array(Call) });
+const CallFile = z.object({ batch: z.string(), role: z.enum(["A", "B", "adjudicator", "reading"]), calls: z.array(Call) });
 
 /** A reader's search results showed text of our own claim pages for these rows, so they always go to the adjudicator. */
 const NOT_BLIND = new Set(["hz-2014-046", "health-2012-035", "hz-2014-074", "edu-2012-024"]);
@@ -88,6 +89,21 @@ const wilson = (k: number, n: number) => {
   return { k, n, share: round(p), low: round(c - h), high: round(c + h) };
 };
 
+/** What the graders of a forecast took its label to mean, oldest first, without their verdict words as a field. */
+function basis(r: Row): string[] {
+  const dir = join(RAW, r.source_id);
+  const out: string[] = [];
+  const walk = (x: unknown): void => {
+    if (Array.isArray(x)) return x.forEach(walk);
+    if (!x || typeof x !== "object") return;
+    const o = x as Record<string, unknown>;
+    if (o.id === r.id) for (const k of ["reading", "reason", "note"]) if (typeof o[k] === "string" && !out.includes(o[k])) out.push(o[k]);
+    Object.values(o).forEach(walk);
+  };
+  for (const f of ["verdicts-d16-graderA.json", "verdicts-d16-graderB.json", "adjudicated-d20.json", "audit-d11.json", "audit-d11-full.json", "final-d20.json"]) if (existsSync(join(dir, f))) walk(readJson(join(dir, f)));
+  return out;
+}
+
 function readers() {
   const A = index([...load("reader-A-b1"), ...load("reader-A-b2")], sample, "reader A");
   const B = index([...load("reader-B-b1"), ...load("reader-B-b2")], sample, "reader B");
@@ -114,14 +130,25 @@ if (mode === "sample") {
   writeJson(join(OUT, "for-adjudicator.json"), { contested: contested.map(({ r, a, b }) => ({ ...blind(r), calls: [a, b] })), check: check.map(({ r, a, b }) => ({ ...blind(r), calls: [a, b] })) });
   console.log(agreement);
 } else {
+  finish();
+}
+
+function finish() {
   const { A, contested, check, agreement } = readers();
   const adj = index(load("adjudicator"), [...contested, ...check].map((x) => x.r), "adjudicator");
   const settled = new Set(contested.map((x) => x.r.id));
+  const before = (r: Row) => adj.get(r.id) ?? A.get(r.id)!;
+  if (mode === "basis") {
+    writeJson(join(OUT, "for-reading-check.json"), shortfalls.map((r) => ({ ...blind(r), ...before(r), verdict_basis: basis(r) })));
+    return;
+  }
+  const checked = index(load("reading"), shortfalls, "reading check");
   const final = (r: Row) => {
-    const c = adj.get(r.id) ?? A.get(r.id)!;
-    return { id: r.claim_id, source_id: r.source_id, label: r.label, published: r.published, target: r.target, verdict: r.verdict, state: c.state, group: GROUP[c.state], kind: c.kind, reason: c.reason, evidence: c.evidence, status: settled.has(r.id) ? "adjudicated" : adj.has(r.id) ? "checked" : "agreed" };
+    const c = checked.get(r.id) ?? before(r);
+    return { id: r.claim_id, source_id: r.source_id, label: r.label, published: r.published, target: r.target, verdict: r.verdict, state: c.state, group: GROUP[c.state], kind: c.kind, reason: c.reason, evidence: c.evidence, ...(checked.has(r.id) && before(r).state !== c.state ? { state_before_reading_check: before(r).state } : {}), status: settled.has(r.id) ? "adjudicated" : adj.has(r.id) ? "checked" : "agreed" };
   };
   const rows = shortfalls.map(final);
+  const moved = rows.filter((r) => r.state_before_reading_check);
   const control = controls.map(final);
   const arrived = control.filter((r) => r.state === "arrived").length;
   const changed = check.filter(({ r, a }) => GROUP[adj.get(r.id)!.state] !== GROUP[a.state]).length;
@@ -137,6 +164,7 @@ if (mode === "sample") {
     agreement,
     control: { n: control.length, arrived },
     check: { n: check.length, changed_group: changed },
+    reading_check: { n: rows.length, changed_state: moved.length, to_early: moved.filter((r) => r.group === "early").length, from_early: moved.filter((r) => GROUP[r.state_before_reading_check!] === "early" && r.group !== "early").length },
     all: shares(rows),
     by_kind: KINDS.every((k) => kinds[k]!.known >= 20) ? kinds : null,
     by_source: Object.fromEntries(SETS.map((s) => [s.source, shares(rows.filter((r) => r.source_id === s.source)).states])),
@@ -154,7 +182,7 @@ Generated by \`pnpm measure:own-shortfalls\` (\`src/measure/own-shortfalls.ts\`)
 - \`agreement.json\`: agreement between the readers. \`for-adjudicator.json\`: disagreements, and 20 agreed calls to check.
 - \`final.json\`: one row per forecast, and the shares.
 
-Gate: ${summary.passes ? "passed" : "FAILED, do not publish the shares"}. Kappa on group ${agreement.group.kappa} (floor 0.6). Control hits found arrived: ${arrived} of ${control.length} (floor 16). Agreed calls moved to another group by the check: ${changed} of ${check.length}.
+Gate: ${summary.passes ? "passed" : "FAILED, do not publish the shares"}. Kappa on group ${agreement.group.kappa} (floor 0.6). Control hits found arrived: ${arrived} of ${control.length} (floor 16). Agreed calls moved to another group by the check: ${changed} of ${check.length}. States changed by the reading check: ${moved.length} of ${rows.length}.
 
 ${rows.length} forecasts, ${summary.all.unknown} with no known state.
 

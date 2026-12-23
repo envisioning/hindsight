@@ -1237,6 +1237,8 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 
 *Added after the readers finished, 2026-12-23, before their calls were compared.* Search results showed two readers text from our own claim pages for four rows (`hz-2014-046`, `health-2012-035`, `hz-2014-074`, `edu-2012-024`). Those rows leave the kappa and always go to the adjudicator.
 
+*Added after a first result was seen, 2026-12-23, and before any was published.* The rows the readers saw carried only the short reading of each label. Several `arrived` calls rested on products older than the forecast, which its graders had set aside (dental bone grafts for tissue regeneration, engineered corn for genetically designed food). The state and the verdict were then about two technologies, mostly to our advantage. So one more agent checks all rows, in every state, against what the graders took the label to mean, and gives the state of that technology (`docs/grading/state-reading.md`). It sees the graders' reasons, so this step is not blind. `final.json` keeps the state before the check wherever it changed. The gate stays on the blind step.
+
 **Gate.** The result is published only if kappa on the four groups (early, niche, lab, overtaken; `unknown` is a fifth) is at least 0.6 and the final state of at least 16 of the 20 control hits is `arrived`. Shares carry Wilson 95% intervals (D11).
 
 **Why.** A technology that came late and one that lost to something else are both misses. A reader who plans with forecasts needs to know which.
