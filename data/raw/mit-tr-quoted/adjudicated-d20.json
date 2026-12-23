@@ -1,0 +1,97 @@
+{
+ "rule": "D16",
+ "role": "adjudicator (D20)",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-quoted-2006-004",
+   "graderA": "partial",
+   "graderB": "miss",
+   "verdict": "ungradable",
+   "reading": "By 2011 networks of embedded wireless devices are all around us (pervasive).",
+   "reason": "D66 size words: 'all around us' needs 20% for hit and 5% for partial, but only with a measure of the share. No public series measures the share of users or households surrounded by networks of embedded devices (D22). The graders used proxies of other quantities (D23): smart meters (22.9% in 2011) would pass the hit line, wearables (1% in 2015) would give a miss, so neither measures the claim. Single-purpose radios already in use in 2006 do not settle it either.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/10-breakthrough-technologies/2006/",
+     "title": "10 Breakthrough Technologies 2006: Pervasive Wireless",
+     "date": "2006",
+     "shows": "The expectation covers networks of embedded devices in general, set beside a vision of tags, cars and health monitors linked by common protocols; no quantity or threshold is named."
+    },
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2020-05/12-20-12-demand-response.pdf",
+     "title": "Assessment of Demand Response and Advanced Metering",
+     "date": "2012-12",
+     "shows": "Advanced meter penetration 22.9% in 2011: one application, not embedded device networks as a whole."
+    },
+    {
+     "url": "https://www.ntia.gov/blog/2016/new-insights-emerging-internet-things",
+     "title": "New insights into the emerging Internet of Things",
+     "date": "2016-06-15",
+     "shows": "July 2015: about 1% used a wearable and 7% of internet users controlled household equipment online: other single applications."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-003",
+   "graderA": "miss",
+   "graderB": "unfalsifiable",
+   "verdict": "unfalsifiable",
+   "reading": "The company thinks a commercial traveling-wave reactor could be running by the early 2020s.",
+   "reason": "Possibility only. D71 test 2 lists 'thinks' as an expectation verb, but leaves out 'could' unless the party predicts or estimates it; D66 counts 'we predict that X could', and 'thinks ... could' is not that. The sentence also opens on unsolved design issues, and the article states no firmer timing elsewhere. Grader A read it as an expectation. For information only: no traveling-wave reactor ran by 2023.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/10-breakthrough-technologies/2009/",
+     "title": "10 Breakthrough Technologies 2009: Traveling-Wave Reactor",
+     "date": "2009",
+     "shows": "The only timing is 'thinks a commercial unit could be running by the early 2020s', after 'there are still some basic design issues to be worked out'."
+    },
+    {
+     "url": "https://www.caixinglobal.com/2019-01-05/nuclear-power-trial-in-china-will-not-proceed-101366789.html",
+     "title": "Nuclear Power Trial in China Will 'Not Proceed'",
+     "date": "2019-01-05",
+     "shows": "The planned demonstration traveling-wave reactor in China was dropped."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/TerraPower",
+     "title": "TerraPower",
+     "date": "accessed 2026-12-23",
+     "shows": "The China prototype was abandoned; the article reports no traveling-wave reactor built."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-005",
+   "graderA": "partial",
+   "graderB": "miss",
+   "verdict": "partial",
+   "reading": "In 2009 one or more of the networking companies backing the research ship a product with OpenFlow built in.",
+   "reason": "D30: no such product from a named backer is documented in 2009; their 2009 support was prototype or experimental firmware. NEC's OpenFlow switches were in limited-release availability by 2010-11-03, the year after, which counts as shipment: partial. A firm outside the named backers already offered an OpenFlow-enabled switch by 2009-10-01, which is at most 'in part' and also gives partial on the source sentence. Grader B set the line at general availability (2011); the claim says 'ship products', not general availability. The record's paraphrase drops 'of these companies' (any equipment company): read that way, the 2009 switch would give hit, so the paraphrase needs the words restored.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/10-breakthrough-technologies/2009/",
+     "title": "10 Breakthrough Technologies 2009: Software-Defined Networking",
+     "date": "2009",
+     "shows": "'Within the year, one or more of these companies will ship products with OpenFlow built in'; the companies are the research group's backers, among them Cisco, Juniper, HP and NEC."
+    },
+    {
+     "url": "https://sg.nec.com/en_AP/press/201011/ap_20101103_01.html",
+     "title": "NEC press release on ProgrammableFlow and OpenFlow",
+     "date": "2010-11-03",
+     "shows": "ProgrammableFlow switches, 'now in limited-release availability', support OpenFlow; commercial launch still being prepared."
+    },
+    {
+     "url": "https://web.archive.org/web/20091001031220/http://www.toroki.com:80/prd_toroki_ls4810.php",
+     "title": "Toroki LightSwitch 4810: OpenFlow enabled Gigabit switch",
+     "date": "2009-10-01 (archive capture)",
+     "shows": "A firm not among the named backers listed an OpenFlow-enabled switch, pricing and availability on request."
+    },
+    {
+     "url": "https://es.net/assets/Papers-and-Publications/NANOG50.Talk59.ChrisTracyNANOG50OpenFlow.pdf",
+     "title": "Introduction to OpenFlow (NANOG 50)",
+     "date": "2010-10-04",
+     "shows": "Commercial implementations include NEC, HP and Toroki (no longer sold); some implementations experimental and not in general releases."
+    }
+   ]
+  }
+ ]
+}

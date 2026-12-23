@@ -1,42 +1,43 @@
 {
  "rule": "D16",
  "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
- "kappa": 0.8035,
- "n": 82,
+ "kappa": 0.8076,
+ "n": 84,
  "counts": {
-  "miss": 26,
+  "miss": 27,
   "contested": 3,
   "partial": 16,
-  "hit": 33,
+  "hit": 34,
   "ungradable": 4
  },
  "hit_rate": {
-  "hits": 33,
-  "of_graded_hit_partial_miss": 75,
-  "rate": 0.44,
+  "hits": 34,
+  "of_graded_hit_partial_miss": 77,
+  "rate": 0.4416,
   "wilson95": [
-   0.333,
+   0.336,
    0.553
   ],
   "audit_adjusted95": [
-   0.29,
-   0.596
+   0.294,
+   0.595
   ]
  },
- "hit_or_partial_rate": 0.6533,
+ "hit_or_partial_rate": 0.6494,
  "adjudicated": 11,
  "audit": {
-  "sample": 69,
-  "audited": 69,
-  "confirmed": 66,
+  "sample": 71,
+  "audited": 71,
+  "confirmed": 68,
   "corrected": 0,
   "contested": 3,
   "waves": [
    "w1",
    "w2",
-   "w3"
+   "w3",
+   "w4"
   ],
-  "error_rate": 0.043
+  "error_rate": 0.042
  },
  "verdicts": [
   {
@@ -75,6 +76,11 @@
    "status": "audited"
   },
   {
+   "id": "mit-tr-10-breakthrough-2014-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
    "id": "mit-tr-10-breakthrough-2014-008",
    "verdict": "partial",
    "status": "audited"
@@ -82,6 +88,11 @@
   {
    "id": "mit-tr-10-breakthrough-2015-003",
    "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-006",
+   "verdict": "miss",
    "status": "audited"
   },
   {

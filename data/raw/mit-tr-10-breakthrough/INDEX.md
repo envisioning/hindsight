@@ -16,7 +16,7 @@ Facts only: label, availability as stated, key players (organizations only), a s
 
 ## Body-text pass, 2001 to 2016 (2026-12-23, D70)
 
-- The raw HTML of all 150 articles was read. 410 sentences carry a timing word. Two coders, blind to each other, chose the dated statements in the magazine's own voice: they agreed on 10, and each had one more. 11 entries are graded; 82 more have a timing that fails a test, most often because it is credited to a researcher or a company. All of it is in `body-timings-d70.json`.
+- The raw HTML of all 150 articles was read. 410 sentences carry a timing word. Two coders, blind to each other, chose the dated statements in the magazine's own voice: they agreed on 10, and each had one more. A second search found 75 more sentences and both coders chose the same 2 (wave w4). 13 entries are graded; 80 more have a timing that fails a test, most often because it is credited to a researcher or a company. Those forecasts are graded apart, in `../mit-tr-quoted`. All of it is in `body-timings-d70.json`.
 - In a graded entry, `quote` is the graded sentence, `placed_year` its year, and `tagline_quote` the line captured first.
 - Two notes in 2003 held timings from a neighbouring article on the same page (Wireless Sensor Networks, Injectable Tissue Engineering). Corrected in the notes.
 
