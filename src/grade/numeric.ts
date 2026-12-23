@@ -438,7 +438,8 @@ function obr(): Grader {
     return series(id, (x.entries as Raw[]).map((e) => [String(e.target_year), { value: e.value, vintage }] as [string, Actual]));
   };
   // #53 audit: unrounded actuals. IHYP and D7G7 print one decimal, which flips verdicts at the D18 thresholds.
-  const gdp = find("ONS ABMI (PN2) growth", "ONS ABMI (PN2) levels, release 2026-08-13; growth computed unrounded");
+  const abmiRelease = String((d.series as Raw[]).find((s) => s.series_id === "ONS ABMI (PN2) growth")?.release_date).slice(0, 10);
+  const gdp = find("ONS ABMI (PN2) growth", `ONS ABMI (PN2) levels, release ${abmiRelease}; growth computed unrounded`);
   const cpi = find('OBR database "CPI" outturn row', "ONS CPI annual rate as compiled by the OBR historical official forecasts database, outturn row (March 2026), unrounded");
   const psnbPct = find('OBR database "PSNB" outturn row', "OBR historical official forecasts database, outturn row (March 2026)");
   const psnbGbp = find('OBR database "£PSNB" outturn row', "OBR historical official forecasts database, outturn row (March 2026)");

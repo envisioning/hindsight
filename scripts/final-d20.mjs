@@ -7,9 +7,10 @@
 // record replaces the earlier record of the same claim; earlier passes are never edited),
 // adjudicated-d20-pass<N>.json (re-check passes of any published verdict, D24, D66),
 // adjudicated-d20-w<N>.json and audit-d11-w<N>.json (grading wave N of the source, D26).
+// audit-d11-full.json (audit of every other verdict in the rate, agreed or adjudicated, D75, optional).
 // Writes data/raw/<source>/final-d20.json.
 // Order: agreed verdict, then the audit (correct replaces it, contest removes it),
-// then the adjudicator for claims the graders disagreed on.
+// then the adjudicator for claims the graders disagreed on, then the full audit (D75), then disputes.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
@@ -121,6 +122,28 @@ for (const [id, v] of ruleRecheck) {
 	Object.assign(row, { verdict: v.verdict, status: "rechecked", was: verdict, graderA: graderA ?? was ?? verdict, graderB: graderB ?? was ?? verdict, reason: v.reason ?? "", pass: v.pass, rule: v.rule });
 }
 
+// Full audit (D75): every verdict in the rate that the D11 sample did not cover. A confirm on an adjudicated
+// verdict keeps its status; a correct or a contest replaces it, as for an agreed verdict.
+const adjudicatedCount = rows.filter((r) => r.status === "adjudicated").length;
+const full = Object.entries(read("audit-d11-full.json")?.records ?? {});
+const inRate = new Set(["hit", "partial", "miss"]);
+const checked = new Set(rows.filter((r) => r.status === "audited" || r.status === "corrected").map((r) => r.id));
+for (const [id, rec] of full) {
+	const row = rows.find((r) => r.id === id);
+	if (!row) throw new Error(`audit-d11-full.json: ${id} has no verdict`);
+	if (audit?.records?.[id]) throw new Error(`audit-d11-full.json: ${id} is already in the D11 sample`);
+	if (!["agreed", "adjudicated"].includes(row.status)) throw new Error(`audit-d11-full.json: ${id} has status ${row.status}`);
+	checked.add(id);
+	if (rec.decision === "confirm") {
+		if (row.status === "agreed") row.status = "audited";
+		else row.audit = "confirm";
+	} else if (rec.decision === "correct") {
+		if (!rec.corrected_verdict || rec.corrected_verdict === row.verdict) throw new Error(`audit-d11-full.json: ${id} is corrected to the same verdict`);
+		Object.assign(row, { was: row.verdict, verdict: rec.corrected_verdict, status: "corrected", reason: rec.note ?? "" });
+	} else if (rec.decision === "contest") Object.assign(row, { was: row.verdict, verdict: "contested", status: "contested", reason: rec.note ?? "" });
+	else throw new Error(`audit-d11-full.json: ${id} has decision ${rec.decision}`);
+}
+
 // Disputes (D29): data/raw/<source>/disputes.json, append-only. The latest record per claim applies;
 // an upheld dispute replaces the verdict and keeps the earlier one in `was`.
 const disputes = read("disputes.json")?.disputes ?? [];
@@ -155,10 +178,10 @@ const MIN_RATE_N = 20;
 const ratePolicy = read("rate-policy.json");
 const hits = counts.hit ?? 0;
 const graded = hits + (counts.partial ?? 0) + (counts.miss ?? 0);
-const recs = Object.values(audit?.records ?? {});
-const auditOut = audit
+const recs = [...Object.values(audit?.records ?? {}), ...full.map(([, rec]) => rec)];
+const auditOut = audit || full.length
 	? {
-			sample: audit.sample?.length ?? recs.length,
+			sample: (audit ? (audit.sample?.length ?? Object.keys(audit.records).length) : 0) + full.length,
 			audited: recs.length,
 			confirmed: recs.filter((r) => r.decision === "confirm").length,
 			corrected: recs.filter((r) => r.decision === "correct").length,
@@ -168,13 +191,23 @@ const auditOut = audit
 if (auditOut && auditPasses.length) auditOut.passes = [1, ...auditPasses.map(([n]) => n)];
 if (auditOut && waveAudits.length) auditOut.waves = ["w1", ...waveAudits.map((f) => f.match(/w\d+/)[0])];
 if (auditOut) auditOut.error_rate = auditOut.audited ? Math.round(((auditOut.corrected + auditOut.contested) / auditOut.audited) * 1000) / 1000 : null;
-// D28: the audit error rate widens the published interval on both sides.
+if (auditOut && full.length) {
+	const of = (d) => full.filter(([, rec]) => rec.decision === d).length;
+	auditOut.full = { audited: full.length, confirmed: of("confirm"), corrected: of("correct"), contested: of("contest") };
+}
+// D28, D75: errors the audit found are already fixed. The error rate widens the interval on both sides
+// for the share of the rate that no auditor has checked (a re-decided verdict counts as not checked).
+if (auditOut) {
+	const rated = rows.filter((r) => inRate.has(r.verdict));
+	auditOut.unaudited_share = rated.length ? Math.round((rated.filter((r) => !checked.has(r.id) || r.status === "rechecked" || r.status === "disputed").length / rated.length) * 1000) / 1000 : null;
+}
+const stillWrong = typeof auditOut?.error_rate === "number" && typeof auditOut.unaudited_share === "number" ? auditOut.error_rate * auditOut.unaudited_share : null;
 const widen = (ci, e) => (ci && typeof e === "number" ? [Math.max(0, Math.round((ci[0] - e) * 1000) / 1000), Math.min(1, Math.round((ci[1] + e) * 1000) / 1000)] : null);
 
 const out = {
 	// The source's grading rule, as the graders recorded it (D16 unless a source rule replaces it, e.g. D37).
 	rule: read("verdicts-d16-graderA.json")?.rule ?? "D16",
-	process: "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+	process: `D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)${full.length ? " and of every other verdict in the rate (D75)" : ""}`,
 	kappa: agreement.kappa,
 	n: rows.length + agreedUnfalsifiable + agreedUngradable,
 	counts,
@@ -182,10 +215,10 @@ const out = {
 	...(ratePolicy?.pooled_rate === false ? { rate_withheld: `${ratePolicy.reason} See ${ratePolicy.see}.` } : graded < MIN_RATE_N ? { rate_withheld: `D11: ${graded} graded claims, fewer than ${MIN_RATE_N}; counts only.` } : {}),
 	hit_rate:
 		graded >= MIN_RATE_N && ratePolicy?.pooled_rate !== false
-			? { hits, of_graded_hit_partial_miss: graded, rate: Math.round((hits / graded) * 10000) / 10000, wilson95: wilson(hits, graded), audit_adjusted95: widen(wilson(hits, graded), auditOut?.error_rate) }
+			? { hits, of_graded_hit_partial_miss: graded, rate: Math.round((hits / graded) * 10000) / 10000, wilson95: wilson(hits, graded), audit_adjusted95: widen(wilson(hits, graded), stillWrong) }
 			: null,
 	hit_or_partial_rate: graded >= MIN_RATE_N && ratePolicy?.pooled_rate !== false ? Math.round(((hits + (counts.partial ?? 0)) / graded) * 10000) / 10000 : null,
-	adjudicated: rows.filter((r) => r.status === "adjudicated").length,
+	adjudicated: adjudicatedCount,
 	...(disputes.length ? { disputes: { records: disputes.length, upheld: rows.filter((r) => r.status === "disputed").length } } : {}),
 	...(adjPassFiles.length ? { rechecked: rows.filter((r) => r.status === "rechecked").length, recheck_passes: adjPassFiles } : {}),
 	audit: auditOut,

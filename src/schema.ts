@@ -690,6 +690,8 @@ export const ValidationRow = z
     audit_contested: Count.nullable(),
     /** (corrected + contested) / audited, as the audit found it. */
     audit_error_rate: z.number().min(0).max(1).nullable(),
+    /** Judgment sources: share of the published rate that no auditor has checked. D75 widens the interval by error rate x this share. */
+    audit_unaudited_share: z.number().min(0).max(1).nullable(),
     /** Trend (D36: contests resolved by the gap rule) and numeric (#53: findings fixed in code) audits: the errors that still stand. */
     audit_residual_error_rate: z.number().min(0).max(1).nullable(),
     /** Trend audits: contests resolved by the partial-edition gap rule (D36). */

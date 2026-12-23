@@ -1181,6 +1181,10 @@ The record is a paraphrase with a link. It names a company or an organisation an
 
 The D28 widening was meant for errors that are still in the published rate. An error the audit found is already corrected or removed. So the widening becomes `e × u`: `e` is the error rate over all audited verdicts, as before, and `u` is the share of the verdicts in the rate (hit, partial, miss) that no auditor has checked. A source with nothing left to check shows its count interval. A source with a sample only still widens for the rest. `e` and `u` are both published.
 
+A verdict that a re-check or a dispute decided again counts as not checked. `scripts/final-d20.mjs` applies the rule. The Eurasia blocks (D31), the trend shares (D33, D36), the Global Risks tables (D32) and the lag measure keep the wider D28 interval until they get a full audit. Numeric sources already widen only by the errors that still stand (#53).
+
+*Added after the first 30 records, 2026-12-23.* Where a source publishes a `Reading:` with the forecast (the Envisioning posters), that reading binds the auditor. The capture wrote it before any grade. The first corrections under it all lowered a verdict of ours or left it equal, except one that raised a miss to a partial.
+
 **Why.** Under D28 a source paid for its audit errors twice: the verdict was corrected, and the interval still widened by the full rate. More auditing could not narrow an interval, whatever it found.
 
 **Cost.** Every interval of a judgment source gets narrower on the same data, and we grade ourselves with the same rule. The auditor is an agent and can share the graders' blind spots; an interval does not cover that. A check by people is the test of it.
