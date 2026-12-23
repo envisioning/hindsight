@@ -1190,3 +1190,28 @@ A verdict that a re-check or a dispute decided again counts as not checked. `scr
 **Cost.** Every interval of a judgment source gets narrower on the same data, and we grade ourselves with the same rule. The auditor is an agent and can share the graders' blind spots; an interval does not cover that. A check by people is the test of it.
 
 **Overturned by.** A check by people that finds errors in audited verdicts at a rate that matters. That rate then widens the intervals again.
+
+## D76: Our own changes of mind, and the readiness ratings in our past radars (#120, #95)
+
+*Recorded 2026-12-23. MZ decided that only totals from past radars go public. Seen before this rule: the ten subjects shared by the 2012 poster and the 2018 radar, and how many ratings changed. Not seen: any comparison of a rating with what happened.*
+
+**What is private.** Between 2015 and 2023 Envisioning rated technologies in radars, many of them for clients. Those files stay out of this repo. Only totals over all of them are published: no client, no project, no single rating, and no total over fewer than 20 technologies.
+
+**Changed dates (public sources).** Two comparisons, computed from the normalized claims. The 2011 poster against the 2012 poster uses the change log already in `revisions.json`. The 2012 poster against the 2018 radar takes every subject with a mainstream date in both. The figures are the change in target year and the change in years left to wait. They are not grades. Both counts always show subjects that moved earlier as well as later.
+
+**Changed ratings (private source, totals only).** One row per technology that kept one name and has dated ratings in at least two calendar years, 2020 to 2023. The first rating is compared with the last. The date is the day a radar was exported, so an unchanged rating can mean "still true" or "not looked at again". The page says so.
+
+**Checked ratings (held).** One row per technology: its first dated rating against its dated readiness history on the research pages. Tolerance is one level, as in D58.
+
+- `too low`: the history had already reached two or more levels above the rating.
+- `too high`: a level at or below the rating minus one was reached only after the rating date.
+- `in line`: the history stood within one level of the rating.
+- `cannot tell`: the history has no event that settles it. It is never counted as a miss.
+
+These histories are partial, and some name an event that is not the earliest. That error only pushes towards `too high`. So the result is internal until three things hold: the methods paper is published (envisioning/envisioning.com#354), at least 20 technologies are settled, and the dated events behind them pass a blind check. The extraction for this check does not see the rating.
+
+**Why.** A record that only shows hits and misses hides whether the forecaster learns. Dates that move and ratings that never move are both evidence of that.
+
+**Cost.** Nobody outside can rebuild the rating totals. The page says that too. The 2012 and 2018 editions asked slightly different questions (mainstream, widespread worldwide use), and ten subjects is a small set.
+
+**Overturned by.** Permission from clients to publish their radars, which would let readers check the totals.
