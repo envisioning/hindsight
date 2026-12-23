@@ -42,12 +42,13 @@ type Row = { id: string; claim_id: string; source_id: string; verdict: string; l
 const all: Row[] = SETS.flatMap(({ prefix, source, level }) => {
   const claims = new Map((readJson(join(NORMALIZED, "claims", `${source}.json`)) as Claim[]).map((c) => [c.id, c]));
   const { verdicts } = readJson(join(RAW, source, "final-d20.json")) as { verdicts: { id: string; verdict: string }[] };
-  return verdicts.map((v) => {
+  return verdicts.flatMap((v) => {
     const claimId = v.id.replace(new RegExp(`^${prefix}-`), `${source}-`);
     const c = claims.get(claimId);
     if (!c?.quote) throw new Error(`no claim for ${v.id}`);
+    if (c.position?.startsWith("QUANTITATIVE")) return []; // a forecast of a number has no state
     const target = /^\d{4}$/.test(c.target_date ?? "") ? Number(c.target_date) : null;
-    return { id: v.id, claim_id: claimId, source_id: source, verdict: v.verdict, label: c.quote, reading: c.note?.split("Reading: ")[1]?.trim() ?? c.quote, published: Number(c.source_edition_id.slice(-4)), target, level };
+    return [{ id: v.id, claim_id: claimId, source_id: source, verdict: v.verdict, label: c.quote, reading: c.note?.split("Reading: ")[1]?.trim() ?? c.quote, published: Number(c.source_edition_id.slice(-4)), target, level }];
   });
 });
 const shortfalls = all.filter((r) => r.verdict === "miss" || r.verdict === "partial");

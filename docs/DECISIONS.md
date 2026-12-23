@@ -1220,7 +1220,7 @@ These histories are partial, and some name an event that is not the earliest. Th
 
 *Recorded 2026-12-23, before any reader started. MZ asked whether "too optimistic but heading the right way" differs from wrong. Seen before this rule: the verdicts, and one informal sort by the coordinating session of the 34 missed or partial forecasts about physical technology on the technology posters (most looked niche or still in the lab). No other state was known.*
 
-**Decision.** Every Envisioning poster forecast with the final verdict `miss` or `partial` (technology 2011 and 2012, education 2012, health 2012, Horizons 2014) also gets the state of the technology in December 2026. The state is a second fact. It never changes a verdict or a hit rate.
+**Decision.** Every Envisioning poster forecast with the final verdict `miss` or `partial` (technology 2011 and 2012, education 2012, health 2012, Horizons 2014) also gets the state of the technology in December 2026. Forecasts of a number (a disk size, a price) are left out: a number has no state. The state is a second fact. It never changes a verdict or a hit rate.
 
 - `arrived`: it now meets the level its forecast is graded on (D16, D37), after the date.
 - `growing`: in sale or regular use, below that level, and an opened source from 2023 or later shows its use rising.
