@@ -1,0 +1,43 @@
+{
+ "rule": "D16",
+ "grader": "B",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-10-breakthrough-2014-002",
+   "verdict": "hit",
+   "reading": "The Blackphone secure smartphone is delivered to buyers by summer 2014.",
+   "mainstream_test": "D30 event: handsets shipping to customers by summer 2014.",
+   "reason": "Shipments to pre-order customers had begun by 2014-06-30, with more units on sale from 14 July. The claim is delivery, not adoption; later poor sales do not count against it.",
+   "evidence": [
+    {
+     "url": "https://silicon.co.uk/workspace/blackphone-silent-circle-geeksphone-shipments-148256",
+     "title": "Silent Circle and Geeksphone start Blackphone shipments",
+     "date": "2014-06-30",
+     "shows": "Blackphone shipping to pre-order customers; more available from 14 July."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-006",
+   "verdict": "miss",
+   "reading": "In 2016 about 50 percent of Israel's water comes from desalination.",
+   "mainstream_test": "D18 share in percentage points: within 0.5 hit, within 1.0 partial, else miss.",
+   "reason": "Desalination produced 604 MCM in 2016 against 2,346 MCM of water used, about 26 percent. The narrower reading, domestic water, also misses: about 75 percent of domestic and public use (85 percent of potable municipal supply per the World Bank).",
+   "evidence": [
+    {
+     "url": "https://main.knesset.gov.il/EN/activity/mmm/mmmeng250218.pdf",
+     "title": "Israeli Water Sector: Key Issues (Knesset Research and Information Center)",
+     "date": "2018-02",
+     "shows": "2016: 2,346 MCM used, 809 MCM domestic and public; 604 MCM desalinated, about 25 percent of consumption."
+    },
+    {
+     "url": "https://documents1.worldbank.org/curated/en/657531504204943236/pdf/Water-management-in-Israel-key-innovations-and-lessons-learned-for-water-scarce-countries.pdf",
+     "title": "Water Management in Israel (World Bank)",
+     "date": "2017",
+     "shows": "Desalination is 85 percent of domestic urban water and 40 percent of total water consumption (a wider definition that still misses 50)."
+    }
+   ]
+  }
+ ]
+}

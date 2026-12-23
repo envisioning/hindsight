@@ -76,6 +76,45 @@ export function mitBreakthrough(): Bundle {
   return b;
 }
 
+// ---------------------------------------------------------------- Forecasts quoted in MIT TR10 articles (D71)
+
+export function mitQuoted(): Bundle {
+  const source = "mit-tr-quoted";
+  const b: Bundle = {
+    source: { id: source, publisher_id: "mit-technology-review", series: "Forecasts quoted in 10 Breakthrough Technologies", url: "https://www.technologyreview.com/supertopic/tr10-archive/" },
+    institution: { id: "mit-technology-review", name: "MIT Technology Review", kind: "company", country: "USA" },
+    editions: [],
+    drafts: [],
+    skipped: {},
+    keyRule: "the entry id, permanent",
+  };
+  for (const f of editionFiles(source)) {
+    const d = readJson(join(RAW, source, f));
+    b.editions.push(edRow(source, d));
+    (d.entries as Raw[]).forEach((e, i) => {
+      if (!["forecast", "plan"].includes(String(e.basis))) throw new Error(`${f}: ${e.id} has basis ${e.basis}`);
+      b.drafts.push({
+        key: String(e.id),
+        index: i + 1,
+        edition: String(d.edition),
+        labels: [{ label: String(e.subject), kind: "technology" }],
+        quantityIds: [],
+        claim: clean({
+          statement: String(e.claim),
+          statement_generated: true,
+          position: `quoted in ${e.article_id}`,
+          claim_type: "forecast" as const,
+          target_date: year(e.target_year),
+          note: `Credited to: ${e.credited_to}. Kind: ${e.basis}. Reported by the magazine, not its own forecast (D71).`,
+          status: "open" as const,
+          published: true,
+        }),
+      });
+    });
+  }
+  return b;
+}
+
 // ---------------------------------------------------------------- Gartner Top Strategic Predictions
 
 function quoteKey(q: string): string {

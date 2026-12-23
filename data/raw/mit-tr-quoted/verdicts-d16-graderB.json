@@ -1,0 +1,829 @@
+{
+ "rule": "D16",
+ "grader": "B",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-quoted-2001-001",
+   "verdict": "partial",
+   "reading": "Digital rights management for online content is broadly adopted by the market around 2002.",
+   "mainstream_test": "D16: at least 20% of the relevant market (content sold online with DRM).",
+   "reason": "In 2002 paid DRM-protected online content was a negligible share of the market. Protected downloads reached over 20% of US recorded-music revenue in 2007, five years after the placed year. DVD disc encryption already existed and is not the internet content the article describes.",
+   "evidence": [
+    {
+     "url": "https://www.musicaememoria.com/docs/riaa_year_end_2007.pdf",
+     "title": "RIAA 2007 Year-End Shipment Statistics",
+     "date": "2008",
+     "shows": "No download line before 2004; 2004 digital value $183m of $12.3bn; digital share 9.0% (2005), 16.1% (2006), 23.0% (2007)."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2001-002",
+   "verdict": "miss",
+   "reading": "Consumers with PDAs and cell phones are likely to use biometrics by about 2004.",
+   "mainstream_test": "D16: 20% of users or 50% of new handsets; 5% floor.",
+   "reason": "Fingerprint sensors were in about 3% of smartphones shipped in 2013, so consumer use was below 5% through 2009.",
+   "evidence": [
+    {
+     "url": "https://www.biometricupdate.com/201710/fpc-counterpoint-research-reports-project-smartphone-fingerprint-growth",
+     "title": "Counterpoint: smartphone fingerprint sensor growth",
+     "date": "2017-10",
+     "shows": "Penetration 3% in 2013, 25% in 2015, 58% in 2017."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2001-003",
+   "verdict": "partial",
+   "reading": "AspectJ 1.0 is released by June 2001.",
+   "mainstream_test": "D30: event by the stated date; late within a year is partial.",
+   "reason": "AspectJ 1.0.0 was released on 2001-11-30, five months after the stated month and within the calendar year. Only alpha and release-candidate builds came before it.",
+   "evidence": [
+    {
+     "url": "https://eclipse.dev/aspectj/doc/released/changes.html",
+     "title": "AspectJ release notes",
+     "date": "2002",
+     "shows": "1.0.0 released 2001-11-30; 1.0rc3 2001-11-14; 1.0rc1 and later betas in 2001."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2001-004",
+   "verdict": "miss",
+   "reading": "The evolutionary (automated design and build) approach yields cheap industrial robots on the market by 2011.",
+   "mainstream_test": "D30: at least one commercial cheap industrial robot made by this approach by 2011.",
+   "reason": "A 2015 review states that evolutionary robotics still faced issues preventing widespread adoption for engineering purposes. I found no commercial industrial robot designed this way. Cheap industrial arms that appeared later did not come from evolutionary design.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26581015&format=json&resultType=core",
+     "title": "Open Issues in Evolutionary Robotics (Evolutionary Computation)",
+     "date": "2015-11-18",
+     "shows": "Unresolved issues prevent widespread adoption of evolutionary robotics for engineering."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2001-005",
+   "verdict": "partial",
+   "reading": "By 2010 commercial utility robots can clean floors and pick up things.",
+   "mainstream_test": "D30 with D66 parts: (a) floor-cleaning robots on sale; (b) utility robots on sale that pick up objects.",
+   "reason": "Floor cleaning happened: Roomba went on sale in 2002. Picking up things did not reach commercial utility use: the general manipulator robot offered in 2010 was a $400,000 research platform.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Roomba",
+     "title": "Roomba",
+     "date": "2002-09",
+     "shows": "Robotic vacuum cleaner introduced September 2002."
+    },
+    {
+     "url": "https://www.engadget.com/2010-09-08-willow-garage-now-selling-the-pr2-for-400k-a-pop.html",
+     "title": "Willow Garage now selling the PR2 for $400k",
+     "date": "2010-09-08",
+     "shows": "The manipulating robot went on sale to researchers at $400,000."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2003-001",
+   "verdict": "miss",
+   "reading": "Injectable tissue engineering (smaller repairs, not whole organs) is a treatment in use by 2010.",
+   "mainstream_test": "D30: an approved or marketed injectable tissue-engineering therapy by end 2010 (2011 for partial).",
+   "reason": "The injectable cartilage hydrogel from the featured lab was still in trials: a study started in 2010-07 and was later terminated. I found no US or EU marketed injectable engineered-tissue therapy by 2011. A Korean injectable chondrocyte product predates the article and is niche.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/2008/10/01/218598/regenerating-torn-cartilage/",
+     "title": "Regenerating Torn Cartilage",
+     "date": "2008-10-01",
+     "shows": "The injectable hydrogel was still in development and early testing."
+    },
+    {
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT01110070?fields=NCTId,OverallStatus,WhyStopped,StartDate,CompletionDate,Phase",
+     "title": "ClinicalTrials.gov NCT01110070 (ChonDux)",
+     "date": "2010-07",
+     "shows": "Trial started 2010-07, status terminated."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2003-002",
+   "verdict": "hit",
+   "reading": "Electronically controlled mechanical systems spread from luxury cars to the wider car market by 2008.",
+   "mainstream_test": "D16: at least 50% of new units carry such a system (electronic stability control as the marker).",
+   "reason": "Electronic stability control was on 29% of US model year 2006 light vehicles, and the rule required it on 55% of vehicles built from September 2008, so about half or more of new cars carried it at the placed time, far beyond the luxury segment.",
+   "evidence": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2007-04-06/pdf/07-1649.pdf",
+     "title": "NHTSA final rule, FMVSS 126 Electronic Stability Control",
+     "date": "2007-04-06",
+     "shows": "About 29% of MY2006 light vehicles had ESC; 71% expected by MY2011 on maker plans; 55% required from September 2008."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-001",
+   "verdict": "miss",
+   "reading": "Optical (photonic) interconnects between chips start to appear in products about 2010.",
+   "mainstream_test": "D30: at least one commercial product with chip-to-chip optical links by 2010 (2011 for partial).",
+   "reason": "In 2010 the silicon photonics chip link was still a prototype. IBM's Power 775, with optical modules on the hub-chip package, links nodes and drawers over fibre with VCSEL optics and was only previewed in 2010; it is not the silicon-photonics chip-to-chip interconnect of the article. Optical I/O chiplets were still being unveiled in 2025.",
+   "evidence": [
+    {
+     "url": "https://spectrum.ieee.org/intel-brings-integrated-silicon-optics-closer",
+     "title": "Intel Brings Integrated Silicon Optics Closer",
+     "date": "2010-07",
+     "shows": "The 50 Gb/s silicon photonics link was a prototype still to be turned into a product."
+    },
+    {
+     "url": "https://old.hotchips.org/wp-content/uploads/hc_archives/hc22/HC22.24.520-1-Arimili-POWER7-Hub-Module.pdf",
+     "title": "IBM POWER7 Hub Module (Hot Chips 22)",
+     "date": "2010-08",
+     "shows": "Counter-case: optics on the hub module for system interconnect, a high-end supercomputer part."
+    },
+    {
+     "url": "https://ayarlabs.com/news/ayar-labs-unveils-worlds-first-ucie-optical-chiplet-for-ai-scale-up-architectures/",
+     "title": "Ayar Labs unveils first UCIe optical chiplet",
+     "date": "2025-03-31",
+     "shows": "Chip-package optical I/O still being introduced in 2025."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-002",
+   "verdict": "partial",
+   "reading": "By 2025 a laptop can hold all DVDs ever made, or a handheld can hold a recording of every conversation of its owner's life.",
+   "mainstream_test": "D30 with D66 parts: capacity of shipping laptops and phones by 2025 against the stated content.",
+   "reason": "Laptop part fails: the largest MacBook Pro option is 8 TB, about 1,700 single-layer DVDs (4.7 GB), while 70,000 titles were on offer at one rental service already in 2007. Handheld part holds: a 2 TB phone stores about 550,000 hours of speech at 8 kbit/s, more than a lifetime of conversation (my arithmetic).",
+   "evidence": [
+    {
+     "url": "https://www.apple.com/macbook-pro/specs/",
+     "title": "MacBook Pro technical specifications",
+     "date": "2026",
+     "shows": "Storage up to 8 TB."
+    },
+    {
+     "url": "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/",
+     "title": "Apple unveils iPhone 17 Pro and Pro Max",
+     "date": "2025-09-09",
+     "shows": "2 TB phone available."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/DVD",
+     "title": "DVD",
+     "date": "2026",
+     "shows": "Single-layer disc holds 4.7 GB."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Netflix",
+     "title": "Netflix",
+     "date": "2026",
+     "shows": "70,000 films available on DVD in 2007."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-003",
+   "verdict": "miss",
+   "reading": "Nantero's chip partners have produced sample nanotube memory chips by late 2006.",
+   "mainstream_test": "D30: announced sample chips from partners by end 2006 (2007 for partial).",
+   "reason": "In 2006 the public news was a change of fab partner and a lab-made 22 nm switch. I found no announcement of partner sample chips in 2006 or 2007. In 2009 the devices flown in space were still described as early prototypes.",
+   "evidence": [
+    {
+     "url": "https://sst.semiconductor-digest.com/?p=29391",
+     "title": "Nantero and ON Semiconductor to continue CNT development",
+     "date": "2006",
+     "shows": "Integration work continues; 22 nm switch made by e-beam lithography in the lab; no samples."
+    },
+    {
+     "url": "https://news.lockheedmartin.com/2009-11-18-Lockheed-Martin-Tests-Carbon-Nanotube-Based-Memory-Devices-on-NASA-Shuttle-Mission",
+     "title": "Lockheed Martin tests carbon nanotube memory on shuttle",
+     "date": "2009-11-18",
+     "shows": "NRAM devices flown in 2009 were early prototype parts."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-004",
+   "verdict": "miss",
+   "reading": "The FDA approves bacteria-derived artemisinin by 2010.",
+   "mainstream_test": "D30: FDA approval of a bacterially produced artemisinin by 2010 (2011 for partial).",
+   "reason": "No such approval came. The semisynthetic route that succeeded used yeast, was published in 2013, and was not an FDA approval of a bacterial product.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23575629&format=json&resultType=core",
+     "title": "High-level semi-synthetic production of artemisinin (Nature)",
+     "date": "2013-04",
+     "shows": "Production strain is baker's yeast, published 2013 after earlier attempts fell short of commercial levels."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-005",
+   "verdict": "miss",
+   "reading": "Spending on mobile security reaches nearly $1 billion in 2008.",
+   "mainstream_test": "D16 numeric rule: within 10% hit, within 25% partial.",
+   "reason": "IDC itself put worldwide mobile security licence and maintenance revenue at just over $200 million in April 2007. No path from that to $750 million in 2008 appears, and Infonetics in 2010 still called mobile client revenue a small part of the security client market. Scope may differ from the 2005 figure.",
+   "evidence": [
+    {
+     "url": "https://www.itnews.com.au/news/idc-portable-threats-set-to-rocket-77781",
+     "title": "IDC: Portable threats set to rocket",
+     "date": "2007-04-10",
+     "shows": "Worldwide mobile security revenue expected to exceed US$200m."
+    },
+    {
+     "url": "https://www.ciol.com/security-client-software-market-infonetics/",
+     "title": "Infonetics security client software report",
+     "date": "2010",
+     "shows": "Mobile security client revenue remains fairly small through 2010."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2005-006",
+   "verdict": "hit",
+   "reading": "By 2012 people with spinal-cord injury move their limbs with robotic exoskeletons, at least in research.",
+   "mainstream_test": "D30: published research use with spinal-cord injury patients by 2012.",
+   "reason": "Studies published in 2012 show people with complete thoracic spinal-cord injury walking with a powered exoskeleton that they operate.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23085703&format=json&resultType=core",
+     "title": "The ReWalk powered exoskeleton to restore ambulatory function",
+     "date": "2012-11",
+     "shows": "12 subjects walked at least 50 to 100 m without human help."
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22333043&format=json&resultType=core",
+     "title": "Safety and tolerance of the ReWalk exoskeleton suit",
+     "date": "2012-02",
+     "shows": "Six people with complete injury walked in a pilot study."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2006-001",
+   "verdict": "miss",
+   "reading": "Human trials of the dendrimer cancer drug begin in 2006.",
+   "mainstream_test": "D30: first patient trial in 2006 (2007 for partial).",
+   "reason": "A ClinicalTrials.gov search for dendrimer plus methotrexate returns no study. I found no report that the trial began in 2006, 2007 or later.",
+   "evidence": [
+    {
+     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=dendrimer+methotrexate",
+     "title": "ClinicalTrials.gov search: dendrimer methotrexate",
+     "date": "2026",
+     "shows": "No registered study."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2006-002",
+   "verdict": "miss",
+   "reading": "Roche brings Epigenomics' blood screening test for colon cancer to market in 2008.",
+   "mainstream_test": "D30: Roche launch in 2008 (2009 for partial).",
+   "reason": "Roche ended the collaboration in December 2006 and never launched the test. Epigenomics launched Epi proColon in Europe itself in October 2009. A grader who counts the test regardless of distributor would give partial.",
+   "evidence": [
+    {
+     "url": "https://www.biospace.com/roche-diagnostics-drops-deal-with-biotech-firm-epigenomics-ag",
+     "title": "Roche Diagnostics drops deal with Epigenomics",
+     "date": "2006-12-15",
+     "shows": "Roche terminated the collaboration."
+    },
+    {
+     "url": "https://www.biospace.com/epigenomics-ag-launches-its-epi-procolon-product-in-europe-the-first-ever-in-vitro-diagnostic-blood-test-for-colorectal-cancer-early-detection",
+     "title": "Epigenomics launches Epi proColon in Europe",
+     "date": "2009-10-06",
+     "shows": "First CE-marked launch, by Epigenomics, in October 2009."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2006-003",
+   "verdict": "miss",
+   "reading": "The methylation status of 10% of human genes is mapped by end 2006.",
+   "mainstream_test": "D30 with D18: share of human genes mapped at end 2006.",
+   "reason": "The project's end-2006 publication covered chromosomes 6, 20 and 22 and analysed 873 genes, about 4% of some 20,000 to 25,000 genes. That is about 6 points short.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17072317&format=json&resultType=core",
+     "title": "DNA methylation profiling of human chromosomes 6, 20 and 22",
+     "date": "2006-10-29",
+     "shows": "873 genes analysed."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2006-004",
+   "verdict": "miss",
+   "reading": "By 2011 interoperable networks of embedded wireless devices (tags in goods, cars talking, health monitors) are all around us.",
+   "mainstream_test": "D16/D66: at least 20% of households or users with such embedded networked devices; 5% floor.",
+   "reason": "Tolls and similar single-purpose radios existed already, but the described linked networks did not by 2011. Even in July 2015 only 1% of Americans used a connected wearable and 7% of internet users controlled household equipment online. No single measure covers the whole idea, so this is a proxy judgement.",
+   "evidence": [
+    {
+     "url": "https://www.ntia.gov/blog/2016/new-insights-emerging-internet-things",
+     "title": "NTIA: New insights into the emerging Internet of Things",
+     "date": "2016",
+     "shows": "2015 survey: 1% wearable users; 7% of internet users interacted with household equipment."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2007-001",
+   "verdict": "miss",
+   "reading": "Video is 98% of internet traffic by 2009.",
+   "mainstream_test": "D18: percentage points.",
+   "reason": "Cisco estimated in June 2009 that internet video was about one-third of consumer internet traffic, excluding video inside P2P. P2P was 50% at end 2008, of which 70 to 80% was video. All video together was far below 98%.",
+   "evidence": [
+    {
+     "url": "http://web.archive.org/web/20100107074740id_/http://www.cisco.com/en/US/solutions/collateral/ns341/ns525/ns537/ns705/ns827/white_paper_c11-481360_ns827_Networking_Solutions_White_Paper.html",
+     "title": "Cisco VNI Forecast and Methodology 2008-2013",
+     "date": "2009-06",
+     "shows": "Video about one-third excluding P2P; P2P 50% at end 2008; 70-80% of P2P is video."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2007-002",
+   "verdict": "miss",
+   "reading": "The self-assembling peptide hemostat is approved for human use by 2012, if tests go well.",
+   "mainstream_test": "D30: first regulatory approval by 2012 (2013 for partial).",
+   "reason": "The RADA16 peptide product PuraStat has been CE-marked since January 2014, after both the target year and the year after. Tests did go well enough for approval.",
+   "evidence": [
+    {
+     "url": "https://cdn.clinicaltrials.gov/large-docs/82/NCT03103282/Prot_001.pdf",
+     "title": "Study protocol NCT03103282 (PuraStat)",
+     "date": "2017",
+     "shows": "PuraStat CE-marked since January 2014."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2007-003",
+   "verdict": "miss",
+   "reading": "Compressive sensing appears in practical use in faster MRI systems by 2009.",
+   "mainstream_test": "D30: MRI systems in practical use with compressed sensing by 2009 (2010 for partial).",
+   "reason": "Work published in 2010 showed only feasibility of compressed sensing in a pediatric clinical setting. The first FDA clearance of a compressed sensing MRI application came in 2017. A grader who counts early research use on patients would give partial.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20529991&format=json&resultType=core",
+     "title": "Improved pediatric MR imaging with compressed sensing (Radiology)",
+     "date": "2010-06-07",
+     "shows": "Method development and feasibility study."
+    },
+    {
+     "url": "https://www.itnonline.com/content/fda-clears-compressed-sensing-mri-acceleration-technology-siemens-healthineers",
+     "title": "FDA clears compressed sensing MRI technology",
+     "date": "2017-02-21",
+     "shows": "First application of the vendor's compressed sensing cleared in 2017."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2007-004",
+   "verdict": "ungradable",
+   "reading": "The seizure-detection sensor cap is tested on patients at Beth Israel Deaconess in spring 2007.",
+   "mainstream_test": "D30: dated record of patient testing in spring 2007.",
+   "reason": "A 2009 thesis and paper show the scalp-EEG detector was tested on patients admitted to Beth Israel Deaconess, but give no study dates. I looked in the thesis, the 2009 paper and MIT news for a 2007 date and found none.",
+   "evidence": [
+    {
+     "url": "http://web.archive.org/web/2022id_/https://dspace.mit.edu/bitstream/handle/1721.1/54669/607331139-MIT.pdf",
+     "title": "Application of machine learning to epileptic seizure onset detection and treatment (MIT thesis)",
+     "date": "2009",
+     "shows": "Chapter 7: clinical evaluation at BIDMC, admissions of up to five days; no dates."
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19575506&format=json&resultType=core",
+     "title": "Non-invasive system initiating vagus nerve stimulation after seizure detection",
+     "date": "2009-06",
+     "shows": "Scalp-EEG detector evaluated on 5 patients."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-001",
+   "verdict": "miss",
+   "reading": "A whole human genome can be sequenced for $100 by 2014.",
+   "mainstream_test": "D30: $100 genome available by 2014 (2015 for partial).",
+   "reason": "A draft genome cost just above $4,000 in mid-2015 and fell below $1,500 late in 2015. The $100 level was not reached.",
+   "evidence": [
+    {
+     "url": "https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost",
+     "title": "NHGRI: The cost of sequencing a human genome",
+     "date": "2021",
+     "shows": "Mid-2015 just above $4,000; late 2015 below $1,500."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-002",
+   "verdict": "miss",
+   "reading": "Diagnostics for All will have its paper liver-function test deployed in an African country around the end of 2009.",
+   "mainstream_test": "D30 event: field deployment in an African country in 2009 (hit) or 2010 (partial).",
+   "reason": "In 2012 the first trial of the liver test was still in progress, in Vietnam, and patient use still awaited regulatory approval (hoped for by 2014). No deployment in an African country in 2009 or 2010.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/2012/10/15/182884/super-cheap-health-tests/",
+     "title": "Super-Cheap Health Tests",
+     "date": "2012-10-15",
+     "shows": "First trial of the liver test in progress in Vietnam; organisation hopes for approvals so the test reaches patients by 2014."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-003",
+   "verdict": "unfalsifiable",
+   "reading": "Gilleland thinks a commercial traveling-wave reactor could be running by the early 2020s.",
+   "mainstream_test": "D66 rule 3: possibility word decided before the search for a measure.",
+   "reason": "The only timing statement is 'could be running', after noting open design issues; 'thinks ... could' states a possibility, and the article gives no firmer expectation elsewhere. For information: no commercial traveling-wave reactor ran by 2023.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/TerraPower",
+     "title": "TerraPower",
+     "date": "2026",
+     "shows": "The planned 600 MWe traveling-wave prototype in China was abandoned in 2019; none was built."
+    },
+    {
+     "url": "https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/",
+     "title": "TerraPower's Kemmerer 1 enters construction: timeline",
+     "date": "2026",
+     "shows": "The successor Natrium sodium reactor targets commercial operation in 2030-2031."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-004",
+   "verdict": "partial",
+   "reading": "By about 2014 virtual assistants are mainstream: people have one and hand it many of their menial tasks.",
+   "mainstream_test": "D16: at least 20% of smartphone users routinely delegating tasks to an assistant by 2016; measurable share of at least 5% for partial.",
+   "reason": "Assistants shipped with the main smartphone platforms and many people used voice features (41% of US adults surveyed used voice search daily in 2014; 46% of US adults used voice assistants by 2017). The stated part, delegating a lot of menial tasks to them, did not reach the mainstream: use was mostly searches and simple commands, and most iPhone owners used Siri only sometimes.",
+   "evidence": [
+    {
+     "url": "https://googleblog.blogspot.com/2014/10/omg-mobile-voice-survey-reveals-teens.html",
+     "title": "OMG! Mobile voice survey reveals teens love to talk",
+     "date": "2014-10-14",
+     "shows": "Northstar survey of 1,400 Americans: 41% of adults use voice search daily, for directions, calls and simple questions."
+    },
+    {
+     "url": "https://fortune.com/2016/06/06/siri-use-public-apple/",
+     "title": "Most iPhone owners avoid Siri in public",
+     "date": "2016-06-06",
+     "shows": "98% of iPhone owners had tried Siri; 70% used it only sometimes."
+    },
+    {
+     "url": "https://www.pewresearch.org/short-reads/2017/12/12/nearly-half-of-americans-use-digital-voice-assistants-mostly-on-their-smartphones/",
+     "title": "Nearly half of Americans use digital voice assistants",
+     "date": "2017-12-12",
+     "shows": "46% of US adults use voice assistants, 42% on smartphones (spring 2017)."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2009-005",
+   "verdict": "miss",
+   "reading": "By the end of 2009 at least one of the networking companies backing the research ships a product with OpenFlow built in.",
+   "mainstream_test": "D30 event: a commercial product from one of those firms in 2009 (hit) or 2010 (partial).",
+   "reason": "In late 2010 OpenFlow support from most vendors was still described as experimental and not in general releases; the first generally available product from a named backer (NEC ProgrammableFlow) was announced in March 2011, with HP later. Nothing qualifying shipped in 2009 or 2010.",
+   "evidence": [
+    {
+     "url": "https://es.net/assets/Papers-and-Publications/NANOG50.Talk59.ChrisTracyNANOG50OpenFlow.pdf",
+     "title": "OpenFlow at NANOG 50",
+     "date": "2010-10-04",
+     "shows": "Vendor support varies; some implementations experimental, not in GA releases; NEC, HP and others listed. Also lists a discontinued Toroki switch, a firm not among the named backers."
+    },
+    {
+     "url": "https://sg.nec.com/en_AP/press/201105/ap_20110513_01.html",
+     "title": "NEC ProgrammableFlow wins Best of Interop",
+     "date": "2011-05-13",
+     "shows": "ProgrammableFlow with OpenFlow was announced in March 2011."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2010-001",
+   "verdict": "partial",
+   "reading": "By about 2012 Dynamic Digital Depth's on-the-fly 2-D to 3-D game conversion is built into phones.",
+   "mainstream_test": "D30 event: phones shipping with the game conversion built in by end 2012.",
+   "reason": "On-the-fly 2-D to 3-D game conversion was built into a phone in 2011 (LG Optimus 3D maintenance release), and DDD's conversion was built into LG 3-D phones for photos and video. No phone with DDD's own game conversion was found; DDD still announced game conversion only as expected in a later tablet in 2013. Part happened.",
+   "evidence": [
+    {
+     "url": "https://www.engadget.com/2011/08/29/lg-3d-game-converter-adds-depth-to-regular-2d-games/",
+     "title": "LG 3D Game Converter adds depth to regular 2D games",
+     "date": "2011-08-29",
+     "shows": "LG ships its own converter for OpenGL games on the Optimus 3D from October 2011."
+    },
+    {
+     "url": "https://rss.globenewswire.com/news-release/2012/03/27/471720/19283/en/TriDef-Powers-2D-to-3D-Video-Conversion-on-LG-s-Optimus-3D-Max-Smartphone.html",
+     "title": "TriDef powers 2D to 3D video conversion on LG Optimus 3D Max",
+     "date": "2012-03-27",
+     "shows": "DDD's conversion built into the phone, for photos and video."
+    },
+    {
+     "url": "https://moneyweek.com/108386/ddd-group-licenses-tridef-3d-to-qingyuan-gadmei-130327-1448-50405",
+     "title": "DDD Group licenses TriDef 3D to Qingyuan Gadmei",
+     "date": "2013-03-27",
+     "shows": "DDD's automatic game conversion only 'expected' in a next-generation tablet."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2010-002",
+   "verdict": "miss",
+   "reading": "DisplaySearch: 71 million mobile devices with 3-D displays worldwide by 2018.",
+   "mainstream_test": "D16 amount rule: within 10% hit, within 25% partial of 71 million.",
+   "reason": "Glasses-free 3-D phones faded after the 2011-2012 models; only obscure niche handsets remained by 2019. No count near tens of millions exists for 2018, even counting installed base of earlier devices.",
+   "evidence": [
+    {
+     "url": "https://www.gsmarena.com/flashback_the_multiple_times_that_3d_phones_failed_to_catch_on-news-56897.php",
+     "title": "Flashback: the multiple times that 3D phones failed to catch on",
+     "date": "2022",
+     "shows": "3-D phones failed; later ones fly 'so low under the radar' that few know they exist."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2010-003",
+   "verdict": "miss",
+   "reading": "Novacem's refinement of the cement formula to match Portland cement performance is finished within about a year (by 2011).",
+   "mainstream_test": "D30 event: a finished formula announced or evidenced by 2011 (hit) or 2012 (partial).",
+   "reason": "No public record that the formula reached the target or that Novacem made a commercial cement; by October 2012 Calix had acquired Novacem's intellectual property.",
+   "evidence": [
+    {
+     "url": "https://architectureanddesign.com.au/news/bpn/acquisition-of-novacem-technology-for-carbon-negat",
+     "title": "Acquisition of Novacem technology for carbon negative building materials",
+     "date": "2012-10-23",
+     "shows": "Calix announced it had acquired Novacem's intellectual property; no finished product reported."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2011-001",
+   "verdict": "hit",
+   "reading": "Homomorphic encryption applications such as encrypted search are ready for the market 5 to 10 years after 2011.",
+   "mainstream_test": "D30 existence: a real product using homomorphic encryption by 2021.",
+   "reason": "Microsoft shipped Password Monitor in Edge in January 2021, a consumer database lookup on encrypted data built on homomorphic encryption.",
+   "evidence": [
+    {
+     "url": "https://www.microsoft.com/en-us/research/blog/password-monitor-safeguarding-passwords-in-microsoft-edge/",
+     "title": "Password Monitor: Safeguarding passwords in Microsoft Edge",
+     "date": "2021-01-21",
+     "shows": "Described as the first consumer application using homomorphic encryption; available in Edge."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2011-002",
+   "verdict": "partial",
+   "reading": "Huang's group has a test version of the silicon-carbon smart transformer in about two years (2013).",
+   "mainstream_test": "D30 event: a SiC solid-state transformer prototype tested by 2013 (hit) or 2014 (partial).",
+   "reason": "A 15 kV SiC converter stage was tested in 2012; the complete grid-connected SiC solid-state transformer prototype with test results was published in June 2014. No public evidence of the complete unit by 2013 was found.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/doi:10.1109/ecce.2012.6342631",
+     "title": "ZVS range extension of 15kV SiC MOSFET based 20kW dual active half bridge converter",
+     "date": "2012-09",
+     "shows": "Only the SiC DC-DC stage, with experimental results."
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1109/pedg.2014.6878693",
+     "title": "A 3.6kV high performance solid state transformer based on 13kV SiC MOSFET",
+     "date": "2014-06",
+     "shows": "Full SiC SST prototype with grid-connected test results."
+    },
+    {
+     "url": "https://www.energy.gov/sites/default/files/2016/06/f32/04%20-%20OE%20ORNL%20Materials%20Innovation%20Workshop%20-%20Huang%20-%20small.pdf",
+     "title": "Huang, FREEDM SST presentation",
+     "date": "2016",
+     "shows": "Gen-2 SST is the SiC-based version, shown with waveforms; no build date given."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2011-003",
+   "verdict": "miss",
+   "reading": "A smart transformer that utilities can test exists about five years later (2016).",
+   "mainstream_test": "D30 event: a unit handed to or tested by a utility by 2016 (hit) or 2017 (partial).",
+   "reason": "The SiC units stayed laboratory prototypes. The first independently verified test of an NC State megawatt-class unit on a live utility feeder was reported in 2026. No utility test of Huang's device by 2017 was found.",
+   "evidence": [
+    {
+     "url": "https://www.powermag.com/major-leap-for-solid-state-transformers-megawatt-class-unit-demonstrated-on-live-feeder/",
+     "title": "Major leap for solid-state transformers: megawatt-class unit demonstrated on live feeder",
+     "date": "2026-09-08",
+     "shows": "First independent validation on a live feeder in 2026; earlier higher-power systems mostly prototypes; FREEDM prototypes 10 to 20 kVA."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2012-001",
+   "verdict": "hit",
+   "reading": "Mera Gao Power adds about 40 villages with microgrids in 2012.",
+   "mainstream_test": "D30 count: villages added in 2012, about 9 in spring, target about 49.",
+   "reason": "The count rose from about 9 villages in spring 2012 (source article) to 35 villages by July 2012, on pace to pass the target; later reports put the company at more than 400 villages. No audited end-2012 figure was found.",
+   "evidence": [
+    {
+     "url": "https://www.businesstoday.in/specials/innovations-for-india/story/mgp-solar-microgrids-33644-2012-07-31",
+     "title": "How MGP's solar microgrids are lighting up villages",
+     "date": "2012-07-31",
+     "shows": "35 villages in Sitapur district already served in July 2012."
+    },
+    {
+     "url": "https://tatacenter.mit.edu/2015/12/03/microgrids-why-some-fail-and-how-they-can-succeed-in-providing-electricity-to-rural-india/",
+     "title": "Microgrids: why some fail and how they can succeed",
+     "date": "2015-12-03",
+     "shows": "Mera Gao serving more than 400 villages."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2012-002",
+   "verdict": "hit",
+   "reading": "Semprius opens a small North Carolina factory in 2012 with about 6 MW a year of module capacity.",
+   "mainstream_test": "D30 event: factory opened in 2012.",
+   "reason": "Semprius opened its Henderson, North Carolina factory in September 2012; initial capacity was reported as 5 MW, close to the 6 MW stated.",
+   "evidence": [
+    {
+     "url": "https://ases.org/?p=1912",
+     "title": "Semprius Opens North Carolina Factory",
+     "date": "2012-11-05",
+     "shows": "Opened in September 2012; initial annual capacity said to be 5 MW."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2013-001",
+   "verdict": "hit",
+   "reading": "About two years on (2015) it is clearly possible to determine a fetus's whole genome from the mother's blood during pregnancy.",
+   "mainstream_test": "D30 state: the procedure demonstrated and holding in 2015.",
+   "reason": "Noninvasive fetal whole-genome determination was published in 2012 and improved by 2016, so it was possible in 2015 (with limited accuracy for new mutations). The claim is about feasibility, not a commercial test.",
+   "evidence": [
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/scitranslmed.3004323&format=json&resultType=core",
+     "title": "Noninvasive whole-genome sequencing of a human fetus",
+     "date": "2012-06-06",
+     "shows": "Fetal genome determined from maternal plasma and parental DNA at 18.5 weeks."
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1615800113&format=json&resultType=core",
+     "title": "Second generation noninvasive fetal genome analysis",
+     "date": "2016-10-31",
+     "shows": "Higher-resolution genome-wide fetal analysis from maternal plasma."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2013-002",
+   "verdict": "miss",
+   "reading": "By 2019 every newborn has the genome sequenced (at least 20% of newborns for mainstream).",
+   "mainstream_test": "D16: 20% of newborns in major markets by 2021; miss below 5% by 2024.",
+   "reason": "Newborn genome sequencing remained a research activity: England's 100,000-baby study, one of the largest programmes, began only in 2024 and covers a small fraction of births. Share far below 5% through 2024; window closed.",
+   "evidence": [
+    {
+     "url": "https://www.genomicsengland.co.uk/initiatives/newborns",
+     "title": "Newborn Genomes Programme",
+     "date": "2026",
+     "shows": "A research study that will sequence 100,000 newborns."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2014-001",
+   "verdict": "miss",
+   "reading": "Millions of Blackphones are sold by about 2016.",
+   "mainstream_test": "D16 amount: millions of units within two years.",
+   "reason": "Sales were a failure: the biggest distributor bought about 6,000 phones against 100,000 projected, committed orders of 250,000 fell through, and the line was ended around 2016. Nowhere near millions.",
+   "evidence": [
+    {
+     "url": "https://www.theregister.com/2016/07/06/silent_circle_and_geeksphone_fall_out/",
+     "title": "Silent Circle and Geeksphone fall out",
+     "date": "2016-07-06",
+     "shows": "Court filings: 250,000 promised not delivered; America Movil bought 6,000."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Blackphone",
+     "title": "Blackphone",
+     "date": "2026",
+     "shows": "Sold 2014 to 2016; no sales figures released; line cancelled."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2014-002",
+   "verdict": "hit",
+   "reading": "HRL flies a neuromorphic chip in a bird-size drone in 2014 (summer).",
+   "mainstream_test": "D30 event: the test flight in 2014.",
+   "reason": "HRL flew a 576-neuron chip on a sub-100 g AeroVironment drone between three rooms; reported in November 2014.",
+   "evidence": [
+    {
+     "url": "https://www.suasnews.com/2014/11/a-brain-inspired-chip-takes-to-the-sky/",
+     "title": "A Brain-Inspired Chip Takes to the Sky",
+     "date": "2014-11",
+     "shows": "Flight test with the chip recognising rooms."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2014-003",
+   "verdict": "miss",
+   "reading": "Qualcomm launches its neuromorphic chip technology in 2014.",
+   "mainstream_test": "D30 event: launch in 2014 (hit) or 2015 (partial).",
+   "reason": "Nothing launched in 2014. In March 2015 Qualcomm announced Zeroth as a software platform to ship with the coming Snapdragon 820, not the neuromorphic chip described; no neuromorphic chip product followed.",
+   "evidence": [
+    {
+     "url": "https://www.qualcomm.com/news/onq/2015/03/02/cognitive-computing-and-custom-cpu-drive-next-gen-snapdragon-processors",
+     "title": "Cognitive computing and custom CPU drive next-gen Snapdragon processors",
+     "date": "2015-03-02",
+     "shows": "Zeroth announced as a cognitive platform for Snapdragon 820."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Zeroth_(software)",
+     "title": "Zeroth (software)",
+     "date": "2026",
+     "shows": "Qualcomm announced in March 2015 it would bundle the software with the Snapdragon 820."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2015-001",
+   "verdict": "miss",
+   "reading": "In 2015 Google runs and evaluates near-continuous Loon service along a ribbon around the Southern Hemisphere.",
+   "mainstream_test": "D30 event: ribbon service trial in 2015 (hit) or 2016 (partial).",
+   "reason": "No ribbon of 100-plus balloons with quasi-continuous service was reported in 2015 or 2016; in February 2017 Loon said it was dropping the ring design for clusters over target areas.",
+   "evidence": [
+    {
+     "url": "https://9to5google.com/2017/02/16/project-loon-ditches-plans-to-cover-the-globe-w-constant-stream-of-balloons/",
+     "title": "Project Loon ditches plans to cover the globe with a constant stream of balloons",
+     "date": "2017-02-16",
+     "shows": "The ring model was abandoned before being put in place."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2016-001",
+   "verdict": "hit",
+   "reading": "Helix opens its DNA app store in 2016 or 2017.",
+   "mainstream_test": "D30 event: store open by end 2017.",
+   "reason": "Helix launched its online DNA marketplace on 2017-07-24.",
+   "evidence": [
+    {
+     "url": "https://www.technologyreview.com/2017/07/24/150362/a-dna-app-store-is-here-but-proceed-with-caution/",
+     "title": "A DNA app store is here, but proceed with caution",
+     "date": "2017-07-24",
+     "shows": "Helix launches the store that day."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2015-002",
+   "verdict": "hit",
+   "reading": "GM offers car-to-car communication in a 2017-model Cadillac.",
+   "mainstream_test": "D30 event: production car with V2V, model year 2017.",
+   "reason": "In March 2017 Cadillac introduced V2V as standard on the CTS sedan, starting with 2017 interim model-year cars.",
+   "evidence": [
+    {
+     "url": "https://fortune.com/2017/03/09/cadillac-cts-sedan-v2v/",
+     "title": "GM's new Cadillac CTS sedans will be able to talk to each other",
+     "date": "2017-03-09",
+     "shows": "V2V introduced that month on 2017 CTS cars in production."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2016-002",
+   "verdict": "ungradable",
+   "reading": "SolarCity's own cost per watt for residential solar is well below $2.50 by the end of 2017.",
+   "mainstream_test": "D16 amount against the company's cost-per-watt metric at Q4 2017.",
+   "reason": "SolarCity reported $2.89 per watt for Q3 2016 and was bought by Tesla in November 2016. Looked for a later company cost per watt in the Tesla 2017 10-K (read part showed none), Tesla shareholder letters (not retrievable) and news; no end-2017 figure found. Market prices per watt are not the company's cost.",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1408356/000156459016028624/scty-ex991_6.htm",
+     "title": "SolarCity Q3 2016 shareholder letter",
+     "date": "2016-11-09",
+     "shows": "Cost per watt $2.89."
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+     "title": "Tesla 10-K for 2017",
+     "date": "2018-02",
+     "shows": "No cost per watt in the part read; Buffalo production only recently started."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-quoted-2016-003",
+   "verdict": "miss",
+   "reading": "SolarCity's Buffalo factory reaches full production (about 1 GW a year) later in 2017.",
+   "mainstream_test": "D30 event: full production in 2017 (hit) or 2018 (partial).",
+   "reason": "Panasonic only began module assembly in late August 2017 and cell production in February 2018; Tesla's 10-K called production recently started. Full gigawatt output was not reached in 2017 or 2018.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gigafactory_New_York",
+     "title": "Gigafactory New York",
+     "date": "2026",
+     "shows": "Production started August 2017; cells from February 2018; Tesla struggled with volume; Panasonic left in 2020."
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/tsla-10k_20171231.htm",
+     "title": "Tesla 10-K for 2017",
+     "date": "2018-02",
+     "shows": "Production recently commenced; at least 1 GW a year is still only an intention."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "rule": "D16",
+ "grader": "A",
+ "model": "agent (model not recorded in the public repo)",
+ "verdicts": [
+  {
+   "id": "mit-tr-10-breakthrough-2014-002",
+   "verdict": "hit",
+   "reading": "Blackphone is delivered by summer 2014.",
+   "mainstream_test": "D30 event: shipping by summer (June 2014).",
+   "reason": "The Blackphone was released on 2014-06-30.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Blackphone",
+     "title": "Blackphone",
+     "date": "accessed 2026-12-23",
+     "shows": "Released 30 June 2014."
+    }
+   ]
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-006",
+   "verdict": "miss",
+   "reading": "About 50% of Israel's water comes from desalination in 2016.",
+   "mainstream_test": "D18 share in percentage points: within 0.5 hit, 1.0 partial.",
+   "reason": "Desalination gave 25% of water consumption in 2016 (604 of 2,346 MCM), 25 points off. My own estimates on narrower bases also miss: about 39% of natural plus desalinated fresh water, about 75% of domestic use.",
+   "evidence": [
+    {
+     "url": "https://main.knesset.gov.il/EN/activity/mmm/mmmeng250218.pdf",
+     "title": "Israeli Water Sector: Key Issues (Knesset Research and Information Center)",
+     "date": "2018-02-25",
+     "shows": "2016: use 2,346 MCM, 34% domestic; desalination 25% of consumption; 604 MCM produced."
+    }
+   ]
+  }
+ ]
+}

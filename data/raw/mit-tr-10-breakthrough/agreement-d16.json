@@ -4,10 +4,10 @@
   "A",
   "B"
  ],
- "n": 82,
- "agree": 71,
- "raw_agreement": 0.8659,
- "kappa": 0.8035,
+ "n": 84,
+ "agree": 73,
+ "raw_agreement": 0.869,
+ "kappa": 0.8076,
  "passes_d11": true,
  "waves": {
   "w1": {
@@ -29,32 +29,40 @@
    "gate": "D50: pooled with w2",
    "kappa_pooled": 0.929,
    "passes_d11": true
+  },
+  "w4": {
+   "n": 2,
+   "agree": 2,
+   "kappa": 1,
+   "gate": "D50: pooled with w3",
+   "kappa_pooled": 1,
+   "passes_d11": true
   }
  },
  "graderA": {
-  "hit": 34,
+  "hit": 35,
   "partial": 19,
-  "miss": 23,
+  "miss": 24,
   "unfalsifiable": 1,
   "ungradable": 5
  },
  "graderB": {
-  "hit": 34,
+  "hit": 35,
   "partial": 18,
-  "miss": 27,
+  "miss": 28,
   "ungradable": 3
  },
  "agreed": {
-  "hit": 31,
+  "hit": 32,
   "partial": 15,
-  "miss": 23,
+  "miss": 24,
   "ungradable": 2
  },
  "hit_rate_agreed": {
-  "hits": 31,
-  "of_graded_hit_partial_miss": 69,
+  "hits": 32,
+  "of_graded_hit_partial_miss": 71,
   "wilson95": [
-   0.338,
+   0.34,
    0.566
   ],
   "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
@@ -473,6 +481,18 @@
    "label": "SolarCity's Gigafactory",
    "verdict": "partial",
    "wave": "w3"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2014-002",
+   "label": "Ultraprivate Smartphones",
+   "verdict": "hit",
+   "wave": "w4"
+  },
+  {
+   "id": "mit-tr-10-breakthrough-2015-006",
+   "label": "Megascale Desalination",
+   "verdict": "miss",
+   "wave": "w4"
   }
  ],
  "unfalsifiable_agreed": [],

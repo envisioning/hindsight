@@ -1098,3 +1098,27 @@ The claim is graded on what the sentence says. Use, replacement or adoption is g
 **Cost.** Most dated statements in the old articles are credited to the inventor or the company, so few claims qualify and most entries before 2017 stay ungraded. Event claims are more specific than an Availability line that says "now", so results before and after 2017 are not a like-for-like comparison.
 
 **Overturned by.** Coders who disagree on the voice of many sentences, or a decision to grade the credited forecasts as a measure of their own.
+
+*Correction, 2026-12-23.* The first sentence search missed dates written as "by 2016," and seasons such as "by summer". A wider search found 75 more sentences with a timing. They are coded under the same four tests; a season of the edition year counts as "this year". Claims found this way are grading wave w4.
+
+## D71: Forecasts quoted in MIT TR10 articles, a measure of their own (amends D30, D70)
+
+*Recorded 2026-12-23. MZ asked for the researchers' and companies' predictions to be graded.*
+
+**Decision.** The 2001 to 2016 articles carry dated forecasts credited to the people and companies they describe. They are graded as a separate source, `mit-tr-quoted`. They never enter the rate of `mit-tr-10-breakthrough`, because the magazine reported them and did not make them. Selection covers every sentence with a timing in the 150 articles. Two coders, blind to each other, apply five tests before any outcome is looked up.
+
+1. **Credit.** The sentence credits the statement to a person, a company, an organisation, or unnamed experts or researchers.
+2. **Expectation.** The party predicts, expects, estimates, believes, thinks, plans or aims, or says that something will happen. A hope is a wish and is left out (as D68). "Could" or "may" is left out unless the party predicts or estimates it (D66).
+3. **Subject.** The forecast is about the progress, arrival, use or market of the listed technology. Trials and prototypes count here.
+4. **Horizon.** As D70 test 3, at the upper bound, with a deadline no later than 2025. "Within the decade" ends with the calendar decade.
+5. **Checkable.** It names an event, a threshold or a state that a public record could settle.
+
+Each distinct outcome counts once per article. Each claim is tagged `forecast` (what will happen in the world) or `plan` (what the party says it will do itself). Adoption and use by a market are graded under D16, amounts under the D16 numeric rule or D18, events and plans under D30.
+
+The record is a paraphrase with a link. It names a company or an organisation and never a person, and it gives no rate per party (D35).
+
+**Why.** Most dated statements in the old articles are not the magazine's own. Leaving them out hides what the inventors expected; adding them to the magazine's rate would charge it for forecasts it only reported.
+
+**Cost.** The magazine chose whom to quote, so the sample is not what all inventors expected. Several parties sell what they forecast. A plan and a forecast are different kinds of statement and share one rate; the counts of each are published beside it.
+
+**Overturned by.** Coders who disagree on many sentences, or evidence that the articles misreport what the parties said.
