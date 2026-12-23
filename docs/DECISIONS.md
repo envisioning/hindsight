@@ -1134,3 +1134,41 @@ The record is a paraphrase with a link. It names a company or an organisation an
 **Cost.** The slug and title are those of the last links build. A technology that moved since keeps its old slug in the release; `canonical_id` names the current node.
 
 **Overturned by.** A links format that no longer maps one subject to one technology per row.
+
+## D73: Numeric forecasts against two naive baselines (#124, D19)
+
+*Recorded 2026-12-23, before any baseline result was computed. MZ asked for the measure.*
+
+**Decision.** Every graded numeric forecast is compared with two forecasts anyone could have made on the day it was published. `pnpm measure:baseline` computes them; no judgment is made.
+
+- **No change.** The last complete year before the publication year, repeated for every target year.
+- **Recent pattern.** For rates in percent (D18), the mean of the last five complete years. For levels (D16), the last complete year plus the average yearly change over the five years before it, times the years ahead.
+- **Inputs.** The baseline reads the actuals the grades use, for the same source, subject, measure, unit and vintage of the actual. A forecast whose earlier actuals are not in that series has no baseline and leaves the comparison; the count is published. Multi-year averages (CBO) are left out.
+- **Same test.** The baseline gets the verdict of the same rule (D18, D16) against the same actual. Publisher and baseline are compared only on the forecasts that have both.
+- **Figures.** Primary: hit rate of the publisher minus hit rate of the baseline. Secondary: the ratio of their mean absolute errors (below 1 means the publisher was closer), and the share of forecasts where the publisher was closer (a tie counts half). By source, by horizon and by measure family. Both baselines are always shown; a page never picks the weaker one.
+- **Intervals.** Forecasts for one year fail together, so rows are not independent. The 95% interval resamples target years (2,000 draws, fixed seed). A figure needs 20 graded pairs (D11) and 8 target years.
+- **Wording.** "Better than the baseline" only where the interval of the primary figure is above zero; "worse" only where it is below zero; else "no clear difference".
+- **Check.** Each figure is also computed without target years 2008, 2009, 2020 and 2021. No ranking (D6, D17).
+
+**Why.** A hit rate alone does not say whether a forecast was worth having. A growth forecast can be right because growth rarely moves.
+
+**Cost.** The baseline uses today's revised actuals, not the figures known on the day, and it treats the previous year as known in January, when the publisher had only an estimate. Both favour the baseline a little. In the current year the publisher has months of data the baseline does not use, which favours the publisher. Judgment sources have no baseline here: a technology that arrives has no last value to repeat.
+
+**Overturned by.** Captured first-release data for each edition, which would let both sides use what was known on the day.
+
+## D74: Accuracy by forecast horizon (#87)
+
+*Recorded 2026-12-23, before the horizon table was computed. MZ asked for the measure. A pooled count by horizon had been seen in chat; this rule replaces it.*
+
+**Decision.** Horizon is target year minus publication year. Buckets are those of the numeric summary: current year, next year, 2 years, 3 to 5, 6 to 10, over 10. `pnpm measure:horizon` writes the table.
+
+- **Per source, never pooled.** Sources differ in what they forecast and how they are graded, so one curve over all of them would show the mix, not the horizon.
+- **Matched figure for numeric sources.** The same subject, measure and target year, forecast both in the current year and at a longer horizon by the same publisher. The figure is the hit rate at each horizon over those shared targets. The interval resamples target years as in D73.
+- **Judgment sources** have few shared targets, so they show the plain rate per bucket with its Wilson interval, by claim target year. The Hype Cycle uses the upper end of its band (D21).
+- D11 minimums apply: fewer than 20 graded forecasts shows counts only.
+
+**Why.** A reader asks how far ahead a forecast can be trusted. Only a comparison of the same targets answers that.
+
+**Cost.** Matched targets drop forecasts that have no short-horizon twin. Judgment buckets still mix easier and harder subjects.
+
+**Overturned by.** Enough repeated judgment claims on one target to match those too.
