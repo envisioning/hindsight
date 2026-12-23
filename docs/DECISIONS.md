@@ -1077,3 +1077,24 @@ Keep the [annual list](https://news.ycombinator.com/item?id=50977627) as the ref
 A single comment may make several independent forecasts. Count each distinct outcome once within a comment. Keep related qualifications together under D66. Preserve the comment URL as the first key and append a permanent part number for subsequent forecasts. Never renumber earlier rows. Keep opposite views. D68 still governs evidence, deadlines, pooled counts and anonymity. Use the discussion year for annual lists and the deadline year for ordinary comments. Use the posting date to resolve relative dates.
 
 Mark product releases, hardware, software, adoption and engineering milestones as technology. Count financial results, acquisitions, prices, leadership and other events separately even when a technology company is involved. Technology spans both samples. Do not add it to their sum. The selection favors specific products and deadlines. Repeated topics and multiple statements from a comment limit how far we can generalize.
+
+## D70: MIT TR10 body-text timings in the magazine's own voice (amends D25)
+
+*Recorded 2026-12-23. MZ asked for the older editions to be graded.*
+
+**Decision.** The 2001 to 2016 editions have no Availability line. An entry from these editions is graded when its article states, in the magazine's own voice, when the technology reaches users. The full text of all 150 articles was read from raw HTML, not only the 70 entries whose capture note mentions a timing. Two coders, blind to each other, apply four tests to every sentence that carries a timing. The selection is frozen before any outcome is looked up.
+
+1. **Voice.** The sentence is the article's narration. A statement credited to a person, a company or "researchers" ("says", "predicts", "expects", "hopes", "plans", "aims") is that party's forecast and is not graded (D30). An agentless form ("is due", "is expected to", "will begin shipping") is narration.
+2. **Arrival.** The listed technology, or a product or installation built on it, goes on sale, ships, enters production or enters use. A trial, a prototype, a study or a research milestone is not arrival.
+3. **Horizon.** A number of years, a calendar year, "this year" or "next year". A range is placed at its upper bound, as in D25. "A couple of years" is 2. "Soon", "a few", "several", "many" and "at least N years" give no upper bound and are not graded.
+4. **Expectation.** "Could", "may" and "might" with no expectation state a possibility (D66) and are not graded.
+
+One claim per entry. Where an entry has more than one qualifying sentence, the one about the widest use is graded.
+
+The claim is graded on what the sentence says. Use, replacement or adoption is graded under D16. A launch, a shipment, a production start or a first use is an event and is graded under D30. The claims are grading wave w3 (D26), with the D50 gate for a small wave. They count in the source's rate.
+
+**Why.** D25 left these editions out because the capture did not separate the editors' view from quoted views. It named a pass that marks the voice as the thing that would overturn it.
+
+**Cost.** Most dated statements in the old articles are credited to the inventor or the company, so few claims qualify and most entries before 2017 stay ungraded. Event claims are more specific than an Availability line that says "now", so results before and after 2017 are not a like-for-like comparison.
+
+**Overturned by.** Coders who disagree on the voice of many sentences, or a decision to grade the credited forecasts as a measure of their own.
