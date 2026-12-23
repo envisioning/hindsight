@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join } from "node:path";
 import type { ZodTypeAny } from "zod";
 import { zodToJsonSchema } from "zod-to-json-schema";
-import { Claim, Institution, NumericGrade, PublishedVerdict, Revision, Source, SourceEdition, Subject, SubjectAlias, ValidationRow } from "../schema.ts";
+import { Claim, Institution, LinksByTechnology, NumericGrade, PublishedLink, PublishedVerdict, Revision, Source, SourceEdition, Subject, SubjectAlias, ValidationRow } from "../schema.ts";
 import { OUT as NORMALIZED, RAW, REPO } from "../normalize/lib.ts";
 import { validationTable } from "./validation.ts";
 
@@ -60,6 +60,22 @@ function numericTable(): Record<string, unknown>[] {
     .flatMap((f) => read(join(GRADED, f)) as Record<string, unknown>[]);
 }
 
+/** Subject-technology links (D48, D72), from the generated file the site reads, so the release and the site show the same pairs. */
+function linksTable(): Record<string, unknown>[] {
+  const { technologies } = LinksByTechnology.parse(read(join(REPO, "data", "links", "by-technology.json")));
+  return Object.values(technologies).flatMap((t) =>
+    t.subjects.map((s) => ({
+      subject_id: s.subject_id,
+      technology_id: t.technology_id,
+      ...(t.canonical_id ? { canonical_id: t.canonical_id } : {}),
+      research_slug: t.research_slug,
+      original_id: t.original_id,
+      title: t.title,
+      relation: s.relation,
+    })),
+  );
+}
+
 function csvCell(v: unknown): string {
   if (v === undefined || v === null) return "";
   const s = Array.isArray(v) ? v.join(";") : typeof v === "object" ? JSON.stringify(v) : String(v);
@@ -84,6 +100,7 @@ function main(): void {
     { name: "verdicts", title: "Published verdicts of judgment sources (D20)", schema: PublishedVerdict, rows: verdictsTable() },
     { name: "numeric_grades", title: "Numeric grades (D19)", schema: NumericGrade, rows: numericTable() },
     { name: "validation", title: "Validation figures per source: agreement, audit and intervals (D11, D28, D44); alphabetical, never ranked", schema: ValidationRow, rows: validation.rows },
+    { name: "subject_technology_links", title: "Subjects linked to technologies in Envisioning's research database (D48, D72)", schema: PublishedLink, rows: linksTable() },
   ];
 
   const errors: string[] = [];
@@ -96,6 +113,9 @@ function main(): void {
   }
   for (const t of tables.filter((x) => x.name === "verdicts" || x.name === "numeric_grades"))
     for (const r of t.rows) if (!claimIds.has(r.claim_id)) errors.push(`${t.name}: ${String(r.claim_id)} is not a published claim`);
+  const subjectIds = new Set(tables.find((t) => t.name === "subjects")?.rows.map((s) => s.id));
+  for (const r of tables.find((t) => t.name === "subject_technology_links")?.rows ?? [])
+    if (!subjectIds.has(r.subject_id)) errors.push(`subject_technology_links: ${String(r.subject_id)} is not a subject`);
   if (errors.length > 0) {
     console.error(`export failed closed, ${errors.length} invalid rows:\n${errors.slice(0, 50).join("\n")}`);
     process.exitCode = 1;

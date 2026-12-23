@@ -8,8 +8,8 @@ Last reviewed: 2026-10-03 (research database link reviewed).
 
 Every published forecast we can find, as a dated claim with a source and a stable id, graded against what happened, with the evidence and the error rate beside every figure.
 
-- **State:** 37 sources captured as far as public copies exist (about 28,300 claims). Every source graded under D20 with audits (D11, D28). Releases 2026.1 and 2026.2 published.
-- **Next:** #95 snapshot Envisioning's own research ratings monthly (time-critical: the CMS overwrites them) so our present research becomes gradable; #76 release 2026.3 (with links); #92 DOI and Dataset markup; #94 the yearly January cycle; #58 monthly refresh; gaps with no public copy: #26, #27.
+- **State:** 37 sources captured as far as public copies exist (about 28,300 claims). Every source graded under D20 with audits (D11, D28). Releases 2026.1, 2026.2 and 2026.3 published.
+- **Next:** #95 snapshot Envisioning's own research ratings monthly (time-critical: the CMS overwrites them) so our present research becomes gradable; #92 DOI and Dataset markup; #94 the yearly January cycle; #58 monthly refresh; gaps with no public copy: #26, #27.
 
 ## 2. Anticipation: how well institutions see ahead
 
