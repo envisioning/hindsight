@@ -8,6 +8,7 @@
 // LINKS_CACHE: a directory outside git for vectors and CMS snapshots.
 import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import os from "node:os";
 import path from "node:path";
 
 export const REPO = path.resolve(import.meta.dirname, "../..");
@@ -48,8 +49,24 @@ export function excludedProjects() {
 /** Same recipe as research `scripts/sync-cms-embeddings.ts`. */
 export const technologyText = (t) => [t.title, t.summary, t.description].filter(Boolean).join("\n\n");
 
+/** Default local priority list of canonical technology slugs (outside the repo, private; #137). */
+export function defaultPriorityFile() {
+	return process.env.LINKS_PRIORITY_FILE || path.join(os.homedir(), ".factory", "map-technologies.txt");
+}
+
+/** Read canonical technology slugs from a local file (one per line, ignoring blanks and # comments). Never log or commit its contents. */
+export function loadPrioritySlugs(filePath) {
+	if (!filePath || !existsSync(filePath)) return new Set();
+	return new Set(
+		readFileSync(filePath, "utf8")
+			.split(/\r?\n/)
+			.map((l) => l.trim())
+			.filter((l) => l && !l.startsWith("#")),
+	);
+}
+
 /** The research group's relations this repo reads (core src/lib/cms-store.ts, CMS_GROUP_RELATIONS.research). */
-const RESEARCH_RELATIONS = new Set(["research", "research_metrics", "technologies"]);
+const RESEARCH_RELATIONS = new Set(["research", "research_metrics", "technologies", "canonical_technologies"]);
 
 let researchStore = null;
 /** "d1" when the CMS Worker serves the research group, else "supabase". Read once per run; fails closed. */

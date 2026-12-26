@@ -1,0 +1,558 @@
+{
+  "run": "d48-r2",
+  "batch": "b001",
+  "role": "B",
+  "agent": "gemini-4-neon",
+  "verdicts": [
+    {
+      "candidate_id": "3d-sensing-cameras~c95b8fb3-e9e2-4efe-aa25-d9a1c6887c83",
+      "verdict": "no_link",
+      "reason": "Adjacent 3D depth-sensing modalities: LiDAR is laser distance ranging, not a 3D sensing camera; neither directly contains the other."
+    },
+    {
+      "candidate_id": "3d-sensing-cameras~a06c6784-1d73-40d1-a2c5-3d20fd04d3d5",
+      "verdict": "no_link",
+      "reason": "Automotive solid-state LiDAR is laser ranging for autonomous vehicles, not a 3D sensing camera; adjacent sensor modality."
+    },
+    {
+      "candidate_id": "3d-sensing-cameras~498c0ec6-c13b-4a4e-8d18-7d37c41a3bf9",
+      "verdict": "no_link",
+      "reason": "Automotive 4D/solid-state LiDAR is laser ranging for vehicles, not a 3D sensing camera; adjacent depth-sensing modality."
+    },
+    {
+      "candidate_id": "6g-global-competition~20311af5-6254-4e4a-bacd-f6410f94c9bb",
+      "verdict": "no_link",
+      "reason": "Region-prefixed South Korea page covering both 5G and 6G infrastructure; broader by topic (5G/6G) and narrower by region than global 6G competition."
+    },
+    {
+      "candidate_id": "a-long-lasting-grid-battery~9030d22b-131a-4ae1-a829-372657c31be8",
+      "verdict": "no_link",
+      "reason": "Region-prefixed US page on long-duration energy storage (including CAES and pumped hydro); broader by topic and narrower by region than grid batteries."
+    },
+    {
+      "candidate_id": "a-long-lasting-grid-battery~1f0079ef-18ee-4e79-b9a3-696dd6185a43",
+      "verdict": "broader",
+      "reason": "Long-duration energy storage (10 hours to seasons) is the broader grid storage field that directly contains long-lasting grid batteries."
+    },
+    {
+      "candidate_id": "a-long-lasting-grid-battery~b0e96182-a84e-444c-9487-a4b5b8c0182a",
+      "verdict": "broader",
+      "reason": "Long-duration energy storage (10+ hours via batteries, CAES, pumped hydro) is the broader field directly containing long-lasting grid batteries."
+    },
+    {
+      "candidate_id": "a-return-to-natural-farming-with-technology~e3ffe3a3-d731-4c19-9ea9-5a56d04d766a",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Brazil page on one specific approach (soybean inoculants); two levels away from the broad natural farming subject (sub-topic and region)."
+    },
+    {
+      "candidate_id": "a-return-to-natural-farming-with-technology~71cd0b31-6a0e-4146-b67f-e612f50f79d1",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Brazil page on no-till farming; two levels away (specific practice and region) and unrelated to the subject's nitrogen-fixing claim."
+    },
+    {
+      "candidate_id": "adaptive-learning~00ef31f8-1bd9-4b59-b43b-05da534b863a",
+      "verdict": "no_link",
+      "reason": "Adaptive learning is software/pedagogy tailoring instruction to learners, whereas ambient learning environments are physical smart spaces adapting lighting and sound; adjacent."
+    },
+    {
+      "candidate_id": "addressing-housing-shortages~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+      "verdict": "no_link",
+      "reason": "Resident community social platforms for multifamily housing do not address housing shortages or create new housing forms; unrelated."
+    },
+    {
+      "candidate_id": "addressing-race-and-gender-bias~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+      "verdict": "no_link",
+      "reason": "Subject describes the problem of race and gender bias in AI; government AI bias auditing frameworks are an adjacent countermeasure, not containment."
+    },
+    {
+      "candidate_id": "advanced-ai-symbolic-deep-and-broad-reasoning~e3016dd0-f9bf-412e-9ba7-1f17605ab1ff",
+      "verdict": "no_link",
+      "reason": "Emerging symbolic, deep, and broad reasoning AI capabilities are distinct from hypothetical artificial superintelligence surpassing humans across all domains; adjacent."
+    },
+    {
+      "candidate_id": "advanced-cooling-technologies~d5a06392-a881-4b95-91ff-cd661a19f2ea",
+      "verdict": "no_link",
+      "reason": "Subject is advanced cooling for hyperscale AI data centers, while elastocalorics targets solid-state building HVAC; adjacent cooling domains."
+    },
+    {
+      "candidate_id": "advanced-cyptography-for-privacy-and-efficiency~08db450e-7e2a-4cd1-9812-06bf4bff9b1b",
+      "verdict": "narrower",
+      "reason": "Secure multi-party computation is a direct sub-technology of advanced privacy-preserving cryptography (the claim cites ZKPs only as one example)."
+    },
+    {
+      "candidate_id": "advanced-cyptography-for-privacy-and-efficiency~ff46713f-14bf-48c7-a0b7-1fbfbef2f387",
+      "verdict": "no_link",
+      "reason": "End-to-end verifiable voting protocols are a specific election application using cryptography, two levels away from general privacy/efficiency cryptography."
+    },
+    {
+      "candidate_id": "affective-computing~56daadfa-a2fb-457e-b56d-3f3daa979def",
+      "verdict": "narrower",
+      "reason": "Crowd affect management platforms are a direct application of affective computing (emotion AI) for monitoring and influencing group emotions."
+    },
+    {
+      "candidate_id": "affective-computing~20ee7f5f-31e8-4405-8735-d5b65b98e39d",
+      "verdict": "no_link",
+      "reason": "Legal and technical governance frameworks for cross-border emotional data are adjacent policy/governance, not a subtype of affective computing technology."
+    },
+    {
+      "candidate_id": "affective-computing~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+      "verdict": "no_link",
+      "reason": "Computational social/epidemiological models of emotional spread in social networks are adjacent to affective computing, not a direct subtype."
+    },
+    {
+      "candidate_id": "ag-fintech~e350c951-dd0c-46cd-aac3-8d0163fd93d2",
+      "verdict": "no_link",
+      "reason": "Climate-aligned financial risk engines price climate risks across general portfolios and loans, while ag-fintech is agriculture-specific financial tech; neither contains the other."
+    },
+    {
+      "candidate_id": "ag-fintech~af090eaa-531d-45e5-9158-ae94364cb319",
+      "verdict": "no_link",
+      "reason": "General financial climate-risk engines span all sectors and do not contain or fall under agricultural fintech; adjacent."
+    },
+    {
+      "candidate_id": "agricultural-clouds~f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+      "verdict": "no_link",
+      "reason": "Field IoT sensor networks are on-farm wireless sensing hardware, whereas agricultural clouds are cloud data platforms; adjacent precision-agriculture layers."
+    },
+    {
+      "candidate_id": "agricultural-drones~5986f631-a627-4e1d-9399-7415fc3d4c8d",
+      "verdict": "no_link",
+      "reason": "Crop computer vision is AI plant-health image analysis used across multiple platforms, not contained in or containing agricultural drones; adjacent."
+    },
+    {
+      "candidate_id": "agricultural-drones~ef8fc2a1-638f-42b7-8bbd-fd18ac7c5c16",
+      "verdict": "no_link",
+      "reason": "Crop computer vision runs across tractors, drones, and greenhouses; adjacent imaging software rather than a subtype or superset of agricultural drones."
+    },
+    {
+      "candidate_id": "agricultural-drones~1d49cc50-9d86-4f9e-bef5-769bf603743a",
+      "verdict": "no_link",
+      "reason": "Stratum's hyperspectral imaging drones map mineral deposits for mining, a different domain from agricultural drones."
+    },
+    {
+      "candidate_id": "agricultural-robots~ef8fc2a1-638f-42b7-8bbd-fd18ac7c5c16",
+      "verdict": "no_link",
+      "reason": "Crop computer vision is AI image analysis used on tractors, drones, and greenhouses, not a type of agricultural robot; adjacent."
+    },
+    {
+      "candidate_id": "agricultural-robots~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+      "verdict": "narrower",
+      "reason": "Automated milking systems (robotic milking stations) are a direct, concrete subtype of agricultural robots."
+    },
+    {
+      "candidate_id": "ai-alignment~5aeaddee-64c1-4c81-83ca-35df647711d0",
+      "verdict": "narrower",
+      "reason": "Alignment in distributed cognition (multi-agent AI systems) is a direct narrower subfield of AI alignment."
+    },
+    {
+      "candidate_id": "ai-alignment-goes-mainstream~5aeaddee-64c1-4c81-83ca-35df647711d0",
+      "verdict": "narrower",
+      "reason": "Alignment in distributed cognition (multi-agent systems) is a direct narrower case of AI alignment."
+    },
+    {
+      "candidate_id": "ai-and-data-governance~5aab9a9f-1d8f-4177-ad65-1f604dd40781",
+      "verdict": "narrower",
+      "reason": "Data governance for defense AI is a direct domain-specific application of AI and data governance."
+    },
+    {
+      "candidate_id": "ai-as-a-shield~57ffa19a-8559-4049-b747-7d3a85003bca",
+      "verdict": "no_link",
+      "reason": "AI-native command and control covers general military planning and logistics rather than specifically defensive systems against aerial threats; adjacent."
+    },
+    {
+      "candidate_id": "ai-as-a-shield~7667681f-4aaa-4735-9e1d-28311880b31a",
+      "verdict": "narrower",
+      "reason": "Autonomous threat detection in military defense (Aegis) is a direct narrower capability of AI-powered military defense systems."
+    },
+    {
+      "candidate_id": "ai-as-a-shield~2a40c6ac-0ac2-42b7-bc6d-2f61553643ec",
+      "verdict": "narrower",
+      "reason": "Counter-swarm and counter-autonomy systems directly exemplify AI-backed military defense against modern aerial threats."
+    },
+    {
+      "candidate_id": "ai-as-a-tool-to-address-political-bias~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+      "verdict": "no_link",
+      "reason": "Frameworks for detecting discrimination in government AI systems are adjacent to using AI as a tool to address political bias; neither contains the other."
+    },
+    {
+      "candidate_id": "ai-as-a-tool-to-address-political-bias~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+      "verdict": "no_link",
+      "reason": "Algorithmic auditing evaluates AI systems for bias and compliance, which is adjacent to using AI itself as a tool to address political bias."
+    },
+    {
+      "candidate_id": "ai-as-critical-infrastructure~09173313-8133-4951-bfae-c9e09a4644d8",
+      "verdict": "no_link",
+      "reason": "Robotic systems for physical road and utility maintenance are adjacent robotics, not AI serving as critical infrastructure systems."
+    },
+    {
+      "candidate_id": "ai-as-critical-infrastructure~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+      "verdict": "no_link",
+      "reason": "Geopolitical risk modeling for supply chain disruptions is unrelated to AI operating critical public infrastructure like roads, power, and emergency services."
+    },
+    {
+      "candidate_id": "ai-as-critical-infrastructure~373412af-46bf-49de-8f05-44ef5e7bd30a",
+      "verdict": "no_link",
+      "reason": "AI transit signal priority is a narrow urban traffic-light feature, two levels away from the broad umbrella of AI as critical infrastructure."
+    },
+    {
+      "candidate_id": "ai-as-critical-infrastructure~a383431d-f04c-43fe-87d5-7605e524f7cd",
+      "verdict": "no_link",
+      "reason": "AI traffic signal priority for transit and emergency vehicles is two levels narrower than the broad umbrella of AI as critical infrastructure."
+    },
+    {
+      "candidate_id": "ai-as-user-interface~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "narrower",
+      "reason": "Voice-first AI agents for hands-free device and service interaction are a direct narrower case of AI as user interface."
+    },
+    {
+      "candidate_id": "ai-assisted-education~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+      "verdict": "narrower",
+      "reason": "Synthetic classrooms with AI virtual classmates are a direct narrower application of AI-assisted education."
+    },
+    {
+      "candidate_id": "ai-augmented-process-decisions~52be3942-4eab-4892-8a66-595e624303d2",
+      "verdict": "narrower",
+      "reason": "AI demand forecasting and inventory optimization is a direct narrower case of AI-augmented process decisions in supply chain and logistics."
+    },
+    {
+      "candidate_id": "ai-augmented-process-decisions~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+      "verdict": "no_link",
+      "reason": "Geopolitical risk modeling monitors external sanctions and conflicts for disruption prediction, adjacent to internal AI-augmented supply chain process decisions."
+    },
+    {
+      "candidate_id": "ai-based-imaging-diagnosis~e6de6af5-c002-426c-9cd9-cfdef115192a",
+      "verdict": "no_link",
+      "reason": "AI-based imaging diagnosis is medical diagnostics, whereas Spore's Disease Detection AI is computer vision for agricultural crop diseases; different domains."
+    },
+    {
+      "candidate_id": "ai-companions~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+      "verdict": "no_link",
+      "reason": "Synthetic classrooms provide virtual AI classmates for collaborative education, adjacent to personal AI companions rather than direct containment."
+    },
+    {
+      "candidate_id": "ai-creative-tools~3fb5721f-292a-4807-9966-5ea0ee67387d",
+      "verdict": "narrower",
+      "reason": "AI-assisted rendering engines for 3D production are a direct narrower case of AI creative tools."
+    },
+    {
+      "candidate_id": "ai-driven-genome-annotation-improves-insights~6ffe082e-11f0-47c6-b59e-988720ea6dfd",
+      "verdict": "no_link",
+      "reason": "Genomic selection predicts crop breeding traits from DNA, adjacent to AI-driven genome annotation (interpreting genetic structure/function)."
+    },
+    {
+      "candidate_id": "ai-enabled-control-platforms~57ffa19a-8559-4049-b747-7d3a85003bca",
+      "verdict": "no_link",
+      "reason": "Enterprise IT service-delivery control platforms are unrelated to military command-and-control (C2) systems; only share the word control."
+    },
+    {
+      "candidate_id": "ai-enabled-interfaces~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "narrower",
+      "reason": "Voice-first AI agents are a direct narrower case of AI-enabled user interfaces (the claim explicitly highlights conversational speech tech)."
+    },
+    {
+      "candidate_id": "ai-first-games~d4e6549d-20f3-4df2-9252-7bd700754728",
+      "verdict": "narrower",
+      "reason": "LLM game masters improvising RPG dialogue, quests, and rulings are a direct narrower case of AI-first games built on large models."
+    },
+    {
+      "candidate_id": "ai-for-incident-detection~f1120945-24c8-4763-9372-ca7904de65cd",
+      "verdict": "no_link",
+      "reason": "Cybersecurity incident detection and resolution is unrelated to airline flight disruption logistics recovery AI."
+    },
+    {
+      "candidate_id": "ai-for-it-operations~f1120945-24c8-4763-9372-ca7904de65cd",
+      "verdict": "no_link",
+      "reason": "Enterprise IT operations (AIOps) is unrelated to airline disruption recovery AI for crew, aircraft, and passenger logistics."
+    },
+    {
+      "candidate_id": "ai-for-mental-health~02fde981-4bae-475f-a0f2-86ba70d7aa68",
+      "verdict": "no_link",
+      "reason": "General wearable digital biomarkers for health tracking are unrelated/adjacent to AI systems expanding access to mental health support."
+    },
+    {
+      "candidate_id": "ai-for-the-creative-process~1e543028-d5ee-4593-a1fd-4555ab9c6da5",
+      "verdict": "no_link",
+      "reason": "Retrieval-augmented generation (RAG) grounds LLM responses in external data to reduce hallucinations, unrelated to creative GAN/AI art tools."
+    },
+    {
+      "candidate_id": "ai-generated-voice-acting~603d732d-503a-4f85-b388-79d03db290eb",
+      "verdict": "no_link",
+      "reason": "Real-time live speech translation with voice cloning is adjacent to AI-generated voice acting and movie dubbing; neither directly contains the other."
+    },
+    {
+      "candidate_id": "ai-in-cyber-defense~57ffa19a-8559-4049-b747-7d3a85003bca",
+      "verdict": "no_link",
+      "reason": "Military command-and-control (C2) planning systems are adjacent to AI in cyber defense; neither directly contains the other."
+    },
+    {
+      "candidate_id": "ai-liability~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+      "verdict": "no_link",
+      "reason": "AI liability is a legal and financial risk, while algorithmic auditing is an adjacent evaluation practice that mitigates risk; not containment."
+    },
+    {
+      "candidate_id": "ai-models-llms-small-language-models-agentic-ai~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "no_link",
+      "reason": "Voice-first AI agents are a specific conversational interface application, two levels away from the subject's enterprise AI model toolkit."
+    },
+    {
+      "candidate_id": "ai-models-llms-small-language-models-agentic-ai~d4e6549d-20f3-4df2-9252-7bd700754728",
+      "verdict": "no_link",
+      "reason": "LLM game masters for RPGs are a niche gaming application, two levels away from general enterprise AI models."
+    },
+    {
+      "candidate_id": "ai-monitoring-of-employee-sentiment~56daadfa-a2fb-457e-b56d-3f3daa979def",
+      "verdict": "no_link",
+      "reason": "Crowd affect management platforms monitor and influence public/group crowds, adjacent to enterprise workplace monitoring of employee sentiment."
+    },
+    {
+      "candidate_id": "ai-native-industrial-base~57ffa19a-8559-4049-b747-7d3a85003bca",
+      "verdict": "no_link",
+      "reason": "Military command-and-control systems are unrelated to an AI-native civilian industrial base (energy, manufacturing, logistics); only share the term AI-native."
+    },
+    {
+      "candidate_id": "ai-powered-fire-prevention~1b7685fa-8a46-4998-866a-9a869c31f87a",
+      "verdict": "no_link",
+      "reason": "AI biodiversity monitoring tracks species and habitat health, adjacent environmental sensing but different purpose from wildfire early warning."
+    },
+    {
+      "candidate_id": "ai-voice-agents-for-business~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "broader",
+      "reason": "Voice-first AI agents (hands-free conversational AI across devices and services) is the broader technology directly containing business AI voice agents."
+    },
+    {
+      "candidate_id": "ai-wind-farms~9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
+      "verdict": "no_link",
+      "reason": "Electricity demand forecasting and load prediction for grid operators is adjacent to AI wind farms (renewable generation); neither contains the other."
+    },
+    {
+      "candidate_id": "ai-wind-farms~09573007-e814-43ef-ac6b-9df0e4bbc6db",
+      "verdict": "no_link",
+      "reason": "ML weather forecasting predicts atmospheric conditions broadly for wind, solar, and extreme weather; adjacent to AI wind farms, not containment."
+    },
+    {
+      "candidate_id": "algorithm-ethics-and-oversight~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+      "verdict": "narrower",
+      "reason": "Algorithmic auditing (systematic evaluation for bias, fairness, and compliance) is a direct narrower method of algorithm ethics and oversight."
+    },
+    {
+      "candidate_id": "alternative-energy-for-data-center~0a3aa986-9bbb-4df7-8d83-b14bcd9b4780",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Southeast Asia page on Malaysia's hyperscale data center hub, not about alternative or nuclear energy for data centers."
+    },
+    {
+      "candidate_id": "ambient-computing-expands~00ef31f8-1bd9-4b59-b43b-05da534b863a",
+      "verdict": "narrower",
+      "reason": "Ambient learning environments (intelligent spaces adapting lighting, sound, and content) are a direct narrower application of ambient computing."
+    },
+    {
+      "candidate_id": "ar-vr-headset-market~e7b67c5a-c510-4390-a96e-5ab9f57db2b8",
+      "verdict": "no_link",
+      "reason": "Speech recognition (speech-to-text) is unrelated to the AR/VR headset hardware market."
+    },
+    {
+      "candidate_id": "art-platforms-built-to-improve-mental-health~e255ef7a-554a-4413-ac32-c010a24ef9de",
+      "verdict": "no_link",
+      "reason": "Cultural heritage preservation platforms document endangered traditions and languages, unrelated to art platforms built for mental health."
+    },
+    {
+      "candidate_id": "atmospheric-climate-engineering~af090eaa-531d-45e5-9158-ae94364cb319",
+      "verdict": "no_link",
+      "reason": "Climate financial risk engines price climate hazards on portfolios, unrelated to atmospheric geoengineering interventions."
+    },
+    {
+      "candidate_id": "atmospheric-climate-engineering~e350c951-dd0c-46cd-aac3-8d0163fd93d2",
+      "verdict": "no_link",
+      "reason": "Climate financial risk engines price climate risks on loan books and portfolios, unrelated to atmospheric climate engineering."
+    },
+    {
+      "candidate_id": "atomic-magnetometers~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+      "verdict": "no_link",
+      "reason": "Quantum compasses are GPS-free inertial navigation sensors, adjacent to atomic magnetometers (magnetic-field sensors for MRI etc.); neither contains the other."
+    },
+    {
+      "candidate_id": "atomic-magnetometers~02fde981-4bae-475f-a0f2-86ba70d7aa68",
+      "verdict": "no_link",
+      "reason": "Wearable digital biomarkers for health tracking are unrelated to atomic magnetometers."
+    },
+    {
+      "candidate_id": "attacking-underwater-it-infrastructure~5f8a764f-e91e-4f07-859c-54bbd6885363",
+      "verdict": "no_link",
+      "reason": "Subject is the threat of attacking subsea cables, whereas undersea sensor grids are military surveillance infrastructure; adjacent threat vs defense, not containment."
+    },
+    {
+      "candidate_id": "attention-tracking~f03dbe4d-5991-42b1-9a2d-189878c36427",
+      "verdict": "no_link",
+      "reason": "Bio-based biodegradable electronics are unrelated to attention tracking."
+    },
+    {
+      "candidate_id": "augmented-and-automated-processes~52be3942-4eab-4892-8a66-595e624303d2",
+      "verdict": "narrower",
+      "reason": "AI demand forecasting and inventory optimization is a direct narrower application of AI-augmented and automated supply chain processes."
+    },
+    {
+      "candidate_id": "augmented-reality-glasses~92b6c137-692a-4be1-9149-ea43a11f5afb",
+      "verdict": "narrower",
+      "reason": "Passthrough AR glasses (camera-based AR eyewear) are a direct narrower subtype of augmented reality glasses."
+    },
+    {
+      "candidate_id": "augmented-reality-shopping~d7167932-f129-4518-98ec-517c78e0ba92",
+      "verdict": "no_link",
+      "reason": "3D body-scanned virtual fitting room avatars for online clothes try-on are adjacent e-commerce visualization, not specifically augmented reality shopping."
+    },
+    {
+      "candidate_id": "augmented-reality-shopping~a7ee720e-3f84-4663-ad46-b7dc4f085eac",
+      "verdict": "no_link",
+      "reason": "Physics-simulated online virtual try-on for clothing drape is adjacent e-commerce tech, not specifically augmented reality shopping."
+    },
+    {
+      "candidate_id": "automated-design~4f277717-2f68-4a9c-b8cf-5190ea6f0bb5",
+      "verdict": "no_link",
+      "reason": "Generative mine layout software is a mining-specific tool, adjacent to the subject's construction/architecture automated design focus and two levels from general design."
+    },
+    {
+      "candidate_id": "automated-driving-on-highways~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+      "verdict": "no_link",
+      "reason": "Autonomous mainline rail operations (ATO) are a different transport mode from automated driving of road vehicles on highways."
+    },
+    {
+      "candidate_id": "automated-driving-on-highways~2815a446-6543-482a-a21f-6d34d8293faf",
+      "verdict": "no_link",
+      "reason": "Teleoperation control centers provide remote human oversight for AV fleets, adjacent operational support rather than automated highway driving itself."
+    },
+    {
+      "candidate_id": "automated-regulatory-compliance-and-esg~d1ece018-eb25-4cd7-b171-deb98859729d",
+      "verdict": "narrower",
+      "reason": "Subject bundles automated regulatory compliance and ESG; Automated Compliance covers one of the two named topics (regulatory compliance)."
+    },
+    {
+      "candidate_id": "autonomous-cobots-for-optimization~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+      "verdict": "no_link",
+      "reason": "Mining fleet orchestration software is a different domain and software layer from collaborative robots (cobots) in warehousing and delivery."
+    },
+    {
+      "candidate_id": "autonomous-cobots-for-warehousing-and-delivery~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+      "verdict": "no_link",
+      "reason": "Mining fleet orchestration software is unrelated to collaborative robots (cobots) used in warehousing and delivery."
+    },
+    {
+      "candidate_id": "autonomous-driving-level-4~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+      "verdict": "no_link",
+      "reason": "Autonomous mainline rail operations (ATO) are rail transit, distinct from SAE Level 4 road autonomous driving."
+    },
+    {
+      "candidate_id": "autonomous-driving-level-4~498c0ec6-c13b-4a4e-8d18-7d37c41a3bf9",
+      "verdict": "no_link",
+      "reason": "Automotive LiDAR is a perception sensor used across ADAS and multiple autonomy levels, adjacent enabling hardware rather than contained in Level 4 driving."
+    },
+    {
+      "candidate_id": "autonomous-driving-level-5~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+      "verdict": "no_link",
+      "reason": "Autonomous mainline rail operations (ATO) are rail systems, distinct from SAE Level 5 road autonomous driving."
+    },
+    {
+      "candidate_id": "autonomous-edge-decision-making-in-defense~7667681f-4aaa-4735-9e1d-28311880b31a",
+      "verdict": "no_link",
+      "reason": "Autonomous threat detection spans all domains and need not run at the edge, while edge military decision-making is broader than threat detection; adjacent."
+    },
+    {
+      "candidate_id": "autonomous-enhancements~d88dc07d-34cc-4aac-b07b-1b28c413fa33",
+      "verdict": "no_link",
+      "reason": "Airport robotics for aircraft turnaround (baggage, cleaning, ground support) are adjacent aviation automation, not direct containment of supply-chain robotic enhancements."
+    },
+    {
+      "candidate_id": "autonomous-field-vehicles~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+      "verdict": "no_link",
+      "reason": "Mining fleet orchestration software manages mixed fleets and is adjacent software rather than autonomous field vehicles themselves."
+    },
+    {
+      "candidate_id": "autonomous-freight-shuttle~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+      "verdict": "no_link",
+      "reason": "Autonomous public transit carries urban passengers (buses/shuttles), a sibling domain to autonomous freight shuttles for cargo."
+    },
+    {
+      "candidate_id": "autonomous-maintenance-software~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+      "verdict": "no_link",
+      "reason": "Robotic dairy milking systems are unrelated to autonomous maintenance software."
+    },
+    {
+      "candidate_id": "autonomous-threat-detection~f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
+      "verdict": "no_link",
+      "reason": "Underwater detection systems include fixed sonar arrays and maritime surveillance platforms; adjacent to autonomous threat detection without direct containment."
+    },
+    {
+      "candidate_id": "autonomous-trucking~f7ba856c-365a-44fd-ad96-08dcac37bc59",
+      "verdict": "no_link",
+      "reason": "Subject covers on-the-road autonomous freight trucking pilots, whereas autonomous haulage systems are off-road mining trucks and loaders; adjacent."
+    },
+    {
+      "candidate_id": "autonomous-underwater-vehicles~f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
+      "verdict": "no_link",
+      "reason": "Underwater detection systems combine sonar arrays and autonomous platforms for surveillance, adjacent to general autonomous underwater vehicles."
+    },
+    {
+      "candidate_id": "av-simulation~004cd30f-ea06-4b6d-aaf7-68d0de5bf799",
+      "verdict": "no_link",
+      "reason": "Software-defined vehicles (post-sale software-updatable vehicle architectures) are adjacent to AV development simulation; neither contains the other."
+    },
+    {
+      "candidate_id": "bias-in-recognition-algorithms~19ea0773-ec40-4d75-ae68-509790199806",
+      "verdict": "no_link",
+      "reason": "Subject is the problem of bias in recognition algorithms, while algorithmic bias detection is a tool that counters it; adjacent, not containment."
+    },
+    {
+      "candidate_id": "bio-software-and-tools-stack~6ffe082e-11f0-47c6-b59e-988720ea6dfd",
+      "verdict": "no_link",
+      "reason": "Crop-breeding genomic selection ML tools are a narrow agricultural niche, two levels away from the general science-native bio SaaS tools stack."
+    },
+    {
+      "candidate_id": "bioacoustic-recognition~5133972e-2e7b-4a66-a1b6-e08ad4207d95",
+      "verdict": "no_link",
+      "reason": "One-way acoustic metamaterials for stealth and sonar are unrelated to bioacoustic recognition."
+    },
+    {
+      "candidate_id": "bioacoustic-recognition~521d14bd-41d5-4cc7-b096-81f99f2992b2",
+      "verdict": "no_link",
+      "reason": "Window-mounted active noise cancellation for buildings is unrelated to bioacoustic recognition."
+    },
+    {
+      "candidate_id": "biometric-identification-systems~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+      "verdict": "narrower",
+      "reason": "Biometric e-gates for automated border traveler verification are a direct narrower application of biometric identification systems."
+    },
+    {
+      "candidate_id": "biometric-screening-systems~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+      "verdict": "no_link",
+      "reason": "Subject's claim is about COVID-19 health/illness scanning for entry, whereas biometric e-gates perform border identity verification; different purpose."
+    },
+    {
+      "candidate_id": "biometrics~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+      "verdict": "narrower",
+      "reason": "Biometric e-gates for automated border identity verification are a direct narrower application of biometrics."
+    },
+    {
+      "candidate_id": "blockchain-and-distributed-ledgers~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+      "verdict": "narrower",
+      "reason": "Blockchain traceability platforms tracking product journeys are a direct narrower application of blockchain and distributed ledgers."
+    },
+    {
+      "candidate_id": "blockchain-and-distributed-ledgers~2b50e85f-7ad6-48aa-bb33-ba6a48009a96",
+      "verdict": "narrower",
+      "reason": "Blockchain traceability platforms for consumer goods supply chains are a direct narrower application of blockchain and distributed ledgers."
+    },
+    {
+      "candidate_id": "blockchain-authentication-of-news~73f81787-b504-4d43-9d9e-e3b537ddd89b",
+      "verdict": "no_link",
+      "reason": "Cryptographic metadata provenance standards (Content Authenticity Standards) and blockchain news authentication are sibling provenance mechanisms; adjacent."
+    },
+    {
+      "candidate_id": "blockchain-voting-and-liquid-democracy~ff46713f-14bf-48c7-a0b7-1fbfbef2f387",
+      "verdict": "no_link",
+      "reason": "E2E-V cryptographic voting protocols are broader than blockchain voting (not ledger-specific) yet omit liquid democracy; neither contains the other."
+    },
+    {
+      "candidate_id": "blockchain-voting-and-liquid-democracy~1608a782-ecfb-46c1-bd97-0cd5b0445eca",
+      "verdict": "no_link",
+      "reason": "Participatory budgeting platforms allocate public funds digitally, adjacent civic tech rather than blockchain voting or liquid democracy."
+    }
+  ]
+}
