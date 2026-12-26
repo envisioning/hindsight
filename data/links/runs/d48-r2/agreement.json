@@ -1,0 +1,2193 @@
+{
+	"rule": "D48",
+	"run": "d48-r2",
+	"verifier_A": [
+		"gemini-4-neon"
+	],
+	"verifier_B": [
+		"gemini-4-neon"
+	],
+	"candidates": 516,
+	"judged_by_both": 516,
+	"agreement": 0.8585,
+	"kappa": 0.7071,
+	"expected_agreement": 0.5169,
+	"kappa_passes_d11": true,
+	"gate": "D11: kappa >= 0.6",
+	"passes": true,
+	"accept_agreement": 0.8721,
+	"matrix_A_rows_B_columns": {
+		"link": {
+			"link": 10,
+			"no_link": 0,
+			"broader": 0,
+			"narrower": 1
+		},
+		"no_link": {
+			"link": 0,
+			"no_link": 314,
+			"broader": 1,
+			"narrower": 3
+		},
+		"broader": {
+			"link": 0,
+			"no_link": 5,
+			"broader": 17,
+			"narrower": 0
+		},
+		"narrower": {
+			"link": 5,
+			"no_link": 57,
+			"broader": 1,
+			"narrower": 102
+		}
+	},
+	"consensus_counts": {
+		"link": 10,
+		"no_link": 314,
+		"broader": 17,
+		"narrower": 102
+	},
+	"consensus": [
+		{
+			"id": "3d-sensing-cameras~c95b8fb3-e9e2-4efe-aa25-d9a1c6887c83",
+			"verdict": "no_link"
+		},
+		{
+			"id": "3d-sensing-cameras~a06c6784-1d73-40d1-a2c5-3d20fd04d3d5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "3d-sensing-cameras~498c0ec6-c13b-4a4e-8d18-7d37c41a3bf9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "6g-global-competition~20311af5-6254-4e4a-bacd-f6410f94c9bb",
+			"verdict": "no_link"
+		},
+		{
+			"id": "a-long-lasting-grid-battery~9030d22b-131a-4ae1-a829-372657c31be8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "a-long-lasting-grid-battery~1f0079ef-18ee-4e79-b9a3-696dd6185a43",
+			"verdict": "broader"
+		},
+		{
+			"id": "a-long-lasting-grid-battery~b0e96182-a84e-444c-9487-a4b5b8c0182a",
+			"verdict": "broader"
+		},
+		{
+			"id": "a-return-to-natural-farming-with-technology~e3ffe3a3-d731-4c19-9ea9-5a56d04d766a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "a-return-to-natural-farming-with-technology~71cd0b31-6a0e-4146-b67f-e612f50f79d1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "adaptive-learning~00ef31f8-1bd9-4b59-b43b-05da534b863a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "addressing-housing-shortages~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "addressing-race-and-gender-bias~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "advanced-ai-symbolic-deep-and-broad-reasoning~e3016dd0-f9bf-412e-9ba7-1f17605ab1ff",
+			"verdict": "no_link"
+		},
+		{
+			"id": "advanced-cooling-technologies~d5a06392-a881-4b95-91ff-cd661a19f2ea",
+			"verdict": "no_link"
+		},
+		{
+			"id": "advanced-cyptography-for-privacy-and-efficiency~08db450e-7e2a-4cd1-9812-06bf4bff9b1b",
+			"verdict": "narrower"
+		},
+		{
+			"id": "advanced-cyptography-for-privacy-and-efficiency~ff46713f-14bf-48c7-a0b7-1fbfbef2f387",
+			"verdict": "no_link"
+		},
+		{
+			"id": "affective-computing~56daadfa-a2fb-457e-b56d-3f3daa979def",
+			"verdict": "narrower"
+		},
+		{
+			"id": "affective-computing~20ee7f5f-31e8-4405-8735-d5b65b98e39d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "affective-computing~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ag-fintech~e350c951-dd0c-46cd-aac3-8d0163fd93d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ag-fintech~af090eaa-531d-45e5-9158-ae94364cb319",
+			"verdict": "no_link"
+		},
+		{
+			"id": "agricultural-drones~5986f631-a627-4e1d-9399-7415fc3d4c8d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "agricultural-drones~ef8fc2a1-638f-42b7-8bbd-fd18ac7c5c16",
+			"verdict": "no_link"
+		},
+		{
+			"id": "agricultural-drones~1d49cc50-9d86-4f9e-bef5-769bf603743a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "agricultural-robots~ef8fc2a1-638f-42b7-8bbd-fd18ac7c5c16",
+			"verdict": "no_link"
+		},
+		{
+			"id": "agricultural-robots~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-alignment~5aeaddee-64c1-4c81-83ca-35df647711d0",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-alignment-goes-mainstream~5aeaddee-64c1-4c81-83ca-35df647711d0",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-and-data-governance~5aab9a9f-1d8f-4177-ad65-1f604dd40781",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-as-a-shield~7667681f-4aaa-4735-9e1d-28311880b31a",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-as-a-shield~2a40c6ac-0ac2-42b7-bc6d-2f61553643ec",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-as-a-tool-to-address-political-bias~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-as-critical-infrastructure~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-as-critical-infrastructure~373412af-46bf-49de-8f05-44ef5e7bd30a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-as-critical-infrastructure~a383431d-f04c-43fe-87d5-7605e524f7cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-as-user-interface~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-assisted-education~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-augmented-process-decisions~52be3942-4eab-4892-8a66-595e624303d2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-based-imaging-diagnosis~e6de6af5-c002-426c-9cd9-cfdef115192a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-companions~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-creative-tools~3fb5721f-292a-4807-9966-5ea0ee67387d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-driven-genome-annotation-improves-insights~6ffe082e-11f0-47c6-b59e-988720ea6dfd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-enabled-control-platforms~57ffa19a-8559-4049-b747-7d3a85003bca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-enabled-interfaces~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-first-games~d4e6549d-20f3-4df2-9252-7bd700754728",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ai-for-incident-detection~f1120945-24c8-4763-9372-ca7904de65cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-for-it-operations~f1120945-24c8-4763-9372-ca7904de65cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-for-mental-health~02fde981-4bae-475f-a0f2-86ba70d7aa68",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-for-the-creative-process~1e543028-d5ee-4593-a1fd-4555ab9c6da5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-generated-voice-acting~603d732d-503a-4f85-b388-79d03db290eb",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-in-cyber-defense~57ffa19a-8559-4049-b747-7d3a85003bca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-liability~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-models-llms-small-language-models-agentic-ai~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-models-llms-small-language-models-agentic-ai~d4e6549d-20f3-4df2-9252-7bd700754728",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-native-industrial-base~57ffa19a-8559-4049-b747-7d3a85003bca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-powered-fire-prevention~1b7685fa-8a46-4998-866a-9a869c31f87a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-voice-agents-for-business~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "broader"
+		},
+		{
+			"id": "ai-wind-farms~9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ai-wind-farms~09573007-e814-43ef-ac6b-9df0e4bbc6db",
+			"verdict": "no_link"
+		},
+		{
+			"id": "algorithm-ethics-and-oversight~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+			"verdict": "narrower"
+		},
+		{
+			"id": "alternative-energy-for-data-center~0a3aa986-9bbb-4df7-8d83-b14bcd9b4780",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ambient-computing-expands~00ef31f8-1bd9-4b59-b43b-05da534b863a",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ar-vr-headset-market~e7b67c5a-c510-4390-a96e-5ab9f57db2b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "art-platforms-built-to-improve-mental-health~e255ef7a-554a-4413-ac32-c010a24ef9de",
+			"verdict": "no_link"
+		},
+		{
+			"id": "atmospheric-climate-engineering~af090eaa-531d-45e5-9158-ae94364cb319",
+			"verdict": "no_link"
+		},
+		{
+			"id": "atmospheric-climate-engineering~e350c951-dd0c-46cd-aac3-8d0163fd93d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "atomic-magnetometers~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+			"verdict": "no_link"
+		},
+		{
+			"id": "atomic-magnetometers~02fde981-4bae-475f-a0f2-86ba70d7aa68",
+			"verdict": "no_link"
+		},
+		{
+			"id": "attacking-underwater-it-infrastructure~5f8a764f-e91e-4f07-859c-54bbd6885363",
+			"verdict": "no_link"
+		},
+		{
+			"id": "attention-tracking~f03dbe4d-5991-42b1-9a2d-189878c36427",
+			"verdict": "no_link"
+		},
+		{
+			"id": "augmented-and-automated-processes~52be3942-4eab-4892-8a66-595e624303d2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "augmented-reality-glasses~92b6c137-692a-4be1-9149-ea43a11f5afb",
+			"verdict": "narrower"
+		},
+		{
+			"id": "augmented-reality-shopping~d7167932-f129-4518-98ec-517c78e0ba92",
+			"verdict": "no_link"
+		},
+		{
+			"id": "augmented-reality-shopping~a7ee720e-3f84-4663-ad46-b7dc4f085eac",
+			"verdict": "no_link"
+		},
+		{
+			"id": "automated-driving-on-highways~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "automated-driving-on-highways~2815a446-6543-482a-a21f-6d34d8293faf",
+			"verdict": "no_link"
+		},
+		{
+			"id": "automated-regulatory-compliance-and-esg~d1ece018-eb25-4cd7-b171-deb98859729d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "autonomous-cobots-for-optimization~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-cobots-for-warehousing-and-delivery~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-driving-level-4~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-driving-level-4~498c0ec6-c13b-4a4e-8d18-7d37c41a3bf9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-driving-level-5~a6f551a1-dfd6-43d4-a8bd-40007573412b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-enhancements~d88dc07d-34cc-4aac-b07b-1b28c413fa33",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-field-vehicles~dc4c09dd-2d5e-4b0f-9c64-edc5134aee88",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-freight-shuttle~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-maintenance-software~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-trucking~f7ba856c-365a-44fd-ad96-08dcac37bc59",
+			"verdict": "no_link"
+		},
+		{
+			"id": "autonomous-underwater-vehicles~f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "av-simulation~004cd30f-ea06-4b6d-aaf7-68d0de5bf799",
+			"verdict": "no_link"
+		},
+		{
+			"id": "bias-in-recognition-algorithms~19ea0773-ec40-4d75-ae68-509790199806",
+			"verdict": "no_link"
+		},
+		{
+			"id": "bio-software-and-tools-stack~6ffe082e-11f0-47c6-b59e-988720ea6dfd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "bioacoustic-recognition~5133972e-2e7b-4a66-a1b6-e08ad4207d95",
+			"verdict": "no_link"
+		},
+		{
+			"id": "bioacoustic-recognition~521d14bd-41d5-4cc7-b096-81f99f2992b2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "biometric-identification-systems~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+			"verdict": "narrower"
+		},
+		{
+			"id": "biometric-screening-systems~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "biometrics~f56f43f7-a75f-4f9a-96cc-34504cb96a7c",
+			"verdict": "narrower"
+		},
+		{
+			"id": "blockchain-and-distributed-ledgers~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+			"verdict": "narrower"
+		},
+		{
+			"id": "blockchain-and-distributed-ledgers~2b50e85f-7ad6-48aa-bb33-ba6a48009a96",
+			"verdict": "narrower"
+		},
+		{
+			"id": "blockchain-voting-and-liquid-democracy~ff46713f-14bf-48c7-a0b7-1fbfbef2f387",
+			"verdict": "no_link"
+		},
+		{
+			"id": "blockchain-voting-and-liquid-democracy~1608a782-ecfb-46c1-bd97-0cd5b0445eca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "brain-computer-interface~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "brain-computer-interfaces-and-neuroprosthetics~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "brain-computer-interfaces-and-neuroprosthetics~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "narrower"
+		},
+		{
+			"id": "brain-computer-media-interfaces-bcmi~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "no_link"
+		},
+		{
+			"id": "brain-computer-media-interfaces-bcmi~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "brain-machine-interfaces-brain-computer-interfaces-and-neuroprosthetics~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "brazil-on-the-path-to-ai-legislation~b82e7e5d-f3c6-410c-b20c-819b83e66a41",
+			"verdict": "no_link"
+		},
+		{
+			"id": "carbon-based-food~71cd0b31-6a0e-4146-b67f-e612f50f79d1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "carbon-neutral-or-negative-building-materials~5abc6be5-7415-4410-bfc9-0bef4e5b0cf5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cbdcs~58ba655d-74d3-4254-ac38-7c1cd83e85a6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cbdcs~4564e666-1199-4ea1-9de4-e637cf1bb48b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "central-bank-backed-digital-currencies~58ba655d-74d3-4254-ac38-7c1cd83e85a6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "chief-medical-officers~5aabf943-14ad-4e68-a69d-3660c9d2565c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "chip-onshoring~97f3ee90-736b-469e-a235-ebe5adf9514c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "chiplets~97f3ee90-736b-469e-a235-ebe5adf9514c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "chiplets~f1bb941d-bd57-43ef-9462-2fd1c7ee9542",
+			"verdict": "no_link"
+		},
+		{
+			"id": "chips-to-optimize-ai-workload~97f3ee90-736b-469e-a235-ebe5adf9514c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "circular-economy~8abc5397-e6e3-42ed-a60b-f58867789b0a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "citizen-surveillance~b82e7e5d-f3c6-410c-b20c-819b83e66a41",
+			"verdict": "no_link"
+		},
+		{
+			"id": "city-scale-digital-twins~dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae",
+			"verdict": "no_link"
+		},
+		{
+			"id": "clean-energy~0508430b-3b28-4465-8e55-388d0cc37700",
+			"verdict": "no_link"
+		},
+		{
+			"id": "climate-impact-on-insurers~e350c951-dd0c-46cd-aac3-8d0163fd93d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "climate-impact-on-insurers~af090eaa-531d-45e5-9158-ae94364cb319",
+			"verdict": "no_link"
+		},
+		{
+			"id": "community-dashboards~c7339a5e-bc51-4a00-b41f-b2b0de99f739",
+			"verdict": "no_link"
+		},
+		{
+			"id": "confidential-computing~44ff8f14-a7dc-4d31-9bdb-90bc4cc20c52",
+			"verdict": "no_link"
+		},
+		{
+			"id": "consumer-brain-computer-interface-products~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "broader"
+		},
+		{
+			"id": "content-moderation-in-the-name-of-national-security~bad67245-7652-41ff-89f3-0e055845f193",
+			"verdict": "no_link"
+		},
+		{
+			"id": "content-verification-in-a-deepfake-era~73f81787-b504-4d43-9d9e-e3b537ddd89b",
+			"verdict": "narrower"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~0406bcc1-d94f-4cf0-b99c-1df959f616de",
+			"verdict": "narrower"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~c5085a0a-7062-4994-810b-2c0c631c75c9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~6a538679-f3d1-46ee-af55-c6c344401826",
+			"verdict": "narrower"
+		},
+		{
+			"id": "cooling-and-green-infrastructure~a383431d-f04c-43fe-87d5-7605e524f7cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "corporate-microgrids~b41c0c5c-3560-4e7d-a29e-c436def84994",
+			"verdict": "no_link"
+		},
+		{
+			"id": "corporate-microgrids~f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "counterspace-capabilities~7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "crops~ef8fc2a1-638f-42b7-8bbd-fd18ac7c5c16",
+			"verdict": "no_link"
+		},
+		{
+			"id": "crops~5986f631-a627-4e1d-9399-7415fc3d4c8d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "crops~e6de6af5-c002-426c-9cd9-cfdef115192a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cross-reality-game-worlds~136bd77f-1575-4560-ac55-fc11b84752ef",
+			"verdict": "link"
+		},
+		{
+			"id": "cybersecurity-cyber-intelligence~bad67245-7652-41ff-89f3-0e055845f193",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cybersecurity-cyber-intelligence~6b8d7216-cacf-4476-bbd8-4b418b38ae2f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "cybersecurity-mesh-architecture~6b8d7216-cacf-4476-bbd8-4b418b38ae2f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "daily-care-robot~3af7cf3b-041d-4175-a2c8-f3431585997f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "data-center-capacity-demand~0a3aa986-9bbb-4df7-8d83-b14bcd9b4780",
+			"verdict": "no_link"
+		},
+		{
+			"id": "data-sharing-and-privacy-preserving-computation~30e82087-cd81-4344-a895-0427432856d4",
+			"verdict": "narrower"
+		},
+		{
+			"id": "data-sharing-and-privacy-preserving-computation~08db450e-7e2a-4cd1-9812-06bf4bff9b1b",
+			"verdict": "narrower"
+		},
+		{
+			"id": "data-sharing-and-privacy-preserving-computation~44ff8f14-a7dc-4d31-9bdb-90bc4cc20c52",
+			"verdict": "narrower"
+		},
+		{
+			"id": "deep-learning-applied-to-medical-imaging~e6de6af5-c002-426c-9cd9-cfdef115192a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "deep-learning-for-farming-and-food-recognition~5986f631-a627-4e1d-9399-7415fc3d4c8d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "depth-of-field-recognition~c3f81dc3-d7b9-4bb8-950f-c20e826aa771",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-content-provenance-and-authentication~0fe58d27-bfc8-43bd-bd11-65a078640376",
+			"verdict": "narrower"
+		},
+		{
+			"id": "digital-content-provenance-and-authentication~4e597b0d-6942-4cb1-927d-ab90f4fbafe2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "digital-content-provenance-and-authentication~ba367f10-b64f-44fb-b978-2088c2f451d4",
+			"verdict": "narrower"
+		},
+		{
+			"id": "digital-fashion~d7167932-f129-4518-98ec-517c78e0ba92",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-fashion~a7ee720e-3f84-4663-ad46-b7dc4f085eac",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-industry-platforms~e255ef7a-554a-4413-ac32-c010a24ef9de",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-passports-and-smart-contracts~3677c982-3527-46b1-8ebb-b1d48f353a0d",
+			"verdict": "broader"
+		},
+		{
+			"id": "digital-trust-and-cybersecurity~6b8d7216-cacf-4476-bbd8-4b418b38ae2f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-twin-predictive-planning~f38009de-401b-49ae-bb83-cce834a56dcd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "digital-twin-predictive-planning~b9629591-f7ad-4ce7-879a-130149a3eba2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "dispatchable-wind-energy-production~b0e96182-a84e-444c-9487-a4b5b8c0182a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-delivery~96e203d5-dd0b-4dc2-a5b2-64d0270195f8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-delivery~6c4c9df4-21c8-4cfb-abe8-765c99360023",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-enabled-infrastructure~09173313-8133-4951-bfae-c9e09a4644d8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-enabled-infrastructure~7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-operation-centers~2815a446-6543-482a-a21f-6d34d8293faf",
+			"verdict": "broader"
+		},
+		{
+			"id": "drone-swarming-for-defense~7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drone-swarming-for-defense~f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drones~96e203d5-dd0b-4dc2-a5b2-64d0270195f8",
+			"verdict": "narrower"
+		},
+		{
+			"id": "drones-for-dangerous-and-hard-to-reach-areas~96e203d5-dd0b-4dc2-a5b2-64d0270195f8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "drones-for-dangerous-and-hard-to-reach-areas~2e115920-6554-4341-83ed-d73fa6630277",
+			"verdict": "no_link"
+		},
+		{
+			"id": "durable-biofilms~5abc6be5-7415-4410-bfc9-0bef4e5b0cf5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "eeg-brain-to-computer-interfaces~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "broader"
+		},
+		{
+			"id": "eeg-brain-to-computer-interfaces~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "link"
+		},
+		{
+			"id": "elevating-human-contributions~3af7cf3b-041d-4175-a2c8-f3431585997f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "emission-reduction-solutions~dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae",
+			"verdict": "no_link"
+		},
+		{
+			"id": "emotional-ai-in-healthcare-contracts~20ee7f5f-31e8-4405-8735-d5b65b98e39d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "enabled-devices-for-urban-management~de97248e-f2dd-45a0-a325-ef290d1b54e6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "engineered-animal-ecosystems~1bc3f06f-a802-4458-8ed1-b637c74a348d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "engineered-animal-ecosystems~6ffe082e-11f0-47c6-b59e-988720ea6dfd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "engineered-plant-ecosystems~c5085a0a-7062-4994-810b-2c0c631c75c9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "enterprise-owned-energy-and-power-provision~0508430b-3b28-4465-8e55-388d0cc37700",
+			"verdict": "no_link"
+		},
+		{
+			"id": "esports-and-gaming~c55ec87d-69e9-46e0-ad94-8e35e00246af",
+			"verdict": "no_link"
+		},
+		{
+			"id": "everywhere-order-and-delivery~a4423a87-32b8-4d36-9a22-7f21844f69dd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "extended-reality-vr-ar~df8b57a5-9a15-46a1-92e4-f41590ba23a3",
+			"verdict": "narrower"
+		},
+		{
+			"id": "external-bci~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "link"
+		},
+		{
+			"id": "eyewear-embedded-screens~7d48bd2f-138a-4843-a777-1705e73a92c1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "federated-learning~157c3658-0f58-484e-aa14-83f600887d6e",
+			"verdict": "narrower"
+		},
+		{
+			"id": "federated-machine-learning~157c3658-0f58-484e-aa14-83f600887d6e",
+			"verdict": "narrower"
+		},
+		{
+			"id": "fertilizer-innovation~e3ffe3a3-d731-4c19-9ea9-5a56d04d766a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "floating-solar~fd3d86bb-1aa2-4d30-b739-44daec9c3d1a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "floating-solar~cc938eca-45e7-4e28-a3b9-637a45e75390",
+			"verdict": "no_link"
+		},
+		{
+			"id": "flying-taxis~3f1543fc-6f11-4d66-a96e-d9d7df23d96a",
+			"verdict": "broader"
+		},
+		{
+			"id": "flying-taxis~bdb61656-6b2b-460c-bbf3-3f149c12d1d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "foundation-model-robotics~cf8b61a7-5f82-47d7-b2bb-514b9e4a165a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "foundation-models-and-generative-ai~cf8b61a7-5f82-47d7-b2bb-514b9e4a165a",
+			"verdict": "narrower"
+		},
+		{
+			"id": "fraud-mitigation~0779ebc6-62b4-4502-8ed9-6273d2f98750",
+			"verdict": "narrower"
+		},
+		{
+			"id": "fusion-power~392991d7-0e5c-4fba-b3b4-d7170f04beb0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "generative-ai-chatbots-and-enterprise-knowledge-llm-advisors~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "generative-ai-chatbots-and-enterprise-knowledge-llm-advisors~1e543028-d5ee-4593-a1fd-4555ab9c6da5",
+			"verdict": "narrower"
+		},
+		{
+			"id": "generative-ai-for-game-assets~d4e6549d-20f3-4df2-9252-7bd700754728",
+			"verdict": "no_link"
+		},
+		{
+			"id": "generative-ai-in-enterprise-systems-and-ai-agents~4f277717-2f68-4a9c-b8cf-5190ea6f0bb5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "generative-design-ai~4f277717-2f68-4a9c-b8cf-5190ea6f0bb5",
+			"verdict": "narrower"
+		},
+		{
+			"id": "gpt-3~d4e6549d-20f3-4df2-9252-7bd700754728",
+			"verdict": "no_link"
+		},
+		{
+			"id": "green-hydrogen~5f0f5092-ab9f-4604-af18-41094a0a9ddc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "green-hydrogen~51d9de49-6fd7-45a8-ade6-230f8277a5c1",
+			"verdict": "narrower"
+		},
+		{
+			"id": "green-hydrogen~121c9fa3-0b9b-4b31-91ad-7ab017b288b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "green-steel-and-iron~51d9de49-6fd7-45a8-ade6-230f8277a5c1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "green-steel-and-iron~5f0f5092-ab9f-4604-af18-41094a0a9ddc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "green-steel-and-iron~121c9fa3-0b9b-4b31-91ad-7ab017b288b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-instability~b41c0c5c-3560-4e7d-a29e-c436def84994",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-instability~2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-instability~281fa271-42d5-4c7c-a390-67c14cbe94ef",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-instability~fa1595c7-97c8-4623-952a-0c0a7d4e14c2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-instability~80eb2130-2010-4f7e-bcbf-f684e7236939",
+			"verdict": "no_link"
+		},
+		{
+			"id": "grid-management~f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "growing-concern-about-centralized-data-sets~157c3658-0f58-484e-aa14-83f600887d6e",
+			"verdict": "no_link"
+		},
+		{
+			"id": "heat-pumps~d5a06392-a881-4b95-91ff-cd661a19f2ea",
+			"verdict": "no_link"
+		},
+		{
+			"id": "heavy-trucks~f7ba856c-365a-44fd-ad96-08dcac37bc59",
+			"verdict": "no_link"
+		},
+		{
+			"id": "high-resolution-sound-anywhere-in-3d-space~521d14bd-41d5-4cc7-b096-81f99f2992b2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "high-speed-materials-discovery~36711184-a04d-4e4f-a401-0965d9d26ba9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "holograms~7d48bd2f-138a-4843-a777-1705e73a92c1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "human-interfaces-eye-tracking-bci-neurotech~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "human-level-ai-and-agi~e3016dd0-f9bf-412e-9ba7-1f17605ab1ff",
+			"verdict": "no_link"
+		},
+		{
+			"id": "hydro-as-a-water-battery~1f0079ef-18ee-4e79-b9a3-696dd6185a43",
+			"verdict": "broader"
+		},
+		{
+			"id": "hydro-as-a-water-battery~b0e96182-a84e-444c-9487-a4b5b8c0182a",
+			"verdict": "broader"
+		},
+		{
+			"id": "hydrogen~0508430b-3b28-4465-8e55-388d0cc37700",
+			"verdict": "no_link"
+		},
+		{
+			"id": "hydrogen-energy-storage-and-transport~5f0f5092-ab9f-4604-af18-41094a0a9ddc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "hydrogen-energy-storage-and-transport~121c9fa3-0b9b-4b31-91ad-7ab017b288b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "hyperrealistic-avatars~d7167932-f129-4518-98ec-517c78e0ba92",
+			"verdict": "no_link"
+		},
+		{
+			"id": "immersive-and-sensorial-experiences~e2223d7b-d184-44de-9eca-9b3709ba2c53",
+			"verdict": "no_link"
+		},
+		{
+			"id": "implantable-bci~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "implantable-bci~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "no_link"
+		},
+		{
+			"id": "improved-food-provenance-validation~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+			"verdict": "broader"
+		},
+		{
+			"id": "improved-food-provenance-validation~2b50e85f-7ad6-48aa-bb33-ba6a48009a96",
+			"verdict": "broader"
+		},
+		{
+			"id": "improving-water-security~b6b8d99b-3334-4622-a61d-ee5ed6f3118b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "in-ear-eeg-devices~3b617cd6-7bc9-4216-8b0a-7b301c71625a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "in-ear-eeg-devices~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "broader"
+		},
+		{
+			"id": "indoor-farms~f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4",
+			"verdict": "no_link"
+		},
+		{
+			"id": "indoor-navigation~2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
+			"verdict": "no_link"
+		},
+		{
+			"id": "indoor-plant-factories~f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4",
+			"verdict": "no_link"
+		},
+		{
+			"id": "inspection-drones~1d49cc50-9d86-4f9e-bef5-769bf603743a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "instant-payments~4564e666-1199-4ea1-9de4-e637cf1bb48b",
+			"verdict": "narrower"
+		},
+		{
+			"id": "intelligent-buildings~80eb2130-2010-4f7e-bcbf-f684e7236939",
+			"verdict": "narrower"
+		},
+		{
+			"id": "intelligent-urban-management~d1ece018-eb25-4cd7-b171-deb98859729d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "internet-terminals~f03dbe4d-5991-42b1-9a2d-189878c36427",
+			"verdict": "no_link"
+		},
+		{
+			"id": "intuitive-optimization~cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "invisible-revolution~5133972e-2e7b-4a66-a1b6-e08ad4207d95",
+			"verdict": "narrower"
+		},
+		{
+			"id": "iron-based-batteries~9030d22b-131a-4ae1-a829-372657c31be8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "iron-batteries~9030d22b-131a-4ae1-a829-372657c31be8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "knowledge-graphs~9e56301c-9c1e-426a-a562-fd2dc4fbc1aa",
+			"verdict": "link"
+		},
+		{
+			"id": "knowledge-graphs~c7339a5e-bc51-4a00-b41f-b2b0de99f739",
+			"verdict": "narrower"
+		},
+		{
+			"id": "knowledge-graphs~0de185be-4bcb-4560-839c-d107e2e85fc9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "language-interfaces-and-animated-personalities~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "lidar-light-detection-and-ranging~c95b8fb3-e9e2-4efe-aa25-d9a1c6887c83",
+			"verdict": "link"
+		},
+		{
+			"id": "lidar-light-detection-and-ranging~9c44f03d-8009-40e6-b4df-288c271a350f",
+			"verdict": "link"
+		},
+		{
+			"id": "lidar-light-detection-and-ranging~a06c6784-1d73-40d1-a2c5-3d20fd04d3d5",
+			"verdict": "narrower"
+		},
+		{
+			"id": "lidar-light-detection-and-ranging~498c0ec6-c13b-4a4e-8d18-7d37c41a3bf9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "living-bricks~5abc6be5-7415-4410-bfc9-0bef4e5b0cf5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "management-optimization~f1120945-24c8-4763-9372-ca7904de65cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "manufacturing-intelligence~a5f1463b-985f-437d-a7f9-c062b109cbe9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "maritime-distributed-network~796ced63-67ca-47cf-a987-26423461bbc1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "maritime-distributed-network~c3c69678-72ff-4cc1-bca4-7a3d33d971b3",
+			"verdict": "no_link"
+		},
+		{
+			"id": "medical-extended-reality~e7b67c5a-c510-4390-a96e-5ab9f57db2b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "mesh-networks-sensor~f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+			"verdict": "narrower"
+		},
+		{
+			"id": "meta-materials~5133972e-2e7b-4a66-a1b6-e08ad4207d95",
+			"verdict": "narrower"
+		},
+		{
+			"id": "metaversal-automotive-development~004cd30f-ea06-4b6d-aaf7-68d0de5bf799",
+			"verdict": "no_link"
+		},
+		{
+			"id": "micro-nuclear-reactors~804116ae-8a95-4b40-a3c8-798963ebfa1a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "mitigating-fraud~0779ebc6-62b4-4502-8ed9-6273d2f98750",
+			"verdict": "narrower"
+		},
+		{
+			"id": "mixed-reality-arcades~136bd77f-1575-4560-ac55-fc11b84752ef",
+			"verdict": "no_link"
+		},
+		{
+			"id": "mixed-reality-goggle~92b6c137-692a-4be1-9149-ea43a11f5afb",
+			"verdict": "narrower"
+		},
+		{
+			"id": "mlops~f38009de-401b-49ae-bb83-cce834a56dcd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "more-fertile-soil~e3ffe3a3-d731-4c19-9ea9-5a56d04d766a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "more-fertile-soil~71cd0b31-6a0e-4146-b67f-e612f50f79d1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "nanosheet-transistors~f1bb941d-bd57-43ef-9462-2fd1c7ee9542",
+			"verdict": "no_link"
+		},
+		{
+			"id": "nation-based-guardrails-and-regulations~5aab9a9f-1d8f-4177-ad65-1f604dd40781",
+			"verdict": "no_link"
+		},
+		{
+			"id": "national-ai-compute-infrastructure-ai-hypercenters~0a3aa986-9bbb-4df7-8d83-b14bcd9b4780",
+			"verdict": "narrower"
+		},
+		{
+			"id": "neural-bci-input-devices~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "narrower"
+		},
+		{
+			"id": "neural-bci-input-devices~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "new-architectures-to-make-ai-workloads-more-efficient~9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
+			"verdict": "no_link"
+		},
+		{
+			"id": "new-materials-to-power-advanced-computing~36711184-a04d-4e4f-a401-0965d9d26ba9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "next-gen-bci~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"verdict": "narrower"
+		},
+		{
+			"id": "next-gen-bci~28ffc3aa-3211-49b1-9da3-cd9d713399f6",
+			"verdict": "narrower"
+		},
+		{
+			"id": "nuclear-power-share~804116ae-8a95-4b40-a3c8-798963ebfa1a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "nuclear-power-share~392991d7-0e5c-4fba-b3b4-d7170f04beb0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "nuclear-powered-data-centers~392991d7-0e5c-4fba-b3b4-d7170f04beb0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ocean~b8674a0e-b6b5-4621-8e0b-425223ea20d6",
+			"verdict": "narrower"
+		},
+		{
+			"id": "ocean-land-mapping~c3c69678-72ff-4cc1-bca4-7a3d33d971b3",
+			"verdict": "no_link"
+		},
+		{
+			"id": "offshore-floating-wind-turbines~cc938eca-45e7-4e28-a3b9-637a45e75390",
+			"verdict": "no_link"
+		},
+		{
+			"id": "omnichannel-management-platforms~0364aded-b418-4c4a-a56d-1b4bd0ac7eaa",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ongoing-bias-in-ai~19ea0773-ec40-4d75-ae68-509790199806",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ongoing-bias-in-ai~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+			"verdict": "no_link"
+		},
+		{
+			"id": "online-third-places-community-platforms~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "online-third-places-community-platforms~9f6c151e-9498-443c-842a-dc4744b05a1b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "online-third-places-community-platforms~e255ef7a-554a-4413-ac32-c010a24ef9de",
+			"verdict": "no_link"
+		},
+		{
+			"id": "online-third-places-community-platforms~8abc5397-e6e3-42ed-a60b-f58867789b0a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ontologies-and-graphs~c7339a5e-bc51-4a00-b41f-b2b0de99f739",
+			"verdict": "narrower"
+		},
+		{
+			"id": "patient-records-are-digital~f03dbe4d-5991-42b1-9a2d-189878c36427",
+			"verdict": "no_link"
+		},
+		{
+			"id": "personalized-ai-for-knowledge-work~0de185be-4bcb-4560-839c-d107e2e85fc9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "personified-ai-and-brand-specific-ai-agents~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "predicting-workplace-injuries~b9629591-f7ad-4ce7-879a-130149a3eba2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "predictive-threat-intelligence-platforms~bad67245-7652-41ff-89f3-0e055845f193",
+			"verdict": "no_link"
+		},
+		{
+			"id": "process-automation-and-virtualization~0364aded-b418-4c4a-a56d-1b4bd0ac7eaa",
+			"verdict": "narrower"
+		},
+		{
+			"id": "process-automation-and-virtualization~a5f1463b-985f-437d-a7f9-c062b109cbe9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "processing-in-memory-technology~f1bb941d-bd57-43ef-9462-2fd1c7ee9542",
+			"verdict": "no_link"
+		},
+		{
+			"id": "projected-audio~521d14bd-41d5-4cc7-b096-81f99f2992b2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "provenance-and-authentication~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "provenance-and-authentication~2b50e85f-7ad6-48aa-bb33-ba6a48009a96",
+			"verdict": "no_link"
+		},
+		{
+			"id": "provenance-and-authentication~0fe58d27-bfc8-43bd-bd11-65a078640376",
+			"verdict": "narrower"
+		},
+		{
+			"id": "provenance-and-authentication~4e597b0d-6942-4cb1-927d-ab90f4fbafe2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "provenance-and-authentication~ba367f10-b64f-44fb-b978-2088c2f451d4",
+			"verdict": "narrower"
+		},
+		{
+			"id": "qr-color-code~5aabf943-14ad-4e68-a69d-3660c9d2565c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantifying-emotion~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-biologically-inspired-and-high-performance-computing~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-computing-quantum-optimization~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+			"verdict": "narrower"
+		},
+		{
+			"id": "quantum-computing-quantum-optimization~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+			"verdict": "narrower"
+		},
+		{
+			"id": "quantum-encryption~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-improves-research~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-improves-research~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-memory-at-room-temperature~a6ed737c-8deb-4e74-9714-9162377ec6f3",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-resistant-cryptography~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "quantum-sensing~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+			"verdict": "narrower"
+		},
+		{
+			"id": "quantum-sensing~2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
+			"verdict": "narrower"
+		},
+		{
+			"id": "quantum-wires~457014dc-58db-4c96-a8fe-6c090e8c1a1d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "real-time-optimization~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+			"verdict": "narrower"
+		},
+		{
+			"id": "redefining-personal-mobility~a4423a87-32b8-4d36-9a22-7f21844f69dd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "reducing-friction-in-cross-border-transactions~8bcb1f67-18b6-4464-aa4f-e9ea459bd499",
+			"verdict": "no_link"
+		},
+		{
+			"id": "rfid-item~5aabf943-14ad-4e68-a69d-3660c9d2565c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robot-and-drone-swarms~2a40c6ac-0ac2-42b7-bc6d-2f61553643ec",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotaxis~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotaxis~a4423a87-32b8-4d36-9a22-7f21844f69dd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotic-farm-swarms~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotic-healthcare-assistants~b35fc980-8140-40e9-88be-936f3231cb2d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "robotic-healthcare-assistants~3af7cf3b-041d-4175-a2c8-f3431585997f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotic-vision~a06c6784-1d73-40d1-a2c5-3d20fd04d3d5",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotic-vision~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "robotic-vision~c95b8fb3-e9e2-4efe-aa25-d9a1c6887c83",
+			"verdict": "no_link"
+		},
+		{
+			"id": "satellite-data~2e115920-6554-4341-83ed-d73fa6630277",
+			"verdict": "no_link"
+		},
+		{
+			"id": "satellite-data~de97248e-f2dd-45a0-a325-ef290d1b54e6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "satellite-data~796ced63-67ca-47cf-a987-26423461bbc1",
+			"verdict": "no_link"
+		},
+		{
+			"id": "satellite-data~9c44f03d-8009-40e6-b4df-288c271a350f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "scaling-of-telemedicine~9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e",
+			"verdict": "no_link"
+		},
+		{
+			"id": "screens~7d48bd2f-138a-4843-a777-1705e73a92c1",
+			"verdict": "narrower"
+		},
+		{
+			"id": "self-driven-airborne-taxi~3f1543fc-6f11-4d66-a96e-d9d7df23d96a",
+			"verdict": "broader"
+		},
+		{
+			"id": "self-driven-airborne-taxi~bdb61656-6b2b-460c-bbf3-3f149c12d1d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "self-driving-bus~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+			"verdict": "broader"
+		},
+		{
+			"id": "self-driving-trucks~f7ba856c-365a-44fd-ad96-08dcac37bc59",
+			"verdict": "no_link"
+		},
+		{
+			"id": "self-healing-system-technology~fa1595c7-97c8-4623-952a-0c0a7d4e14c2",
+			"verdict": "narrower"
+		},
+		{
+			"id": "self-organized-planning~09173313-8133-4951-bfae-c9e09a4644d8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "self-organized-planning~9f6c151e-9498-443c-842a-dc4744b05a1b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "semiconductor-supply-chain~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "sensor-fusion~b82e7e5d-f3c6-410c-b20c-819b83e66a41",
+			"verdict": "no_link"
+		},
+		{
+			"id": "simulated-teachers~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "simulating-empathy-and-emotion~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+			"verdict": "no_link"
+		},
+		{
+			"id": "small-modular-nuclear-reactors~804116ae-8a95-4b40-a3c8-798963ebfa1a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-city-initiatives~bdb61656-6b2b-460c-bbf3-3f149c12d1d2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-city-systems~373412af-46bf-49de-8f05-44ef5e7bd30a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-city-systems~a383431d-f04c-43fe-87d5-7605e524f7cd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-eyewear-and-head-mounted-displays~92b6c137-692a-4be1-9149-ea43a11f5afb",
+			"verdict": "narrower"
+		},
+		{
+			"id": "smart-grids-and-distributed-energy~80eb2130-2010-4f7e-bcbf-f684e7236939",
+			"verdict": "narrower"
+		},
+		{
+			"id": "smart-grids-and-distributed-energy~2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0",
+			"verdict": "narrower"
+		},
+		{
+			"id": "smart-grids-and-distributed-energy~b41c0c5c-3560-4e7d-a29e-c436def84994",
+			"verdict": "narrower"
+		},
+		{
+			"id": "smart-ports~6c4c9df4-21c8-4cfb-abe8-765c99360023",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-resource-management~cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-wind-and-solar-power~9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
+			"verdict": "no_link"
+		},
+		{
+			"id": "smart-wind-and-solar-power~2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0",
+			"verdict": "no_link"
+		},
+		{
+			"id": "social-and-digital-payments~4564e666-1199-4ea1-9de4-e637cf1bb48b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "social-and-digital-payments~8bcb1f67-18b6-4464-aa4f-e9ea459bd499",
+			"verdict": "no_link"
+		},
+		{
+			"id": "soft-robotics-get-a-grip~13af7335-d578-4b7e-b416-1be76928ea8a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "soft-robotics-getting-a-grip~13af7335-d578-4b7e-b416-1be76928ea8a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "software-agents~0de185be-4bcb-4560-839c-d107e2e85fc9",
+			"verdict": "no_link"
+		},
+		{
+			"id": "software-defined-anything~004cd30f-ea06-4b6d-aaf7-68d0de5bf799",
+			"verdict": "no_link"
+		},
+		{
+			"id": "solar-microgrids~f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a",
+			"verdict": "narrower"
+		},
+		{
+			"id": "solar-refrigeration~d5a06392-a881-4b95-91ff-cd661a19f2ea",
+			"verdict": "no_link"
+		},
+		{
+			"id": "sovereign-region-specific-ai-platforms~20ee7f5f-31e8-4405-8735-d5b65b98e39d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-audio~d65b695f-6a11-4a9e-a6e6-d59d4cf39810",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-audio-and-3d-soundscaping~d65b695f-6a11-4a9e-a6e6-d59d4cf39810",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-biology-improves-with-ai~1b7685fa-8a46-4998-866a-9a869c31f87a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-computing~cf8b61a7-5f82-47d7-b2bb-514b9e4a165a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-computing~e2223d7b-d184-44de-9eca-9b3709ba2c53",
+			"verdict": "no_link"
+		},
+		{
+			"id": "spatial-computing-and-the-industrial-metaverse~df8b57a5-9a15-46a1-92e4-f41590ba23a3",
+			"verdict": "narrower"
+		},
+		{
+			"id": "spatial-computing-and-the-industrial-metaverse~e2223d7b-d184-44de-9eca-9b3709ba2c53",
+			"verdict": "no_link"
+		},
+		{
+			"id": "speech-recognition~e7b67c5a-c510-4390-a96e-5ab9f57db2b8",
+			"verdict": "link"
+		},
+		{
+			"id": "stablecoin-on-off-ramps~58ba655d-74d3-4254-ac38-7c1cd83e85a6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "stablecoin-on-off-ramps~8bcb1f67-18b6-4464-aa4f-e9ea459bd499",
+			"verdict": "no_link"
+		},
+		{
+			"id": "subsea-power-grids~5f8a764f-e91e-4f07-859c-54bbd6885363",
+			"verdict": "no_link"
+		},
+		{
+			"id": "superconducting-interties~457014dc-58db-4c96-a8fe-6c090e8c1a1d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "superconducting-interties~a6ed737c-8deb-4e74-9714-9162377ec6f3",
+			"verdict": "no_link"
+		},
+		{
+			"id": "superconductors~457014dc-58db-4c96-a8fe-6c090e8c1a1d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "superconductors~36711184-a04d-4e4f-a401-0965d9d26ba9",
+			"verdict": "narrower"
+		},
+		{
+			"id": "superconductors~a6ed737c-8deb-4e74-9714-9162377ec6f3",
+			"verdict": "narrower"
+		},
+		{
+			"id": "supply-chain-verification~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+			"verdict": "narrower"
+		},
+		{
+			"id": "supply-chain-verification~3677c982-3527-46b1-8ebb-b1d48f353a0d",
+			"verdict": "link"
+		},
+		{
+			"id": "sustainable-public-goods-funding-models~1608a782-ecfb-46c1-bd97-0cd5b0445eca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "synthetic-biology-boosts-crispr-applications~1bc3f06f-a802-4458-8ed1-b637c74a348d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "synthetic-media-and-ai-authenticity~73f81787-b504-4d43-9d9e-e3b537ddd89b",
+			"verdict": "narrower"
+		},
+		{
+			"id": "synthetic-voice-fraud~0779ebc6-62b4-4502-8ed9-6273d2f98750",
+			"verdict": "no_link"
+		},
+		{
+			"id": "tech-by-wire-control-silos~2815a446-6543-482a-a21f-6d34d8293faf",
+			"verdict": "no_link"
+		},
+		{
+			"id": "technology-assisted-supply-chain-transparency~3677c982-3527-46b1-8ebb-b1d48f353a0d",
+			"verdict": "link"
+		},
+		{
+			"id": "tele-medicine~9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e",
+			"verdict": "no_link"
+		},
+		{
+			"id": "telemedicine-widely-used~9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e",
+			"verdict": "no_link"
+		},
+		{
+			"id": "the-6g-cyber-physical-continuum~20311af5-6254-4e4a-bacd-f6410f94c9bb",
+			"verdict": "no_link"
+		},
+		{
+			"id": "the-holographic-live-performance~004af373-4bb9-4e1d-9462-1d60db9b4b87",
+			"verdict": "no_link"
+		},
+		{
+			"id": "the-holographic-live-performance~c3f81dc3-d7b9-4bb8-950f-c20e826aa771",
+			"verdict": "no_link"
+		},
+		{
+			"id": "thermal-batteries~455591a6-d08b-4dd4-b37c-d15f9298e075",
+			"verdict": "narrower"
+		},
+		{
+			"id": "thermal-storage~455591a6-d08b-4dd4-b37c-d15f9298e075",
+			"verdict": "narrower"
+		},
+		{
+			"id": "touch-sensitive-materials~13af7335-d578-4b7e-b416-1be76928ea8a",
+			"verdict": "narrower"
+		},
+		{
+			"id": "tpv-batteries~455591a6-d08b-4dd4-b37c-d15f9298e075",
+			"verdict": "no_link"
+		},
+		{
+			"id": "true-to-reality-simulations~a7ee720e-3f84-4663-ad46-b7dc4f085eac",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ubiquitous-sensor-distribution~f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ubiquitous-sensor-distribution~5f8a764f-e91e-4f07-859c-54bbd6885363",
+			"verdict": "no_link"
+		},
+		{
+			"id": "ubiquity-of-intelligent-virtual-assistants~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "narrower"
+		},
+		{
+			"id": "unified-omnichannel-management~5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "unmanned-traffic-management~3f1543fc-6f11-4d66-a96e-d9d7df23d96a",
+			"verdict": "no_link"
+		},
+		{
+			"id": "using-a-i-in-critical-systems~f38009de-401b-49ae-bb83-cce834a56dcd",
+			"verdict": "no_link"
+		},
+		{
+			"id": "using-a-i-in-critical-systems~b9629591-f7ad-4ce7-879a-130149a3eba2",
+			"verdict": "no_link"
+		},
+		{
+			"id": "using-geothermal-for-energy-storage~1f0079ef-18ee-4e79-b9a3-696dd6185a43",
+			"verdict": "broader"
+		},
+		{
+			"id": "vaccine-diplomacy~f305a934-146c-4103-bee1-6a5741889e3f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "vaccine-nationalism~f305a934-146c-4103-bee1-6a5741889e3f",
+			"verdict": "no_link"
+		},
+		{
+			"id": "verification~0fe58d27-bfc8-43bd-bd11-65a078640376",
+			"verdict": "no_link"
+		},
+		{
+			"id": "vertical-earth-observation-products~d83819fe-6fd9-4f85-8da8-f085eaa942b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "vertical-farming~f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4",
+			"verdict": "broader"
+		},
+		{
+			"id": "vertical-wind-turbines~b8674a0e-b6b5-4621-8e0b-425223ea20d6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "video-game-market~c55ec87d-69e9-46e0-ad94-8e35e00246af",
+			"verdict": "no_link"
+		},
+		{
+			"id": "virtual-production~004af373-4bb9-4e1d-9462-1d60db9b4b87",
+			"verdict": "no_link"
+		},
+		{
+			"id": "virtual-production~c3f81dc3-d7b9-4bb8-950f-c20e826aa771",
+			"verdict": "no_link"
+		},
+		{
+			"id": "visibility-track-and-trace~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+			"verdict": "narrower"
+		},
+		{
+			"id": "voice-first-ai-applications~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "link"
+		},
+		{
+			"id": "volumetric-video~004af373-4bb9-4e1d-9462-1d60db9b4b87",
+			"verdict": "narrower"
+		},
+		{
+			"id": "vr-headsets~e7b67c5a-c510-4390-a96e-5ab9f57db2b8",
+			"verdict": "no_link"
+		},
+		{
+			"id": "water-infrastructure-engineering~0406bcc1-d94f-4cf0-b99c-1df959f616de",
+			"verdict": "no_link"
+		},
+		{
+			"id": "water-infrastructure-engineering~b6b8d99b-3334-4622-a61d-ee5ed6f3118b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "water-resilience-and-flood-management~6a538679-f3d1-46ee-af55-c6c344401826",
+			"verdict": "narrower"
+		},
+		{
+			"id": "water-resilience-and-flood-management~b6b8d99b-3334-4622-a61d-ee5ed6f3118b",
+			"verdict": "no_link"
+		},
+		{
+			"id": "water-resilience-and-flood-management~64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+			"verdict": "no_link"
+		},
+		{
+			"id": "wearable-ai~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"verdict": "no_link"
+		},
+		{
+			"id": "wind-replaces-batteries~b8674a0e-b6b5-4621-8e0b-425223ea20d6",
+			"verdict": "no_link"
+		},
+		{
+			"id": "women-in-tech~02fde981-4bae-475f-a0f2-86ba70d7aa68",
+			"verdict": "no_link"
+		},
+		{
+			"id": "world-models-for-interactive-storytelling~d4e6549d-20f3-4df2-9252-7bd700754728",
+			"verdict": "no_link"
+		},
+		{
+			"id": "zero-knowledge-proofs~ff46713f-14bf-48c7-a0b7-1fbfbef2f387",
+			"verdict": "no_link"
+		},
+		{
+			"id": "zero-knowledge-proofs-multi-party-computation-and-post-quantum-cryptography~44ff8f14-a7dc-4d31-9bdb-90bc4cc20c52",
+			"verdict": "narrower"
+		}
+	],
+	"contested": [
+		{
+			"id": "agricultural-clouds~f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ai-as-a-shield~57ffa19a-8559-4049-b747-7d3a85003bca",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ai-as-a-tool-to-address-political-bias~ab6ea2ae-77b3-443c-aacf-50b0f33a2ace",
+			"A": "broader",
+			"B": "no_link"
+		},
+		{
+			"id": "ai-as-critical-infrastructure~09173313-8133-4951-bfae-c9e09a4644d8",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ai-augmented-process-decisions~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ai-monitoring-of-employee-sentiment~56daadfa-a2fb-457e-b56d-3f3daa979def",
+			"A": "broader",
+			"B": "no_link"
+		},
+		{
+			"id": "automated-design~4f277717-2f68-4a9c-b8cf-5190ea6f0bb5",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "autonomous-edge-decision-making-in-defense~7667681f-4aaa-4735-9e1d-28311880b31a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "autonomous-threat-detection~f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "blockchain-authentication-of-news~73f81787-b504-4d43-9d9e-e3b537ddd89b",
+			"A": "broader",
+			"B": "no_link"
+		},
+		{
+			"id": "cascading-knowledge-maps~9e56301c-9c1e-426a-a562-fd2dc4fbc1aa",
+			"A": "broader",
+			"B": "no_link"
+		},
+		{
+			"id": "compliance-software~d1ece018-eb25-4cd7-b171-deb98859729d",
+			"A": "link",
+			"B": "narrower"
+		},
+		{
+			"id": "consumer-neuro-wearables~3b617cd6-7bc9-4216-8b0a-7b301c71625a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "content-provenance-and-permanent-archiving~4e597b0d-6942-4cb1-927d-ab90f4fbafe2",
+			"A": "no_link",
+			"B": "narrower"
+		},
+		{
+			"id": "content-provenance-and-permanent-archiving~ba367f10-b64f-44fb-b978-2088c2f451d4",
+			"A": "no_link",
+			"B": "narrower"
+		},
+		{
+			"id": "digital-content-provenance-and-authentication~73f81787-b504-4d43-9d9e-e3b537ddd89b",
+			"A": "narrower",
+			"B": "link"
+		},
+		{
+			"id": "digital-trust-and-cybersecurity~30e82087-cd81-4344-a895-0427432856d4",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "digital-twin-predictive-planning~9cc006c8-3c3d-4fc1-9a1c-e42ec412c322",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "drones-for-dangerous-and-hard-to-reach-areas~1d49cc50-9d86-4f9e-bef5-769bf603743a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "elevating-human-contributions~d88dc07d-34cc-4aac-b07b-1b28c413fa33",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "engineered-animal-ecosystems~1b7685fa-8a46-4998-866a-9a869c31f87a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "external-bci~e6306271-63f5-458c-ada5-ebdc17fa1e42",
+			"A": "narrower",
+			"B": "link"
+		},
+		{
+			"id": "generating-virtual-environments~3fb5721f-292a-4807-9966-5ea0ee67387d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "generative-ai-in-enterprise-systems-and-ai-agents~1e543028-d5ee-4593-a1fd-4555ab9c6da5",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "generative-ai-in-film-and-tv-production~3fb5721f-292a-4807-9966-5ea0ee67387d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "hmds-vr-headsets-and-smart-helmets~92b6c137-692a-4be1-9149-ea43a11f5afb",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "human-interfaces-eye-tracking-bci-neurotech~3b617cd6-7bc9-4216-8b0a-7b301c71625a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "hybrid-urban-systems~6a538679-f3d1-46ee-af55-c6c344401826",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "hyper-accurate-positioning~2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "imaging~d83819fe-6fd9-4f85-8da8-f085eaa942b8",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "immersive-and-sensorial-experiences~00ef31f8-1bd9-4b59-b43b-05da534b863a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "intelligent-systems-for-extreme-weather~dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "intelligent-systems-for-extreme-weather~64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "intelligent-systems-for-extreme-weather~09573007-e814-43ef-ac6b-9df0e4bbc6db",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "intelligent-urban-management~de97248e-f2dd-45a0-a325-ef290d1b54e6",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ipos-combining-digital-and-physical-logistics~6c4c9df4-21c8-4cfb-abe8-765c99360023",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "liminal-spaces~136bd77f-1575-4560-ac55-fc11b84752ef",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "machine-monitoring-of-public-spaces~56daadfa-a2fb-457e-b56d-3f3daa979def",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "management-optimization~52be3942-4eab-4892-8a66-595e624303d2",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "management-optimization~a5f1463b-985f-437d-a7f9-c062b109cbe9",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "management-optimization~0364aded-b418-4c4a-a56d-1b4bd0ac7eaa",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "maritime-autonomy-and-ocean-technology~c3c69678-72ff-4cc1-bca4-7a3d33d971b3",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "maritime-autonomy-and-ocean-technology~796ced63-67ca-47cf-a987-26423461bbc1",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "microbe-engineering-as-a-service~1bc3f06f-a802-4458-8ed1-b637c74a348d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "monitoring-and-field-simulation-with-immersive-ar-vr~df8b57a5-9a15-46a1-92e4-f41590ba23a3",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "offshore-wind-turbines~cc938eca-45e7-4e28-a3b9-637a45e75390",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "offshore-wind-turbines~fd3d86bb-1aa2-4d30-b739-44daec9c3d1a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "ontologies-and-graphs~9e56301c-9c1e-426a-a562-fd2dc4fbc1aa",
+			"A": "narrower",
+			"B": "link"
+		},
+		{
+			"id": "personal-mobility~b35fc980-8140-40e9-88be-936f3231cb2d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "personalized-participatory-digital-experiences~9f6c151e-9498-443c-842a-dc4744b05a1b",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "personalized-participatory-digital-experiences~1608a782-ecfb-46c1-bd97-0cd5b0445eca",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "predictive-threat-intelligence-platforms~cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "quantum-technologies~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "quantum-technologies~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "real-estate-and-home-building-powered-by-platforms~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "real-time-data-collection-for-decision-making-and-planning~9c44f03d-8009-40e6-b4df-288c271a350f",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "real-time-language-translation~603d732d-503a-4f85-b388-79d03db290eb",
+			"A": "narrower",
+			"B": "link"
+		},
+		{
+			"id": "real-time-optimization~5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "real-time-translation~603d732d-503a-4f85-b388-79d03db290eb",
+			"A": "narrower",
+			"B": "link"
+		},
+		{
+			"id": "redefining-personal-mobility~b35fc980-8140-40e9-88be-936f3231cb2d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "reducing-the-cost-of-hydrogen-production~51d9de49-6fd7-45a8-ade6-230f8277a5c1",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "regenerative-design~c5085a0a-7062-4994-810b-2c0c631c75c9",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "robotics~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "robotics~d88dc07d-34cc-4aac-b07b-1b28c413fa33",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "robotics-outside-controlled-environments~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "satellite-data~d83819fe-6fd9-4f85-8da8-f085eaa942b8",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "search-interfaces-evolve-with-ai-and-voice~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "sensory-journalism~d65b695f-6a11-4a9e-a6e6-d59d4cf39810",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "smart-parking-and-roadways-predictability~373412af-46bf-49de-8f05-44ef5e7bd30a",
+			"A": "narrower",
+			"B": "no_link"
+		},
+		{
+			"id": "smart-transformers~281fa271-42d5-4c7c-a390-67c14cbe94ef",
+			"A": "broader",
+			"B": "no_link"
+		},
+		{
+			"id": "smart-wind-and-solar-power~09573007-e814-43ef-ac6b-9df0e4bbc6db",
+			"A": "narrower",
+			"B": "broader"
+		},
+		{
+			"id": "smart-wind-and-solar-power~281fa271-42d5-4c7c-a390-67c14cbe94ef",
+			"A": "no_link",
+			"B": "broader"
+		},
+		{
+			"id": "water-resilience-and-flood-management~0406bcc1-d94f-4cf0-b99c-1df959f616de",
+			"A": "no_link",
+			"B": "narrower"
+		}
+	],
+	"missing": []
+}

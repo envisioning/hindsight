@@ -1,9 +1,16 @@
-// Candidate subject-technology pairs, both directions (D48, #59; titles-only mode and skipping, D49).
-// Usage: LINKS_CACHE=<dir> node scripts/links/candidates.mjs --run <run> --out <verifier dir outside the repo> [--batch-size 150] [--titles-only] [--floor 0.65]
+// Candidate subject-technology pairs, both directions (D48, #59; titles-only mode and skipping, D49; priority list, #137).
+// Usage: LINKS_CACHE=<dir> node scripts/links/candidates.mjs --run <run> --out <verifier dir outside the repo>
+//        [--batch-size 150] [--titles-only] [--floor 0.65]
+//        [--priority-file <path>] [--no-priority] [--priority-only] [--unlinked-nodes-only]
 // Needs the snapshot (snapshot.mjs) in the cache, and subject vectors (embed-subjects.mjs) unless --titles-only.
 // Candidates: each subject's top 5 technologies by cosine, each technology's top 3 subjects, their union,
 // plus every exact or alias title match (D13 normalized key). Mutual nearest neighbours are flagged.
 // --titles-only (D49): only the exact and alias title matches; no vectors, similarity null.
+// Priority list (#137): reads ~/.factory/map-technologies.txt (or --priority-file / LINKS_PRIORITY_FILE) when present
+// (one canonical technology slug per line; never copied into or logged in the repo). Matching technologies bypass
+// --floor and are batched first so upkeep runs (#74) cover map technologies ahead of the rest of the catalog.
+// --priority-only: emit candidates only for technologies in the priority list.
+// --unlinked-nodes-only: skip technologies whose canonical_id already has a linked forecast in data/links/by-node.json.
 // Pairs decided in an earlier run (data/links/runs/<other run>/final.json `decisions`) or whose latest
 // link row is `curated` are skipped (D49). Technologies of excluded projects
 // (data/links/excluded-projects.json, D52) are never proposed.
@@ -12,7 +19,21 @@
 import { readdirSync } from "node:fs";
 import path from "node:path";
 import { LinkCandidate } from "../../src/schema.ts";
-import { EMBEDDING_MODEL, LINKS, NORMALIZED, cacheDir, dot, excludedProjects, exists, loadVectors, readJson, titleKey, writeJson } from "./lib.mjs";
+import {
+	EMBEDDING_MODEL,
+	LINKS,
+	NORMALIZED,
+	cacheDir,
+	defaultPriorityFile,
+	dot,
+	excludedProjects,
+	exists,
+	loadPrioritySlugs,
+	loadVectors,
+	readJson,
+	titleKey,
+	writeJson,
+} from "./lib.mjs";
 
 const arg = (name, dflt) => (process.argv.includes(name) ? process.argv[process.argv.indexOf(name) + 1] : dflt);
 const run = arg("--run");
@@ -21,6 +42,12 @@ const batchSize = Number(arg("--batch-size", "150"));
 const titlesOnly = process.argv.includes("--titles-only");
 // D54: verify only pairs at or above the similarity floor, or mutual nearest neighbours, or title matches; the rest stay unverified (not rejected).
 const floor = process.argv.includes("--floor") ? Number(arg("--floor")) : null;
+const noPriority = process.argv.includes("--no-priority");
+const priorityOnly = process.argv.includes("--priority-only");
+const unlinkedNodesOnly = process.argv.includes("--unlinked-nodes-only");
+const priorityFile = noPriority ? null : arg("--priority-file", defaultPriorityFile());
+const prioritySlugs = loadPrioritySlugs(priorityFile);
+if (priorityOnly && !prioritySlugs.size) throw new Error("--priority-only set, but no priority slugs found");
 if (!run || !/^[a-z0-9-]+$/.test(run) || !out) throw new Error("usage: candidates.mjs --run <run> --out <dir> [--titles-only]");
 const SUBJECT_TOP = 5;
 const TECH_TOP = 3;
@@ -30,6 +57,11 @@ const excluded = excludedProjects();
 const allTechRows = readJson(path.join(dir, "technologies.json"));
 const techRows = allTechRows.filter((t) => !excluded.has(t.research_slug));
 const techById = new Map(techRows.map((t) => [t.id, t]));
+const isPriorityTech = (t) => Boolean(t && prioritySlugs.size && (prioritySlugs.has(t.canonical_slug) || (!t.canonical_slug && prioritySlugs.has(t.original_id))));
+const linkedNodes = new Set(
+	unlinkedNodesOnly && exists(path.join(LINKS, "by-node.json")) ? Object.keys(readJson(path.join(LINKS, "by-node.json")).nodes ?? {}) : [],
+);
+
 const subjects = new Map(readJson(path.join(NORMALIZED, "subjects.json")).map((s) => [s.id, s]));
 const subjectText = readJson(path.join(NORMALIZED, "subject-text.json"));
 const texts = new Map(subjectText.map((s) => [s.subject_id, s.text]));
@@ -136,16 +168,34 @@ for (const l of exists(researchFile) ? readJson(researchFile) : []) curated.set(
 const skippedDecided = rows.filter((r) => decidedIn.has(r.id)).length;
 const skippedCurated = rows.filter((r) => !decidedIn.has(r.id) && curated.get(r.id)).length;
 rows = rows.filter((r) => !decidedIn.has(r.id) && !curated.get(r.id));
+
+if (priorityOnly) rows = rows.filter((r) => isPriorityTech(techById.get(r.technology_id)));
+if (unlinkedNodesOnly) rows = rows.filter((r) => !linkedNodes.has(techById.get(r.technology_id)?.canonical_id));
+
 const beforeFloor = rows.length;
-if (floor !== null) rows = rows.filter((r) => r.match !== "semantic" || r.mutual_nn || (r.similarity ?? 0) >= floor);
+// Priority technologies bypass --floor on their technology-side top candidates (technology_rank !== null)
+// so below-floor candidates for map technologies are verified without pulling in unrelated subject-side tail pairs (#137).
+if (floor !== null)
+	rows = rows.filter(
+		(r) =>
+			(isPriorityTech(techById.get(r.technology_id)) && r.technology_rank !== null) ||
+			r.match !== "semantic" ||
+			r.mutual_nn ||
+			(r.similarity ?? 0) >= floor,
+	);
 const belowFloor = beforeFloor - rows.length;
 
-// Batches that never split a subject.
+// Batches that never split a subject; subjects with a priority technology come first (#137).
 const bySubject = new Map();
 for (const r of rows) bySubject.set(r.subject_id, [...(bySubject.get(r.subject_id) ?? []), r]);
+const orderedGroups = [...bySubject.values()].sort((a, b) => {
+	const ap = a.some((r) => isPriorityTech(techById.get(r.technology_id))) ? 0 : 1;
+	const bp = b.some((r) => isPriorityTech(techById.get(r.technology_id))) ? 0 : 1;
+	return ap - bp || a[0].subject_id.localeCompare(b[0].subject_id);
+});
 const batches = [];
 let cur = [];
-for (const group of bySubject.values()) {
+for (const group of orderedGroups) {
 	if (cur.length && cur.length + group.length > batchSize) {
 		batches.push(cur);
 		cur = [];

@@ -1,0 +1,558 @@
+{
+  "run": "d48-r2",
+  "batch": "b004",
+  "role": "B",
+  "agent": "gemini-4-neon",
+  "verdicts": [
+    {
+      "candidate_id": "nuclear-power-share~804116ae-8a95-4b40-a3c8-798963ebfa1a",
+      "verdict": "no_link",
+      "reason": "Region-prefixed South Korea page on a single reactor model's exports; two levels away from global nuclear electricity share."
+    },
+    {
+      "candidate_id": "nuclear-power-share~392991d7-0e5c-4fba-b3b4-d7170f04beb0",
+      "verdict": "no_link",
+      "reason": "Region-prefixed page on one UAE nuclear power plant (Barakah); two levels away from global nuclear power share."
+    },
+    {
+      "candidate_id": "nuclear-powered-data-centers~392991d7-0e5c-4fba-b3b4-d7170f04beb0",
+      "verdict": "no_link",
+      "reason": "UAE's Barakah plant is a national utility grid power station, unrelated to tech giants using nuclear power for data centers."
+    },
+    {
+      "candidate_id": "ocean~b8674a0e-b6b5-4621-8e0b-425223ea20d6",
+      "verdict": "narrower",
+      "reason": "Subject's claim is about cutting shipping's carbon footprint under efficiency rules; wind-assisted ship propulsion is a direct narrower technology for that."
+    },
+    {
+      "candidate_id": "ocean-land-mapping~c3c69678-72ff-4cc1-bca4-7a3d33d971b3",
+      "verdict": "no_link",
+      "reason": "Adjacent maritime domains: marine spatial planning is ocean zoning for sustainability, whereas maritime domain awareness is vessel surveillance and security."
+    },
+    {
+      "candidate_id": "offshore-floating-wind-turbines~cc938eca-45e7-4e28-a3b9-637a45e75390",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Philippines offshore wind page; broader on turbine type (general offshore wind) and narrower on region than global floating offshore wind."
+    },
+    {
+      "candidate_id": "offshore-wind-turbines~cc938eca-45e7-4e28-a3b9-637a45e75390",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Philippines deployment and DOE contract status page, not a global offshore wind turbine technology or direct sub-technology."
+    },
+    {
+      "candidate_id": "offshore-wind-turbines~fd3d86bb-1aa2-4d30-b739-44daec9c3d1a",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Japan offshore wind capacity target page, not a global offshore wind turbine technology or direct sub-technology."
+    },
+    {
+      "candidate_id": "omnichannel-management-platforms~0364aded-b418-4c4a-a56d-1b4bd0ac7eaa",
+      "verdict": "no_link",
+      "reason": "Adjacent enterprise platforms: omnichannel spans ERP/WMS/TMS across sourcing and customer delivery, whereas factory orchestration coordinates shop-floor operations."
+    },
+    {
+      "candidate_id": "ongoing-bias-in-ai~19ea0773-ec40-4d75-ae68-509790199806",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject is the general problem of AI bias, whereas technology is detection tooling specifically for AI verification systems."
+    },
+    {
+      "candidate_id": "ongoing-bias-in-ai~2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject is the general problem of ongoing AI bias, whereas technology is auditing frameworks specifically for government AI systems."
+    },
+    {
+      "candidate_id": "online-third-places-community-platforms~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+      "verdict": "narrower",
+      "reason": "Multifamily resident community engagement platforms are a direct narrower vertical application of online third-place community platforms."
+    },
+    {
+      "candidate_id": "online-third-places-community-platforms~9f6c151e-9498-443c-842a-dc4744b05a1b",
+      "verdict": "no_link",
+      "reason": "Adjacent: civic tools for urban planning consultation are not online social third places for consumers, community builders, and creators."
+    },
+    {
+      "candidate_id": "online-third-places-community-platforms~e255ef7a-554a-4413-ac32-c010a24ef9de",
+      "verdict": "no_link",
+      "reason": "Unrelated: digital archives documenting endangered cultural heritage are not online social third places or community platforms."
+    },
+    {
+      "candidate_id": "online-third-places-community-platforms~8abc5397-e6e3-42ed-a60b-f58867789b0a",
+      "verdict": "no_link",
+      "reason": "Unrelated: travel booking marketplaces for community-owned tourism are not online social third places."
+    },
+    {
+      "candidate_id": "ontologies-and-graphs~c7339a5e-bc51-4a00-b41f-b2b0de99f739",
+      "verdict": "narrower",
+      "reason": "Civic knowledge graphs and policy ontologies are a direct government-domain application of ontologies and graphs."
+    },
+    {
+      "candidate_id": "ontologies-and-graphs~9e56301c-9c1e-426a-a562-fd2dc4fbc1aa",
+      "verdict": "link",
+      "reason": "Semantic knowledge graphs are the same core technology as ontologies and graphs (interconnected structured knowledge models for reasoning)."
+    },
+    {
+      "candidate_id": "patient-records-are-digital~f03dbe4d-5991-42b1-9a2d-189878c36427",
+      "verdict": "no_link",
+      "reason": "Completely unrelated: digital patient health records versus biodegradable bio-sourced electronics."
+    },
+    {
+      "candidate_id": "personal-mobility~b35fc980-8140-40e9-88be-936f3231cb2d",
+      "verdict": "no_link",
+      "reason": "Overlapping/adjacent: elderly care robotics adds companion and caregiver roles for older adults only, while personal mobility covers assistive mobility across all ages."
+    },
+    {
+      "candidate_id": "personalized-ai-for-knowledge-work~0de185be-4bcb-4560-839c-d107e2e85fc9",
+      "verdict": "narrower",
+      "reason": "Personal knowledge graph agents for individual scholars are a direct narrower implementation of personalized AI for knowledge work."
+    },
+    {
+      "candidate_id": "personalized-participatory-digital-experiences~9f6c151e-9498-443c-842a-dc4744b05a1b",
+      "verdict": "no_link",
+      "reason": "Shares only the word 'participatory': subject is general digital experience design for personal agency, whereas technology is urban-planning consultation software."
+    },
+    {
+      "candidate_id": "personalized-participatory-digital-experiences~1608a782-ecfb-46c1-bd97-0cd5b0445eca",
+      "verdict": "no_link",
+      "reason": "Shares only the word 'participatory': subject is general digital experience design, whereas technology is civic public-budget allocation software."
+    },
+    {
+      "candidate_id": "personified-ai-and-brand-specific-ai-agents~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject is brand-persona customer-service agents (brand 'voice'), whereas technology is hands-free spoken-voice AI interfaces."
+    },
+    {
+      "candidate_id": "predicting-workplace-injuries~b9629591-f7ad-4ce7-879a-130149a3eba2",
+      "verdict": "no_link",
+      "reason": "Adjacent predictive AI: forecasting human workplace injuries versus forecasting industrial equipment failures."
+    },
+    {
+      "candidate_id": "predictive-threat-intelligence-platforms~cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+      "verdict": "no_link",
+      "reason": "Adjacent risk analytics: cybersecurity threat intelligence platforms versus travel risk intelligence aggregating health, climate, and geopolitical hazards."
+    },
+    {
+      "candidate_id": "predictive-threat-intelligence-platforms~bad67245-7652-41ff-89f3-0e055845f193",
+      "verdict": "no_link",
+      "reason": "Adjacent security platforms: cognitive security targets media influence campaigns and counter-messaging rather than general predictive threat intelligence."
+    },
+    {
+      "candidate_id": "process-automation-and-virtualization~0364aded-b418-4c4a-a56d-1b4bd0ac7eaa",
+      "verdict": "narrower",
+      "reason": "Autonomous factory orchestration platforms are a direct narrower manufacturing application of adaptive physical process automation."
+    },
+    {
+      "candidate_id": "process-automation-and-virtualization~a5f1463b-985f-437d-a7f9-c062b109cbe9",
+      "verdict": "narrower",
+      "reason": "Self-optimizing AI production lines are a direct narrower manufacturing application of adaptive physical process automation."
+    },
+    {
+      "candidate_id": "processing-in-memory-technology~f1bb941d-bd57-43ef-9462-2fd1c7ee9542",
+      "verdict": "no_link",
+      "reason": "Adjacent semiconductor approaches (and region-prefixed South Korea page): computing inside memory arrays versus multi-die chip packaging."
+    },
+    {
+      "candidate_id": "projected-audio~521d14bd-41d5-4cc7-b096-81f99f2992b2",
+      "verdict": "no_link",
+      "reason": "Adjacent acoustics: tiny devices projecting auditory environments versus window-mounted anti-noise cancellation for buildings."
+    },
+    {
+      "candidate_id": "provenance-and-authentication~d9bcc011-2b5e-405c-a47b-1a4c6520cacd",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject's claim is authenticating online digital content and information, whereas this Forge technology tracks physical product supply chains."
+    },
+    {
+      "candidate_id": "provenance-and-authentication~2b50e85f-7ad6-48aa-bb33-ba6a48009a96",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject's claim focuses on digital content provenance and information authentication, whereas this technology tracks physical consumer-goods supply chains."
+    },
+    {
+      "candidate_id": "provenance-and-authentication~0fe58d27-bfc8-43bd-bd11-65a078640376",
+      "verdict": "narrower",
+      "reason": "Camera hardware cryptographic attestation at capture is a direct narrower mechanism for digital content provenance and authentication."
+    },
+    {
+      "candidate_id": "provenance-and-authentication~4e597b0d-6942-4cb1-927d-ab90f4fbafe2",
+      "verdict": "narrower",
+      "reason": "C2PA / Content Credentials is a specific metadata standard directly implementing digital media provenance and authentication."
+    },
+    {
+      "candidate_id": "provenance-and-authentication~ba367f10-b64f-44fb-b978-2088c2f451d4",
+      "verdict": "narrower",
+      "reason": "C2PA / Content Credentials is a specific open cryptographic manifest standard directly implementing digital media provenance and authentication."
+    },
+    {
+      "candidate_id": "qr-color-code~5aabf943-14ad-4e68-a69d-3660c9d2565c",
+      "verdict": "no_link",
+      "reason": "Completely unrelated: 2D optical barcodes versus high-temperature superconducting electrical conductors."
+    },
+    {
+      "candidate_id": "quantifying-emotion~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+      "verdict": "no_link",
+      "reason": "Adjacent: camera-based individual emotion sensing versus computational models simulating emotional spread across social networks."
+    },
+    {
+      "candidate_id": "quantum-biologically-inspired-and-high-performance-computing~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+      "verdict": "no_link",
+      "reason": "Two levels apart: umbrella of three computing paradigms (quantum, bio-inspired, HPC) versus one industry application (logistics) of quantum computing."
+    },
+    {
+      "candidate_id": "quantum-computing-quantum-optimization~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+      "verdict": "narrower",
+      "reason": "Quantum logistics optimization is a direct narrower industry application of quantum optimization."
+    },
+    {
+      "candidate_id": "quantum-computing-quantum-optimization~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+      "verdict": "narrower",
+      "reason": "Quantum algorithms for logistics routing, scheduling, and inventory are a direct narrower application of quantum optimization."
+    },
+    {
+      "candidate_id": "quantum-encryption~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+      "verdict": "no_link",
+      "reason": "Adjacent quantum-security component: QRNGs generate true random numbers (an entropy input), not quantum encryption or quantum-safe cryptography itself."
+    },
+    {
+      "candidate_id": "quantum-improves-research~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+      "verdict": "no_link",
+      "reason": "Adjacent quantum applications: scientific research and drug discovery versus logistics routing and inventory optimization."
+    },
+    {
+      "candidate_id": "quantum-improves-research~11d6e388-dd91-4a43-9767-7dfaf48df3c1",
+      "verdict": "no_link",
+      "reason": "Adjacent quantum applications: scientific research and drug discovery versus supply-chain logistics optimization."
+    },
+    {
+      "candidate_id": "quantum-memory-at-room-temperature~a6ed737c-8deb-4e74-9714-9162377ec6f3",
+      "verdict": "no_link",
+      "reason": "Shares only 'room-temperature': storing quantum states for quantum networks versus zero-resistance electrical superconductors."
+    },
+    {
+      "candidate_id": "quantum-resistant-cryptography~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+      "verdict": "no_link",
+      "reason": "Adjacent: post-quantum cryptographic algorithms resist quantum decryption, whereas QRNGs are hardware randomness generators."
+    },
+    {
+      "candidate_id": "quantum-sensing~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+      "verdict": "narrower",
+      "reason": "Quantum compasses using cold-atom and diamond-NV sensors are a direct narrower navigation application of quantum sensing."
+    },
+    {
+      "candidate_id": "quantum-sensing~2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
+      "verdict": "narrower",
+      "reason": "Atomic-sensor quantum compass navigation systems are a direct narrower application of quantum sensing."
+    },
+    {
+      "candidate_id": "quantum-technologies~0942f741-23d3-48ef-b8d0-d7446d9a96d5",
+      "verdict": "no_link",
+      "reason": "Two levels apart: QRNGs are a specific cryptographic component inside quantum communications, one pillar of broad quantum technologies."
+    },
+    {
+      "candidate_id": "quantum-technologies~a0b212e2-25d0-4853-bf3d-22f25dce3f60",
+      "verdict": "no_link",
+      "reason": "Two levels apart: quantum compass is a specific navigation device within quantum sensing, one pillar of broad quantum technologies."
+    },
+    {
+      "candidate_id": "quantum-wires~457014dc-58db-4c96-a8fe-6c090e8c1a1d",
+      "verdict": "no_link",
+      "reason": "Adjacent high-efficiency conductors: carbon-nanotube quantum wires versus liquid-nitrogen-cooled superconducting tapes."
+    },
+    {
+      "candidate_id": "real-estate-and-home-building-powered-by-platforms~8f8c328f-6682-4fa7-8102-cc0f718196f2",
+      "verdict": "no_link",
+      "reason": "Adjacent proptech: big tech entering real estate and home building versus resident social-engagement hubs in multifamily housing."
+    },
+    {
+      "candidate_id": "real-time-data-collection-for-decision-making-and-planning~9c44f03d-8009-40e6-b4df-288c271a350f",
+      "verdict": "no_link",
+      "reason": "Adjacent: LiDAR is a 3D laser-mapping sensor, whereas the subject is real-time operational and behavioral data platforms for real estate decisions."
+    },
+    {
+      "candidate_id": "real-time-language-translation~603d732d-503a-4f85-b388-79d03db290eb",
+      "verdict": "link",
+      "reason": "Same core technology at the same scope: real-time live speech translation across languages."
+    },
+    {
+      "candidate_id": "real-time-optimization~bc53b6f7-2066-487d-a675-02cbd180e5d0",
+      "verdict": "narrower",
+      "reason": "Subject's claim is real-time logistics route optimization; quantum logistics optimization is a direct narrower algorithmic approach to it."
+    },
+    {
+      "candidate_id": "real-time-optimization~5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d",
+      "verdict": "no_link",
+      "reason": "Adjacent logistics software: control towers provide centralized visibility and exception management rather than real-time route optimization algorithms."
+    },
+    {
+      "candidate_id": "real-time-translation~603d732d-503a-4f85-b388-79d03db290eb",
+      "verdict": "link",
+      "reason": "Same core technology at the same scope: real-time live translation of foreign languages."
+    },
+    {
+      "candidate_id": "redefining-personal-mobility~b35fc980-8140-40e9-88be-936f3231cb2d",
+      "verdict": "no_link",
+      "reason": "Overlapping/adjacent: elderly care robotics includes companion and caregiver roles for older adults only, whereas personal mobility covers assistive mobility for all impaired people."
+    },
+    {
+      "candidate_id": "redefining-personal-mobility~a4423a87-32b8-4d36-9a22-7f21844f69dd",
+      "verdict": "no_link",
+      "reason": "Unrelated: assistive robotics for mobility-impaired individuals versus flexible on-demand public transit routing."
+    },
+    {
+      "candidate_id": "reducing-friction-in-cross-border-transactions~8bcb1f67-18b6-4464-aa4f-e9ea459bd499",
+      "verdict": "no_link",
+      "reason": "Region-prefixed ASEAN fiat QR payment network; different mechanism from subject's digital-currency transfers and narrowed to one region."
+    },
+    {
+      "candidate_id": "reducing-the-cost-of-hydrogen-production~51d9de49-6fd7-45a8-ade6-230f8277a5c1",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Brazil project-status page awaiting FID, not a global technology page on green hydrogen cost reduction."
+    },
+    {
+      "candidate_id": "regenerative-design~c5085a0a-7062-4994-810b-2c0c631c75c9",
+      "verdict": "no_link",
+      "reason": "Two levels apart: regenerative design is a broad cross-domain philosophy (spaces, products, real estate), whereas green roofs are one specific architectural component."
+    },
+    {
+      "candidate_id": "rfid-item~5aabf943-14ad-4e68-a69d-3660c9d2565c",
+      "verdict": "no_link",
+      "reason": "Completely unrelated: item-level RFID tagging versus high-temperature superconductivity."
+    },
+    {
+      "candidate_id": "robot-and-drone-swarms~2a40c6ac-0ac2-42b7-bc6d-2f61553643ec",
+      "verdict": "no_link",
+      "reason": "Opposing/adjacent technology: defense systems neutralizing drone swarms are not robot or drone swarms themselves."
+    },
+    {
+      "candidate_id": "robotaxis~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+      "verdict": "no_link",
+      "reason": "Adjacent autonomous mobility: on-demand robotaxi ride-hailing versus self-driving fixed-route public buses and shuttles."
+    },
+    {
+      "candidate_id": "robotaxis~a4423a87-32b8-4d36-9a22-7f21844f69dd",
+      "verdict": "no_link",
+      "reason": "Adjacent transit model: demand-responsive public transit adjusts routes for passengers without being autonomous robotaxis."
+    },
+    {
+      "candidate_id": "robotic-farm-swarms~69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c",
+      "verdict": "no_link",
+      "reason": "Adjacent agricultural robotics: coordinated field robot swarms versus stationary robotic dairy milking stations."
+    },
+    {
+      "candidate_id": "robotic-healthcare-assistants~b35fc980-8140-40e9-88be-936f3231cb2d",
+      "verdict": "narrower",
+      "reason": "Elderly care robotics is a direct narrower application of robotic healthcare assistants focused on older adults and caregiving."
+    },
+    {
+      "candidate_id": "robotic-healthcare-assistants~3af7cf3b-041d-4175-a2c8-f3431585997f",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Japan deployment page on elderly care robotics; two levels away from global robotic healthcare assistants."
+    },
+    {
+      "candidate_id": "robotic-vision~a06c6784-1d73-40d1-a2c5-3d20fd04d3d5",
+      "verdict": "no_link",
+      "reason": "Adjacent/two levels apart: automotive solid-state LiDAR is a vehicle-specific sensor modality, whereas robotic vision is general multi-sensor robot perception."
+    },
+    {
+      "candidate_id": "robotic-vision~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+      "verdict": "no_link",
+      "reason": "Unrelated except for 'robotic': robot visual perception versus automated drilling rigs in hazardous zones."
+    },
+    {
+      "candidate_id": "robotic-vision~c95b8fb3-e9e2-4efe-aa25-d9a1c6887c83",
+      "verdict": "no_link",
+      "reason": "Adjacent/overlapping sensor: LiDAR is a general 3D laser-ranging modality used across vehicles, mapping, and robotics, neither containing nor contained in robotic vision."
+    },
+    {
+      "candidate_id": "robotics~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+      "verdict": "no_link",
+      "reason": "Two levels apart: general robotics -> industrial/mining robotics -> robotic drilling rigs."
+    },
+    {
+      "candidate_id": "robotics~d88dc07d-34cc-4aac-b07b-1b28c413fa33",
+      "verdict": "no_link",
+      "reason": "Two levels apart: general robotics -> logistics/aviation robotics -> airport turnaround automation."
+    },
+    {
+      "candidate_id": "robotics-outside-controlled-environments~3b29c274-324f-4bd9-8bf7-7733729d1de9",
+      "verdict": "no_link",
+      "reason": "Two levels apart / different scope: broad open-world robotics versus specialized automated drilling rigs for mining/oil."
+    },
+    {
+      "candidate_id": "satellite-data~2e115920-6554-4341-83ed-d73fa6630277",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Australia/NZ page on one specific application (bushfire detection); two levels away from general satellite data."
+    },
+    {
+      "candidate_id": "satellite-data~d83819fe-6fd9-4f85-8da8-f085eaa942b8",
+      "verdict": "no_link",
+      "reason": "Overlapping/adjacent: hyperspectral imaging is a spectral sensing technique deployed on both airborne and orbital platforms, neither strictly contained in nor containing satellite data."
+    },
+    {
+      "candidate_id": "satellite-data~de97248e-f2dd-45a0-a325-ef290d1b54e6",
+      "verdict": "no_link",
+      "reason": "Adjacent: hyperspectral imaging is a general multi-wavelength imaging technique not specific to satellites."
+    },
+    {
+      "candidate_id": "satellite-data~796ced63-67ca-47cf-a987-26423461bbc1",
+      "verdict": "no_link",
+      "reason": "Adjacent: maritime domain awareness fuses radar, AIS, uncrewed vessels, and satellites for security, so it is not contained in satellite data."
+    },
+    {
+      "candidate_id": "satellite-data~9c44f03d-8009-40e6-b4df-288c271a350f",
+      "verdict": "no_link",
+      "reason": "Adjacent/unrelated: laser-based 3D urban LiDAR mapping versus satellite data."
+    },
+    {
+      "candidate_id": "scaling-of-telemedicine~9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Brazil page on Amazon riverine telehealth; two levels away from global scaling of telemedicine."
+    },
+    {
+      "candidate_id": "screens~7d48bd2f-138a-4843-a777-1705e73a92c1",
+      "verdict": "narrower",
+      "reason": "Subject's claim highlights new display form factors and surface screens; transparent OLED and MicroLED screens are a direct narrower technology."
+    },
+    {
+      "candidate_id": "search-interfaces-evolve-with-ai-and-voice~c571e24e-8cc8-4b80-9d4f-895035044d9d",
+      "verdict": "no_link",
+      "reason": "Adjacent: AI/multimodal information-search interfaces versus general hands-free voice agents for device and service control."
+    },
+    {
+      "candidate_id": "self-driven-airborne-taxi~3f1543fc-6f11-4d66-a96e-d9d7df23d96a",
+      "verdict": "broader",
+      "reason": "Urban Air Mobility (UAM) platforms cover eVTOL aircraft for air taxi, medical, and cargo transport, directly broader than self-driven airborne taxis."
+    },
+    {
+      "candidate_id": "self-driven-airborne-taxi~bdb61656-6b2b-460c-bbf3-3f149c12d1d2",
+      "verdict": "no_link",
+      "reason": "Region-prefixed South Korea UAM program page (Hyundai Supernal / K-UAM); broader by topic and narrower by region than global self-driven airborne taxis."
+    },
+    {
+      "candidate_id": "self-driving-bus~cc1df3c5-d8bf-46a5-9231-3c3623006749",
+      "verdict": "broader",
+      "reason": "Autonomous public transit encompasses self-driving buses and shuttles, directly broader than self-driving buses alone."
+    },
+    {
+      "candidate_id": "self-driving-trucks~f7ba856c-365a-44fd-ad96-08dcac37bc59",
+      "verdict": "no_link",
+      "reason": "Adjacent: subject's claim is specifically highway long-haul freight trucks, whereas autonomous haulage systems are off-road mining trucks and loaders."
+    },
+    {
+      "candidate_id": "self-healing-system-technology~fa1595c7-97c8-4623-952a-0c0a7d4e14c2",
+      "verdict": "narrower",
+      "reason": "Self-healing power-grid fault-recovery algorithms are a direct narrower domain application of self-healing system technology."
+    },
+    {
+      "candidate_id": "self-organized-planning~09173313-8133-4951-bfae-c9e09a4644d8",
+      "verdict": "no_link",
+      "reason": "Adjacent lifecycle stages: automated urban planning and site selection versus robotic maintenance and repair of existing infrastructure."
+    },
+    {
+      "candidate_id": "self-organized-planning~9f6c151e-9498-443c-842a-dc4744b05a1b",
+      "verdict": "no_link",
+      "reason": "Adjacent planning paradigms: automated/algorithmic site selection and deployment versus citizen-facing participatory urban planning tools."
+    },
+    {
+      "candidate_id": "semiconductor-supply-chain~7204a39e-2dda-496a-b04d-1ea9ba29e12a",
+      "verdict": "no_link",
+      "reason": "Adjacent: semiconductor/AI supply chain chokepoints versus general AI geopolitical risk-modeling software for supply chains."
+    },
+    {
+      "candidate_id": "sensor-fusion~b82e7e5d-f3c6-410c-b20c-819b83e66a41",
+      "verdict": "no_link",
+      "reason": "Region-prefixed Brazilian military border surveillance program (SISFRON); two levels away from general sensor fusion."
+    },
+    {
+      "candidate_id": "sensory-journalism~d65b695f-6a11-4a9e-a6e6-d59d4cf39810",
+      "verdict": "no_link",
+      "reason": "Adjacent immersive journalism forms: wearable/sensor-based sensory journalism versus volumetric video and spatial audio spatial journalism."
+    },
+    {
+      "candidate_id": "simulated-teachers~5681ddf1-7fca-4850-a0a9-68c773049cc2",
+      "verdict": "no_link",
+      "reason": "Adjacent AI edtech: software-based simulated teachers versus AI virtual classmates for collaborative learning."
+    },
+    {
+      "candidate_id": "simulating-empathy-and-emotion~373d8489-7d93-4dc4-b5cb-80ef333b0770",
+      "verdict": "no_link",
+      "reason": "Adjacent: measuring an individual's emotional biomarkers versus modeling population-level emotional spread in social networks."
+    },
+    {
+      "candidate_id": "small-modular-nuclear-reactors~804116ae-8a95-4b40-a3c8-798963ebfa1a",
+      "verdict": "no_link",
+      "reason": "Adjacent reactor class (and region-prefixed): Korea's APR-1400 is a large 1,400 MW conventional nuclear reactor, not a small modular reactor."
+    },
+    {
+      "candidate_id": "smart-city-initiatives~bdb61656-6b2b-460c-bbf3-3f149c12d1d2",
+      "verdict": "no_link",
+      "reason": "Two levels apart and region-prefixed: South Korea's UAM/Supernal program versus broad global smart city initiatives."
+    },
+    {
+      "candidate_id": "smart-city-systems~373412af-46bf-49de-8f05-44ef5e7bd30a",
+      "verdict": "no_link",
+      "reason": "Two levels apart: broad smart city systems -> intelligent traffic management -> AI transit signal priority."
+    },
+    {
+      "candidate_id": "smart-city-systems~a383431d-f04c-43fe-87d5-7605e524f7cd",
+      "verdict": "no_link",
+      "reason": "Two levels apart: broad smart city systems -> intelligent traffic management -> AI transit signal priority."
+    },
+    {
+      "candidate_id": "smart-eyewear-and-head-mounted-displays~92b6c137-692a-4be1-9149-ea43a11f5afb",
+      "verdict": "narrower",
+      "reason": "Passthrough AR glasses are a direct narrower device category within smart eyewear and head-mounted displays."
+    },
+    {
+      "candidate_id": "smart-grids-and-distributed-energy~80eb2130-2010-4f7e-bcbf-f684e7236939",
+      "verdict": "narrower",
+      "reason": "Grid-interactive efficient buildings actively managing demand and storage for grid stability are a direct narrower component of smart grids and distributed energy."
+    },
+    {
+      "candidate_id": "smart-grids-and-distributed-energy~2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0",
+      "verdict": "narrower",
+      "reason": "An AI-managed autonomous urban energy grid integrating renewables, storage, and EVs is a direct narrower implementation of smart grids and distributed energy."
+    },
+    {
+      "candidate_id": "smart-grids-and-distributed-energy~b41c0c5c-3560-4e7d-a29e-c436def84994",
+      "verdict": "narrower",
+      "reason": "Industrial demand flexibility modulating facility load to balance the grid is a direct narrower demand-side mechanism of smart grids and distributed energy."
+    },
+    {
+      "candidate_id": "smart-parking-and-roadways-predictability~373412af-46bf-49de-8f05-44ef5e7bd30a",
+      "verdict": "no_link",
+      "reason": "Adjacent urban traffic systems: smart parking and roadway predictability versus AI transit signal priority for buses and trams."
+    },
+    {
+      "candidate_id": "smart-ports~6c4c9df4-21c8-4cfb-abe8-765c99360023",
+      "verdict": "no_link",
+      "reason": "Adjacent logistics: smart port terminal operations and cargo loading/unloading versus digital freight shipper-carrier marketplaces."
+    },
+    {
+      "candidate_id": "smart-resource-management~cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+      "verdict": "no_link",
+      "reason": "Unrelated beyond hospitality/travel adjacency: hospitality resource management platforms versus geopolitical and climate travel risk intelligence."
+    },
+    {
+      "candidate_id": "smart-transformers~281fa271-42d5-4c7c-a390-67c14cbe94ef",
+      "verdict": "no_link",
+      "reason": "Adjacent grid-stabilization layers: smart transformers are power-electronics substation hardware, whereas autonomous grid orchestration is AI control software."
+    },
+    {
+      "candidate_id": "smart-wind-and-solar-power~09573007-e814-43ef-ac6b-9df0e4bbc6db",
+      "verdict": "broader",
+      "reason": "Subject's claim is AI forecasting to integrate wind and solar; ML weather forecasting models wind, solar, and extreme weather more broadly."
+    },
+    {
+      "candidate_id": "smart-wind-and-solar-power~9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
+      "verdict": "no_link",
+      "reason": "Adjacent grid forecasting: predicting electricity demand and load rather than forecasting wind and solar renewable generation."
+    },
+    {
+      "candidate_id": "smart-wind-and-solar-power~2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0",
+      "verdict": "no_link",
+      "reason": "Adjacent: urban autonomous energy grids optimizing EVs and storage versus AI generation forecasting for wind and solar integration."
+    },
+    {
+      "candidate_id": "smart-wind-and-solar-power~281fa271-42d5-4c7c-a390-67c14cbe94ef",
+      "verdict": "broader",
+      "reason": "Autonomous grid orchestration (AI grid control for renewables, storage, and demand) is directly broader than AI-assisted wind and solar grid integration."
+    }
+  ]
+}
