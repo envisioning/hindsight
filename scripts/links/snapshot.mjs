@@ -1,10 +1,10 @@
-// Snapshot the published research technologies and their embeddings (#59, D48, #137).
-// Usage: CMS_WORKER_TOKEN=... CMS_URL=... CMS_ANON_KEY=... [OPENROUTER_API_KEY=...] LINKS_CACHE=<dir> node scripts/links/snapshot.mjs
+// Snapshot the published research technologies and their embeddings (#59, D48, #137, #117).
+// Usage: CMS_WORKER_TOKEN=... LINKS_CACHE=<dir> node scripts/links/snapshot.mjs
 //        LINKS_CACHE=<dir> node scripts/links/snapshot.mjs --from-cache
-// Reads published `research`, `technologies` and `canonical_technologies` (anon role). Never writes to the CMS.
-// Stored OpenAI vectors live in Postgres (frozen since core#434/#444); any published technology in D1 without
-// a stored Postgres vector is embedded with the same model (text-embedding-3-large, 1536 dims) when OPENROUTER_API_KEY is set.
-// Writes, outside git: <cache>/technologies.json (rows with text, canonical_id, canonical_slug) and technologies.{ids.json,f32,hashes.json}.
+// Reads published `research`, `technologies` and `canonical_technologies` from the CMS Worker (anon role). Never writes to the CMS.
+// Technology vectors are computed with the CMS Worker's `embed_texts` RPC (@cf/baai/bge-m3, 1024 dims) and cached
+// by id:text_sha256 in LINKS_CACHE so unchanged rows are not re-embedded.
+// Writes, outside git: <cache>/technologies.json (rows with text, canonical_id, canonical_slug) and technologies.{ids.json,f32,hashes.json,meta.json}.
 // The cache keeps every published technology the CMS returned; projects in data/links/excluded-projects.json
 // (D52) are left out of the repo snapshot here and out of the candidates in candidates.mjs.
 // Writes, in git: data/links/technologies-snapshot.json (id, URL parts, title, sha256 of the embedding text; no vectors).
@@ -13,6 +13,7 @@
 // exclusion change), keeping the CMS-side counts and taken_at of the committed snapshot.
 import path from "node:path";
 import {
+	EMBED_BATCH,
 	EMBEDDING_DIMENSIONS,
 	EMBEDDING_MODEL,
 	LINKS,
@@ -45,52 +46,32 @@ if (fromCache) {
 	takenAt = prevSnapshot.taken_at;
 } else {
 	// Load any previously cached vectors keyed by id:text_sha256 so unchanged rows are not re-embedded.
+	// Ignore stale caches from a previous embedding model or dimension count.
 	const cachedVecs = new Map();
 	const hashFile = path.join(dir, "technologies.hashes.json");
 	if (exists(hashFile) && exists(path.join(dir, "technologies.f32"))) {
-		const hashes = readJson(hashFile);
-		const { ids, vecs } = loadVectors("technologies");
-		ids.forEach((id, i) => cachedVecs.set(`${id}:${hashes[i]}`, Array.from(vecs[i])));
-	}
-
-	// Stored OpenAI vectors live in Postgres (frozen there since core#434/#444).
-	const pgVecs = new Map();
-	if (process.env.CMS_URL && process.env.CMS_ANON_KEY) {
-		const pgRows = await cmsRows("technologies?select=id,embedding&embedding=not.is.null&order=id", { postgres: true });
-		for (const p of pgRows) {
-			if (!p.embedding) continue;
-			const vec = typeof p.embedding === "string" ? JSON.parse(p.embedding) : p.embedding;
-			if (vec.length !== EMBEDDING_DIMENSIONS) throw new Error(`${p.id}: ${vec.length} dimensions`);
-			pgVecs.set(p.id, vec);
+		try {
+			const hashes = readJson(hashFile);
+			const { ids, vecs } = loadVectors("technologies");
+			ids.forEach((id, i) => cachedVecs.set(`${id}:${hashes[i]}`, Array.from(vecs[i])));
+		} catch (err) {
+			console.log(`ignoring stale technologies cache: ${err.message}`);
 		}
 	}
 
-	const useWorker = Boolean(process.env.CMS_WORKER_TOKEN);
-	const research = await cmsRows("research?select=id,slug,title,published&published=eq.true", { postgres: !useWorker });
+	const research = await cmsRows("research?select=id,slug,title,published&published=eq.true");
 	const byProject = new Map(research.map((r) => [r.id, r]));
 	const canonicalSlugById = new Map();
-	if (useWorker) {
-		const canons = await cmsRows("canonical_technologies?select=id,slug&order=id");
-		for (const c of canons) canonicalSlugById.set(c.id, c.slug);
-	}
+	const canons = await cmsRows("canonical_technologies?select=id,slug&order=id");
+	for (const c of canons) canonicalSlugById.set(c.id, c.slug);
 	const techs = await cmsRows(
-		useWorker
-			? "technologies?select=id,research_id,original_id,canonical_id,title,summary,description,updated_at&published=eq.true&order=id"
-			: "technologies?select=id,research_id,original_id,title,summary,description,updated_at&published=eq.true&order=id",
-		{ postgres: !useWorker },
+		"technologies?select=id,research_id,original_id,canonical_id,title,summary,description,updated_at&published=eq.true&order=id",
 	);
 
 	rows = [];
 	const toEmbed = [];
 	let skippedProject = 0;
-	let skippedNoVector = 0;
 	let embeddedNow = 0;
-
-	const checks = exists(path.join(LINKS, "model-checks.json")) ? readJson(path.join(LINKS, "model-checks.json")) : [];
-	const lastCheck = checks.at(-1);
-	const canEmbed =
-		Boolean(process.env.OPENROUTER_API_KEY) &&
-		Boolean(lastCheck?.pass && lastCheck.model === EMBEDDING_MODEL && lastCheck.dimensions === EMBEDDING_DIMENSIONS);
 
 	for (const t of techs) {
 		const project = byProject.get(t.research_id);
@@ -100,7 +81,7 @@ if (fromCache) {
 		}
 		const text = technologyText(t);
 		const textHash = sha256(text);
-		const vec = cachedVecs.get(`${t.id}:${textHash}`) ?? pgVecs.get(t.id) ?? null;
+		const vec = cachedVecs.get(`${t.id}:${textHash}`) ?? null;
 		const row = {
 			id: t.id,
 			research_slug: project.slug,
@@ -117,16 +98,15 @@ if (fromCache) {
 		};
 		if (vec) {
 			rows.push(row);
-		} else if (!excluded.has(project.slug) && canEmbed) {
-			toEmbed.push({ row, text });
 		} else {
-			skippedNoVector++;
+			toEmbed.push({ row, text });
 		}
 	}
 
 	if (toEmbed.length) {
-		for (let i = 0; i < toEmbed.length; i += 100) {
-			const batch = toEmbed.slice(i, i + 100);
+		console.log(`${rows.length + toEmbed.length} technologies; ${rows.length} cached; ${toEmbed.length} to embed (${EMBEDDING_MODEL})`);
+		for (let i = 0; i < toEmbed.length; i += EMBED_BATCH) {
+			const batch = toEmbed.slice(i, i + EMBED_BATCH);
 			const vecs = await embed(
 				batch.map((b) => b.text),
 				`technologies ${i}`,
@@ -136,7 +116,7 @@ if (fromCache) {
 				rows.push(b.row);
 				embeddedNow++;
 			});
-			process.stdout.write(`\rembedded technologies ${Math.min(i + 100, toEmbed.length)}/${toEmbed.length}`);
+			process.stdout.write(`\rembedded technologies ${Math.min(i + EMBED_BATCH, toEmbed.length)}/${toEmbed.length}`);
 		}
 		process.stdout.write("\n");
 	}
@@ -159,8 +139,8 @@ if (fromCache) {
 		published_projects: research.length,
 		published_technologies: techs.length,
 		in_unpublished_project: skippedProject,
-		without_embedding: skippedNoVector,
-		...(embeddedNow ? { embedded_via_openrouter: embeddedNow } : {}),
+		without_embedding: 0,
+		...(embeddedNow ? { embedded_via_worker: embeddedNow } : {}),
 	};
 	takenAt = new Date().toISOString();
 }
@@ -189,7 +169,7 @@ const counts = {
 };
 writeJson(snapshotFile, {
 	taken_at: takenAt,
-	note: "Published technologies in published research projects, with embeddings (text-embedding-3-large at 1536 dimensions). Vectors are not committed. Technologies of excluded projects (data/links/excluded-projects.json, D52) are left out.",
+	note: `Published technologies in published research projects, with CMS Worker embeddings (${EMBEDDING_MODEL} at ${EMBEDDING_DIMENSIONS} dimensions). Vectors are not committed. Technologies of excluded projects (data/links/excluded-projects.json, D52) are left out.`,
 	excluded_projects: [...excluded.keys()].sort(),
 	counts,
 	technologies: merged,

@@ -1,10 +1,9 @@
-// Shared helpers for the subject-technology link pipeline (#59, D48).
+// Shared helpers for the subject-technology link pipeline (#59, D48, #117).
 // Secrets come from the process environment only and are never written or logged:
-//   CMS_URL, CMS_ANON_KEY   public anon key of the Core CMS (read, published rows only)
-//   CMS_WORKER_TOKEN        token of the CMS Worker (scope research:read). The CMS moves from
-//                           Supabase to the CMS Worker on D1 one table group at a time (envisioning/core#444);
-//                           GET /v1/groups says where each group is. CMS_WORKER_URL is optional.
-//   OPENROUTER_API_KEY      embeddings
+//   CMS_WORKER_TOKEN        token of the CMS Worker (scope research:read). Used to read research
+//                           tables (envisioning/core#444) and embed texts via the Worker's
+//                           embed_texts RPC (@cf/baai/bge-m3, 1024 dims, core#434). CMS_WORKER_URL is optional.
+//   CMS_URL, CMS_ANON_KEY   fallback public anon key of the Core CMS (only when research is not on D1)
 // LINKS_CACHE: a directory outside git for vectors and CMS snapshots.
 import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -15,9 +14,11 @@ export const REPO = path.resolve(import.meta.dirname, "../..");
 export const LINKS = path.join(REPO, "data/links");
 export const NORMALIZED = path.join(REPO, "data/normalized");
 
-/** The model and dimensions of `technologies.embedding` in the Core CMS (AGENTS.md, Traps). */
-export const EMBEDDING_MODEL = "openai/text-embedding-3-large";
-export const EMBEDDING_DIMENSIONS = 1536;
+/** The model and dimensions of the CMS Worker's embeddings (Workers AI via embed_texts RPC, core#434, #117). */
+export const EMBEDDING_MODEL = "@cf/baai/bge-m3";
+export const EMBEDDING_DIMENSIONS = 1024;
+/** Max texts per CMS Worker embed_texts RPC call (core workers/cms/src/embeddings.ts EMBED_BATCH). */
+export const EMBED_BATCH = 50;
 
 const USER_AGENT = "Mozilla/5.0";
 
@@ -46,8 +47,12 @@ export function excludedProjects() {
 	return new Map(readJson(f).projects.map((p) => [p.research_slug, p]));
 }
 
-/** Same recipe as research `scripts/sync-cms-embeddings.ts`. */
-export const technologyText = (t) => [t.title, t.summary, t.description].filter(Boolean).join("\n\n");
+/** Same recipe as the CMS Worker's `rowText` (core workers/cms/src/embeddings.ts). */
+export const technologyText = (t) =>
+	[t.title, t.summary, t.description]
+		.filter((p) => typeof p === "string" && p.trim())
+		.join("\n\n")
+		.trim() || "(no text)";
 
 /** Default local priority list of canonical technology slugs (outside the repo, private; #137). */
 export function defaultPriorityFile() {
@@ -119,30 +124,57 @@ export async function cmsRows(query, { postgres = false } = {}) {
 	}
 }
 
-/** Embed texts through OpenRouter; logs request counts and usage (never the key) to <cache>/requests.jsonl. */
+/** POST /v1/rest/rpc/<fn> on the CMS Worker using CMS_WORKER_TOKEN (scope research:read). */
+export async function workerRpc(fn, payload) {
+	const token = process.env.CMS_WORKER_TOKEN;
+	if (!token) throw new Error("set CMS_WORKER_TOKEN (CMS Worker token, research:read)");
+	const res = await fetch(`${workerOrigin()}/v1/rest/rpc/${fn}`, {
+		method: "POST",
+		headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "User-Agent": USER_AGENT },
+		body: JSON.stringify(payload),
+	});
+	const body = await res.json().catch(() => null);
+	return { ok: res.ok, status: res.status, body };
+}
+
+/**
+ * Embed texts through the CMS Worker's `embed_texts` RPC (@cf/baai/bge-m3, 1024 dims).
+ * Chunks to EMBED_BATCH (50) texts per request and logs request counts (never the token) to <cache>/requests.jsonl.
+ */
 export async function embed(texts, label) {
-	const key = process.env.OPENROUTER_API_KEY;
-	if (!key) throw new Error("set OPENROUTER_API_KEY");
-	for (let attempt = 1; ; attempt++) {
-		const res = await fetch("https://openrouter.ai/api/v1/embeddings", {
-			method: "POST",
-			headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", "User-Agent": USER_AGENT },
-			body: JSON.stringify({ model: EMBEDDING_MODEL, input: texts, dimensions: EMBEDDING_DIMENSIONS }),
-		});
-		const body = await res.json().catch(() => null);
-		const ok = res.ok && Array.isArray(body?.data) && body.data.length === texts.length;
-		appendFileSync(
-			path.join(cacheDir(), "requests.jsonl"),
-			JSON.stringify({ at: new Date().toISOString(), label, n: texts.length, status: res.status, ok, usage: body?.usage ?? null }) + "\n",
-		);
-		if (ok) {
-			const vecs = body.data.sort((a, b) => a.index - b.index).map((d) => d.embedding);
-			for (const v of vecs) if (v.length !== EMBEDDING_DIMENSIONS) throw new Error(`got ${v.length} dimensions`);
-			return vecs;
+	if (!process.env.CMS_WORKER_TOKEN) throw new Error("set CMS_WORKER_TOKEN (CMS Worker token, research:read)");
+	const normalized = texts.map((t) => String(t ?? "").trim() || "(no text)");
+	const out = [];
+	for (let offset = 0; offset < normalized.length; offset += EMBED_BATCH) {
+		const chunk = normalized.slice(offset, offset + EMBED_BATCH);
+		const chunkLabel = normalized.length > EMBED_BATCH ? `${label}+${offset}` : label;
+		for (let attempt = 1; ; attempt++) {
+			const { ok: httpOk, status, body } = await workerRpc("embed_texts", { texts: chunk });
+			const ok =
+				httpOk &&
+				body?.model === EMBEDDING_MODEL &&
+				body?.dimensions === EMBEDDING_DIMENSIONS &&
+				Array.isArray(body?.vectors) &&
+				body.vectors.length === chunk.length;
+			appendFileSync(
+				path.join(cacheDir(), "requests.jsonl"),
+				JSON.stringify({ at: new Date().toISOString(), label: chunkLabel, n: chunk.length, status, ok, model: body?.model ?? null }) + "\n",
+			);
+			if (ok) {
+				for (const v of body.vectors) {
+					if (!Array.isArray(v) || v.length !== EMBEDDING_DIMENSIONS) throw new Error(`got ${v?.length ?? 0} dimensions`);
+				}
+				out.push(...body.vectors);
+				break;
+			}
+			if (attempt >= 3) {
+				const detail = body?.message ?? body?.error ?? (body?.model ? `model=${body.model} dims=${body.dimensions}` : "");
+				throw new Error(`embedding failed: ${status} ${JSON.stringify(detail).slice(0, 200)}`);
+			}
+			await new Promise((r) => setTimeout(r, 2000 * attempt));
 		}
-		if (attempt >= 3) throw new Error(`embedding failed: ${res.status} ${JSON.stringify(body?.error ?? "").slice(0, 200)}`);
-		await new Promise((r) => setTimeout(r, 2000 * attempt));
 	}
+	return out;
 }
 
 export function unit(v) {
@@ -160,19 +192,36 @@ export function dot(a, b) {
 
 export const cosine = (a, b) => dot(unit(a), unit(b));
 
-/** Vectors cache: <name>.json (ids, order) + <name>.f32 (unit vectors, row-major). */
+/** Vectors cache: <name>.ids.json (ids, order), <name>.f32 (unit vectors, row-major), <name>.meta.json (model, dimensions). */
 export function saveVectors(name, ids, vecs) {
 	const dir = cacheDir();
 	const buf = new Float32Array(ids.length * EMBEDDING_DIMENSIONS);
-	vecs.forEach((v, i) => buf.set(unit(v), i * EMBEDDING_DIMENSIONS));
+	vecs.forEach((v, i) => {
+		if (v.length !== EMBEDDING_DIMENSIONS) throw new Error(`${name}[${i}]: got ${v.length} dimensions, expected ${EMBEDDING_DIMENSIONS}`);
+		buf.set(unit(v), i * EMBEDDING_DIMENSIONS);
+	});
 	writeFileSync(path.join(dir, `${name}.f32`), Buffer.from(buf.buffer));
 	writeJson(path.join(dir, `${name}.ids.json`), ids);
+	writeJson(path.join(dir, `${name}.meta.json`), { model: EMBEDDING_MODEL, dimensions: EMBEDDING_DIMENSIONS });
 }
 
 export function loadVectors(name) {
 	const dir = cacheDir();
+	const metaFile = path.join(dir, `${name}.meta.json`);
+	if (existsSync(metaFile)) {
+		const meta = readJson(metaFile);
+		if (meta.model !== EMBEDDING_MODEL || meta.dimensions !== EMBEDDING_DIMENSIONS) {
+			throw new Error(`${name} cache is ${meta.model} (${meta.dimensions}d), expected ${EMBEDDING_MODEL} (${EMBEDDING_DIMENSIONS}d)`);
+		}
+	}
 	const ids = readJson(path.join(dir, `${name}.ids.json`));
 	const raw = readFileSync(path.join(dir, `${name}.f32`));
+	const expectedBytes = ids.length * EMBEDDING_DIMENSIONS * 4;
+	if (raw.byteLength !== expectedBytes) {
+		throw new Error(
+			`${name}.f32 size mismatch: expected ${expectedBytes} bytes for ${ids.length} x ${EMBEDDING_DIMENSIONS}d, got ${raw.byteLength} (stale cache from another model?)`,
+		);
+	}
 	const all = new Float32Array(raw.buffer, raw.byteOffset, raw.byteLength / 4);
 	const vecs = ids.map((_, i) => all.subarray(i * EMBEDDING_DIMENSIONS, (i + 1) * EMBEDDING_DIMENSIONS));
 	return { ids, vecs };
