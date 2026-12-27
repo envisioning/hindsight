@@ -32,9 +32,9 @@ Subject text (the embedding input) is `data/normalized/subject-text.json`, writt
 Secrets go only into the process environment of the command that needs them. Vectors and CMS rows are cached in `LINKS_CACHE`, a directory outside the repo; verifier input goes to another directory outside the repo (`<verifier dir>`).
 
 ```
-LINKS_CACHE=<cache> CMS_URL=... CMS_ANON_KEY=... node scripts/links/snapshot.mjs
-LINKS_CACHE=<cache> OPENROUTER_API_KEY=... node scripts/links/check-model.mjs        # stops unless cosine > 0.9
-LINKS_CACHE=<cache> OPENROUTER_API_KEY=... node scripts/links/embed-subjects.mjs
+LINKS_CACHE=<cache> CMS_WORKER_TOKEN=... node scripts/links/snapshot.mjs
+LINKS_CACHE=<cache> CMS_WORKER_TOKEN=... node scripts/links/check-model.mjs        # stops unless cosine > 0.9
+LINKS_CACHE=<cache> CMS_WORKER_TOKEN=... node scripts/links/embed-subjects.mjs
 LINKS_CACHE=<cache> node scripts/links/candidates.mjs --run <run> --out <verifier dir>
 # verifiers A and B per batch (docs/grading/link-verifier.md), blind; copy their files into runs/<run>/verdicts/
 node scripts/links/agreement.mjs <run> --out <verifier dir>                         # kappa >= 0.6 (D11)
