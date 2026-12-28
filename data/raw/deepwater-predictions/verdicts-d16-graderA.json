@@ -1,0 +1,1363 @@
+{
+ "rule": "D16",
+ "grader": "A",
+ "model": "claude-sonnet-5-6",
+ "verdicts": [
+  {
+   "id": "deepwater-predictions-2018-001",
+   "verdict": "hit",
+   "reading": "In 2018 AI stays prominent and Google DeepMind delivers an advance that counts as a small step toward general AI.",
+   "mainstream_test": "D30 event test: a notable DeepMind generality or science advance in 2018",
+   "reason": "'AI theme continues' is status quo and earns no credit. DeepMind published a notable advance in December 2018 (AlphaFold at CASP13). The bar 'small step' is very low and no measure of AGI progress exists, so confidence is low.",
+   "evidence": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7079254",
+     "title": "Protein structure prediction at CASP13 (seen in search results)",
+     "date": "2019-12-01",
+     "shows": "DeepMind entered CASP13 in December 2018 and AlphaFold placed first in free modelling"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-002",
+   "verdict": "hit",
+   "reading": "In 2018 VR headsets become untethered, but VR does not reach mass adoption that year.",
+   "mainstream_test": "Existence test for untethered headsets; D16 5%/20% for take-off",
+   "reason": "Standalone headsets (Oculus Go) shipped and grew fast, while total VR shipments fell. VR did not take off in 2018.",
+   "evidence": [
+    {
+     "url": "https://techpowerup.com/247405/idc-despite-sharp-decline-in-vr-headset-shipments-in-q2-2018-market-outlook-remains-positive",
+     "title": "IDC: VR headset shipments down in 2Q18",
+     "date": "2018-09-06",
+     "shows": "VR shipments fell 33.7% year on year; standalone headsets grew 418% to 212,000 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-003",
+   "verdict": "miss",
+   "reading": "Google's share of the smart speaker market rises in 2018.",
+   "mainstream_test": "D66 direction test on Google's unit share",
+   "reason": "Canalys figures give Google 32.3% in 2017 (11.2m of 34.7m) and 30.0% in 2018 (23.4m of 78.0m). Units doubled but share fell.",
+   "evidence": [
+    {
+     "url": "https://iconnect007.com/article/115711/smart-speaker-market-booms-in-2018-driven-by-google-alibaba-and-xiaomi/115714/ein",
+     "title": "Smart speaker market booms in 2018 (Canalys)",
+     "date": "2019-02-26",
+     "shows": "2018: 78.0m units, Google 23.4m, up from 11.2m of 34.7m in 2017 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-004",
+   "verdict": "hit",
+   "reading": "Tesla produces more than 150,000 Model 3 in 2018.",
+   "mainstream_test": "D16 numeric rule with a lower bound",
+   "reason": "Model 3 production in 2018 was about 153,000.",
+   "evidence": [
+    {
+     "url": "https://insideevs.com/news/341868/tesla-delivers-63150-model-3-in-q4-almost-150000-in-2018/",
+     "title": "Tesla Delivers 63,150 Model 3 In Q4",
+     "date": "2019-01-02",
+     "shows": "Model 3 production year to date 2018 of 152,977 (seen in search results)"
+    },
+    {
+     "url": "https://ir.tesla.com/press-release/tesla-q4-2018-vehicle-production-deliveries-also-announcing-2000",
+     "title": "Tesla Q4 2018 production and deliveries",
+     "date": "2019-01-02",
+     "shows": "Official Q4 2018 release"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-005",
+   "verdict": "hit",
+   "reading": "In 2018 major automakers announce larger EV line-ups, and autonomous driving does not ramp before 2021.",
+   "mainstream_test": "D30 event test; second part is a negative forecast",
+   "reason": "Automakers announced large EV line-ups in early 2018. Driverless service stayed limited to a small Phoenix service through 2020. A reading that also requires a ramp in 2021 would give partial.",
+   "evidence": [
+    {
+     "url": "https://www.npr.org/2018/01/11/577279673/established-automakers-announce-bold-moves-in-electrification",
+     "title": "Established automakers announce bold moves in electrification",
+     "date": "2018-01-11",
+     "shows": "Several major automakers announced large EV plans (seen in search results)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Waymo",
+     "title": "Waymo",
+     "date": "2026",
+     "shows": "Waymo One opened fully driverless rides to the public in Phoenix only in October 2020; San Francisco testing began 2021"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-006",
+   "verdict": "hit",
+   "reading": "Bitcoin's price falls in 2018.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Bitcoin fell 73.6% in 2018.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, BTC-USD",
+     "date": "2025-12-31",
+     "shows": "2018: -73.6% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-007",
+   "verdict": "hit",
+   "reading": "Apple's FY18 iPhone average selling price is about $740, above the Street's $710.",
+   "mainstream_test": "D16 numeric rule (hit within 10%)",
+   "reason": "FY18 iPhone revenue $166.7bn over 217.7m units gives about $766, 3.5% from $740 and above $710.",
+   "evidence": [
+    {
+     "url": "https://www.fool.com/investing/2018/11/03/apples-iphone-just-had-its-best-year-ever.aspx",
+     "title": "Apple's iPhone just had its best year ever",
+     "date": "2018-11-03",
+     "shows": "FY18: 217.7m iPhones, $166.7bn revenue (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2018-008",
+   "verdict": "miss",
+   "reading": "Amazon acquires Target in 2018.",
+   "mainstream_test": "D30 event test",
+   "reason": "No acquisition happened. Target remains an independent listed company.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Target_Corporation",
+     "title": "Target Corporation",
+     "date": "2026",
+     "shows": "Publicly traded; no Amazon acquisition recorded"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-001",
+   "verdict": "hit",
+   "reading": "Apple stock has the highest return of the five FAANG stocks in 2019.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Apple +86%, Meta +57%, Alphabet +28%, Amazon +23%, Netflix +21%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AAPL",
+     "date": "2025-12-31",
+     "shows": "2019: +86.2% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, META",
+     "date": "2025-12-31",
+     "shows": "2019: +56.6% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://techcrunch.com/2019/12/31/techs-biggest-companies-are-worth-5t-as-2019s-epic-stock-market-run-wraps",
+     "title": "Tech's biggest companies are worth ~$5T",
+     "date": "2019-12-31",
+     "shows": "Apple +86%, Facebook +57%, Amazon +23%, Alphabet +29%"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-002",
+   "verdict": "miss",
+   "reading": "Cutting back on technology use ranks among the ten most common New Year's resolutions for 2019.",
+   "mainstream_test": "D30 event test: rank in a national resolution poll",
+   "reason": "In the YouGov US poll the social media item ranks outside the top ten. The Marist poll for 2019 does not list it among the leading answers.",
+   "evidence": [
+    {
+     "url": "https://d25d2506sfb94s.cloudfront.net/cumulus_uploads/document/307bcd90p8/Results%20for%20Editorial%20(NYRs2019)%20293%207.12.2018.xlsx%20%20[Group].pdf",
+     "title": "YouGov US poll, New Year's resolutions 2019",
+     "date": "2018-12-07",
+     "shows": "'Spend less time on social media' chosen by 19% of resolution makers, below at least ten other resolutions"
+    },
+    {
+     "url": "https://maristpoll.marist.edu/polls/npr-pbs-newshour-marist-poll-national-survey-results-analysis-2019-new-years-resolutions/",
+     "title": "NPR/PBS NewsHour/Marist: 2019 resolutions",
+     "date": "2018-12-28",
+     "shows": "Top resolutions are exercise, smoking, weight, diet, being a better person (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-003",
+   "verdict": "hit",
+   "reading": "At least four US tech unicorns valued at $10bn or more go public in 2019.",
+   "mainstream_test": "D16 numeric rule with a lower bound; direct listings count",
+   "reason": "Uber, Lyft, Pinterest (about $10-13bn) and Slack (direct listing) reached public markets at $10bn or more. The count of four depends on Pinterest and on Slack's direct listing.",
+   "evidence": [
+    {
+     "url": "https://fortune.com/2019/05/03/zoom-lyft-pinterest-best-performing-ipo-2019/",
+     "title": "The IPO Class of 2019",
+     "date": "2019-05-03",
+     "shows": "Lyft and Pinterest valuations above $10bn; Zoom below at pricing (seen in search results)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Slack_Technologies",
+     "title": "Slack Technologies",
+     "date": "2026",
+     "shows": "Direct listing on 2019-06-20, reference price $26, traded above $41"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-004",
+   "verdict": "miss",
+   "reading": "A broad federal consumer data protection law is introduced and passed in 2019.",
+   "mainstream_test": "D30 event test",
+   "reason": "Several bills were introduced, which is status quo and earns no credit. None passed.",
+   "evidence": [
+    {
+     "url": "https://er.educause.edu/blogs/2019/5/federal-consumer-data-privacy-legislation-in-the-116th-congress",
+     "title": "Federal Consumer Data Privacy Legislation in the 116th Congress",
+     "date": "2019-05-01",
+     "shows": "Bills introduced, not enacted (seen in search results)"
+    },
+    {
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/r1xbkp-8c6ya/20200403%20LSB10441.pdf",
+     "title": "CRS legal sidebar on federal privacy bills",
+     "date": "2020-04-03",
+     "shows": "Still bills and drafts in 2020 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-005",
+   "verdict": "hit",
+   "reading": "Apple launches its streaming video service in late 2019.",
+   "mainstream_test": "D30 event test",
+   "reason": "Apple TV+ launched on 2019-11-01.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_TV%2B",
+     "title": "Apple TV",
+     "date": "2026",
+     "shows": "Launched 2019-11-01"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-006",
+   "verdict": "hit",
+   "reading": "Tesla finishes 2019 with more than half of the US EV market.",
+   "mainstream_test": "Share above 50% in 2019",
+   "reason": "Tesla held about 78% of US battery EV sales in 2019, and more than half including plug-in hybrids.",
+   "evidence": [
+    {
+     "url": "https://cleantechnica.com/2020/01/16/tesla-gobbled-up-81-of-us-electric-vehicle-sales-in-2019/",
+     "title": "Tesla gobbled up 78% of US EV sales in 2019",
+     "date": "2020-01-16",
+     "shows": "Tesla share about 78% (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2019-007",
+   "verdict": "unfalsifiable",
+   "reading": "Oculus Quest is the first VR headset good enough for mainstream buyers.",
+   "mainstream_test": "Readiness reading (product exists at a consumer price and quality) against D16 adoption reading",
+   "reason": "A product-readiness reading gives hit: a standalone 6DoF headset shipped in May 2019 to strong reviews. An adoption reading gives partial or miss, because VR stayed below 20% of households. Neither reading clearly dominates, and no public measure of 'readiness' exists.",
+   "evidence": [
+    {
+     "url": "https://time.com/5584275/oculus-quest-review/",
+     "title": "Oculus Quest review",
+     "date": "2019-04-30",
+     "shows": "Strong review of a standalone headset (seen in search results)"
+    },
+    {
+     "url": "https://www.androidcentral.com/nearly-half-all-vr-headsets-sold-2019-were-oculus-quest",
+     "title": "Nearly half of VR headsets sold in 2019",
+     "date": "2020-01-01",
+     "shows": "Standalone headsets 49% of VR sales in 2019 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-001",
+   "verdict": "hit",
+   "reading": "Apple has the highest FAANG stock return in 2020.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Apple +81%, Amazon +76%, Netflix +67%, Meta +33%, Alphabet +31%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AAPL",
+     "date": "2025-12-31",
+     "shows": "2020: +80.7% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AMZN",
+     "date": "2025-12-31",
+     "shows": "2020: +76.3% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, NFLX",
+     "date": "2025-12-31",
+     "shows": "2020: +67.1% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-002",
+   "verdict": "hit",
+   "reading": "Tesla delivers more than 463,000 vehicles in 2020.",
+   "mainstream_test": "D16 numeric rule with a lower bound",
+   "reason": "Tesla delivered 499,550.",
+   "evidence": [
+    {
+     "url": "https://ir.tesla.com/press-release/tesla-q4-2020-vehicle-production-deliveries",
+     "title": "Tesla Q4 2020 production and deliveries",
+     "date": "2021-01-02",
+     "shows": "499,550 deliveries in 2020"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-003",
+   "verdict": "hit",
+   "reading": "Direct listings become an accepted IPO alternative in 2020, with at least three of them.",
+   "mainstream_test": "At least three direct listings in 2020",
+   "reason": "Asana, Palantir and Thryv listed directly in 2020. 'Well-accepted' is graded by the stated count of three.",
+   "evidence": [
+    {
+     "url": "https://www.renaissancecapital.com/IPO-Center/News/71902/US-IPO-Weekly-Recap-IPOs-SPACs-and-direct-listings-oh-my!",
+     "title": "US IPO Weekly Recap",
+     "date": "2020-10-02",
+     "shows": "Three direct listings in one week: Asana, Palantir, Thryv (seen in search results)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thryv",
+     "title": "Thryv",
+     "date": "2026",
+     "shows": "Direct listing on Nasdaq in October 2020"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-004",
+   "verdict": "miss",
+   "reading": "Amazon adds 30 Amazon Go stores in 2020.",
+   "mainstream_test": "D16 numeric rule",
+   "reason": "Amazon had about 25 Go stores in February 2020 and about 26 in mid-2020. It added only a handful, not 30.",
+   "evidence": [
+    {
+     "url": "https://research-stg.coresight.com/research/the-first-amazon-go-grocery-opens-in-seattle-further-expanding-the-online-giants-brick-and-mortar-presence",
+     "title": "First Amazon Go Grocery opens (Coresight)",
+     "date": "2020-02-26",
+     "shows": "25 Go stores in February 2020 (seen in search results)"
+    },
+    {
+     "url": "https://statista.com/statistics/1155873/amazon-store-openings-number",
+     "title": "Amazon physical store count 2018-2020",
+     "date": "2020-07-01",
+     "shows": "26 Go stores in mid-2020 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-005",
+   "verdict": "hit",
+   "reading": "Netflix reaches at least the expected 26.6m paid net additions in 2020.",
+   "mainstream_test": "Meet-or-beat threshold",
+   "reason": "Netflix added about 37m. 'Meet expectations' is read as meet or beat.",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000106528021000037/ex991_q420.htm",
+     "title": "Netflix Q4 2020 shareholder letter",
+     "date": "2021-01-19",
+     "shows": "Record 37m paid net additions in 2020"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-006",
+   "verdict": "partial",
+   "reading": "2020 brings a shake-out in new mobility, with scooter start-ups absorbed by aggregators such as Uber and Lyft.",
+   "mainstream_test": "D30 event test",
+   "reason": "The reckoning happened (layoffs, market exits, Bird bought Circ). Absorption by ride-hail aggregators happened only in part: Uber moved Jump to Lime and invested in Lime; Lyft did not absorb scooter firms.",
+   "evidence": [
+    {
+     "url": "https://techcrunch.com/2020/05/20/why-micromobility-is-poised-to-come-out-of-the-pandemic-stronger-than-before",
+     "title": "Why micromobility is poised to come out of the pandemic stronger",
+     "date": "2020-05-20",
+     "shows": "Uber-Lime-Jump deal and shake-out (seen in search results)"
+    },
+    {
+     "url": "https://www.geekwire.com/2020/pandemic-spells-uncertain-future-bikes-scooters-mobility-services-confront-new-realities/",
+     "title": "Pandemic spells uncertain future for bikes, scooters",
+     "date": "2020-05-01",
+     "shows": "Layoffs and market exits (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-007",
+   "verdict": "hit",
+   "reading": "Neither Apple nor Facebook announces AR glasses in 2020.",
+   "mainstream_test": "Negative forecast",
+   "reason": "Neither announced an AR glasses product. Facebook showed Project Aria, a research device, and announced non-AR smart glasses for 2021.",
+   "evidence": [
+    {
+     "url": "https://about.fb.com/news/2020/09/facebook-connect-introducing-oculus-quest-2-a-partnership-with-essilorluxottica-and-more/",
+     "title": "Facebook Connect: Quest 2 and EssilorLuxottica partnership",
+     "date": "2020-09-16",
+     "shows": "Quest 2 announced; Ray-Ban smart glasses planned for 2021; no AR glasses product"
+    },
+    {
+     "url": "https://tech.facebook.com/reality-labs/2020/9/facebook-connect-the-road-to-ar-glasses/",
+     "title": "Project Aria announcement",
+     "date": "2020-09-16",
+     "shows": "Aria is a research device, not a product (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2020-008",
+   "verdict": "hit",
+   "reading": "Oculus releases a new Quest with better hardware in 2020.",
+   "mainstream_test": "D30 event test",
+   "reason": "Quest 2 was announced and shipped in autumn 2020.",
+   "evidence": [
+    {
+     "url": "https://about.fb.com/news/2020/09/facebook-connect-introducing-oculus-quest-2-a-partnership-with-essilorluxottica-and-more/",
+     "title": "Facebook Connect: Quest 2 and EssilorLuxottica partnership",
+     "date": "2020-09-16",
+     "shows": "Quest 2 announced; Ray-Ban smart glasses planned for 2021; no AR glasses product"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-001",
+   "verdict": "miss",
+   "reading": "Apple has the highest FAANG stock return in 2021.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Alphabet +65%, Apple +34%, Meta +23%, Netflix +11%, Amazon +2%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, GOOGL",
+     "date": "2025-12-31",
+     "shows": "2021: +65.3% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AAPL",
+     "date": "2025-12-31",
+     "shows": "2021: +33.8% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://www.cnbc.com/amp/2022/01/05/amazon-was-the-worst-performing-faang-stock-of-2021-heres-why.html",
+     "title": "Amazon was the worst performing FAANG stock of 2021",
+     "date": "2022-01-05",
+     "shows": "Alphabet 65%, Apple 34%, Meta 23%, Netflix 11%, Amazon 2.4% (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-002",
+   "verdict": "miss",
+   "reading": "FAANG stocks split apart in 2021, with Apple and Amazon performing strongest.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Dispersion between the five already existed in 2020, so it earns no credit (D66). The forecast change, Apple and Amazon on top, failed: Alphabet led and Amazon was last.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, GOOGL",
+     "date": "2025-12-31",
+     "shows": "2021: +65.3% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AMZN",
+     "date": "2025-12-31",
+     "shows": "2021: +2.4%; 2020: +76.3% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-003",
+   "verdict": "miss",
+   "reading": "Tesla launches a chaperoned robotaxi fleet by the end of 2021.",
+   "mainstream_test": "D30 event test",
+   "reason": "Tesla's supervised robotaxi service first launched on 2025-06-22.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+     "title": "Tesla Robotaxi",
+     "date": "2026",
+     "shows": "First launched in Austin on 2025-06-22 with safety monitors"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-004",
+   "verdict": "hit",
+   "reading": "In 2021 some Big Tech firms, notably Google and Amazon after Apple, act ahead of regulators.",
+   "mainstream_test": "D30 event test",
+   "reason": "Google cut its Play Store fee to 15% on the first $1m in March 2021, following Apple. The Amazon part was not verified here; 'some' is met by Apple and Google.",
+   "evidence": [
+    {
+     "url": "https://android-developers.googleblog.com/2021/03/boosting-dev-success.html?hl=en",
+     "title": "Google Play: boosting developer success",
+     "date": "2021-03-16",
+     "shows": "Service fee cut to 15% from 2021-07-01"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-005",
+   "verdict": "hit",
+   "reading": "Peloton launches new exercise hardware in 2021, including a bike offer under $1,500.",
+   "mainstream_test": "D30 event test",
+   "reason": "Peloton announced the Guide in November 2021 (shipped April 2022) and cut the original Bike to $1,495 in August 2021. The bike was a price cut, not a new model.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Peloton_Interactive",
+     "title": "Peloton Interactive",
+     "date": "2026",
+     "shows": "Guide announced November 2021"
+    },
+    {
+     "url": "https://www.cnbc.com/2021/08/26/peloton-slashes-the-price-of-its-bike-by-hundreds-of-dollars-to-1495.html",
+     "title": "Peloton slashes price of its Bike to $1,495",
+     "date": "2021-08-26",
+     "shows": "Bike price $1,495"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-006",
+   "verdict": "hit",
+   "reading": "Apple launches AirTags and new services in 2021.",
+   "mainstream_test": "D30 event test",
+   "reason": "AirTag shipped on 2021-04-30 and Apple Podcasts Subscriptions launched in May 2021.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/AirTag",
+     "title": "AirTag",
+     "date": "2026",
+     "shows": "Released 2021-04-30"
+    },
+    {
+     "url": "https://www.apple.com/newsroom/2021/04/apple-leads-the-next-chapter-of-podcasting-with-apple-podcasts-subscriptions/",
+     "title": "Apple Podcasts Subscriptions",
+     "date": "2021-04-20",
+     "shows": "New paid service launched May 2021"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-007",
+   "verdict": "hit",
+   "reading": "In 2021 US 5G coverage widens and speeds rise, with 200Mbps downloads more common.",
+   "mainstream_test": "D66 direction test",
+   "reason": "Coverage rose for all three carriers and T-Mobile average 5G download rose from 58 to 119 Mbps during 2021.",
+   "evidence": [
+    {
+     "url": "https://9to5mac.com/2021/10/14/report-t-mobile-5g-2x-faster-than-verizon-and-att/",
+     "title": "Opensignal: T-Mobile 5G 2x faster",
+     "date": "2021-10-14",
+     "shows": "T-Mobile 5G average 118.7 Mbps, up from 71.3 in April (seen in search results)"
+    },
+    {
+     "url": "https://fierce-network.com/5g/5g-download-speeds-u-s-at-meager-47-58-mbps-range-per-opensignal",
+     "title": "5G download speeds in US at 47-58 Mbps",
+     "date": "2021-01-25",
+     "shows": "Early 2021 baseline (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-008",
+   "verdict": "hit",
+   "reading": "Work-from-anywhere continues in 2021 (about 20% of US knowledge workers), and Zoom's CY21 revenue growth beats the Street's 38%.",
+   "mainstream_test": "Continuation forecast; level test on remote share and growth",
+   "reason": "17.9% of all US workers worked mainly from home in 2021 (5.7% in 2019), and knowledge workers are above that average. Zoom revenue grew 55% in the year to January 2022.",
+   "evidence": [
+    {
+     "url": "https://www.census.gov/newsroom/press-releases/2022/people-working-from-home.html",
+     "title": "Census: people working from home",
+     "date": "2022-09-15",
+     "shows": "17.9% in 2021 vs 5.7% in 2019"
+    },
+    {
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001585521/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "title": "SEC XBRL: Zoom revenue",
+     "date": "2026",
+     "shows": "FY2021 $2.65bn, FY2022 $4.10bn (+55%)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2021-009",
+   "verdict": "hit",
+   "reading": "Game streaming viewership grows in 2021, with Twitch hours watched up at least 25%.",
+   "mainstream_test": "D16 numeric rule with a lower bound",
+   "reason": "Trackers give Twitch growth of about 30% to 45% in 2021.",
+   "evidence": [
+    {
+     "url": "https://m.washingtontimes.com/news/2021/dec/27/livestreaming-grew-45-in-2021-viewers-watched-near/",
+     "title": "Livestreaming grew 45% in 2021",
+     "date": "2021-12-27",
+     "shows": "Twitch 17bn to 24bn hours (seen in search results)"
+    },
+    {
+     "url": "https://streamscharts.com/ru/news/twitch-2021-results-viewership-dynamics-top-new-streamers-and-categories",
+     "title": "Twitch 2021 results",
+     "date": "2022-01-01",
+     "shows": "About 30% growth (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-001",
+   "verdict": "partial",
+   "reading": "In 2022 Apple and Meta contest the place of best FAANG stock.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Apple was the best of the five (-27%). Meta was the worst (-64%), so there was no duel.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AAPL",
+     "date": "2025-12-31",
+     "shows": "2022: -26.8% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, META",
+     "date": "2025-12-31",
+     "shows": "2022: -64.2% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-002",
+   "verdict": "partial",
+   "reading": "Apple previews a mixed reality headset in 2022.",
+   "mainstream_test": "D30 event test: full in the following year is partial",
+   "reason": "Apple unveiled Vision Pro on 2023-06-05.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+     "title": "Apple Vision Pro",
+     "date": "2026",
+     "shows": "Unveiled 2023-06-05"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-003",
+   "verdict": "hit",
+   "reading": "Investor enthusiasm for the EV theme cools in 2022.",
+   "mainstream_test": "Dominant investor reading of 'theme'; price direction",
+   "reason": "EV stocks fell hard (Tesla -65%). Unit sales still grew, but 'theme' in an investor forecast means the market trade.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, TSLA",
+     "date": "2025-12-31",
+     "shows": "2022: -65.0% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-004",
+   "verdict": "hit",
+   "reading": "In 2022 Tesla delivers 1.2-1.3m (above 1.2m consensus), and Rivian and Lucid deliver below about 42k and 22k consensus.",
+   "mainstream_test": "D16 numeric rule",
+   "reason": "Tesla 1,313,851 (within 10%), Rivian 20,332, Lucid 4,369. All three parts hold.",
+   "evidence": [
+    {
+     "url": "https://ir.tesla.com/press-release/tesla-vehicle-production-deliveries-and-date-financial-results-webcast-fourth-quarter",
+     "title": "Tesla Q4 2022 deliveries",
+     "date": "2023-01-02",
+     "shows": "1,313,851 delivered in 2022"
+    },
+    {
+     "url": "https://www.cnbc.com/2023/01/02/tesla-tsla-q4-2022-vehicle-delivery-and-production-numbers.html",
+     "title": "Tesla Q4 2022 numbers",
+     "date": "2023-01-02",
+     "shows": "Tesla full-year 1.31m (seen in search results)"
+    },
+    {
+     "url": "https://insideevs.com/news/630849/lucid-air-deliveries-2022q4/about:blank",
+     "title": "Lucid Air deliveries Q4 2022",
+     "date": "2023-02-22",
+     "shows": "Lucid 4,369 in 2022 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-005",
+   "verdict": "unfalsifiable",
+   "reading": "Quantum computing becomes a hotter theme in 2022.",
+   "mainstream_test": "'Heats up' read as investor market against industry activity",
+   "reason": "Listed quantum stocks collapsed (IonQ -79%, Rigetti -93%), which gives miss. Start-up funding reached a record $2.35bn, which gives hit. No reading of 'theme heats up' clearly dominated.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/IONQ?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, IONQ",
+     "date": "2025-12-31",
+     "shows": "2022: -79.3% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/RGTI?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, RGTI",
+     "date": "2025-12-31",
+     "shows": "2022: -92.9% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/quantum-technology-sees-record-investments-progress-on-talent-gap",
+     "title": "Quantum technology sees record investments",
+     "date": "2023-04-24",
+     "shows": "$2.35bn start-up investment in 2022, up 1%"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-006",
+   "verdict": "partial",
+   "reading": "Sony returns to VR gaming with PSVR 2 in 2022.",
+   "mainstream_test": "D30 event test: full in the following year is partial",
+   "reason": "Sony named the headset in January 2022 and launched it on 2023-02-22. The hedged 'may launch in 2022' was not graded alone.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/PlayStation_VR2",
+     "title": "PlayStation VR2",
+     "date": "2026",
+     "shows": "Announced CES 2022, released 2023-02-22"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2022-007",
+   "verdict": "hit",
+   "reading": "More large brands try digital goods in 2022.",
+   "mainstream_test": "D66 direction test",
+   "reason": "Large brands launched new digital goods programmes in 2022, for example Nike's .SWOOSH. No count series was found.",
+   "evidence": [
+    {
+     "url": "https://about.nike.com/en/newsroom/releases/nike-launches-swoosh-a-new-digital-community-and-experience",
+     "title": "Nike launches .SWOOSH",
+     "date": "2022-11-14",
+     "shows": "New platform for virtual creations"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-001",
+   "verdict": "hit",
+   "reading": "FAANG stocks beat the S&P 500 in 2023.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Meta +194%, Amazon +81%, Netflix +65%, Alphabet +58%, Apple +48%; S&P 500 +24%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, AAPL",
+     "date": "2025-12-31",
+     "shows": "2023: +48.2% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, ^GSPC",
+     "date": "2025-12-31",
+     "shows": "2023: +24.2% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, META",
+     "date": "2025-12-31",
+     "shows": "2023: +194.1% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-002",
+   "verdict": "partial",
+   "reading": "Apple shows its mixed reality headset in late 2023.",
+   "mainstream_test": "D30 event test",
+   "reason": "Apple showed it in June 2023, inside the year but not late in it.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+     "title": "Apple Vision Pro",
+     "date": "2026",
+     "shows": "Unveiled 2023-06-05"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-003",
+   "verdict": "partial",
+   "reading": "Tesla does not announce the Model 2 in 2023 and announces it in 2024.",
+   "mainstream_test": "D30 event test",
+   "reason": "No Model 2 announcement in 2023 (true). None in 2024 either; Reuters reported it shelved.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tesla_next-generation_vehicle",
+     "title": "Tesla next-generation vehicle",
+     "date": "2026",
+     "shows": "No $25,000 model announced in 2023 or 2024"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-004",
+   "verdict": "hit",
+   "reading": "The F-150 Lightning outsells the Cybertruck in 2023.",
+   "mainstream_test": "D30 event test",
+   "reason": "Lightning sold 24,165 in the US; Cybertruck deliveries began 2023-11-30 with about a dozen.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ford_F-150_Lightning",
+     "title": "Ford F-150 Lightning",
+     "date": "2026",
+     "shows": "24,165 US sales in 2023"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
+     "title": "Tesla Cybertruck",
+     "date": "2026",
+     "shows": "Deliveries began 2023-11-30"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-005",
+   "verdict": "miss",
+   "reading": "Global EV sales disappoint in 2023, with EVs about 10% of US new car sales.",
+   "mainstream_test": "D16 numeric rule and D18 for shares",
+   "reason": "Global electric car sales rose 35% to almost 14m, no disappointment. The US share was 7.8% on Cox (IEA about 10% including plug-in hybrids). The market-slowdown cause was left out.",
+   "evidence": [
+    {
+     "url": "https://www.iea.org/reports/global-ev-outlook-2024/executive-summary",
+     "title": "IEA Global EV Outlook 2024",
+     "date": "2024-04-23",
+     "shows": "2023 sales almost 14m, +35%; US share about 10%"
+    },
+    {
+     "url": "https://www.coxautoinc.com/market-insights/q4-2024-ev-sales/",
+     "title": "Cox Q4 2024 EV sales",
+     "date": "2025-01-13",
+     "shows": "US EV share 7.8% in 2023 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-006",
+   "verdict": "hit",
+   "reading": "Private equity completes or agrees five or more tech take-privates above $2bn in 2023.",
+   "mainstream_test": "Count of at least five",
+   "reason": "Toshiba (about $15bn), Qualtrics ($12.5bn), New Relic ($6.5bn), Cvent ($4.6bn) and Software AG ($2.4bn) alone make five.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Toshiba",
+     "title": "Toshiba",
+     "date": "2026",
+     "shows": "JIP buyout about $15bn, 2023"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Qualtrics",
+     "title": "Qualtrics",
+     "date": "2026",
+     "shows": "$12.5bn, 2023"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/New_Relic",
+     "title": "New Relic",
+     "date": "2026",
+     "shows": "$6.5bn, 2023"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cvent",
+     "title": "Cvent",
+     "date": "2026",
+     "shows": "$4.6bn, 2023"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Software_AG",
+     "title": "Software AG",
+     "date": "2026",
+     "shows": "EUR 2.4bn, 2023"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-007",
+   "verdict": "hit",
+   "reading": "Many unicorns fail in 2023, and few new ones appear (fewer than 125).",
+   "mainstream_test": "D66 direction test",
+   "reason": "Prominent unicorn and former-unicorn failures rose in 2023 (WeWork among them), and only 95 new unicorns were created. No series counts unicorn bankruptcies, and the '125' referent is unclear, so confidence is low.",
+   "evidence": [
+    {
+     "url": "https://news.crunchbase.com/venture/unicorn-board-ye-december-2023-ai/",
+     "title": "Crunchbase Unicorn Board 2023",
+     "date": "2024-01-01",
+     "shows": "95 new unicorns in 2023 (seen in search results)"
+    },
+    {
+     "url": "https://www.npr.org/2023/12/18/1220125127/once-valued-at-billions-of-dollars-more-tech-startups-are-failing",
+     "title": "Once valued at billions, more tech startups are failing",
+     "date": "2023-12-18",
+     "shows": "More large start-ups failing in 2023 (headline seen in search results; page did not load)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/WeWork",
+     "title": "WeWork",
+     "date": "2026",
+     "shows": "Chapter 11 on 2023-11-06"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2023-008",
+   "verdict": "hit",
+   "reading": "Stock markets end 2023 higher than they began.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "S&P 500 +24%, Nasdaq +43%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, ^GSPC",
+     "date": "2025-12-31",
+     "shows": "2023: +24.2% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, ^IXIC",
+     "date": "2025-12-31",
+     "shows": "2023: +43.4% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-001",
+   "verdict": "miss",
+   "reading": "IWO beats the S&P 500 in 2024.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "IWO +15% total, SPY +25% total.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWO?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, IWO",
+     "date": "2025-12-31",
+     "shows": "2024: +14.1% price, +15.0% total (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, SPY",
+     "date": "2025-12-31",
+     "shows": "2024: +23.3% price, +24.9% total (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-002",
+   "verdict": "miss",
+   "reading": "Large tech platforms make many acquisitions in 2024.",
+   "mainstream_test": "D66 direction test against 2023",
+   "reason": "The five largest platforms stayed far below their pre-2022 deal pace and made no large platform deal in 2024. No full-year 2024 count was found, so confidence is moderate to low.",
+   "evidence": [
+    {
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2024/1/tech-megadeals-are-out-smaller-m-a-set-to-bounce-back-in-2024-79788973",
+     "title": "S&P Global: tech M&A 2024 outlook",
+     "date": "2024-01-01",
+     "shows": "About 30 deals a year before 2022, five in 2023 (seen in search results)"
+    },
+    {
+     "url": "https://news.crunchbase.com/?p=90078",
+     "title": "Crunchbase on Big Tech M&A",
+     "date": "2024-08-01",
+     "shows": "Big five less active acquirers in 2023 and 2024 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-003",
+   "verdict": "ungradable",
+   "reading": "Intelligent Alpha's AI strategies beat their benchmarks in 2024.",
+   "mainstream_test": "Public measure required (D22)",
+   "reason": "The strategies are the author side's own product. The only performance record is self-reported, which the blind rules exclude; no independent public series for the strategies in 2024 was available.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance SPY history (benchmark only)",
+     "date": "2024-12-31",
+     "shows": "Benchmark return exists; strategy returns have no independent public series"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-004",
+   "verdict": "hit",
+   "reading": "Apple brings generative AI to Siri in 2024.",
+   "mainstream_test": "D30 event test",
+   "reason": "Announced at WWDC in June; ChatGPT hand-off in Siri shipped 2024-12-11.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_Intelligence",
+     "title": "Apple Intelligence",
+     "date": "2026",
+     "shows": "Announced 2024-06-10; ChatGPT in Siri 2024-12-11"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-005",
+   "verdict": "hit",
+   "reading": "Apple announces no further Vision device in 2024 and sells 400-500k Vision Pro.",
+   "mainstream_test": "Negative forecast plus D16 numeric rule",
+   "reason": "No new headset in 2024. IDC estimates about 390-400k units, within 10% of the range.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+     "title": "Apple Vision Pro",
+     "date": "2026",
+     "shows": "Only accessories added in 2024; next model October 2025"
+    },
+    {
+     "url": "https://www.itiger.com/news/1111994714",
+     "title": "IDC: Apple ships around 400,000 Vision Pro in 2024",
+     "date": "2025-01-01",
+     "shows": "About 400,000 units (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-006",
+   "verdict": "miss",
+   "reading": "Apple acquires Peloton in 2024.",
+   "mainstream_test": "D30 event test",
+   "reason": "No acquisition happened.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Peloton_Interactive",
+     "title": "Peloton Interactive",
+     "date": "2026",
+     "shows": "Still a listed company"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-007",
+   "verdict": "miss",
+   "reading": "Tesla does not announce a robotaxi in 2024.",
+   "mainstream_test": "Negative forecast",
+   "reason": "Tesla unveiled the Cybercab on 2024-10-10.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tesla_Cybercab",
+     "title": "Tesla Cybercab",
+     "date": "2026",
+     "shows": "Unveiled 2024-10-10"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-008",
+   "verdict": "miss",
+   "reading": "Tesla keeps its US EV market share of about 55-60% in 2024.",
+   "mainstream_test": "Share held in percentage points",
+   "reason": "Share fell from 55% to about 49%.",
+   "evidence": [
+    {
+     "url": "https://www.benzinga.com/news/25/01/42986863/us-electric-vehicle-sales-hit-record-1-3-million-units-in-2024-despite-tesla-declines-top-10-bestsel",
+     "title": "US EV sales hit record 1.3m in 2024",
+     "date": "2025-01-14",
+     "shows": "Tesla share 48.7% in 2024, 55% in 2023 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-009",
+   "verdict": "partial",
+   "reading": "US EV growth slows in 2024 (to about 25%) and rebounds in 2025.",
+   "mainstream_test": "D30 event test",
+   "reason": "Growth slowed sharply to 7% in 2024 (true). Sales fell 2% in 2025, so no rebound.",
+   "evidence": [
+    {
+     "url": "https://www.coxautoinc.com/market-insights/q4-2024-ev-sales/",
+     "title": "Cox Q4 2024 EV sales",
+     "date": "2025-01-13",
+     "shows": "2024 sales 1.30m, +7.3%"
+    },
+    {
+     "url": "https://www.electrive.com/2026/01/14/ev-sales-in-the-us-plummet-as-expected",
+     "title": "EV sales in the US plummet",
+     "date": "2026-01-14",
+     "shows": "2025: 1,275,714 EVs, down 2% (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-010",
+   "verdict": "hit",
+   "reading": "US IPOs return to the 2019 level in 2024, with more than 200.",
+   "mainstream_test": "D16 numeric rule on the count series that matches the publisher's later baseline",
+   "reason": "226 IPOs in 2024 against 232 in 2019. Narrower series disagree (Renaissance 150 in 2024), so the call depends on the series.",
+   "evidence": [
+    {
+     "url": "https://stockanalysis.com/ipos/statistics/",
+     "title": "IPO statistics",
+     "date": "2026",
+     "shows": "US IPOs: 2019 232, 2023 154, 2024 226, 2025 350"
+    },
+    {
+     "url": "https://www.renaissancecapital.com/IPO-Center/Stats",
+     "title": "Renaissance Capital IPO statistics",
+     "date": "2025",
+     "shows": "150 traditional IPOs in 2024 (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-011",
+   "verdict": "miss",
+   "reading": "Take-Two is the best performing US gaming stock in 2024.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Take-Two +14%, Roblox +27%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTWO?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, TTWO",
+     "date": "2025-12-31",
+     "shows": "2024: +14.4% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/RBLX?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, RBLX",
+     "date": "2025-12-31",
+     "shows": "2024: +26.6% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-012",
+   "verdict": "miss",
+   "reading": "Reddit is acquired for its data.",
+   "mainstream_test": "D30 event test",
+   "reason": "Reddit listed by IPO in March 2024 and was not acquired.",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Reddit",
+     "title": "Reddit",
+     "date": "2026",
+     "shows": "Public since March 2024; no acquisition"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2024-013",
+   "verdict": "partial",
+   "reading": "AI misuse harms the 2024 US presidential election.",
+   "mainstream_test": "D30 event test: happened in part",
+   "reason": "AI deepfake incidents occurred, but reviews found little effect on the election.",
+   "evidence": [
+    {
+     "url": "https://time.com/7131271/ai-2024-elections/",
+     "title": "AI's underwhelming impact on the 2024 elections",
+     "date": "2024-10-30",
+     "shows": "Impact below fears (seen in search results)"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2024/12/25/did-artificial-intelligence-shape-the-2024-us-election",
+     "title": "Did AI shape the 2024 US election?",
+     "date": "2024-12-25",
+     "shows": "AI content present, older misinformation dominated (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-001",
+   "verdict": "partial",
+   "reading": "In 2025 the Nasdaq has two falls of 10% or more and still ends the year up.",
+   "mainstream_test": "D30 event test",
+   "reason": "One fall above 10% (-24% to April; the next was -8%). The index ended up 20%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, ^IXIC",
+     "date": "2025-12-31",
+     "shows": "2025: +20.4%; drawdowns -24.3% (Dec 2024 to Apr 2025) and -7.8% (Oct-Nov 2025) (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-002",
+   "verdict": "partial",
+   "reading": "TikTok's US business is sold to a US buyer for $50-100bn in 2025.",
+   "mainstream_test": "D30 event test and D16 numeric rule",
+   "reason": "A deal was struck in 2025 and closed in January 2026 to a US-led venture, at about $14bn, far below the stated value.",
+   "evidence": [
+    {
+     "url": "https://axios.com/2026/01/23/tiktok-deal-trump-app-ban",
+     "title": "TikTok divestiture deal closes",
+     "date": "2026-01-23",
+     "shows": "Closed January 2026 (seen in search results)"
+    },
+    {
+     "url": "https://finance.yahoo.com/news/deal-us-ownership-tiktok-closed-002520253.html",
+     "title": "TikTok lands $14bn deal",
+     "date": "2026-01-23",
+     "shows": "About $14bn value (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-003",
+   "verdict": "partial",
+   "reading": "If China tariffs are imposed, both Apple and Tesla get waivers.",
+   "mainstream_test": "D30 event test; condition held",
+   "reason": "Apple products were exempted in April 2025. No Tesla-specific waiver was found.",
+   "evidence": [
+    {
+     "url": "https://www.npr.org/2025/04/12/nx-s1-5363025/apple-iphone-tariff-exemption-china",
+     "title": "Smartphones and computers spared from reciprocal tariffs",
+     "date": "2025-04-12",
+     "shows": "Apple devices exempted (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-004",
+   "verdict": "hit",
+   "reading": "US IPOs rise to more than 250 in 2025 from 210 in 2024.",
+   "mainstream_test": "D16 numeric rule with a lower bound, on the series matching the stated baseline",
+   "reason": "That series shows 350 in 2025 against 226 in 2024. A narrower series (Renaissance, 202) would give partial.",
+   "evidence": [
+    {
+     "url": "https://stockanalysis.com/ipos/statistics/",
+     "title": "IPO statistics",
+     "date": "2026",
+     "shows": "US IPOs: 2019 232, 2023 154, 2024 226, 2025 350"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-005",
+   "verdict": "miss",
+   "reading": "IWO beats SPY in 2025.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "IWO +13% total, SPY +18% total.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWO?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, IWO",
+     "date": "2025-12-31",
+     "shows": "2025: +12.2% price, +12.9% total (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, SPY",
+     "date": "2025-12-31",
+     "shows": "2025: +16.4% price, +17.7% total (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-006",
+   "verdict": "partial",
+   "reading": "Bitcoin reaches $150,000 in 2025.",
+   "mainstream_test": "D16 numeric rule on the year's peak",
+   "reason": "The peak daily close was about $124,750 (intraday about $126k), 17% short: within 25%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, BTC-USD",
+     "date": "2025-12-31",
+     "shows": "2025 highest close 124,752; year -6.3% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-007",
+   "verdict": "miss",
+   "reading": "Uber and Lyft stocks trail the Nasdaq in 2025.",
+   "mainstream_test": "D30 event test on calendar-year price return",
+   "reason": "Uber +36% and Lyft +50% against Nasdaq +20%.",
+   "evidence": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/UBER?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, UBER",
+     "date": "2025-12-31",
+     "shows": "2025: +35.5% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/LYFT?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, LYFT",
+     "date": "2025-12-31",
+     "shows": "2025: +50.2% (computed from daily closes, price return)"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1483000000&period2=1767400000&interval=1d",
+     "title": "Yahoo Finance daily price history, ^IXIC",
+     "date": "2025-12-31",
+     "shows": "2025: +20.4% (computed from daily closes, price return)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-008",
+   "verdict": "hit",
+   "reading": "Tesla starts selling a car at about $35,000 before tax credits.",
+   "mainstream_test": "D16 numeric rule (within 10%)",
+   "reason": "Lower-cost Model 3 and Model Y launched in October 2025 from $36,990, 6% above $35k (excluding delivery fees).",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+     "title": "Tesla, Inc.",
+     "date": "2026",
+     "shows": "October 2025: lower-cost versions from $36,990"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-009",
+   "verdict": "hit",
+   "reading": "Custom AI chips rise sharply in 2025.",
+   "mainstream_test": "D66 direction test",
+   "reason": "Custom accelerator business grew strongly in 2025 (Broadcom AI revenue, Google TPU orders).",
+   "evidence": [
+    {
+     "url": "https://siliconangle.com/2025/12/11/broadcoms-stock-falls-despite-another-crushing-earnings-revenue-beat/",
+     "title": "Broadcom earnings beat",
+     "date": "2025-12-11",
+     "shows": "Strong custom chip growth and backlog (seen in search results)"
+    },
+    {
+     "url": "https://www.trendforce.com/news/2025/12/12/news-anthropic-emerges-as-broadcoms-mega-client-margin-challenges-ahead/",
+     "title": "Anthropic emerges as Broadcom mega client",
+     "date": "2025-12-12",
+     "shows": "$10bn+ TPU orders (seen in search results)"
+    }
+   ]
+  },
+  {
+   "id": "deepwater-predictions-2025-010",
+   "verdict": "hit",
+   "reading": "Tesla's US EV share rises from 48% to above 50% by the end of 2025.",
+   "mainstream_test": "Share at year end (Q4)",
+   "reason": "Q4 2025 share was about 59%. The full-year share fell to 46%, so an annual-average reading gives miss; 'by the end of the year' points to the exit share.",
+   "evidence": [
+    {
+     "url": "https://www.coxautoinc.com/insights-hub/q4-2025-ev-sales/",
+     "title": "Cox Q4 2025 EV sales",
+     "date": "2026-01-13",
+     "shows": "Tesla sold 589,000 in 2025"
+    },
+    {
+     "url": "https://www.electrive.com/2026/01/14/ev-sales-in-the-us-plummet-as-expected",
+     "title": "EV sales in the US plummet",
+     "date": "2026-01-14",
+     "shows": "Full-year Tesla share 46.2%; Q4 share 58.9% reported by Benzinga (seen in search results)"
+    }
+   ]
+  }
+ ]
+}

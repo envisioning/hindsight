@@ -29,7 +29,7 @@ import { posterRevisions, serialRevisions } from "./revisions.ts";
 import { subjectTexts } from "./subject-text.ts";
 import { type PhaseCheck, hypeCycle } from "./sources/hype-cycle.ts";
 import { envisioning2071, envisioningCalls, envisioningEducation, envisioningHealth, envisioningHorizons, envisioningPosters } from "./sources/envisioning.ts";
-import { ARK_GENERIC_IDEAS, arkBigIdeas, deloittePredictions, gartnerPredictions, idcFuturescape, mitBreakthrough, mitQuoted, wefGlobalRisks } from "./sources/lists.ts";
+import { ARK_GENERIC_IDEAS, arkBigIdeas, deepwaterPredictions, deloittePredictions, gartnerPredictions, idcFuturescape, mitBreakthrough, mitQuoted, tunguzPredictions, wefGlobalRisks } from "./sources/lists.ts";
 import { cboProjections, ecbProjections, fedSep, obrForecasts, oecdOutlook, worldBankGep } from "./sources/macro.ts";
 import { bcbFocus, bnefEvo, bpEnergyOutlook, eiaAeo, ieaWeo, imfWeo } from "./sources/numeric.ts";
 import { SubjectResolver } from "./subjects.ts";
@@ -53,6 +53,8 @@ const ADAPTERS: Record<string, () => Bundle> = {
   "deloitte-tmt-predictions": deloittePredictions,
   "idc-futurescape": idcFuturescape,
   "ark-big-ideas": arkBigIdeas,
+  "deepwater-predictions": deepwaterPredictions,
+  "tunguz-predictions": tunguzPredictions,
   "bnef-evo": bnefEvo,
   "wef-global-risks": wefGlobalRisks,
   "imf-weo": imfWeo,

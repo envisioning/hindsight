@@ -1246,3 +1246,15 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 **Cost.** We sort our own misses, and a kind label helps us. That is why the verdict stays first on the page and every row is listed with its source. `growing` against `niche` depends on finding a recent source, so a rise nobody wrote about counts as niche.
 
 **Overturned by.** A check by people that moves more than one call in ten to another group.
+
+## D78: Deepwater and Tomasz Tunguz are sources (extends D35)
+
+*Recorded 2026-12-28.*
+
+**Decision.** Deepwater Asset Management (a company) and Tomasz Tunguz (an `author`) are judgment sources: `deepwater-predictions` and `tunguz-predictions`, one edition per forecast year from 2018. Both are graded under D16 and D30 with the D20 process. Editions 2018 to 2025 are graded. The 2026 and 2027 editions are captured and stay open. Claims from these two no longer sit in the crowd baseline. mz approved both on 2026-12-28.
+
+**Why.** Each publishes a numbered list every year and has done so for a decade, so the record is long enough for a rate (D11). Both score their own lists, which makes an outside grading of the same lists useful. D35 keeps individuals without a rate by default; a yearly public list by one author meets its overturn condition.
+
+**Cost.** Tunguz is one person, so his rate is personal. Capture excludes both publishers' own scores, but their prediction posts carry look-backs, so blindness depends on graders not opening them. One grader saw one search snippet of such a look-back (tunguz-predictions-2023-004); the audit re-checked that claim from other sources.
+
+**Overturned by.** The author asking for the record to be withdrawn, or an audit that shows graders were anchored by the publishers' scores.

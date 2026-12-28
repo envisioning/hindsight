@@ -36,10 +36,10 @@ A public, citable record of published forecasts (publications x predictions), gr
 
 ## State
 
-- **Captured:** 37 sources in `data/raw/` (crowd-baseline holds Long Bets as baseline data only, D35, not normalized). Normalized: 28,012 claims.
+- **Captured:** 39 sources in `data/raw/` (crowd-baseline holds Long Bets as baseline data only, D35, not normalized). Normalized: 29,087 claims.
 - **Judgment sources under D20** (two blind graders, adjudicator, agent audit; hit rate over hit + partial + miss, Wilson 95%; audit-adjusted interval D28 in brackets):
   - Envisioning posters: technology 2011-2012 45% (36-55) [28-63] over 108; education 2012 75% over 28; health 2012 43% over 28; Horizons 2014 75% over 55 (D37, not comparable with D16). 72 later placements open (#69).
-  - Gartner Hype Cycle 60% (55-64) [45-74] over 403. Kurzweil 36% (31-43) [26-48] over 258. Gartner Strategic Predictions 29% over 48 [6-55]. ARK 16% over 37. IDC counts only.
+  - Gartner Hype Cycle 60% (55-64) [45-74] over 403. Kurzweil 36% (31-43) [26-48] over 258. Gartner Strategic Predictions 29% over 48 [6-55]. ARK 16% over 37. Deepwater 52% over 67 [40-64] and Tunguz 50% over 48 [36-64] (D78; editions 2018-2025, 2026 open). IDC counts only.
   - Deloitte TMT 70% (64-76) [57-84] over 219: waves w1-w3 (every edition 2002-2026; 2003 report recovered; w3 gated on pooled kappa, D50), D24 passes 1 to 3.
   - MIT TR10 44% (34-55) [29-60] over 77: waves w1 and w2 (Availability lines, 2017-2025), w3 and w4 (D70: 13 dated sentences in the magazine's own voice, 2003-2016; 3 hit, 5 partial, 4 miss, 1 ungradable).
   - Forecasts quoted in the TR10 articles, `mit-tr-quoted` (D71): 24% (13-39) [3-50] over 38. Separate from the magazine's rate.

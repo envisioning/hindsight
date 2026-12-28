@@ -1,0 +1,314 @@
+{
+ "rule": "D16",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "kappa": 0.8013,
+ "n": 52,
+ "counts": {
+  "hit": 24,
+  "miss": 10,
+  "partial": 14,
+  "contested": 1,
+  "ungradable": 3
+ },
+ "hit_rate": {
+  "hits": 24,
+  "of_graded_hit_partial_miss": 48,
+  "rate": 0.5,
+  "wilson95": [
+   0.364,
+   0.636
+  ],
+  "audit_adjusted95": [
+   0.358,
+   0.642
+  ]
+ },
+ "hit_or_partial_rate": 0.7917,
+ "adjudicated": 7,
+ "audit": {
+  "sample": 43,
+  "audited": 43,
+  "confirmed": 41,
+  "corrected": 1,
+  "contested": 1,
+  "error_rate": 0.047,
+  "unaudited_share": 0.125
+ },
+ "verdicts": [
+  {
+   "id": "tunguz-predictions-2018-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-004",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-005",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2018-007",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2019-001",
+   "verdict": "hit",
+   "status": "corrected",
+   "was": "miss",
+   "reason": "Reading: software M&A, as in this author's software-M&A claims. Berkery Noyes shows software deal value down 23% in 2019 ($229.95bn to $176.56bn) and 451 Research shows $1bn+ application software deals halved (30 to 15): https://berkerynoyes.com/berkery-noyes-releases-software-industry-ma-report-for-full-year-2019/"
+  },
+  {
+   "id": "tunguz-predictions-2019-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2019-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2019-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2019-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2020-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2020-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2020-004",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2020-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2021-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2021-002",
+   "verdict": "contested",
+   "status": "contested",
+   "was": "miss",
+   "reason": "The claim covers the 2020s and its window closes at the end of 2029, so the evidence supports no verdict; the agreed 'miss' has nothing behind it (both graders wrote 'not decided'). It should be open and out of the rate."
+  },
+  {
+   "id": "tunguz-predictions-2021-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2021-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2021-005",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "'The standard' means the normal way, not one option. In 2021 only 23% of OpenView respondents called PLG fundamental and most were still experimenting. Adoption reached 55% in the 2022 report, in a sample of product-led founders; a full result in the year after is still partial (D30). Grader A used the 20% test and a biased adoption figure."
+  },
+  {
+   "id": "tunguz-predictions-2022-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2022-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2022-003",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "miss",
+   "reason": "D66 parts. Spread into software: happened in part (Copilot generally available in 2022 after 1.2m preview users; 38% of SaaS firms had launched generative AI by mid-2023). Massive reduction of work and huge gains: not by 2022 or 2023. One part in part, one missed: partial. Grader B measured AI use by all US firms, which does not measure whether software carried the models."
+  },
+  {
+   "id": "tunguz-predictions-2022-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2022-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2023-001",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "Productivity gains were measurable at task level and AI features spread (38% of SaaS firms with generative AI), but a massive second SaaS wave did not happen in 2023: public SaaS median growth fell from 28% to 21% (Q2 2022 to Q2 2023) and 3.8% of US firms used AI. Arrival in 2024-2025 is past the D30 one-year partial window for a hit. Grader A applied the D16 adoption window to a dated event claim."
+  },
+  {
+   "id": "tunguz-predictions-2023-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2023-003",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2023-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2023-005",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-002",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "The edition does not name the series behind the $49bn baseline, and no series found matches it. The forecast itself (a surge to above $60bn) holds on the public series for venture-backed M&A: $83bn in 2024 against $61bn in 2023 (+36%); the disclosed-only figure of $54.5bn is within 10% of $60bn (D16). The AI cause is left out (D66). Grader A's ungradable applied to the baseline, which is background, not the forecast."
+  },
+  {
+   "id": "tunguz-predictions-2024-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-005",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "A resurgence is a direction claim: D66 tests whether the measure rose and does not grade the size. Galaxy reports that deals and capital invested both rose in 2024; The Block shows $13.7bn against $10.7bn. The ETF cause is left out. Grader B required a large rise, which D66 does not."
+  },
+  {
+   "id": "tunguz-predictions-2024-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-007",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The claim is about the discussion, not about voters' top issues. AI regulation was debated, the two candidates took opposing positions (repeal or keep the executive order) and election deepfake rules were contested, but it was a secondary topic and absent from Pew's issue list. It happened in part (D30). Grader A required a top election issue for any credit."
+  },
+  {
+   "id": "tunguz-predictions-2024-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2024-009",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-001",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-003",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-006",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "miss",
+   "reason": "D22: ARR and headcount of private firms are not audited and the key case cannot be settled. Cursor crossed $100m ARR about January 2025 with a headcount reported as about 20 in some secondary pieces and about 60 by spring 2025; no dated January count was found. Lovable had 45. Neither existence nor absence, nor who was first, can be established. Looked at Cursor, Lovable, Midjourney and general search for tiny-team $100m cases."
+  },
+  {
+   "id": "tunguz-predictions-2025-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-009",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2025-010",
+   "verdict": "hit",
+   "status": "audited"
+  }
+ ]
+}
