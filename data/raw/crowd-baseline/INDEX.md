@@ -23,7 +23,7 @@ Claim type: `forecast`. This folder holds the ungraded capture. Hindsight grades
 | `hacker-news-2025.json` | [Hacker News 2025](https://news.ycombinator.com/item?id=42490343) | 24 | 2026-12-20 |
 | `hacker-news-2026.json` | [Hacker News 2026](https://news.ycombinator.com/item?id=46297348) | 25 | 2026-12-20 |
 | `hacker-news-2027.json` | Hacker News | 61 | 2026-12-20 |
-| `x-2027.json` | Posts on X and three pages linked from them | 73 | 2026-12-28 |
+| `x-2027.json` | Posts on X and pages linked from them | 54 | 2026-12-28 |
 
 ## Hacker News
 
@@ -41,7 +41,7 @@ Metaculus and Good Judgment Open: nothing stored (below). No capture and no outr
 
 Captured 2026-12-28, before the year started, from posts on X and pages linked from them. The list of authors started from [a breakdown posted on 2026-12-27](https://x.com/i/status/2137260661788889131) and from X search. We kept only claims that a public record can settle by the end of 2027: an event, a threshold or a state. We left out opinions, vague trends and the authors' reviews of their own 2026 forecasts. The sample is what we found, not every author in the breakdown, and it does not represent founders or investors.
 
-Each row holds our paraphrase, the exact words (`quote`), the posting date and the link. Claims are ungraded and no author gets a rate (D35). Grading them as one cohort needs a new decision, in the way of D68.
+Each row holds our paraphrase, the exact words (`quote`), the posting date and the link. Claims are ungraded and no author gets a rate here (D35). Deepwater's and Tunguz's 2027 predictions are not in this file: each is its own source (D78). Grading them as one cohort needs a new decision, in the way of D68.
 
 ## Long Bets (longbets.org)
 

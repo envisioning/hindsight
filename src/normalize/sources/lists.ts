@@ -163,6 +163,67 @@ export function gartnerPredictions(): Bundle {
   return b;
 }
 
+// ---------------------------------------------------------------- Annual prediction posts (D78)
+
+/** One post a year by one publisher, each prediction about the year in the edition. */
+function annualPredictions(source: string, url: string, institution: Bundle["institution"]): Bundle {
+  const b: Bundle = {
+    source: { id: source, publisher_id: institution.id, series: "Annual predictions", url },
+    institution,
+    editions: [],
+    drafts: [],
+    skipped: {},
+    keyRule: "quote with case, spaces and punctuation removed",
+  };
+  for (const f of editionFiles(source)) {
+    const d = readJson(join(RAW, source, f));
+    const ed = String(d.edition);
+    b.editions.push(edRow(source, d));
+    (d.entries as Raw[]).forEach((e, i) => {
+      const quote = String(e.quote);
+      b.drafts.push({
+        key: quoteKey(quote),
+        index: i + 1,
+        edition: ed,
+        labels: [{ label: String(e.subject), kind: "technology" }],
+        quantityIds: [],
+        claim: clean({
+          quote,
+          position: `prediction ${e.rank ?? i + 1}`,
+          claim_type: "forecast" as const,
+          metric: str(e.metric),
+          value: str(e.value),
+          unit: str(e.unit),
+          target_date: year(e.target_year),
+          hedge: str(e.timing),
+          note: joinNotes(str(e.note), conf(e)),
+          status: "open" as const,
+          published: true,
+        }),
+      });
+    });
+  }
+  return b;
+}
+
+export function deepwaterPredictions(): Bundle {
+  return annualPredictions("deepwater-predictions", "https://genemunster.com/deepwaters-2027-predictions/", {
+    id: "deepwater",
+    name: "Deepwater Asset Management",
+    kind: "company",
+    country: "USA",
+  });
+}
+
+export function tunguzPredictions(): Bundle {
+  return annualPredictions("tunguz-predictions", "https://tomtunguz.com/", {
+    id: "tomasz-tunguz",
+    name: "Tomasz Tunguz",
+    kind: "author",
+    country: "USA",
+  });
+}
+
 // ---------------------------------------------------------------- ARK Big Ideas
 
 /** ARK chapter names that name no subject. */

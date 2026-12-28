@@ -1,0 +1,394 @@
+{
+ "rule": "D16",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "kappa": 0.8647,
+ "n": 70,
+ "counts": {
+  "hit": 35,
+  "miss": 18,
+  "partial": 14,
+  "unfalsifiable": 2,
+  "ungradable": 1
+ },
+ "hit_rate": {
+  "hits": 35,
+  "of_graded_hit_partial_miss": 67,
+  "rate": 0.5224,
+  "wilson95": [
+   0.405,
+   0.637
+  ],
+  "audit_adjusted95": [
+   0.4,
+   0.642
+  ]
+ },
+ "hit_or_partial_rate": 0.7313,
+ "adjudicated": 6,
+ "audit": {
+  "sample": 50,
+  "audited": 50,
+  "confirmed": 49,
+  "corrected": 1,
+  "contested": 0,
+  "error_rate": 0.02,
+  "unaudited_share": 0.254
+ },
+ "verdicts": [
+  {
+   "id": "deepwater-predictions-2018-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-005",
+   "verdict": "partial",
+   "status": "corrected",
+   "was": "hit",
+   "reason": "Reading: EV line-ups expand and self-driving ramps from 2021 ('not until 2021'). Ford's January 2018 $11bn plan holds (search results), but 2021 saw no ramp: Waymo stayed in Phoenix with only San Francisco testing (Wikipedia)."
+  },
+  {
+   "id": "deepwater-predictions-2018-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-007",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2018-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2019-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2020-001",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2020-002",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2020-003",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2020-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2020-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2020-006",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2020-007",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2020-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-002",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "Fracture happened: in 2020 all five beat the S&P 500; in 2021 three of five trailed it and the spread widened. So it is not status quo, as grader A held. The Apple-and-Amazon part mostly failed: Apple was second and Amazon last. D66: mixed parts give partial."
+  },
+  {
+   "id": "deepwater-predictions-2021-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-007",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2021-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2022-001",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2022-002",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2022-003",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2022-004",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2022-006",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2022-007",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2023-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2023-002",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2023-003",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "hit",
+   "reason": "The forecast change is the 2024 announcement, and it did not happen. No announcement in 2023 only keeps the existing state, so it earns no credit (D66). Grader A gave it half credit; grader B left out the 2024 part that the words state. Same reading as 'not until 2021' in 2018-005."
+  },
+  {
+   "id": "deepwater-predictions-2023-004",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2023-005",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "Global part fails: sales rose 35% to almost 14m and matched the IEA forecast. US part: the publisher's US share figures count battery EVs, and these were 7.6-7.8%, more than 1 point under 10% (D18). With plug-in hybrids the IEA figure of about 10% would give partial; that reading is weaker. The market-slowdown cause was left out."
+  },
+  {
+   "id": "deepwater-predictions-2023-006",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2023-007",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "Some unicorns and former unicorns failed, but only a handful closed, far from a wave. It happened in part (D30). Grader A counted prominence and new-unicorn numbers, which do not measure bankruptcies. 'Fewer than 125' has no clear referent and was left out. No unicorn bankruptcy series was found, so confidence is low."
+  },
+  {
+   "id": "deepwater-predictions-2023-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "deepwater-predictions-2024-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-009",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-010",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "The series that matches the publisher's later baseline (210 for 2024) shows 226 against 232 in 2019 and above 200. Renaissance also shows a return in count (150 against 159); grader B compared its 150 with the 200 threshold, which belongs to the broader series. Proceeds stayed lower; the body figure is a count."
+  },
+  {
+   "id": "deepwater-predictions-2024-011",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-012",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2024-013",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "unfalsifiable",
+   "reason": "AI harm occurred (the fake Biden robocall, deepfakes), but reviews found no material effect on the election: happened in part (D30). The claim has no size or possibility word, so D66 does not make it unfalsifiable."
+  },
+  {
+   "id": "deepwater-predictions-2025-001",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-002",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-003",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-006",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-008",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2025-010",
+   "verdict": "hit",
+   "status": "audited"
+  }
+ ]
+}
