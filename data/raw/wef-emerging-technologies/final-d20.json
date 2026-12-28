@@ -1,0 +1,529 @@
+{
+ "rule": "D16",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "kappa": 0.7692,
+ "n": 90,
+ "counts": {
+  "hit": 18,
+  "partial": 17,
+  "miss": 51,
+  "contested": 2,
+  "ungradable": 2
+ },
+ "hit_rate": {
+  "hits": 18,
+  "of_graded_hit_partial_miss": 86,
+  "rate": 0.2093,
+  "wilson95": [
+   0.137,
+   0.307
+  ],
+  "audit_adjusted95": [
+   0.119,
+   0.325
+  ]
+ },
+ "hit_or_partial_rate": 0.407,
+ "adjudicated": 12,
+ "audit": {
+  "sample": 50,
+  "audited": 50,
+  "confirmed": 48,
+  "corrected": 0,
+  "contested": 2,
+  "error_rate": 0.04,
+  "unaudited_share": 0.442
+ },
+ "verdicts": [
+  {
+   "id": "wef-emerging-technologies-2012-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-002",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "A's hit rests on engineered cells being standard in biotech, which mostly reflects the older recombinant DNA and fermentation methods (D22/D80: no swap). Bio-based output was a small, mostly conventional share of chemicals. The new methods were in commercial use but 20% routine use across chemicals, fuels and drugs is not shown. Same reading as 2016-010 systems metabolic engineering, which both graders call partial."
+  },
+  {
+   "id": "wef-emerging-technologies-2012-003",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-007",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "partial",
+   "reason": "D16 test is users. By May 2018 nearly 40% of consumers surveyed in the US, UK, Germany and China reported regular use; hit window runs to 2019. B applied the 20% threshold to new units, but D16 sets 50% for new units; the unit share is not the test that decides. The survey is from the Qi industry body, so certainty is moderate."
+  },
+  {
+   "id": "wef-emerging-technologies-2012-008",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The entry names new technologies. B's partial credits the spread of EVs on improved conventional lithium-ion, which is the older mature technology (D22/D80). Solid-state and carbon supercapacitors stayed far below 5% through 2022. Same reading as 2016-002 next generation batteries and 2014-005 nanowire batteries, both agreed miss. Window closed 2022."
+  },
+  {
+   "id": "wef-emerging-technologies-2012-009",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2012-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-002",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-007",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-008",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-009",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2013-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-004",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-006",
+   "verdict": "contested",
+   "status": "contested",
+   "was": "miss",
+   "reason": "Evidence conflicts. The WEF 2014 brochure names virtual reality headsets as screenless-display progress (www3.weforum.org GAC brochure); GSMA puts XR headsets at about 5% of households (December 2023), on the partial threshold. Retinal and holographic displays alone are a miss."
+  },
+  {
+   "id": "wef-emerging-technologies-2014-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-008",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "miss",
+   "reason": "The entry does name mRNA, but as a therapeutic agent. COVID-19 mRNA vaccines are prophylactic and are not therapeutics; WEF lists genomic vaccines separately in 2017, where they are credited. RNA therapeutics served small patient groups and stayed under 1% of drug sales. Window closed 2024."
+  },
+  {
+   "id": "wef-emerging-technologies-2014-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2014-010",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-002",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-004",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "miss",
+   "reason": "The label names techniques and the entry is about crops, so the industry is plant breeding and the test is routine use by at least 20% of it. A Euroseeds survey in early 2020 found new breeding technique R&D in all large, over 85% of medium and close to 50% of small breeders. B grades edited crops on sale, which is narrower than the label. Limits: an association survey of R&D activity, not of products; 'new breeding techniques' is slightly wider than genome editing."
+  },
+  {
+   "id": "wef-emerging-technologies-2015-005",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-007",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "miss",
+   "reason": "No public measure gives the share of manufacturing output or manufacturers that works this way (D22; D66: no measure of the share means ungradable). Looked for adoption data on distributed or cloud manufacturing; only 3D printing use is measured, which is a different quantity and is graded under 2015-005 and 2013-002. B's miss rests on absence of evidence."
+  },
+  {
+   "id": "wef-emerging-technologies-2015-008",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "hit",
+   "reason": "The entry says today's drones have human pilots and the next step is drones that fly themselves. Obstacle sensing shipped on a measurable share of new drones by 2020, but autonomous flight for inspection and delivery was not routine. B's hit counts piloted drones with obstacle assist and utilities' drone use, which is the narrower, existing technology."
+  },
+  {
+   "id": "wef-emerging-technologies-2015-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2015-010",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The entry names both a person's genome and using a tumour's genetic make-up for cancer treatment. Tumour sequencing reached a large share of advanced cancer patients; whole genomes of individuals stayed under 1% of people. A's miss drops the tumour part of the entry. Measurable, not mainstream in healthcare as a whole. Consistent with 2012-009 personalised medicine (agreed partial)."
+  },
+  {
+   "id": "wef-emerging-technologies-2016-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-003",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-006",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2016-009",
+   "verdict": "contested",
+   "status": "contested",
+   "was": "hit",
+   "reason": "Evidence too weak. No source gives a share of neuroscience labs; the cited PMC review shows a bot check and the Nature primer returned 503. Publication counts (922 papers in 2021, Zhou 2023, Frontiers in Neuroscience) do not show 20% routine use."
+  },
+  {
+   "id": "wef-emerging-technologies-2016-010",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-001",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "hit",
+   "reason": "Used for a measurable share of advanced cancer patients, mostly to choose treatment, mainly in lung cancer; screening stayed far below 5%. B's hit takes advanced lung cancer as the whole user base, which is narrower than the label. B's source is a search summary that could not be opened."
+  },
+  {
+   "id": "wef-emerging-technologies-2017-002",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-003",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-004",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-005",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "partial",
+   "reason": "No public measure gives the share of relevant laboratories using the atlas (D22). B's partial needs a share of at least 5% and cites only cell counts and consortium members, which are not a share of users."
+  },
+  {
+   "id": "wef-emerging-technologies-2017-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-008",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-009",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2017-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-001",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-002",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-003",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-004",
+   "verdict": "hit",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-005",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-008",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-009",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2018-010",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-005",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The entry says slow-release products have been sold for some time and forecasts newer controlled-release formulations. B's partial counts nitrification inhibitors on US corn, an older technology (D22/D80). Controlled-release products are a very small share of fertiliser use. Provisional: window closes 2029. No current volume share was found."
+  },
+  {
+   "id": "wef-emerging-technologies-2019-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2019-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-001",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-002",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-003",
+   "verdict": "partial",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-004",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-005",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "A's miss grades only prescription therapeutics; the entry also names detection aids such as smartwatch AF alerts. In December 2024, 32% of US adults said they use a smartwatch to monitor heart health, so a measurable share uses detection tools by 2025. That figure does not show diagnostic use of regulated apps at 20%, and prescribed therapy apps stayed rare. Partial, not hit."
+  },
+  {
+   "id": "wef-emerging-technologies-2020-006",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-007",
+   "verdict": "miss",
+   "status": "agreed"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-emerging-technologies-2020-010",
+   "verdict": "miss",
+   "status": "agreed"
+  }
+ ]
+}

@@ -1276,3 +1276,17 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 **Cost.** Forrester's claims are often unmeasurable: 55 of 90 came out ungradable, so its rate rests on the 35 that could be tested and is not comparable with a source where nearly all can. The tipping-point rubric was written after seeing where the first graders split.
 
 **Overturned by.** A published Forrester or CCS Insight full list that shows our public subset is skewed, or an audit that moves a rate outside its interval.
+
+## D80: WEF Top 10 Emerging Technologies is graded as technology placements (amends D79)
+
+*Recorded 2026-12-28.*
+
+**Decision.** Each entry reads as "this technology is mainstream by the edition year plus five" and is graded under D16. Entries with a placed year of 2025 or earlier (editions 2012 to 2020) are graded. Later editions are open. A miss whose window has not closed is provisional.
+
+- WEF's current reports say the list's technologies are expected to have real impact within three to five years. The upper bound is used for every edition, as D21 does for the Hype Cycle. The statements of the 2012 to 2020 editions were not read.
+
+**Why.** D79 withheld a figure because a persistence share would measure WEF's selection rule. Whether a technology arrived does not depend on that rule. MZ asked for the figure.
+
+**Cost.** WEF speaks of impact, not of mainstream use, so D16 sets a higher bar than the publisher may have meant. The rate must be read with that. Many labels are broad, and the graders' reading of each is recorded.
+
+**Overturned by.** A WEF text that states another horizon or threshold for these editions.

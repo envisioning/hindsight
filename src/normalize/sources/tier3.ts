@@ -196,7 +196,8 @@ export function wefEmergingTechnologies(): Bundle {
     keyRule: "label",
     key: (e) => lc(e.label),
     labels: techLabel,
-    claim: (e, d, ed) => trendClaim(e, d, ed, "WEF Top 10 Emerging Technologies"),
+    // D80: WEF expects real impact within three to five years, so each entry is placed at the edition year plus five.
+    claim: (e, d, ed) => trendClaim({ ...e, target_year: Number(ed.slice(-4)) + 5, horizon: "3-5 years" }, d, ed, "WEF Top 10 Emerging Technologies", true),
   });
 }
 

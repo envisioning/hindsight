@@ -11,7 +11,8 @@ Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far
 - Our own changes of mind (D76): `pnpm measure:own-changes` writes `data/measures/own-changes/`. Past radars are private and only totals over them are published. The check of past readiness ratings against dated histories is held until the methods paper is out (#120).
 - `pnpm measure:own-timeline` writes `data/measures/own-timeline/rows.json`: every dated forecast we published with its target year and final verdict. The site draws it on the page about our own forecasts. Run it after any regrade of an Envisioning source.
 - Where our missed and partial forecasts stand today (D77): `pnpm measure:own-shortfalls` writes `data/measures/own-shortfalls/`. The states are of December 2026 and do not change a verdict. The first count used looser meanings than the verdicts; the reading check changed 16 of 91.
-- Added after 2026.4, not yet in a tagged release (D79): CCS Insight, Forrester, WEF tipping points (graded) and WEF Top 10 Emerging Technologies (captured only). 2026 and 2027 editions are open (#151).
+- Added after 2026.4, not yet in a tagged release (D79): CCS Insight, Forrester, WEF tipping points and WEF Top 10 Emerging Technologies, all graded. 2026 and 2027 editions are open (#151).
+- **WEF Top 10 Emerging Technologies is graded (D80).** Placed at edition plus five, editions 2012 to 2020: 18 of 86 hit (21%), hit or partial 41%, kappa 0.77, audit 48 of 50 confirmed. Weak point: many evidence rows rest on search text, and the audit did not reopen every cited page.
 - Release 2026.4 carries these, the tables `baseline_comparison` and `accuracy_by_horizon`, and the Deepwater and Tunguz sources (D78). The next tag needs MZ's yes.
 
 ## Welcome to 2071
