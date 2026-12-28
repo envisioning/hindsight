@@ -1,0 +1,140 @@
+{
+ "rule": "D16",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "kappa": 0.8667,
+ "n": 20,
+ "counts": {
+  "miss": 16,
+  "hit": 3,
+  "partial": 1
+ },
+ "hit_rate": {
+  "hits": 3,
+  "of_graded_hit_partial_miss": 20,
+  "rate": 0.15,
+  "wilson95": [
+   0.052,
+   0.36
+  ],
+  "audit_adjusted95": [
+   0.052,
+   0.36
+  ]
+ },
+ "hit_or_partial_rate": 0.2,
+ "adjudicated": 1,
+ "audit": {
+  "sample": 19,
+  "audited": 19,
+  "confirmed": 19,
+  "corrected": 0,
+  "contested": 0,
+  "error_rate": 0,
+  "unaudited_share": 0.05
+ },
+ "verdicts": [
+  {
+   "id": "wef-tipping-points-2015-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-008",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "ungradable",
+   "reason": "No series counts connected sensors, but sensor shipments contain the quantity, and rubric rule 4 then allows a miss. Semiconductor sensor shipments were 30.4 billion units in 2021 and about 30.8 billion forecast for 2022, so ten years give about 300 billion, connected or not. The D16 partial floor is 750 billion. The bound holds on a generous reading: if 31 billion MEMS units (2024) are only 54% of all sensor units, the total is about 57 billion a year, or 570 billion in ten years. Connected IoT devices (about 21 billion) are not used as the bound, because one device can hold many sensors, as grader B held. The ten-year sum is the adjudicator's arithmetic, not a published figure."
+  },
+  {
+   "id": "wef-tipping-points-2015-009",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-011",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-012",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-014",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-015",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-016",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-017",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-018",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-019",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-020",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "wef-tipping-points-2015-021",
+   "verdict": "miss",
+   "status": "audited"
+  }
+ ]
+}

@@ -29,11 +29,11 @@ import { posterRevisions, serialRevisions } from "./revisions.ts";
 import { subjectTexts } from "./subject-text.ts";
 import { type PhaseCheck, hypeCycle } from "./sources/hype-cycle.ts";
 import { envisioning2071, envisioningCalls, envisioningEducation, envisioningHealth, envisioningHorizons, envisioningPosters } from "./sources/envisioning.ts";
-import { ARK_GENERIC_IDEAS, arkBigIdeas, deepwaterPredictions, deloittePredictions, gartnerPredictions, idcFuturescape, mitBreakthrough, mitQuoted, tunguzPredictions, wefGlobalRisks } from "./sources/lists.ts";
+import { ARK_GENERIC_IDEAS, arkBigIdeas, ccsInsightPredictions, deepwaterPredictions, forresterPredictions, deloittePredictions, gartnerPredictions, idcFuturescape, mitBreakthrough, mitQuoted, tunguzPredictions, wefGlobalRisks, wefTippingPoints } from "./sources/lists.ts";
 import { cboProjections, ecbProjections, fedSep, obrForecasts, oecdOutlook, worldBankGep } from "./sources/macro.ts";
 import { bcbFocus, bnefEvo, bpEnergyOutlook, eiaAeo, ieaWeo, imfWeo } from "./sources/numeric.ts";
 import { SubjectResolver } from "./subjects.ts";
-import { a16zBigIdeas, accentureTechVision, deloitteTechTrends, ftsgTechTrends, ipccPathways, mckinseyTechTrends, nicGlobalTrends, shellScenarios, trendwatching } from "./sources/tier3.ts";
+import { a16zBigIdeas, wefEmergingTechnologies, accentureTechVision, deloitteTechTrends, ftsgTechTrends, ipccPathways, mckinseyTechTrends, nicGlobalTrends, shellScenarios, trendwatching } from "./sources/tier3.ts";
 import { economistWorldAhead, eurasiaTopRisks, hackerNews, kurzweil, pewElonImagining } from "./sources/tier2.ts";
 import { origins } from "./sources/origins.ts";
 
@@ -55,6 +55,10 @@ const ADAPTERS: Record<string, () => Bundle> = {
   "ark-big-ideas": arkBigIdeas,
   "deepwater-predictions": deepwaterPredictions,
   "tunguz-predictions": tunguzPredictions,
+  "ccs-insight-predictions": ccsInsightPredictions,
+  "forrester-predictions": forresterPredictions,
+  "wef-tipping-points": wefTippingPoints,
+  "wef-emerging-technologies": wefEmergingTechnologies,
   "bnef-evo": bnefEvo,
   "wef-global-risks": wefGlobalRisks,
   "imf-weo": imfWeo,

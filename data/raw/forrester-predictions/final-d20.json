@@ -1,0 +1,286 @@
+{
+ "rule": "D16",
+ "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
+ "kappa": 0.6169,
+ "n": 90,
+ "counts": {
+  "miss": 10,
+  "hit": 20,
+  "contested": 1,
+  "partial": 3,
+  "ungradable": 55,
+  "unfalsifiable": 1
+ },
+ "hit_rate": {
+  "hits": 20,
+  "of_graded_hit_partial_miss": 33,
+  "rate": 0.6061,
+  "wilson95": [
+   0.437,
+   0.753
+  ],
+  "audit_adjusted95": [
+   0.416,
+   0.774
+  ]
+ },
+ "hit_or_partial_rate": 0.697,
+ "adjudicated": 18,
+ "audit": {
+  "sample": 20,
+  "audited": 20,
+  "confirmed": 19,
+  "corrected": 0,
+  "contested": 1,
+  "error_rate": 0.05,
+  "unaudited_share": 0.424
+ },
+ "verdicts": [
+  {
+   "id": "forrester-predictions-2015-002",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "unfalsifiable",
+   "reason": "The heading is advice; the body's expectation (CIOs prove the CDO unnecessary, weak CIOs replaced) has no public measure for 2015 (D22)."
+  },
+  {
+   "id": "forrester-predictions-2017-001",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "unfalsifiable",
+   "reason": "A statement of need, a value judgment with no public measure (D22, as D27 treats such views)."
+  },
+  {
+   "id": "forrester-predictions-2017-005",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-001",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-005",
+   "verdict": "contested",
+   "status": "contested",
+   "was": "partial",
+   "reason": "The graders reach partial through different parts. Identity from non-government providers was already true (status quo, no credit under D66). Attacker motive has no public measure (D22); one grader left it out for that reason. Blockchain did not pass AI. With both exclusions the claim is a miss. It is partial only if the motive part counts as a hit without a measure."
+  },
+  {
+   "id": "forrester-predictions-2018-006",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-009",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "The 67% share has no public measure and is left out (D66). The data engineer part held."
+  },
+  {
+   "id": "forrester-predictions-2018-011",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-013",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-014",
+   "verdict": "partial",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "partial",
+   "reason": "Uneven bank adoption held. Transformation of fraud and identity did not start in a measurable way. Security attention has no measure and is left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2018-015",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-016",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2018-017",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "AI assistance reached developers in 2018 and AR/VR demand rose. Sharper focus of programming models is opinion, and NLP demand has no measure; both left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2018-018",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "unfalsifiable",
+   "graderB": "ungradable",
+   "reason": "No public measure of which firms build or deliver through such platforms (D22). The problem is measurement and near-tautology, not competing readings."
+  },
+  {
+   "id": "forrester-predictions-2019-003",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "A direction claim: large-company AI adoption rose from 47% to 58% (D66)."
+  },
+  {
+   "id": "forrester-predictions-2019-004",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2019-005",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "miss",
+   "reason": "An adoption claim. Only isolated pilots existed and use stayed far below 5% (D16)."
+  },
+  {
+   "id": "forrester-predictions-2019-006",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "Enterprise IoT endpoints and business use rose sharply. The consumer part is opinion with no measure and is left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2020-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2020-010",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2021-001",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "Cloud-first embrace is a direction claim and held. The 30% share for that bundle has no public measure and is left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2021-002",
+   "verdict": "unfalsifiable",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "unfalsifiable",
+   "reason": "'As many as 20%' sets only a ceiling, so any low share agrees with it, while a reading of 'about 20%' would be a miss. Neither reading is more faithful (D16)."
+  },
+  {
+   "id": "forrester-predictions-2021-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2021-005",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "An existence claim: at least one real use by 2021 (D66). The examples are illustrations."
+  },
+  {
+   "id": "forrester-predictions-2022-002",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2022-004",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "The shortage held. The 'until' condition has no measure and is left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2022-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2023-003",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2023-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2024-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2024-004",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "hit",
+   "reason": "'An app using ChatGPT' names a user of ChatGPT, not OpenAI's own product. No such fine was found. The weaker reading that counts Italy's EUR 15m fine on OpenAI would give hit."
+  },
+  {
+   "id": "forrester-predictions-2024-007",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "hit",
+   "reason": "The partner part held. The 50% failure share is the cause and has no measure; left out (D66)."
+  },
+  {
+   "id": "forrester-predictions-2024-008",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "miss",
+   "reason": "Even the highest estimate, about 58% of knowledge workers, is below 60% by more than 1 point (D18); all-worker figures are far lower. Every base gives miss."
+  },
+  {
+   "id": "forrester-predictions-2024-009",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "ungradable",
+   "graderB": "miss",
+   "reason": "About 63% use open source AI models, and expansion cannot exceed use. The gap is more than 20 points (D18)."
+  },
+  {
+   "id": "forrester-predictions-2024-010",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "partial",
+   "graderB": "miss",
+   "reason": "No major insurer launched one. Munich Re's AI cover dates from 2018 and is general; it is not a new hallucination policy."
+  },
+  {
+   "id": "forrester-predictions-2025-003",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "forrester-predictions-2025-004",
+   "verdict": "miss",
+   "status": "audited"
+  }
+ ]
+}

@@ -166,9 +166,9 @@ export function gartnerPredictions(): Bundle {
 // ---------------------------------------------------------------- Annual prediction posts (D78)
 
 /** One post a year by one publisher, each prediction about the year in the edition. */
-function annualPredictions(source: string, url: string, institution: Bundle["institution"]): Bundle {
+function annualPredictions(source: string, url: string, institution: Bundle["institution"], series = "Annual predictions"): Bundle {
   const b: Bundle = {
-    source: { id: source, publisher_id: institution.id, series: "Annual predictions", url },
+    source: { id: source, publisher_id: institution.id, series, url },
     institution,
     editions: [],
     drafts: [],
@@ -204,6 +204,23 @@ function annualPredictions(source: string, url: string, institution: Bundle["ins
     });
   }
   return b;
+}
+
+export function ccsInsightPredictions(): Bundle {
+  return annualPredictions("ccs-insight-predictions", "https://www.ccsinsight.com/", { id: "ccs-insight", name: "CCS Insight", kind: "research_firm", country: "GBR" }, "Predictions");
+}
+
+export function forresterPredictions(): Bundle {
+  return annualPredictions("forrester-predictions", "https://www.forrester.com/predictions/", { id: "forrester", name: "Forrester Research", kind: "research_firm", country: "USA" }, "Predictions");
+}
+
+export function wefTippingPoints(): Bundle {
+  return annualPredictions(
+    "wef-tipping-points",
+    "https://www3.weforum.org/docs/WEF_GAC15_Technological_Tipping_Points_report_2015.pdf",
+    { id: "wef", name: "World Economic Forum", kind: "igo", country: "CHE" },
+    "Technology tipping points",
+  );
 }
 
 export function deepwaterPredictions(): Bundle {
