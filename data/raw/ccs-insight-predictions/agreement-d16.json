@@ -1,0 +1,853 @@
+{
+ "rule": "D16",
+ "graders": [
+  "A",
+  "B"
+ ],
+ "n": 160,
+ "agree": 141,
+ "raw_agreement": 0.8813,
+ "kappa": 0.8294,
+ "passes_d11": true,
+ "graderA": {
+  "hit": 50,
+  "partial": 22,
+  "miss": 68,
+  "unfalsifiable": 2,
+  "ungradable": 18
+ },
+ "graderB": {
+  "hit": 51,
+  "partial": 24,
+  "miss": 64,
+  "unfalsifiable": 2,
+  "ungradable": 19
+ },
+ "agreed": {
+  "hit": 45,
+  "partial": 19,
+  "miss": 61,
+  "unfalsifiable": 1,
+  "ungradable": 15
+ },
+ "hit_rate_agreed": {
+  "hits": 45,
+  "of_graded_hit_partial_miss": 125,
+  "wilson95": [
+   0.281,
+   0.447
+  ],
+  "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
+ },
+ "consensus": [
+  {
+   "id": "ccs-insight-predictions-2009-001",
+   "label": "Global sales of mobile phones will shrink in 2009.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-004",
+   "label": "Every operator in Western Europe will offer an “unlimited” tariff by the end of 2009.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-005",
+   "label": "Mobile advertising will fail to live up to the hype.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-006",
+   "label": "At least 20 Android phones will be announced in 2009 and five global network operators will declare support for the platform.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-007",
+   "label": "Mobile TV still won’t take off in 2009.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-008",
+   "label": "The megapixel arms race will see 10- and 12-megapixel cameras appear in 2009.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-009",
+   "label": "In 2009, phone manufacturers will engage in “gigabyte wars”.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2009-010",
+   "label": "Four manufacturers will launch “green” phones in 2009.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-001",
+   "label": "Motorola will be acquired by Google.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-002",
+   "label": "Apple will make major moves into mapping, location and augmented reality.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-003",
+   "label": "Amazon will make a larger play in mobile in 2010.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-005",
+   "label": "At least one European country will introduce a mobile telecom tax in 2010.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-006",
+   "label": "Some countries will see a fall in subscriber numbers.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-007",
+   "label": "At least two major European operators will stop subsidising phones in 2010.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2010-008",
+   "label": "Microsoft will port Windows 7 to the ARM architecture.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-001",
+   "label": "Apple buys TomTom",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-002",
+   "label": "Huawei’s Ideos brand will enter the top five manufacturers by 2015",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-003",
+   "label": "Nintendo will launch “DS Mobile,” a connected portable gaming device, by 2012",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-004",
+   "label": "3D becomes a major theme on mobile devices in 2011 but mobile 3D displays flatter to deceive",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-005",
+   "label": "In 2012 Apple unveils the “iScreen”, a connected screen for the home",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-006",
+   "label": "Tablets will fail to live up to the hype",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-007",
+   "label": "Facebook buys Skype and launches a calling service within its mobile applications",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-008",
+   "label": "Concern grows over addiction to mobile devices, particularly among the under-25s",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-009",
+   "label": "Operators will focus on speed and quality of service rather than number of gigabytes when marketing mobile data",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-010",
+   "label": "Operators will pay subsidies based on the data efficiency of a software platform, favoring BlackBerry over iOS and Android",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-012",
+   "label": "MeeGo’s early successes will not come from mobile phones",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-001",
+   "label": "China Mobile’s efforts to expand in Europe trigger a wave of global consolidation in 2012 and 2013.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-002",
+   "label": "In 2012, O2 UK will become the first major European operator to generate more revenue from data services than voice.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-003",
+   "label": "RIM restructures into two divisions: a services unit and a hardware unit.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-004",
+   "label": "Apple and Facebook become hardware and software interfaces for the Internet of things.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-005",
+   "label": "Google acquires Netflix by 2013.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-006",
+   "label": "Google creates a Web “app store” by indexing HTML5 applications.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-008",
+   "label": "The current version of iOS will be a pinnacle for Apple’s mobile operating system, prompting a radical redesign.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-009",
+   "label": "Android’s share of the smartphone market starts to fall in 2013.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-011",
+   "label": "Google creates a subsidized Nexus tablet using Motorola assets.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-012",
+   "label": "QR codes and NFC become major new ways to attack security.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-003",
+   "label": "By 2015 we expect you'll be able to select a design you like and leave the shop with the operating system of your choice.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-004",
+   "label": "we expect Amazon to make a move into smartphones in 2013.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-005",
+   "label": "The iPhone's market share will peak in 2014.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-006",
+   "label": "We predict that by the end of 2014 Google will start to share some of its advertising revenue with companies that make smartphones running Google's Android operating system.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-007",
+   "label": "By the end of 2013, the average household in Western Europe and North America is expected to have seven connected devices.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-008",
+   "label": "The use of mobile and web technologies in business and government will rise sharply over the next three years, as senior positions are filled by digital natives - people who have grown up with smartphones and access to the Internet.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-010",
+   "label": "More connected home devices, but getting them to talk to each other will be a challenge",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-011",
+   "label": "we predict sales of set-top boxes in many regions will fall into terminal decline by 2015.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-012",
+   "label": "CCS Insight expects Microsoft to buy TiVo by mid-2014 and integrate its technology in the next-generation Xbox.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-013",
+   "label": "We believe consumer bodies and government watchdogs will take a greater interest in how much service providers know.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2013-014",
+   "label": "Multi-device tariffs are likely to become the prevalent way to pay for mobile access in mature markets by 2016.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-001",
+   "label": "mobile network 3 will establish itself as a leading European operator by acquiring O2 from parent company Telefonica in 2014",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-002",
+   "label": "Yahoo buys Flipboard and Pinterest in 2014",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-003",
+   "label": "Twitter buys Snapchat in 2014",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-004",
+   "label": "France Telecom and Deutsche Telekom merge in 2015",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-005",
+   "label": "Internet consumption and healthcare will be the main application of wearable technology by 2016",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-007",
+   "label": "Speech-based user interfaces become mainstream by 2016",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-008",
+   "label": "In 2015, a European Commission investigation will force the unbundling of one or more combinations of hardware, software and services",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-009",
+   "label": "4K high-resolution video will primarily be created and consumed on mobile devices first, with adoption on TV screens being a secondary measure",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-010",
+   "label": "The smart TV is also in jeopardy, with manufacturers’ vision for smart TVs expected to fail over the next couple of years.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-011",
+   "label": "Several European free-to-air broadcasters go out of business by 2018.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-012",
+   "label": "Usage of pay-as-you-go video and TV services will rise dramatically in 2014.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-014",
+   "label": "Apple’s revenue from iTunes, software and services will overtake that of the Mac business in 2014.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-015",
+   "label": "Amazon will become a significant force in advertising by 2015.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-001",
+   "label": "Google buys GoPro",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-002",
+   "label": "At least one crowd-funded consumer technology company turns into a billion-dollar business by 2017",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-004",
+   "label": "3D and array cameras become a standard element of flagship smartphones and tablets",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-005",
+   "label": "Western companies acquire internet players in the East",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-006",
+   "label": "Windows Phone becomes the number-two mobile operating system among businesses by late 2016",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-007",
+   "label": "Baidu and Apple deepen their strategic relationship",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-001",
+   "label": "BT buys ITV by 2018.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-002",
+   "label": "The European Commission imposes plans to mandate a minimum broadband speed of 30 Mbps for all citizens by 2020.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-003",
+   "label": "Google launches a mobile service in a leading European market by 2017.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-006",
+   "label": "In 2016 Apple buys Box or Dropbox to extend iCloud into an enterprise service.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-007",
+   "label": "In 2016 a phone-maker designs its smartphone packaging to double as a virtual reality headset.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-008",
+   "label": "in 2016 wearables will continue to dominate with Google developing a lightweight version of Android Wear to offer low-cost fitness bands.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-001",
+   "label": "Nokia-branded Android smartphones grab 5 percent global market share by 2019.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-002",
+   "label": "Autonomous cars with no human driver remain a research project until at least 2025.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-004",
+   "label": "A cooler investment climate triggers consolidation among Internet start-ups in high-growth areas.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-005",
+   "label": "Apple invests heavily in rights for sports content in 2017 and beyond.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-006",
+   "label": "In 2017, Facebook launches its own video channels with professionally produced content.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-001",
+   "label": "Big Internet players take stakes in major telecom operator groups by 2020.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-003",
+   "label": "Apple launches a subscription video-on-demand service in 2018.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-005",
+   "label": "By 2019, a national regulator mandates coverage of transport infrastructure as part of a cellular licence award.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-008",
+   "label": "The first IoT app store for machine learning skills launches in 2018.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-009",
+   "label": "By 2022, 75 percent of current platforms for the Internet of things disappear.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-001",
+   "label": "Huge variation in users’ experience of 5G in 2019 and 2020 becomes a marketing headache.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-002",
+   "label": "Amazon buys a major retailer in Europe by 2019.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-003",
+   "label": "By 2023, unlimited data is the default option in many mobile tariffs in advanced markets.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-004",
+   "label": "The battle between consumer speech assistants spreads to the enterprise market in 2019.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-008",
+   "label": "In 2019, at least three countries ban or restrict levels 2 and 3 semi-autonomous driving.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-009",
+   "label": "Behavioural biometrics become the latest layer of security on smartphones.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-010",
+   "label": "Phones with folding screens arrive in 2019 but they remain a niche category until 2022.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-011",
+   "label": "Security becomes a bigger focus for mobile operators deploying 5G networks.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-012",
+   "label": "The 2024 Olympic Games in Paris see the introduction of digital anti-doping passports.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-013",
+   "label": "In 2021, smartwatches become a hub for peripheral devices including augmented reality glasses.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-014",
+   "label": "Facebook deploys blockchain technology to track social networking data by the end of 2020.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-015",
+   "label": "Netflix opens its own branded cinema by 2022.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-017",
+   "label": "Amazon launches a mass-market Alexa development kit by 2020.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-018",
+   "label": "In 2019, enterprises beyond the technology sector set up machine learning labs.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-019",
+   "label": "In 2019, networks of householders’ connected security cameras are created to support law enforcement.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-020",
+   "label": "Alibaba partners with a major bricks-and-mortar retailer in India by the end of 2020.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-001",
+   "label": "By 2021, algorithmic and anti-bias data auditors emerge to tackle “pale, male and stale” artificial intelligence.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-002",
+   "label": "By 2021, Amazon buys 5G mobile spectrum for its own use in at least one market.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-003",
+   "label": "In 2020, Apple launches its “Apple Privacy” brand.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-004",
+   "label": "Samsung launches Galaxy Glasses in 2022.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-005",
+   "label": "By 2025, one in 50 households in affluent markets owns a domestic robot.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-007",
+   "label": "“Deep fake” detection technology emerges by 2021.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-008",
+   "label": "By 2023, a lack of diversity in data sets pushes a wearable device maker to pay users for their data.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2020-010",
+   "label": "Oversupply of 5G smartphones in 2020 sees prices plummet.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2021-001",
+   "label": "In 2022, more than half of all office-based employees will still be mainly working from home.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2021-003",
+   "label": "Online whiteboard and co-editing technologies become a hot area of investment in 2021.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-005",
+   "label": "In 2022, employees seek to redraw the lines between their work and home lives.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-007",
+   "label": "In 2022, a focus on employee productivity monitoring prompts a backlash from employees, culminating in successful litigation.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-001",
+   "label": "Apple launches a foldable iPad in 2024.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-002",
+   "label": "By 2025, Meta launches a virtual reality headset controlled by an inbuilt neural sensor.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-003",
+   "label": "The EU’s Digital Markets Act ends preferred product placement in search results by 2024.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-005",
+   "label": "Clear signs of a Russian–Chinese “splinternet” emerge by 2023.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-007",
+   "label": "By 2024, augmented reality technology becomes a central element of unboxing tech products.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-009",
+   "label": "By 2025, at least one European country mandates that large tech companies contribute to the cost of telecom networks.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-010",
+   "label": "Through 2024, the emergence of augmented reality headsets for consumers sparks a rush for augmented advertising space.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-012",
+   "label": "By 2025, a new green certification is displayed by websites using low-energy design and code.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-001",
+   "label": "Generative AI has a cold shower in 2024 as the reality of cost, risk and complexity replaces the hype of 2023.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-003",
+   "label": "Instagram adds an “unfiltered” feed by 2024.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-004",
+   "label": "In 2024, e& buys Vodafone’s majority stake in Vodacom.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-005",
+   "label": "EU legislation is delayed and redrawn multiple times owing to the speed of AI advancement.",
+   "verdict": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-006",
+   "label": "The deteriorating health of the Android ecosystem sees Google doubling down on its own hardware.",
+   "verdict": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-007",
+   "label": "In 2024, Apple moves to take greater control of the second-hand iPhone market.",
+   "verdict": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-012",
+   "label": "By 2025, a connectivity performance rating is mandated as part of the sale of any property in a major European market.",
+   "verdict": "miss"
+  }
+ ],
+ "unfalsifiable_agreed": [
+  {
+   "id": "ccs-insight-predictions-2018-010",
+   "label": "A leading network operator adopts a radical new business model by 2021."
+  }
+ ],
+ "ungradable_agreed": [
+  {
+   "id": "ccs-insight-predictions-2009-003",
+   "label": "Most European networks will make mobile broadband their top priority in 2009."
+  },
+  {
+   "id": "ccs-insight-predictions-2010-004",
+   "label": "Most application stores will not be profitable during 2010."
+  },
+  {
+   "id": "ccs-insight-predictions-2013-001",
+   "label": "Although the look and feel of a mobile phone will still be a factor when people are buying a new device, its importance will be dramatically reduced over the next three years."
+  },
+  {
+   "id": "ccs-insight-predictions-2013-002",
+   "label": "In 2013, we think some of the most innovative mobile phone experiences will come from newly launched platforms like BlackBerry OS 10 and newcomers like Firefox OS and Tizen."
+  },
+  {
+   "id": "ccs-insight-predictions-2013-009",
+   "label": "The quality of life in Europe and North America over the next three years will become more and more dependent on levels of Internet literacy."
+  },
+  {
+   "id": "ccs-insight-predictions-2013-015",
+   "label": "we predict the country will become the first in Western Europe to spend more on mobile data than on mobile voice services."
+  },
+  {
+   "id": "ccs-insight-predictions-2014-006",
+   "label": "Public Wi-Fi usage in the UK will peak in 2015"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-006",
+   "label": "By 2021, it is possible to talk to almost every new connected consumer device sold in Western markets."
+  },
+  {
+   "id": "ccs-insight-predictions-2019-007",
+   "label": "Trust is the most important source of competition among cloud service providers in 2019."
+  },
+  {
+   "id": "ccs-insight-predictions-2021-002",
+   "label": "Features that track and promote well-being appear in all collaboration and HR applications by 2021."
+  },
+  {
+   "id": "ccs-insight-predictions-2021-004",
+   "label": "We’re predicting that from 2021, operators will shift their network deployment priorities away from city centres"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-003",
+   "label": "The hybrid worker becomes the default user type for IT provision and management processes by 2022."
+  },
+  {
+   "id": "ccs-insight-predictions-2022-004",
+   "label": "Exhaustion with online meetings, combined with increasingly misaligned working hours, fuels demand for asynchronous collaboration tools in 2022."
+  },
+  {
+   "id": "ccs-insight-predictions-2023-011",
+   "label": "In 2023, half of households in Western Europe have at least one second-hand connected device."
+  },
+  {
+   "id": "ccs-insight-predictions-2024-002",
+   "label": "By the end of 2023, more than half of iPhones in use are second-hand devices."
+  }
+ ],
+ "contested": [
+  {
+   "id": "ccs-insight-predictions-2009-002",
+   "label": "Sales of phones in emerging markets will buck the recession in 2009.",
+   "graderA": "hit",
+   "graderB": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2011-011",
+   "label": "Chrome OS becomes a “problem child” for Google",
+   "graderA": "hit",
+   "graderB": "ungradable"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-007",
+   "label": "Digital reputation agencies become a feature of life online.",
+   "graderA": "ungradable",
+   "graderB": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2012-010",
+   "label": "Amazon’s growing success in the tablet segment makes it the target of several patent lawsuits.",
+   "graderA": "hit",
+   "graderB": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2014-013",
+   "label": "Music streaming providers become the new record labels.",
+   "graderA": "unfalsifiable",
+   "graderB": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2015-003",
+   "label": "Europe sees a change in tone from regulators as US carrier revenue surpasses that of European operators",
+   "graderA": "miss",
+   "graderB": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-004",
+   "label": "Web companies drive the creation and delivery of professional virtual reality content.",
+   "graderA": "ungradable",
+   "graderB": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2016-005",
+   "label": "Fitbit becomes the first wearable company to sell 100 million units.",
+   "graderA": "hit",
+   "graderB": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2017-003",
+   "label": "In 2018, smart sports shoes sell 1 million pairs to become the first mass-market smart clothing.",
+   "graderA": "miss",
+   "graderB": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-006",
+   "label": "Several leading operators make acquisitions in vertical markets to drive strategies for the Internet of things.",
+   "graderA": "partial",
+   "graderB": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2018-007",
+   "label": "In 2018, Google’s advantage in artificial intelligence starts to set Android apps apart from rivals.",
+   "graderA": "ungradable",
+   "graderB": "unfalsifiable"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-005",
+   "label": "Salesforce enters the team collaboration space in 2019.",
+   "graderA": "miss",
+   "graderB": "partial"
+  },
+  {
+   "id": "ccs-insight-predictions-2019-016",
+   "label": "Senior executives from major web players run for political office over the next five years.",
+   "graderA": "hit",
+   "graderB": "miss"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-001",
+   "label": "By 2025, businesses cut an average of one quarter of their office space as a result of hybrid working.",
+   "graderA": "miss",
+   "graderB": "ungradable"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-002",
+   "label": "Activity-based working becomes the standard office protocol by 2024.",
+   "graderA": "partial",
+   "graderB": "ungradable"
+  },
+  {
+   "id": "ccs-insight-predictions-2022-006",
+   "label": "Concerns about staff retention following the pandemic drive a surge of investment in tools to improve the employee experience in 2022.",
+   "graderA": "miss",
+   "graderB": "ungradable"
+  },
+  {
+   "id": "ccs-insight-predictions-2023-006",
+   "label": "By 2023, the integration of biometric logins allows streaming services to clamp down on password sharing.",
+   "graderA": "miss",
+   "graderB": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-013",
+   "label": "AI oversight committees become commonplace in large organizations by 2024.",
+   "graderA": "partial",
+   "graderB": "hit"
+  },
+  {
+   "id": "ccs-insight-predictions-2024-014",
+   "label": "A wave of AI-generated web articles with minimal scrutiny prompts a search engine to add content health warnings to its results.",
+   "graderA": "miss",
+   "graderB": "hit"
+  }
+ ]
+}

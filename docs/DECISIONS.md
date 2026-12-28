@@ -1258,3 +1258,21 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 **Cost.** Tunguz is one person, so his rate is personal. Capture excludes both publishers' own scores, but their prediction posts carry look-backs, so blindness depends on graders not opening them. One grader saw one search snippet of such a look-back (tunguz-predictions-2023-004); the audit re-checked that claim from other sources.
 
 **Overturned by.** The author asking for the record to be withdrawn, or an audit that shows graders were anchored by the publishers' scores.
+
+## D79: Four technology sources (extends D35)
+
+*Recorded 2026-12-28.*
+
+**Decision.** CCS Insight and Forrester (research firms, annual technology predictions) and two World Economic Forum series (the 2015 technology tipping points, the Top 10 Emerging Technologies) are sources.
+
+- Forrester's scope is the headline technology and AI predictions in its public announcements. CCS Insight 2015, 2017, 2021 and 2022 rest on trade coverage, because no announcement was found. CCS 2007 and 2008 are missing.
+- A claim whose window runs past 2025 is not graded yet.
+- WEF tipping points are graded against "by 2025", the report's own survey question, under D30. The report's average expected date is kept in the note. The one point that only a minority expected by 2025 (an AI board member) is not graded.
+- The first grading round of the tipping points failed D11 (kappa 0.51 over 20). A source rubric was added and two new graders graded all 20 again (kappa 0.87): a "first" needs a primary source or two independent reports; announced plans and prototypes are not partial; a quantity with no public measure is ungradable unless a published total that contains it is already far below the partial band.
+- WEF Top 10 Emerging Technologies is captured and not measured. WEF's selection removes technologies featured in earlier editions, so a persistence share (D33) would measure that rule.
+
+**Why.** MZ asked for more technology forecasts. These four have dated, public, numbered lists.
+
+**Cost.** Forrester's claims are often unmeasurable: 55 of 90 came out ungradable, so its rate rests on the 35 that could be tested and is not comparable with a source where nearly all can. The tipping-point rubric was written after seeing where the first graders split.
+
+**Overturned by.** A published Forrester or CCS Insight full list that shows our public subset is skewed, or an audit that moves a rate outside its interval.

@@ -189,6 +189,17 @@ export function trendwatching(): Bundle {
   });
 }
 
+export function wefEmergingTechnologies(): Bundle {
+  return build({
+    source: { id: "wef-emerging-technologies", publisher_id: "wef", series: "Top 10 Emerging Technologies", url: "https://www.weforum.org/publications/series/top-10-emerging-technologies/" },
+    institution: { id: "wef", name: "World Economic Forum", kind: "igo", country: "CHE" },
+    keyRule: "label",
+    key: (e) => lc(e.label),
+    labels: techLabel,
+    claim: (e, d, ed) => trendClaim(e, d, ed, "WEF Top 10 Emerging Technologies"),
+  });
+}
+
 export function a16zBigIdeas(): Bundle {
   return build({
     source: { id: "a16z-big-ideas", publisher_id: "andreessen-horowitz", series: "Big Ideas", url: "https://a16z.com/big-ideas-in-tech-2026/" },

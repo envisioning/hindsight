@@ -1,0 +1,17 @@
+# Progress
+
+- 2012: complete, 10 entries (2026-12-28)
+- 2013: complete, 10 entries (2026-12-28)
+- 2014: complete, 10 entries (2026-12-28)
+- 2015: complete, 10 entries (2026-12-28)
+- 2016: complete, 10 entries (2026-12-28)
+- 2017: complete, 10 entries (2026-12-28)
+- 2018: complete, 10 entries (2026-12-28)
+- 2019: complete, 10 entries (2026-12-28)
+- 2020: complete, 10 entries (2026-12-28)
+- 2021: complete, 10 entries (2026-12-28)
+- 2022: missing (no list published), 0 entries (2026-12-28)
+- 2023: complete, 10 entries (2026-12-28)
+- 2024: complete, 10 entries (2026-12-28)
+- 2025: complete, 10 entries (2026-12-28)
+- 2026: complete, 10 entries (2026-12-28)
