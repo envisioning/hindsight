@@ -300,6 +300,18 @@
       }
      ]
     },
+    "audit_unaudited_share": {
+     "anyOf": [
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
     "audit_residual_error_rate": {
      "anyOf": [
       {
@@ -446,6 +458,7 @@
     "audit_corrected",
     "audit_contested",
     "audit_error_rate",
+    "audit_unaudited_share",
     "audit_residual_error_rate",
     "audit_resolved_by_gap_rule",
     "audit_fixed_in_code",

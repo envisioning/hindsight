@@ -14,7 +14,7 @@
    "title": "Open Database License 1.0 (rows of bcb-focus only, see NOTICE.md)"
   }
  ],
- "created": "2026-12-23T10:14:53.957Z",
+ "created": "2026-12-28T06:42:58.954Z",
  "resources": [
   {
    "name": "sources-json",
@@ -23,7 +23,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/sources.schema.json",
-   "rows": 40
+   "rows": 42
   },
   {
    "name": "sources-csv",
@@ -32,7 +32,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/sources.schema.json",
-   "rows": 40
+   "rows": 42
   },
   {
    "name": "institutions-json",
@@ -41,7 +41,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/institutions.schema.json",
-   "rows": 1672
+   "rows": 1674
   },
   {
    "name": "institutions-csv",
@@ -50,7 +50,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/institutions.schema.json",
-   "rows": 1672
+   "rows": 1674
   },
   {
    "name": "source_editions-json",
@@ -59,7 +59,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/source_editions.schema.json",
-   "rows": 4323
+   "rows": 4343
   },
   {
    "name": "source_editions-csv",
@@ -68,7 +68,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/source_editions.schema.json",
-   "rows": 4323
+   "rows": 4343
   },
   {
    "name": "subjects-json",
@@ -77,7 +77,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/subjects.schema.json",
-   "rows": 6225
+   "rows": 6377
   },
   {
    "name": "subjects-csv",
@@ -86,7 +86,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/subjects.schema.json",
-   "rows": 6225
+   "rows": 6377
   },
   {
    "name": "subject_aliases-json",
@@ -95,7 +95,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/subject_aliases.schema.json",
-   "rows": 6654
+   "rows": 6808
   },
   {
    "name": "subject_aliases-csv",
@@ -104,7 +104,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/subject_aliases.schema.json",
-   "rows": 6654
+   "rows": 6808
   },
   {
    "name": "claims-json",
@@ -113,7 +113,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/claims.schema.json",
-   "rows": 28920
+   "rows": 29087
   },
   {
    "name": "claims-csv",
@@ -122,7 +122,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/claims.schema.json",
-   "rows": 28920
+   "rows": 29087
   },
   {
    "name": "revisions-json",
@@ -149,7 +149,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/verdicts.schema.json",
-   "rows": 2213
+   "rows": 2330
   },
   {
    "name": "verdicts-csv",
@@ -158,7 +158,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/verdicts.schema.json",
-   "rows": 2213
+   "rows": 2330
   },
   {
    "name": "numeric_grades-json",
@@ -185,7 +185,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/validation.schema.json",
-   "rows": 75
+   "rows": 77
   },
   {
    "name": "validation-csv",
@@ -194,7 +194,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/validation.schema.json",
-   "rows": 75
+   "rows": 77
   },
   {
    "name": "subject_technology_links-json",
@@ -203,7 +203,7 @@
    "format": "json",
    "mediatype": "application/json",
    "jsonSchema": "schemas/subject_technology_links.schema.json",
-   "rows": 1532
+   "rows": 1667
   },
   {
    "name": "subject_technology_links-csv",
@@ -212,7 +212,43 @@
    "format": "csv",
    "mediatype": "text/csv",
    "jsonSchema": "schemas/subject_technology_links.schema.json",
-   "rows": 1532
+   "rows": 1667
+  },
+  {
+   "name": "baseline_comparison-json",
+   "title": "Numeric forecasts against two naive baselines (D73); alphabetical, never ranked",
+   "path": "baseline_comparison.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "jsonSchema": "schemas/baseline_comparison.schema.json",
+   "rows": 912
+  },
+  {
+   "name": "baseline_comparison-csv",
+   "title": "Numeric forecasts against two naive baselines (D73); alphabetical, never ranked",
+   "path": "baseline_comparison.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "jsonSchema": "schemas/baseline_comparison.schema.json",
+   "rows": 912
+  },
+  {
+   "name": "accuracy_by_horizon-json",
+   "title": "Hit rates by forecast horizon (D74); alphabetical, never ranked",
+   "path": "accuracy_by_horizon.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "jsonSchema": "schemas/accuracy_by_horizon.schema.json",
+   "rows": 133
+  },
+  {
+   "name": "accuracy_by_horizon-csv",
+   "title": "Hit rates by forecast horizon (D74); alphabetical, never ranked",
+   "path": "accuracy_by_horizon.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "jsonSchema": "schemas/accuracy_by_horizon.schema.json",
+   "rows": 133
   }
  ]
 }

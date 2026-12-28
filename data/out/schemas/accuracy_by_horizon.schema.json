@@ -1,0 +1,118 @@
+{
+ "$ref": "#/definitions/accuracy_by_horizon",
+ "definitions": {
+  "accuracy_by_horizon": {
+   "type": "object",
+   "properties": {
+    "source_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kind": {
+     "type": "string",
+     "enum": [
+      "matched",
+      "plain"
+     ]
+    },
+    "horizon": {
+     "type": "string",
+     "enum": [
+      "all",
+      "current_year",
+      "next_year",
+      "2_years",
+      "3_to_5_years",
+      "6_to_10_years",
+      "over_10_years",
+      "none"
+     ]
+    },
+    "n": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "target_years": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "hits": {
+     "type": "number"
+    },
+    "hit_rate": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "hit_rate_ci95": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "current_year_hit_rate": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "difference": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "difference_ci95": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "source_id",
+    "kind",
+    "horizon",
+    "n",
+    "target_years",
+    "hits",
+    "hit_rate",
+    "hit_rate_ci95",
+    "current_year_hit_rate",
+    "difference",
+    "difference_ci95"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "$schema": "http://json-schema.org/draft-07/schema#"
+}

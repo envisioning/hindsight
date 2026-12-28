@@ -1,0 +1,172 @@
+{
+ "$ref": "#/definitions/baseline_comparison",
+ "definitions": {
+  "baseline_comparison": {
+   "type": "object",
+   "properties": {
+    "source_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "baseline": {
+     "type": "string",
+     "enum": [
+      "no_change",
+      "recent_pattern"
+     ]
+    },
+    "years": {
+     "type": "string",
+     "enum": [
+      "all",
+      "calm"
+     ]
+    },
+    "horizon": {
+     "type": "string",
+     "enum": [
+      "all",
+      "current_year",
+      "next_year",
+      "2_years",
+      "3_to_5_years",
+      "6_to_10_years",
+      "over_10_years",
+      "none"
+     ]
+    },
+    "family": {
+     "type": "string",
+     "minLength": 1
+    },
+    "n_graded": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "n_pairs": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "target_years": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "publisher_hits": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "baseline_hits": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "publisher_hit_rate": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "baseline_hit_rate": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "hit_rate_difference": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "hit_rate_difference_ci95": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "mae_ratio": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "mae_ratio_ci95": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "closer_share": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "reading": {
+     "anyOf": [
+      {
+       "type": "string",
+       "enum": [
+        "better",
+        "no_clear_difference",
+        "worse"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "source_id",
+    "baseline",
+    "years",
+    "horizon",
+    "family",
+    "n_graded",
+    "n_pairs",
+    "target_years",
+    "publisher_hits",
+    "baseline_hits",
+    "publisher_hit_rate",
+    "baseline_hit_rate",
+    "hit_rate_difference",
+    "hit_rate_difference_ci95",
+    "mae_ratio",
+    "mae_ratio_ci95",
+    "closer_share",
+    "reading"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "$schema": "http://json-schema.org/draft-07/schema#"
+}

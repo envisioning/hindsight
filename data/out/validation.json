@@ -37,6 +37,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -91,6 +92,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -145,6 +147,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -199,6 +202,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -247,6 +251,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -303,6 +308,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -358,6 +364,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -413,6 +420,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -468,6 +476,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -499,8 +508,8 @@
    0.311
   ],
   "ci95_audit_adjusted": [
-   0.053,
-   0.335
+   0.077,
+   0.311
   ],
   "rate_withheld": null,
   "counts": {
@@ -518,12 +527,13 @@
   "passes_d11": true,
   "adjudicated": 4,
   "audit_seed": "d11:ark-big-ideas:d16",
-  "audit_sample": 41,
-  "audited": 41,
-  "audit_confirmed": 40,
+  "audit_sample": 42,
+  "audited": 42,
+  "audit_confirmed": 41,
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.024,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -541,6 +551,7 @@
   "inputs": [
    "data/raw/ark-big-ideas/final-d20.json",
    "data/raw/ark-big-ideas/agreement-d16.json",
+   "data/raw/ark-big-ideas/audit-d11-full.json",
    "data/raw/ark-big-ideas/audit-d11.json"
   ]
  },
@@ -585,6 +596,7 @@
   "audit_corrected": 0,
   "audit_contested": 3,
   "audit_error_rate": 0.0385,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 3,
@@ -635,6 +647,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.1111,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.1111,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 0,
@@ -685,6 +698,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.2,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 1,
@@ -741,6 +755,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 0,
@@ -754,6 +769,64 @@
   "passes": [],
   "inputs": [
    "data/graded/numeric/summary.json"
+  ]
+ },
+ {
+  "source_id": "deepwater-predictions",
+  "kind": "judgment",
+  "scope": "all",
+  "rule": "D16",
+  "measure": "hit_rate",
+  "n": 70,
+  "n_graded": 67,
+  "k": 35,
+  "share": 0.5224,
+  "ci95": [
+   0.405,
+   0.637
+  ],
+  "ci95_audit_adjusted": [
+   0.4,
+   0.642
+  ],
+  "rate_withheld": null,
+  "counts": {
+   "hit": 35,
+   "miss": 18,
+   "partial": 14,
+   "unfalsifiable": 2,
+   "ungradable": 1
+  },
+  "kappa": 0.8647,
+  "kappa_pooled": null,
+  "agreement_n": 70,
+  "agreement_agreed": 64,
+  "raw_agreement": 0.9143,
+  "passes_d11": true,
+  "adjudicated": 6,
+  "audit_seed": "d11:deepwater-predictions:d16",
+  "audit_sample": 50,
+  "audited": 50,
+  "audit_confirmed": 49,
+  "audit_corrected": 1,
+  "audit_contested": 0,
+  "audit_error_rate": 0.02,
+  "audit_unaudited_share": 0.254,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [],
+  "in_published_rate": null,
+  "passes": [],
+  "inputs": [
+   "data/raw/deepwater-predictions/final-d20.json",
+   "data/raw/deepwater-predictions/agreement-d16.json",
+   "data/raw/deepwater-predictions/audit-d11.json"
   ]
  },
  {
@@ -796,6 +869,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.019,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.019,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -866,6 +940,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.019,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.019,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -936,6 +1011,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.019,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.019,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -1006,6 +1082,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.019,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.019,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -1043,25 +1120,25 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 450,
-  "n_graded": 219,
-  "k": 154,
-  "share": 0.7032,
+  "n_graded": 213,
+  "k": 152,
+  "share": 0.7136,
   "ci95": [
-   0.64,
-   0.76
+   0.65,
+   0.77
   ],
   "ci95_audit_adjusted": [
-   0.565,
-   0.835
+   0.642,
+   0.778
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 154,
-   "miss": 35,
-   "partial": 30,
-   "unfalsifiable": 25,
-   "contested": 7,
-   "ungradable": 199
+   "hit": 152,
+   "miss": 30,
+   "partial": 31,
+   "unfalsifiable": 26,
+   "contested": 9,
+   "ungradable": 202
   },
   "kappa": 0.7345,
   "kappa_pooled": null,
@@ -1071,12 +1148,13 @@
   "passes_d11": true,
   "adjudicated": 57,
   "audit_seed": "d11:deloitte-tmt-predictions:d16 + d11:deloitte-tmt-predictions:d16:w2 + d11:deloitte-tmt-predictions:d16:w3",
-  "audit_sample": 107,
-  "audited": 107,
-  "audit_confirmed": 99,
-  "audit_corrected": 1,
-  "audit_contested": 7,
-  "audit_error_rate": 0.075,
+  "audit_sample": 220,
+  "audited": 220,
+  "audit_confirmed": 201,
+  "audit_corrected": 10,
+  "audit_contested": 9,
+  "audit_error_rate": 0.086,
+  "audit_unaudited_share": 0.094,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1099,6 +1177,7 @@
   "inputs": [
    "data/raw/deloitte-tmt-predictions/final-d20.json",
    "data/raw/deloitte-tmt-predictions/agreement-d16.json",
+   "data/raw/deloitte-tmt-predictions/audit-d11-full.json",
    "data/raw/deloitte-tmt-predictions/audit-d11-w2.json",
    "data/raw/deloitte-tmt-predictions/audit-d11-w3.json",
    "data/raw/deloitte-tmt-predictions/audit-d11.json"
@@ -1132,6 +1211,7 @@
   "audit_corrected": 0,
   "audit_contested": 5,
   "audit_error_rate": 0.1,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1178,6 +1258,7 @@
   "audit_corrected": 1,
   "audit_contested": 2,
   "audit_error_rate": 0.06,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1224,6 +1305,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1283,6 +1365,7 @@
   "audit_corrected": 4,
   "audit_contested": 1,
   "audit_error_rate": 0.0962,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 5,
@@ -1306,21 +1389,21 @@
   "measure": "hit_rate",
   "n": 148,
   "n_graded": 128,
-  "k": 75,
-  "share": 0.5859,
+  "k": 74,
+  "share": 0.5781,
   "ci95": [
-   0.499,
-   0.668
+   0.492,
+   0.66
   ],
   "ci95_audit_adjusted": [
-   0.419,
-   0.748
+   0.492,
+   0.66
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 75,
+   "hit": 74,
    "partial": 23,
-   "miss": 30,
+   "miss": 31,
    "contested": 2,
    "unfalsifiable": 17,
    "ungradable": 1
@@ -1333,12 +1416,13 @@
   "passes_d11": true,
   "adjudicated": 10,
   "audit_seed": "d11:economist-world-ahead:d16",
-  "audit_sample": 50,
-  "audited": 50,
-  "audit_confirmed": 46,
-  "audit_corrected": 1,
+  "audit_sample": 130,
+  "audited": 130,
+  "audit_confirmed": 125,
+  "audit_corrected": 2,
   "audit_contested": 3,
-  "audit_error_rate": 0.08,
+  "audit_error_rate": 0.038,
+  "audit_unaudited_share": 0.008,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1355,6 +1439,7 @@
   "inputs": [
    "data/raw/economist-world-ahead/final-d20.json",
    "data/raw/economist-world-ahead/agreement-d16.json",
+   "data/raw/economist-world-ahead/audit-d11-full.json",
    "data/raw/economist-world-ahead/audit-d11.json"
   ]
  },
@@ -1399,6 +1484,7 @@
   "audit_corrected": 12,
   "audit_contested": 4,
   "audit_error_rate": 0.037,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 16,
@@ -1429,8 +1515,8 @@
    0.873
   ],
   "ci95_audit_adjusted": [
-   0.526,
-   0.913
+   0.566,
+   0.873
   ],
   "rate_withheld": null,
   "counts": {
@@ -1446,12 +1532,13 @@
   "passes_d11": true,
   "adjudicated": 4,
   "audit_seed": "d11:envisioning-education:d16",
-  "audit_sample": 25,
-  "audited": 25,
-  "audit_confirmed": 24,
+  "audit_sample": 29,
+  "audited": 29,
+  "audit_confirmed": 28,
   "audit_corrected": 0,
   "audit_contested": 1,
-  "audit_error_rate": 0.04,
+  "audit_error_rate": 0.034,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1466,6 +1553,7 @@
   "inputs": [
    "data/raw/envisioning-education/final-d20.json",
    "data/raw/envisioning-education/agreement-d16.json",
+   "data/raw/envisioning-education/audit-d11-full.json",
    "data/raw/envisioning-education/audit-d11.json"
   ]
  },
@@ -1484,8 +1572,8 @@
    0.609
   ],
   "ci95_audit_adjusted": [
-   0.227,
-   0.647
+   0.265,
+   0.609
   ],
   "rate_withheld": null,
   "counts": {
@@ -1501,12 +1589,13 @@
   "passes_d11": true,
   "adjudicated": 2,
   "audit_seed": "d11:envisioning-health:d16",
-  "audit_sample": 26,
-  "audited": 26,
-  "audit_confirmed": 25,
+  "audit_sample": 28,
+  "audited": 28,
+  "audit_confirmed": 27,
   "audit_corrected": 1,
   "audit_contested": 0,
-  "audit_error_rate": 0.038,
+  "audit_error_rate": 0.036,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1521,6 +1610,7 @@
   "inputs": [
    "data/raw/envisioning-health/final-d20.json",
    "data/raw/envisioning-health/agreement-d16.json",
+   "data/raw/envisioning-health/audit-d11-full.json",
    "data/raw/envisioning-health/audit-d11.json"
   ]
  },
@@ -1539,8 +1629,8 @@
    0.842
   ],
   "ci95_audit_adjusted": [
-   0.597,
-   0.862
+   0.617,
+   0.842
   ],
   "rate_withheld": null,
   "counts": {
@@ -1557,12 +1647,13 @@
   "passes_d11": true,
   "adjudicated": 2,
   "audit_seed": "d11:envisioning-horizons:d16",
-  "audit_sample": 50,
-  "audited": 50,
-  "audit_confirmed": 49,
+  "audit_sample": 56,
+  "audited": 56,
+  "audit_confirmed": 55,
   "audit_corrected": 0,
   "audit_contested": 1,
-  "audit_error_rate": 0.02,
+  "audit_error_rate": 0.018,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1577,6 +1668,7 @@
   "inputs": [
    "data/raw/envisioning-horizons/final-d20.json",
    "data/raw/envisioning-horizons/agreement-d16.json",
+   "data/raw/envisioning-horizons/audit-d11-full.json",
    "data/raw/envisioning-horizons/audit-d11.json"
   ]
  },
@@ -1587,23 +1679,23 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 113,
-  "n_graded": 108,
-  "k": 49,
-  "share": 0.4537,
+  "n_graded": 107,
+  "k": 45,
+  "share": 0.4206,
   "ci95": [
-   0.363,
-   0.548
+   0.331,
+   0.515
   ],
   "ci95_audit_adjusted": [
-   0.283,
-   0.628
+   0.331,
+   0.515
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 49,
-   "miss": 46,
-   "contested": 3,
-   "partial": 13,
+   "hit": 45,
+   "miss": 47,
+   "contested": 4,
+   "partial": 15,
    "unfalsifiable": 2
   },
   "kappa": 0.7541,
@@ -1614,12 +1706,13 @@
   "passes_d11": true,
   "adjudicated": 18,
   "audit_seed": "d11:envisioning-technology:d16",
-  "audit_sample": 50,
-  "audited": 50,
-  "audit_confirmed": 46,
-  "audit_corrected": 1,
-  "audit_contested": 3,
-  "audit_error_rate": 0.08,
+  "audit_sample": 111,
+  "audited": 111,
+  "audit_confirmed": 101,
+  "audit_corrected": 6,
+  "audit_contested": 4,
+  "audit_error_rate": 0.09,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1634,6 +1727,7 @@
   "inputs": [
    "data/raw/envisioning-technology/final-d20.json",
    "data/raw/envisioning-technology/agreement-d16.json",
+   "data/raw/envisioning-technology/audit-d11-full.json",
    "data/raw/envisioning-technology/audit-d11.json"
   ]
  },
@@ -1671,6 +1765,7 @@
   "audit_corrected": 2,
   "audit_contested": 1,
   "audit_error_rate": 0.06,
+  "audit_unaudited_share": 0.809,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1729,6 +1824,7 @@
   "audit_corrected": 2,
   "audit_contested": 1,
   "audit_error_rate": 0.06,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1788,6 +1884,7 @@
   "audit_corrected": 2,
   "audit_contested": 1,
   "audit_error_rate": 0.06,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -1847,6 +1944,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 0,
@@ -1903,6 +2001,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.056,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -1999,6 +2098,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.056,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -2095,6 +2195,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.056,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -2191,6 +2292,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.056,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.056,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -2261,8 +2363,8 @@
    0.642
   ],
   "ci95_audit_adjusted": [
-   0.447,
-   0.742
+   0.459,
+   0.73
   ],
   "rate_withheld": null,
   "counts": {
@@ -2278,7 +2380,7 @@
   "agreement_agreed": 325,
   "raw_agreement": 0.7946,
   "passes_d11": true,
-  "adjudicated": 86,
+  "adjudicated": 2,
   "audit_seed": "d11:gartner-hype-cycle:d16",
   "audit_sample": 50,
   "audited": 50,
@@ -2286,6 +2388,7 @@
   "audit_corrected": 2,
   "audit_contested": 3,
   "audit_error_rate": 0.1,
+  "audit_unaudited_share": 0.883,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2321,8 +2424,8 @@
    0.432
   ],
   "ci95_audit_adjusted": [
-   0.063,
-   0.551
+   0.176,
+   0.438
   ],
   "rate_withheld": null,
   "counts": {
@@ -2340,12 +2443,13 @@
   "passes_d11": true,
   "adjudicated": 9,
   "audit_seed": "d11:gartner-strategic-predictions:d16",
-  "audit_sample": 42,
-  "audited": 42,
-  "audit_confirmed": 37,
+  "audit_sample": 50,
+  "audited": 50,
+  "audit_confirmed": 45,
   "audit_corrected": 1,
   "audit_contested": 4,
-  "audit_error_rate": 0.119,
+  "audit_error_rate": 0.1,
+  "audit_unaudited_share": 0.063,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2365,6 +2469,7 @@
   "inputs": [
    "data/raw/gartner-strategic-predictions/final-d20.json",
    "data/raw/gartner-strategic-predictions/agreement-d16.json",
+   "data/raw/gartner-strategic-predictions/audit-d11-full.json",
    "data/raw/gartner-strategic-predictions/audit-d11.json"
   ]
  },
@@ -2376,21 +2481,21 @@
   "measure": "hit_rate",
   "n": 179,
   "n_graded": 178,
-  "k": 75,
-  "share": 0.4213,
+  "k": 74,
+  "share": 0.4157,
   "ci95": [
-   0.351,
-   0.495
+   0.346,
+   0.489
   ],
   "ci95_audit_adjusted": [
-   0.336,
-   0.51
+   0.346,
+   0.489
   ],
   "rate_withheld": null,
   "counts": {
-   "miss": 98,
-   "partial": 5,
-   "hit": 75,
+   "miss": 100,
+   "partial": 4,
+   "hit": 74,
    "ungradable": 1
   },
   "kappa": 0.9676,
@@ -2401,12 +2506,13 @@
   "passes_d11": true,
   "adjudicated": 3,
   "audit_seed": "d11:hacker-news:d16 + d11:hacker-news:d16:w2 + d11:hacker-news:d16:w3",
-  "audit_sample": 136,
-  "audited": 136,
-  "audit_confirmed": 134,
-  "audit_corrected": 2,
+  "audit_sample": 178,
+  "audited": 178,
+  "audit_confirmed": 172,
+  "audit_corrected": 6,
   "audit_contested": 0,
-  "audit_error_rate": 0.015,
+  "audit_error_rate": 0.034,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2425,6 +2531,7 @@
   "inputs": [
    "data/raw/hacker-news/final-d20.json",
    "data/raw/hacker-news/agreement-d16.json",
+   "data/raw/hacker-news/audit-d11-full.json",
    "data/raw/hacker-news/audit-d11-w2.json",
    "data/raw/hacker-news/audit-d11-w3.json",
    "data/raw/hacker-news/audit-d11.json"
@@ -2458,6 +2565,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.024,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2504,6 +2612,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2550,6 +2659,7 @@
   "audit_corrected": 1,
   "audit_contested": 0,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2602,6 +2712,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.143,
+  "audit_unaudited_share": 0.25,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2662,6 +2773,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 0,
@@ -2718,14 +2830,15 @@
   "audit_corrected": 16,
   "audit_contested": 0,
   "audit_error_rate": 0.1053,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 16,
   "audit_residual_errors": 0,
-  "rechecked": 11,
-  "recheck_confirmed": 11,
+  "rechecked": 146,
+  "recheck_confirmed": 146,
   "recheck_corrected": 0,
-  "pending_recheck": 135,
+  "pending_recheck": 0,
   "waves": [],
   "in_published_rate": null,
   "passes": [],
@@ -2768,6 +2881,7 @@
   "audit_corrected": 8,
   "audit_contested": 0,
   "audit_error_rate": 0.444,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 8,
@@ -2791,24 +2905,24 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 271,
-  "n_graded": 258,
-  "k": 94,
-  "share": 0.3643,
+  "n_graded": 257,
+  "k": 96,
+  "share": 0.3735,
   "ci95": [
-   0.308,
-   0.425
+   0.317,
+   0.434
   ],
   "ci95_audit_adjusted": [
-   0.258,
-   0.475
+   0.316,
+   0.435
   ],
   "rate_withheld": null,
   "counts": {
-   "hit": 94,
-   "partial": 79,
+   "hit": 96,
+   "partial": 76,
    "miss": 85,
    "contested": 3,
-   "ungradable": 7,
+   "ungradable": 8,
    "unfalsifiable": 3
   },
   "kappa": 0.7193,
@@ -2819,12 +2933,13 @@
   "passes_d11": true,
   "adjudicated": 45,
   "audit_seed": "d11:kurzweil:d16 + d11:kurzweil:d16:w2",
-  "audit_sample": 100,
-  "audited": 100,
-  "audit_confirmed": 95,
-  "audit_corrected": 2,
+  "audit_sample": 255,
+  "audited": 255,
+  "audit_confirmed": 244,
+  "audit_corrected": 8,
   "audit_contested": 3,
-  "audit_error_rate": 0.05,
+  "audit_error_rate": 0.043,
+  "audit_unaudited_share": 0.023,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2844,6 +2959,7 @@
   "inputs": [
    "data/raw/kurzweil/final-d20.json",
    "data/raw/kurzweil/agreement-d16.json",
+   "data/raw/kurzweil/audit-d11-full.json",
    "data/raw/kurzweil/audit-d11-w2.json",
    "data/raw/kurzweil/audit-d11.json"
   ]
@@ -2876,6 +2992,7 @@
   "audit_corrected": 2,
   "audit_contested": 1,
   "audit_error_rate": 0.06,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2922,6 +3039,7 @@
   "audit_corrected": 0,
   "audit_contested": 2,
   "audit_error_rate": 0.04,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -2974,6 +3092,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.143,
+  "audit_unaudited_share": 0.143,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3030,6 +3149,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -3085,6 +3205,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -3140,6 +3261,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -3195,6 +3317,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -3226,8 +3349,8 @@
    0.553
   ],
   "ci95_audit_adjusted": [
-   0.294,
-   0.595
+   0.336,
+   0.553
   ],
   "rate_withheld": null,
   "counts": {
@@ -3245,12 +3368,13 @@
   "passes_d11": true,
   "adjudicated": 11,
   "audit_seed": "d11:mit-tr-10-breakthrough:d16 + d11:mit-tr-10-breakthrough:d16:w2 + d11:mit-tr-10-breakthrough:d16:w3 + d11:mit-tr-10-breakthrough:d16:w4",
-  "audit_sample": 71,
-  "audited": 71,
-  "audit_confirmed": 68,
+  "audit_sample": 80,
+  "audited": 80,
+  "audit_confirmed": 77,
   "audit_corrected": 0,
   "audit_contested": 3,
-  "audit_error_rate": 0.042,
+  "audit_error_rate": 0.038,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3270,6 +3394,7 @@
   "inputs": [
    "data/raw/mit-tr-10-breakthrough/final-d20.json",
    "data/raw/mit-tr-10-breakthrough/agreement-d16.json",
+   "data/raw/mit-tr-10-breakthrough/audit-d11-full.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11-w2.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11-w3.json",
    "data/raw/mit-tr-10-breakthrough/audit-d11-w4.json",
@@ -3304,6 +3429,7 @@
   "audit_corrected": 0,
   "audit_contested": 2,
   "audit_error_rate": 0.067,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3350,6 +3476,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.034,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3396,6 +3523,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3442,6 +3570,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3475,8 +3604,8 @@
    0.392
   ],
   "ci95_audit_adjusted": [
-   0.027,
-   0.495
+   0.13,
+   0.392
   ],
   "rate_withheld": null,
   "counts": {
@@ -3495,12 +3624,13 @@
   "passes_d11": true,
   "adjudicated": 3,
   "audit_seed": "d11:mit-tr-quoted:d16",
-  "audit_sample": 39,
-  "audited": 39,
-  "audit_confirmed": 35,
+  "audit_sample": 40,
+  "audited": 40,
+  "audit_confirmed": 36,
   "audit_corrected": 2,
   "audit_contested": 2,
-  "audit_error_rate": 0.103,
+  "audit_error_rate": 0.1,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3515,6 +3645,7 @@
   "inputs": [
    "data/raw/mit-tr-quoted/final-d20.json",
    "data/raw/mit-tr-quoted/agreement-d16.json",
+   "data/raw/mit-tr-quoted/audit-d11-full.json",
    "data/raw/mit-tr-quoted/audit-d11.json"
   ]
  },
@@ -3525,24 +3656,24 @@
   "rule": "D16",
   "measure": "hit_rate",
   "n": 76,
-  "n_graded": 68,
+  "n_graded": 67,
   "k": 47,
-  "share": 0.6912,
+  "share": 0.7015,
   "ci95": [
-   0.574,
-   0.788
+   0.583,
+   0.798
   ],
   "ci95_audit_adjusted": [
-   0.554,
-   0.808
+   0.583,
+   0.798
   ],
   "rate_withheld": null,
   "counts": {
    "hit": 47,
    "miss": 8,
-   "partial": 13,
-   "unfalsifiable": 2,
-   "ungradable": 6
+   "partial": 12,
+   "ungradable": 7,
+   "unfalsifiable": 2
   },
   "kappa": 0.8864,
   "kappa_pooled": null,
@@ -3552,12 +3683,13 @@
   "passes_d11": true,
   "adjudicated": 5,
   "audit_seed": "d11:nic-global-trends:d16",
-  "audit_sample": 50,
-  "audited": 50,
-  "audit_confirmed": 49,
-  "audit_corrected": 1,
+  "audit_sample": 68,
+  "audited": 68,
+  "audit_confirmed": 65,
+  "audit_corrected": 3,
   "audit_contested": 0,
-  "audit_error_rate": 0.02,
+  "audit_error_rate": 0.044,
+  "audit_unaudited_share": 0,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3572,6 +3704,7 @@
   "inputs": [
    "data/raw/nic-global-trends/final-d20.json",
    "data/raw/nic-global-trends/agreement-d16.json",
+   "data/raw/nic-global-trends/audit-d11-full.json",
    "data/raw/nic-global-trends/audit-d11.json"
   ]
  },
@@ -3608,6 +3741,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3668,6 +3802,7 @@
   "audit_corrected": 2,
   "audit_contested": 0,
   "audit_error_rate": 0.04,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 2,
@@ -3675,7 +3810,7 @@
   "rechecked": 44,
   "recheck_confirmed": 44,
   "recheck_corrected": 0,
-  "pending_recheck": 17,
+  "pending_recheck": 0,
   "waves": [],
   "in_published_rate": null,
   "passes": [],
@@ -3724,6 +3859,7 @@
   "audit_corrected": 0,
   "audit_contested": 0,
   "audit_error_rate": 0,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 0,
@@ -3747,21 +3883,21 @@
   "measure": "hit_rate",
   "n": 53,
   "n_graded": 45,
-  "k": 18,
-  "share": 0.4,
+  "k": 17,
+  "share": 0.3778,
   "ci95": [
-   0.27,
-   0.545
+   0.251,
+   0.524
   ],
   "ci95_audit_adjusted": [
-   0.241,
-   0.574
+   0.25,
+   0.525
   ],
   "rate_withheld": null,
   "counts": {
    "miss": 13,
-   "hit": 18,
-   "partial": 14,
+   "hit": 17,
+   "partial": 15,
    "contested": 1,
    "ungradable": 7
   },
@@ -3773,12 +3909,13 @@
   "passes_d11": true,
   "adjudicated": 13,
   "audit_seed": "d11:pew-elon-imagining:d16",
-  "audit_sample": 35,
-  "audited": 35,
-  "audit_confirmed": 34,
-  "audit_corrected": 0,
+  "audit_sample": 45,
+  "audited": 45,
+  "audit_confirmed": 43,
+  "audit_corrected": 1,
   "audit_contested": 1,
-  "audit_error_rate": 0.029,
+  "audit_error_rate": 0.044,
+  "audit_unaudited_share": 0.022,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -3795,6 +3932,7 @@
   "inputs": [
    "data/raw/pew-elon-imagining/final-d20.json",
    "data/raw/pew-elon-imagining/agreement-d16.json",
+   "data/raw/pew-elon-imagining/audit-d11-full.json",
    "data/raw/pew-elon-imagining/audit-d11.json"
   ]
  },
@@ -3839,6 +3977,7 @@
   "audit_corrected": 6,
   "audit_contested": 0,
   "audit_error_rate": 0.12,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 6,
@@ -3896,6 +4035,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -3953,6 +4093,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -4010,6 +4151,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -4067,6 +4209,7 @@
   "audit_corrected": 0,
   "audit_contested": 1,
   "audit_error_rate": 0.02,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0.02,
   "audit_resolved_by_gap_rule": 0,
   "audit_fixed_in_code": null,
@@ -4081,6 +4224,64 @@
   "inputs": [
    "data/raw/trendwatching/final-d33.json",
    "data/raw/trendwatching/renames-audit-d33.json"
+  ]
+ },
+ {
+  "source_id": "tunguz-predictions",
+  "kind": "judgment",
+  "scope": "all",
+  "rule": "D16",
+  "measure": "hit_rate",
+  "n": 52,
+  "n_graded": 48,
+  "k": 24,
+  "share": 0.5,
+  "ci95": [
+   0.364,
+   0.636
+  ],
+  "ci95_audit_adjusted": [
+   0.358,
+   0.642
+  ],
+  "rate_withheld": null,
+  "counts": {
+   "hit": 24,
+   "miss": 10,
+   "partial": 14,
+   "contested": 1,
+   "ungradable": 3
+  },
+  "kappa": 0.8013,
+  "kappa_pooled": null,
+  "agreement_n": 52,
+  "agreement_agreed": 45,
+  "raw_agreement": 0.8654,
+  "passes_d11": true,
+  "adjudicated": 7,
+  "audit_seed": "d11:tunguz-predictions:d16",
+  "audit_sample": 43,
+  "audited": 43,
+  "audit_confirmed": 41,
+  "audit_corrected": 1,
+  "audit_contested": 1,
+  "audit_error_rate": 0.047,
+  "audit_unaudited_share": 0.125,
+  "audit_residual_error_rate": null,
+  "audit_resolved_by_gap_rule": null,
+  "audit_fixed_in_code": null,
+  "audit_residual_errors": null,
+  "rechecked": null,
+  "recheck_confirmed": null,
+  "recheck_corrected": null,
+  "pending_recheck": null,
+  "waves": [],
+  "in_published_rate": null,
+  "passes": [],
+  "inputs": [
+   "data/raw/tunguz-predictions/final-d20.json",
+   "data/raw/tunguz-predictions/agreement-d16.json",
+   "data/raw/tunguz-predictions/audit-d11.json"
   ]
  },
  {
@@ -4123,6 +4324,7 @@
   "audit_corrected": 1,
   "audit_contested": 1,
   "audit_error_rate": 0.04,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -4173,6 +4375,7 @@
   "audit_corrected": 1,
   "audit_contested": 1,
   "audit_error_rate": 0.04,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -4223,6 +4426,7 @@
   "audit_corrected": 1,
   "audit_contested": 1,
   "audit_error_rate": 0.04,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": null,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": null,
@@ -4280,6 +4484,7 @@
   "audit_corrected": 6,
   "audit_contested": 0,
   "audit_error_rate": 0.0882,
+  "audit_unaudited_share": null,
   "audit_residual_error_rate": 0,
   "audit_resolved_by_gap_rule": null,
   "audit_fixed_in_code": 6,

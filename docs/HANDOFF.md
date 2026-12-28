@@ -3,7 +3,7 @@
 Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far each objective has come; update it as objectives move) (a short start prompt for a new agent is in `docs/NEXT-AGENT.md`), then `AGENTS.md`, `docs/AGENT-RULES.md` and `docs/DECISIONS.md` (D1 to D61). Every next step is an open issue in envisioning/hindsight.
 
 
-## Since release 2026.3 (2026-12-23)
+## Release 2026.4 (2026-12-28)
 
 - Two naive baselines and accuracy by horizon (D73, D74): `pnpm measure:skill` writes `data/measures/skill/`. The site reads those files for two finding pages. Run it after any regrade.
 - Full audit (D75): 14 judgment sources have `audit-d11-full.json`. 510 verdicts checked, 28 corrected, 3 contested. The Hype Cycle and Eurasia have a sample only. Rates below are from before this audit; `final-d20.json` has the current ones.
@@ -11,7 +11,7 @@ Read this first, with `docs/OBJECTIVES.md` (what the research is for and how far
 - Our own changes of mind (D76): `pnpm measure:own-changes` writes `data/measures/own-changes/`. Past radars are private and only totals over them are published. The check of past readiness ratings against dated histories is held until the methods paper is out (#120).
 - `pnpm measure:own-timeline` writes `data/measures/own-timeline/rows.json`: every dated forecast we published with its target year and final verdict. The site draws it on the page about our own forecasts. Run it after any regrade of an Envisioning source.
 - Where our missed and partial forecasts stand today (D77): `pnpm measure:own-shortfalls` writes `data/measures/own-shortfalls/`. The states are of December 2026 and do not change a verdict. The first count used looser meanings than the verdicts; the reading check changed 16 of 91.
-- The next tagged release (2026.4) carries the new verdicts and the tables `baseline_comparison` and `accuracy_by_horizon`. A release needs MZ's yes.
+- Release 2026.4 carries these, the tables `baseline_comparison` and `accuracy_by_horizon`, and the Deepwater and Tunguz sources (D78). The next tag needs MZ's yes.
 
 ## Welcome to 2071
 
@@ -49,7 +49,7 @@ A public, citable record of published forecasts (publications x predictions), gr
 - **Trends (D33, D36, D40, D43):** faded within two editions: Accenture 62%, a16z 60%, Deloitte Tech Trends 53%, trendwatching 64%, McKinsey 6%, FTSG 22.5% over 2,750 after passes 2 to 7 (2015, 2020, 2022, 2023 complete; 2016, 2017, 2019 partial; umbrella pages as trends, D40, swept for every year tag; 101 capture corrections, D43; recycled only after a rename check, D47; 54 rows in `gap`).
 - **Rankings and scenarios (D31, D32, D34, D45):** Eurasia top risks materialised in 70% of 184, red herrings calm in 68% of 72. WEF 2007-2020 ranked 12 of 51 major events high (23.5%, 14-37) [10-41] after its first audit (48/50). Shell 14 of 51 values covered (27.5%, 17-41); IPCC counts only (10 graded after the matching audit); NIC sets 2 covered, 1 not covered, 3 open (audit 9/9).
 - **Disputes (D29), refresh (#58):** built. No dispute issues yet. The refresh workflow opens issues on the 1st of each month.
-- **Releases:** `hindsight-2026.1` and `hindsight-2026.2` (2026-10-02), `hindsight-2026.3` (2026-12-23), each approved by MZ. 2026.3: 28,920 claims, 2,213 verdicts, 18,809 numeric grades, 75 validation rows, 1,532 subject-technology links (D72). `data/out` holds 2026.3; later work changes it only at the next tag. After a tag, change the release constants in www `app/hindsight/_lib/jsonld.ts` and `findings-hype.ts`.
+- **Releases:** `hindsight-2026.1` and `hindsight-2026.2` (2026-10-02), `hindsight-2026.3` (2026-12-23), `hindsight-2026.4` (2026-12-28), each approved by MZ. 2026.3: 28,920 claims, 2,213 verdicts, 18,809 numeric grades, 75 validation rows, 1,532 subject-technology links (D72). `data/out` holds 2026.4; later work changes it only at the next tag. After a tag, change the release constants in www `app/hindsight/_lib/jsonld.ts` and `findings-hype.ts`.
 - **Subjects:** 5,893 after the D13 duplicate review (data/reviews/subject-dupes-d48.json, 47 retired; merges move link rows and can change trend persistence, D51).
 - **Links to research technologies (#59, D48, D49):** pipeline built (`scripts/links/`, `pnpm links`). Run d48-r0 (title matches) published: 98 links (83 same, 15 narrower; region-prefixed pages are narrower), agreement 99/100, audit 50/50. Shown on envisioning.com research pages ("What was expected"), claim pages ("In our research") and `/hindsight/subjects/[id]`. Embedding run d48-r1 (D54) published 2026-10-02: 1,971 pairs decided (10 `subspace` pairs filtered out, D55), 1,514 links added (577 same, 156 broader, 781 narrower), audit error rate 9.8% (8.5% on same). Region pages re-checked (D56, 87 corrections): 1,529 active links (658 same, 159 broader, 712 narrower) over 867 subjects and 961 technologies; d48-r1 audit residual 4.6%. Excluded projects: xenotech (D52), subspace (D55). #59 closed; upkeep in #74.
 - **Site:** launched 2026-10-01 (envisioning.com dd9e9ceb). Reads `main` through GitHub raw; new files show after `git add` and `pnpm manifest`.
@@ -80,7 +80,7 @@ Every next step is an open issue in envisioning/hindsight:
 
 1. **#74** links upkeep (new or changed technologies and subjects; retract links to unpublished or excluded pages); a later run can verify the 29,172 candidates left under the D54 floor.
 2. **#75** D33 follow-ups: audit summaries of every pass drop rows that are no longer candidates (done); FTSG 2016-029 has its own subject (D53 `claims` row, done). Left: FTSG pass 8 (2016-029 and 2020-234, `renames-d33-pass8-scope.json`): two blind checkers, adjudicator, audit, then `trend-final-d33.mjs ftsg-tech-trends`; until then `final-d33.json` keeps the earlier verdicts.
-3. Release 2026.3 is out (#76). Ask MZ before the next tag.
+3. Release 2026.4 is out. Ask MZ before the next tag.
 4. Research objectives (docs/OBJECTIVES.md): **#86** adaptation lag, **#87** accuracy by horizon, **#88** herding, **#89** adaptability audit (client product), **#90** capability-benchmark tie-in; findability: **#91** finding pages (Hype Cycle report first), **#92** DOI and Dataset markup, **#93** structured data and citations, **#94** annual January report.
 5. Research database: **#95** monthly snapshot of Envisioning's own research ratings (time-critical), **#96** project pages and index, **#97** maturity timeline, **#98** section paths, **#99** below-floor link audit.
 6. **#85** Origins epic (#80 to #84 open; #77, #78, #79 done: D57, D59, D61). Canon: 3,079 listed works from 32 lists, ten times the planned size; #80 extracts the 785 winner or listed works plus the 76 curated (D62). Then #81 milestones (scope extended by D58), #82, #83, #84.
