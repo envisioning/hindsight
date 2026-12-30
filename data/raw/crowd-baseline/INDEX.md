@@ -1,6 +1,6 @@
 # Crowd forecasting baseline (Metaculus, Good Judgment Open, Long Bets, Hacker News): collected editions
 
-Claim type: `forecast`. This folder holds the ungraded capture. Hindsight grades a [selection of Ask HN forecasts](../hacker-news/INDEX.md) as one community under D68. No contributor gets an individual rate. Long Bets enters only as comparison data (D35); no predictor or challenger is named or rated.
+Claim type: `forecast`. This folder holds the ungraded capture. Hindsight grades a [selection of Ask HN forecasts](../hacker-news/INDEX.md) as one community under D68. No contributor gets an individual rate. Long Bets enters only as comparison data (D35); no predictor or challenger is named or rated. Two public authors are named in `named-authors-2026-12.json` (D81), also without a rate.
 
 | File | Platform | Entries | Checked |
 |---|---|---|---|
@@ -24,6 +24,7 @@ Claim type: `forecast`. This folder holds the ungraded capture. Hindsight grades
 | `hacker-news-2026.json` | [Hacker News 2026](https://news.ycombinator.com/item?id=46297348) | 25 | 2026-12-20 |
 | `hacker-news-2027.json` | Hacker News | 61 | 2026-12-20 |
 | `x-2027.json` | Posts on X and pages linked from them | 54 | 2026-12-28 |
+| `named-authors-2026-12.json` | Kevin Kelly (21) and Mustafa Suleyman (12) | 33 | 2026-12-30 |
 
 ## Hacker News
 
@@ -42,6 +43,12 @@ Metaculus and Good Judgment Open: nothing stored (below). No capture and no outr
 Captured 2026-12-28, before the year started, from posts on X and pages linked from them. The list of authors started from [a breakdown posted on 2026-12-27](https://x.com/i/status/2137260661788889131) and from X search. We kept only claims that a public record can settle by the end of 2027: an event, a threshold or a state. We left out opinions, vague trends and the authors' reviews of their own 2026 forecasts. The sample is what we found, not every author in the breakdown, and it does not represent founders or investors.
 
 Each row holds our paraphrase, the exact words (`quote`), the posting date and the link. Claims are ungraded and no author gets a rate here (D35). Deepwater's and Tunguz's 2027 predictions are not in this file: each is its own source (D78). Grading them as one cohort needs a new decision, in the way of D68.
+
+## Kevin Kelly and Mustafa Suleyman, December 2026
+
+Captured 2026-12-30, before 2027 started (D81). Kelly's list is [Ridiculous Predictions](https://kevinkelly.substack.com/p/ridiculous-predictions), posted 2026-12-28, with deadlines from 2027 to 2041 and one claim without a date. Suleyman's list is [15 Predictions for AI in 2027](https://x.com/mustafasuleyman/status/2137942334503370810), posted 2026-12-29.
+
+We kept claims that a public record can settle. One prediction can give more than one row, and some give none. From Kelly we left out his odds on the Kurzweil and Kapor bet and the remark that smoking will return. From Suleyman we left out the predictions on self-improving AI, open-weight models, biology, diagnosis, AI rights and a token tax, because they set no testable result for 2027. Every `quote` was checked by script against the page text. `note` records each reading we had to choose.
 
 ## Long Bets (longbets.org)
 

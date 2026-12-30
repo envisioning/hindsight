@@ -1290,3 +1290,15 @@ The page calls `arrived` and `growing` together **early**. It never calls `lab` 
 **Cost.** WEF speaks of impact, not of mainstream use, so D16 sets a higher bar than the publisher may have meant. The rate must be read with that. Many labels are broad, and the graders' reading of each is recorded.
 
 **Overturned by.** A WEF text that states another horizon or threshold for these editions.
+
+## D81: Kevin Kelly and Mustafa Suleyman are captured by name, without a rate (amends D35)
+
+*Recorded 2026-12-30.*
+
+**Decision.** The forecasts that Kevin Kelly and Mustafa Suleyman published in December 2026 are stored in `data/raw/crowd-baseline/named-authors-2026-12.json` with the author's name. They stay open and ungraded. Neither author gets a publisher page or a rate. mz approved the capture on 2026-12-30.
+
+**Why.** Both are public authors with dated, checkable lists, and a copy made before 2027 cannot change with a later edit. Each has one list, which is too little for a rate (D11, D78). Jurgen Gravestein's 2027 list and Satya Nadella's year-end essay were read and left out: the first has about three testable claims, the second has none.
+
+**Cost.** Our choice of testable claims shapes any later rate. The list of what we left out is in the source's INDEX.
+
+**Overturned by.** A yearly series from either author, or enough claims past their deadline to grade. Suleyman's can be graded from early 2028.
