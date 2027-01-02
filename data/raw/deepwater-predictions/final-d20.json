@@ -1,38 +1,42 @@
 {
  "rule": "D16",
  "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
- "kappa": 0.8647,
- "n": 70,
+ "kappa": 0.8255,
+ "n": 80,
  "counts": {
-  "hit": 35,
-  "miss": 18,
+  "miss": 24,
+  "hit": 38,
   "partial": 14,
-  "unfalsifiable": 2,
-  "ungradable": 1
+  "ungradable": 2,
+  "unfalsifiable": 2
  },
  "hit_rate": {
-  "hits": 35,
-  "of_graded_hit_partial_miss": 67,
-  "rate": 0.5224,
+  "hits": 38,
+  "of_graded_hit_partial_miss": 76,
+  "rate": 0.5,
   "wilson95": [
-   0.405,
-   0.637
+   0.39,
+   0.61
   ],
   "audit_adjusted95": [
-   0.4,
-   0.642
+   0.386,
+   0.614
   ]
  },
- "hit_or_partial_rate": 0.7313,
- "adjudicated": 6,
+ "hit_or_partial_rate": 0.6842,
+ "adjudicated": 9,
  "audit": {
-  "sample": 50,
-  "audited": 50,
-  "confirmed": 49,
+  "sample": 57,
+  "audited": 57,
+  "confirmed": 56,
   "corrected": 1,
   "contested": 0,
-  "error_rate": 0.02,
-  "unaudited_share": 0.254
+  "waves": [
+   "w1",
+   "w2"
+  ],
+  "error_rate": 0.018,
+  "unaudited_share": 0.25
  },
  "verdicts": [
   {
@@ -389,6 +393,65 @@
    "id": "deepwater-predictions-2025-010",
    "verdict": "hit",
    "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-001",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-002",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-003",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-004",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-005",
+   "verdict": "miss",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "partial",
+   "reason": "The release by the stated date failed: the new Siri reached users with iOS 27 in September 2026. D30 gives no partial for missing an explicit in-year date; its 'year after' clause is read here as applying to year targets. 'It will be well received' refers to the launch just predicted, so it depends on the failed part and is not graded (D66 rule 1). Grader B erred by separating reception from the dated launch and counting it as a hit. This is a judgment call: if reception were treated as independent of the date, the verdict would be partial. The one review opened was favourable."
+  },
+  {
+   "id": "deepwater-predictions-2026-007",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-009",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "deepwater-predictions-2026-010",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "hit",
+   "graderB": "ungradable",
+   "reason": "The Q4 2026 delivery figure was not found published on 2027-01-02, and published data do not yet decide the comparison. Q1-Q3 deliveries are 1,324,681. Reaching 16% growth needs about 573,000 in Q4 on a 2025 base of 1,636,129 (about 579,000 on grader A's base). That is well above the Q3 figure of 486,532 and the 481,871 Q4 consensus, so a hit looks likely. It is not arithmetically settled, and the binding rule for this wave bars a consensus from deciding it. Grader A erred in saying the data already decide it: that step rests on the consensus and on the size of past quarters. Grader A also appears to have used a 2025 consensus (1,640,752) as actual 2025 deliveries; the 1,636,129 actual comes from grader B's search result, since the Tesla IR page returned 403 here. Grader B reached the right verdict. Its phrase that only a miss may be called before publication is not the rule: either verdict may be called if published data decide it. Regrade on the Q4 2026 release, expected 2027-01-02."
+  },
+  {
+   "id": "deepwater-predictions-2026-011",
+   "verdict": "hit",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "hit",
+   "reason": "Waymo's own year-end post says it provided more than 925,000 rides in the week before 22 December. The forecast of 1,000,000 is about 8% above that figure, within the 10% band for a hit. Grader A missed this post and relied on the earlier figure of about 500,000. Caveats: Waymo does not say 'paid' in the year-end figure, and a strict at-least-1-million threshold reading would not be met; the numeric rule governs counts."
   }
  ]
 }

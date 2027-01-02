@@ -1,38 +1,42 @@
 {
  "rule": "D16",
  "process": "D20: two blind graders (D7), adjudicator on disagreements, agent audit of agreed verdicts (D11)",
- "kappa": 0.8013,
- "n": 52,
+ "kappa": 0.8219,
+ "n": 64,
  "counts": {
-  "hit": 24,
-  "miss": 10,
-  "partial": 14,
-  "contested": 1,
-  "ungradable": 3
+  "partial": 15,
+  "hit": 26,
+  "miss": 14,
+  "contested": 2,
+  "ungradable": 7
  },
  "hit_rate": {
-  "hits": 24,
-  "of_graded_hit_partial_miss": 48,
-  "rate": 0.5,
+  "hits": 26,
+  "of_graded_hit_partial_miss": 55,
+  "rate": 0.4727,
   "wilson95": [
-   0.364,
-   0.636
+   0.347,
+   0.602
   ],
   "audit_adjusted95": [
-   0.358,
-   0.642
+   0.341,
+   0.608
   ]
  },
- "hit_or_partial_rate": 0.7917,
- "adjudicated": 7,
+ "hit_or_partial_rate": 0.7455,
+ "adjudicated": 8,
  "audit": {
-  "sample": 43,
-  "audited": 43,
-  "confirmed": 41,
+  "sample": 51,
+  "audited": 51,
+  "confirmed": 48,
   "corrected": 1,
-  "contested": 1,
-  "error_rate": 0.047,
-  "unaudited_share": 0.125
+  "contested": 2,
+  "waves": [
+   "w1",
+   "w2"
+  ],
+  "error_rate": 0.059,
+  "unaudited_share": 0.109
  },
  "verdicts": [
   {
@@ -308,6 +312,56 @@
   {
    "id": "tunguz-predictions-2025-010",
    "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-002",
+   "verdict": "partial",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-004",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-005",
+   "verdict": "hit",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-006",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-008",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-009",
+   "verdict": "contested",
+   "status": "contested",
+   "was": "hit",
+   "reason": "The source entry says agent query volume overwhelms databases and forces redesign. GitHub's April post ties load to agentic development workflows at one operator, not to agent data access patterns, and its March post blames the cluster overload on client-app traffic and a cache change, so the evidence is too weak for a hit."
+  },
+  {
+   "id": "tunguz-predictions-2026-010",
+   "verdict": "ungradable",
+   "status": "adjudicated",
+   "graderA": "miss",
+   "graderB": "ungradable",
+   "reason": "No full-year 2026 figure is published, and the published part-year data do not decide the D18 band. Epoch's measure (US private data center construction, AI-attributed computers and networking) is about 1.5% for Q1 2026. Capital spending of five hyperscalers is 2.14% of GDP for the four quarters to September 2026. The latter includes spending abroad and omits other builders and leased capacity. The full-year figures of 2.4% to 2.5% are projections and sit at the miss boundary of 2.5%. The post gives no definition or baseline, so the measure should be fixed when full-year data appear. Both graders used the D16 relative band instead of D18. Grader A also erred by deciding on a Q1 figure, a trailing four-quarter proxy and a projection. Grader B reached the right verdict; its 3.6% figure from Wikipedia is not a primary source and was not relied on."
+  },
+  {
+   "id": "tunguz-predictions-2026-011",
+   "verdict": "miss",
+   "status": "audited"
+  },
+  {
+   "id": "tunguz-predictions-2026-012",
+   "verdict": "miss",
    "status": "audited"
   }
  ]

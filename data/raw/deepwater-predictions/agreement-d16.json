@@ -4,400 +4,549 @@
   "A",
   "B"
  ],
- "n": 70,
- "agree": 64,
- "raw_agreement": 0.9143,
- "kappa": 0.8647,
+ "n": 80,
+ "agree": 71,
+ "raw_agreement": 0.8875,
+ "kappa": 0.8255,
  "passes_d11": true,
+ "waves": {
+  "w1": {
+   "n": 70,
+   "agree": 64,
+   "kappa": 0.8647,
+   "passes_d11": true
+  },
+  "w2": {
+   "n": 10,
+   "agree": 7,
+   "kappa": 0.4643,
+   "gate": "D50: pooled with w1",
+   "kappa_pooled": 0.8255,
+   "passes_d11": true
+  }
+ },
  "graderA": {
-  "hit": 37,
+  "hit": 40,
   "partial": 12,
-  "miss": 18,
+  "miss": 25,
   "unfalsifiable": 2,
   "ungradable": 1
  },
  "graderB": {
-  "hit": 36,
-  "partial": 14,
-  "miss": 16,
+  "hit": 39,
+  "partial": 15,
+  "miss": 21,
   "unfalsifiable": 3,
-  "ungradable": 1
+  "ungradable": 2
  },
  "agreed": {
-  "hit": 35,
+  "hit": 37,
   "partial": 10,
-  "miss": 16,
+  "miss": 21,
   "unfalsifiable": 2,
   "ungradable": 1
  },
  "hit_rate_agreed": {
-  "hits": 35,
-  "of_graded_hit_partial_miss": 61,
+  "hits": 37,
+  "of_graded_hit_partial_miss": 68,
   "wilson95": [
-   0.449,
-   0.69
+   0.427,
+   0.657
   ],
   "note": "Among claims both graders agree on, excluding unfalsifiable and ungradable. Not yet audited (D11 audit pending)."
  },
  "consensus": [
   {
+   "id": "deepwater-predictions-2026-001",
+   "label": "The Nasdaq will end the year up +10% primarily driven by the AI trade",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-002",
+   "label": "Small cap tech (PSTC) will outperform the broader tech trade (QQQ)",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-003",
+   "label": "Hyperscaler Capex growth will be up +50%",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-004",
+   "label": "We don’t expect any of the leading AI companies to go public.",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-007",
+   "label": "Apple will be the best performing Mag 7 stock in in the first six months of 2026",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-008",
+   "label": "Google will be the best performing Mag 7 stock in CY26",
+   "verdict": "miss",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-009",
+   "label": "Tesla will begin fully autonomous Robotaxi operations (without a safety driver) in 5 cities",
+   "verdict": "hit",
+   "wave": "w2"
+  },
+  {
    "id": "deepwater-predictions-2018-001",
    "label": "AI theme continues and artificial general intelligence takes small step forward through Google’s “Deepmind” initiative.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-002",
    "label": "VR gets untethered but it still takes another year to take off.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-003",
    "label": "Google Home continues to gain market share in smart speaker market.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-004",
    "label": "Tesla Model 3 production ramps from 2,500 in 2017 to greater than 150,000 in 2018.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-005",
    "label": "Major automakers announce expanded electric vehicle line-up, but autonomous driving will not ramp up until 2021.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-006",
    "label": "Bitcoin pulls back.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-007",
    "label": "iPhone ASP’s $740 vs. Street at $710.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2018-008",
    "label": "Amazon will acquire Target.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-001",
    "label": "Apple will be the best performing FAANG stock in 2019",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-002",
    "label": "Reducing Technology Use Will Be a Top 10 New Year’s Resolution",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-003",
    "label": "At Least Four $10B+ Tech Unicorns IPO",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-004",
    "label": "Legislation to Regulate Tech Company Data Usage Will Be Introduced and Passed",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-005",
    "label": "Apple’s New Streaming Service",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2019-006",
    "label": "Despite Increased Competition, Tesla Will Maintain Its 50+% Market Share in the US",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-001",
    "label": "Apple Will Be the Best Performing FAANG Stock in 2020",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-002",
    "label": "Tesla Will Exceed Street Deliveries Estimate of 463k",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-003",
    "label": "Direct Listings Become a Well-Accepted Alternative to an IPO",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-004",
    "label": "Amazon Will Add 30 Amazon Go Stores",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-005",
    "label": "Netflix Will Meet Paid Net Add Expectations",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-006",
    "label": "2020 Will Be a Year of Reckoning For Mobility",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-007",
    "label": "No AR Glasses from Apple or Facebook",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2020-008",
    "label": "Oculus Will Release a New Quest with Hardware Improvements",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-001",
    "label": "Apple will be the top-performing FAANG stock in 2021.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-003",
    "label": "Tesla will launch a chaperoned robotaxi fleet.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-004",
    "label": "Some Big Tech companies will be proactive around regulatory challenges.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-005",
    "label": "Peloton will launch new exercise hardware.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-006",
    "label": "Apple will launch AirTags and new services in 2021.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-007",
    "label": "5G coverage and performance will quicken.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-008",
    "label": "The work-from-anywhere trend will continue.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2021-009",
    "label": "Video game streaming viewership will grow.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-001",
    "label": "Apple and Facebook will duel for the spot as the top-performing FAANG stock in 2022, driven by metaverse’s flight to quality.",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-002",
    "label": "Apple will preview an MR headset.",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-003",
    "label": "The EV theme cools.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-004",
    "label": "Tesla, Rivian & Lucid deliveries.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-006",
    "label": "Sony will re-enter VR gaming with a PSVR 2 headset.",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-007",
    "label": "More big brands will experiment with digital goods.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-001",
    "label": "We believe that FAANG will outperform the S&P in 2023.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-002",
    "label": "Apple will show its MR headset in late 2023.",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-004",
    "label": "F-150 Lightning will outsell Cybertruck in 2023.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-006",
    "label": "Private equity will be active in taking tech companies private in 2023.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-008",
    "label": "Putting it together, we think the markets will end 2023 higher than the start of the year",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-001",
    "label": "IWO will outperform the S&P500.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-002",
    "label": "Large cap technology platform will be acquisitive in 2024.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-004",
    "label": "Apple will bring generative AI to Siri.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-005",
    "label": "Apple will not announce any additional devices in the Vision product line.",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-006",
    "label": "Apple will acquire Peloton.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-007",
    "label": "The Tesla Robotaxi will not be announced.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-008",
    "label": "Tesla will maintain US EV market share.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-009",
    "label": "While EVs growth will slow in 2024, it will rebound in 2025.",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-011",
    "label": "The anticipation of GTA VI makes TTWO the best performing US gaming stock in 2024.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-012",
    "label": "Reddit will be acquired for their data.",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-001",
    "label": "The Nasdaq will see two 10% pullbacks, and still finish the year higher than it started",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-002",
    "label": "TikTok’s U.S. business will be sold",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-003",
    "label": "Apple and Tesla will receive tariff waivers (if Trump executes his proposed China tariffs)",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-004",
    "label": "The IPO market will continue to accelerate to +250 in 2025, up from 210 in 2024",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-005",
    "label": "Russell 2000 Growth (IWO) will outperform the S&P 500 (SPY)",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-006",
    "label": "Bitcoin will reach $150k",
-   "verdict": "partial"
+   "verdict": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-007",
    "label": "Uber and Lyft will underperform the Nasdaq",
-   "verdict": "miss"
+   "verdict": "miss",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-008",
    "label": "Tesla will start selling a $35k model (w/o EV Credits)",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-009",
    "label": "2025 will be the year of custom silicon",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2025-010",
    "label": "Tesla will gain U.S. EV Market Share by the end of the year",
-   "verdict": "hit"
+   "verdict": "hit",
+   "wave": "w1"
   }
  ],
  "unfalsifiable_agreed": [
   {
    "id": "deepwater-predictions-2019-007",
-   "label": "Oculus Quest Will Be the First VR Headset Ready for the Mainstream"
+   "label": "Oculus Quest Will Be the First VR Headset Ready for the Mainstream",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2022-005",
-   "label": "The Quantum Computing theme heats up."
+   "label": "The Quantum Computing theme heats up.",
+   "wave": "w1"
   }
  ],
  "ungradable_agreed": [
   {
    "id": "deepwater-predictions-2024-003",
-   "label": "Doug Clinton’s Intelligent Alpha AI powered investment strategies outperform their major market benchmarks."
+   "label": "Doug Clinton’s Intelligent Alpha AI powered investment strategies outperform their major market benchmarks.",
+   "wave": "w1"
   }
  ],
  "contested": [
   {
+   "id": "deepwater-predictions-2026-005",
+   "label": "Apple will launch the new Siri before April 30, 2026, and it will be well received",
+   "graderA": "miss",
+   "graderB": "partial",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-010",
+   "label": "Tesla will miss delivery expectations for FY26",
+   "graderA": "hit",
+   "graderB": "ungradable",
+   "wave": "w2"
+  },
+  {
+   "id": "deepwater-predictions-2026-011",
+   "label": "Waymo will be doing +1m weekly paid rides by the end of the year",
+   "graderA": "miss",
+   "graderB": "hit",
+   "wave": "w2"
+  },
+  {
    "id": "deepwater-predictions-2021-002",
    "label": "FAANG will fracture.",
    "graderA": "miss",
-   "graderB": "partial"
+   "graderB": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-003",
    "label": "Tesla will wait until 2024 to announce Model 2.",
    "graderA": "partial",
-   "graderB": "hit"
+   "graderB": "hit",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-005",
    "label": "Global EV sales will be a disappointment in 2023 given a slowdown in the broader new car market.",
    "graderA": "miss",
-   "graderB": "partial"
+   "graderB": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2023-007",
    "label": "A wave of unicorns will go bankrupt.",
    "graderA": "hit",
-   "graderB": "partial"
+   "graderB": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-010",
    "label": "The IPO market returns to 2019 levels.",
    "graderA": "hit",
-   "graderB": "partial"
+   "graderB": "partial",
+   "wave": "w1"
   },
   {
    "id": "deepwater-predictions-2024-013",
    "label": "AI will negatively impact the 2024 Presidential Election.",
    "graderA": "partial",
-   "graderB": "unfalsifiable"
+   "graderB": "unfalsifiable",
+   "wave": "w1"
   }
  ]
 }
